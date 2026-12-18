@@ -63,4 +63,6 @@ export const ALMACENAMIENTO = {
   cocinas: 'qore.v1.cocinas',
   /** Última búsqueda del listado (sessionStorage), para volver con los mismos filtros. */
   busquedaListado: 'qore.v1.busquedaListado',
+  /** Aviso de renovación cerrado (se guarda qué aviso: estado y fin del periodo). */
+  avisoRenovacionCerrado: 'qore.v1.avisoRenovacionCerrado',
 } as const;

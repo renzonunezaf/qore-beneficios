@@ -2,7 +2,7 @@
  * Aviso destacado en una franja (información o advertencia).
  */
 import type { ReactNode } from 'react';
-import { Info, TriangleAlert } from 'lucide-react';
+import { Info, TriangleAlert, X } from 'lucide-react';
 import estilos from './Aviso.module.css';
 
 interface Props {
@@ -10,9 +10,11 @@ interface Props {
   titulo: string;
   children?: ReactNode;
   accion?: ReactNode;
+  /** Si se indica, el aviso muestra un botón para cerrarlo. */
+  cerrar?: { alCerrar: () => void; etiqueta: string };
 }
 
-export function Aviso({ tono = 'info', titulo, children, accion }: Props) {
+export function Aviso({ tono = 'info', titulo, children, accion, cerrar }: Props) {
   const Icono = tono === 'alerta' ? TriangleAlert : Info;
   return (
     <div className={estilos.aviso} data-tono={tono} role={tono === 'alerta' ? 'alert' : 'status'}>
@@ -23,6 +25,11 @@ export function Aviso({ tono = 'info', titulo, children, accion }: Props) {
         {/* La acción va debajo del texto para no estrecharlo en pantallas angostas. */}
         {accion && <div className={estilos.accion}>{accion}</div>}
       </div>
+      {cerrar && (
+        <button type="button" className={estilos.cerrar} onClick={cerrar.alCerrar} aria-label={cerrar.etiqueta} title={cerrar.etiqueta}>
+          <X size={16} aria-hidden />
+        </button>
+      )}
     </div>
   );
 }

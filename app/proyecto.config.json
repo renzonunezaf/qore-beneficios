@@ -38,6 +38,16 @@
     "base": "/qore-beneficios/",
     "url": "https://renzonunezaf.github.io/qore-beneficios/"
   },
+  "compartir": {
+    "$comentario": "Vista previa al compartir el enlace (WhatsApp, redes). La imagen la genera `npm run imagen-compartir` en public/.",
+    "titulo": "Beneficios Qore · Restaurantes",
+    "descripcion": "Los descuentos Qore del BCP en restaurantes de Lima: carta, WhatsApp, horario, letra pequeña y cuánto ahorras, en un solo lugar.",
+    "imagen": "compartir.jpg",
+    "ancho": 1200,
+    "alto": 630,
+    "calidadJpg": 86,
+    "ciudad": "Lima"
+  },
   "servidor": {
     "puerto": 5173,
     "abrirNavegador": false

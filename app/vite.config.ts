@@ -22,7 +22,8 @@ interface ConfigProyecto {
     contactos: string;
     cartas: { archivos: string; indice: string; rutaServidor: string };
   };
-  publicacion: { base: string };
+  publicacion: { base: string; url: string };
+  compartir: { titulo: string; descripcion: string; imagen: string; ancho: number; alto: number };
   servidor: { puerto: number; abrirNavegador: boolean };
 }
 
@@ -55,6 +56,40 @@ export default defineConfig(({ command, isPreview }) => ({
       directorio: path.join(directorioEnriquecido, E.cartas.archivos),
       ruta: E.cartas.rutaServidor,
     }),
+    // Vista previa al compartir el enlace (WhatsApp, redes): etiquetas Open Graph con la URL
+    // absoluta de la imagen (public/, generada con `npm run imagen-compartir`).
+    {
+      name: 'qore-vista-previa',
+      transformIndexHtml() {
+        const c = proyecto.compartir;
+        const url = proyecto.publicacion.url;
+        const imagen = new URL(c.imagen, url).href;
+        const meta = (atributo: 'name' | 'property', clave: string, valor: string | number) => ({
+          tag: 'meta',
+          attrs: { [atributo]: clave, content: String(valor) },
+          injectTo: 'head' as const,
+        });
+        return [
+          meta('name', 'description', c.descripcion),
+          meta('name', 'theme-color', '#18191b'),
+          meta('property', 'og:type', 'website'),
+          meta('property', 'og:locale', 'es_PE'),
+          meta('property', 'og:site_name', c.titulo),
+          meta('property', 'og:title', c.titulo),
+          meta('property', 'og:description', c.descripcion),
+          meta('property', 'og:url', url),
+          meta('property', 'og:image', imagen),
+          meta('property', 'og:image:type', 'image/jpeg'),
+          meta('property', 'og:image:width', c.ancho),
+          meta('property', 'og:image:height', c.alto),
+          meta('property', 'og:image:alt', c.titulo),
+          meta('name', 'twitter:card', 'summary_large_image'),
+          meta('name', 'twitter:title', c.titulo),
+          meta('name', 'twitter:description', c.descripcion),
+          meta('name', 'twitter:image', imagen),
+        ];
+      },
+    },
     // GitHub Pages no conoce las rutas de la app (/beneficio/…): responde con 404.html,
     // que es una copia de index.html, y la app abre la ruta pedida.
     {

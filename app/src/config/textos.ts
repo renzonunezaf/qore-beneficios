@@ -64,6 +64,7 @@ export const REQUISITOS = {
 
 /** Aviso de renovación trimestral del catálogo. */
 export const TEXTOS_RENOVACION = {
+  cerrar: 'Cerrar aviso',
   proxima: {
     titulo: (dias: number, fin: string) =>
       dias === 0 ? `Los beneficios actuales vencen hoy (${fin})` : `Los beneficios actuales vencen en ${dias} ${dias === 1 ? 'día' : 'días'} (${fin})`,

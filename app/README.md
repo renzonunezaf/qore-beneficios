@@ -36,6 +36,11 @@ En la versión publicada:
   sincronizan entre el celular y la PC).
 - El sitio es público: cualquiera con el enlace puede abrirlo. Los datos son los públicos del BCP.
 
+**Vista previa al compartir:** el título, la descripción y la imagen salen de `compartir` en
+`proyecto.config.json` y de `public/compartir.jpg`. WhatsApp guarda la vista previa de cada
+enlace un tiempo; si cambias la imagen y no se actualiza, comparte el enlace con algo al final,
+por ejemplo `https://renzonunezaf.github.io/qore-beneficios/?v=2`.
+
 ## Google Places (dirección, horario, calificación)
 
 La app consulta Google Places API (New) directamente desde el navegador.
@@ -85,7 +90,9 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
    - `npm run cartas:descargar -- --todas` revisa todas y guarda una versión nueva de las que
      cambiaron (las anteriores se conservan).
    - En la ficha, en desarrollo, el botón **Actualizar copia** revisa una sola.
-6. **Revisar** la app en http://localhost:5173 y **publicar** con `git push`.
+6. **Imagen para compartir:** `npm run imagen-compartir` la regenera con las cifras del nuevo
+   catálogo (`public/compartir.jpg`).
+7. **Revisar** la app en http://localhost:5173 y **publicar** con `git push`.
 
 ## Comandos
 
@@ -102,6 +109,7 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
 | `npm run contactos:pendientes [-- N]` | Restaurantes de Lima sin carta/contactos investigados |
 | `npm run contactos:unir` | Valida y une carta y contactos |
 | `npm run cartas:descargar [-- --todas \| --clave "<clave>"]` | Copias locales de las cartas |
+| `npm run imagen-compartir` | Imagen de vista previa para compartir el enlace (WhatsApp) |
 
 ## Datos
 
