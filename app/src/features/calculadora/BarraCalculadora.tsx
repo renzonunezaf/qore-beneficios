@@ -15,6 +15,8 @@ interface Props {
   limpiar: () => void;
   /** Muestra la nota sobre qué supone el cálculo. */
   conNota?: boolean;
+  /** "menu": dentro de un panel (sin marco ni ícono, los campos usan todo el ancho). */
+  variante?: 'barra' | 'menu';
 }
 
 /** Interpreta "1,234.5" o "1234,5" como número; vacío → null. */
@@ -78,9 +80,9 @@ function CampoNumero({
   );
 }
 
-export function BarraCalculadora({ monto, personas, setMonto, setPersonas, limpiar, conNota = true }: Props) {
+export function BarraCalculadora({ monto, personas, setMonto, setPersonas, limpiar, conNota = true, variante = 'barra' }: Props) {
   return (
-    <section className={estilos.barra} aria-label={T.titulo}>
+    <section className={estilos.barra} data-variante={variante} aria-label={T.titulo}>
       <div className={estilos.fila}>
         <span className={estilos.icono} aria-hidden>
           <Calculator size={18} />
@@ -102,12 +104,18 @@ export function BarraCalculadora({ monto, personas, setMonto, setPersonas, limpi
           ancho="corto"
           decimales={false}
         />
-        {(monto !== null || personas !== null) && (
-          <button type="button" className={estilos.limpiar} onClick={limpiar}>
-            <X size={14} aria-hidden />
-            {T.limpiar}
-          </button>
-        )}
+        {/* Siempre ocupa su lugar (invisible si no hay nada que limpiar): así los campos no se
+            mueven al escribir el primer dígito. */}
+        <button
+          type="button"
+          className={estilos.limpiar}
+          onClick={limpiar}
+          data-oculto={monto === null && personas === null}
+          disabled={monto === null && personas === null}
+        >
+          <X size={14} aria-hidden />
+          {T.limpiar}
+        </button>
       </div>
       {conNota && monto !== null && <p className={estilos.nota}>{T.supuesto}</p>}
     </section>

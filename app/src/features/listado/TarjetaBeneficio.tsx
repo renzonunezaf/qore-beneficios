@@ -10,7 +10,9 @@ import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
 import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorModalidad';
 import { Insignia } from '@/components/Insignia/Insignia';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
-import { ciudadesCortas, textoDescuento, textoTope } from '@/lib/presentacion';
+import { MAX_DISTRITOS_TARJETA } from '@/config/distritos';
+import { textoDescuento, textoTope } from '@/lib/presentacion';
+import { textoUbicacion, ubicacionDe } from '@/lib/ubicacion';
 import { AccesosRapidos } from './AccesosRapidos';
 import { Avisos } from './Avisos';
 import { EstadoDia } from './EstadoDia';
@@ -25,9 +27,6 @@ import type { AccionComparar, ItemListado } from './tipos';
 import { Vencimiento } from './Vencimiento';
 import estilos from './TarjetaBeneficio.module.css';
 
-/** Ciudades visibles antes de resumir con "+N". */
-const MAX_CIUDADES = 2;
-
 interface Props {
   item: ItemListado;
   comparar: AccionComparar;
@@ -38,7 +37,7 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
   const { beneficio: b, estilo, dia } = item;
   const descuento = textoDescuento(b);
   const tope = textoTope(b);
-  const { visibles, resto } = ciudadesCortas(b, MAX_CIUDADES);
+  const ubicacion = textoUbicacion(ubicacionDe(b), MAX_DISTRITOS_TARJETA);
   // Uso único ya usado: la tarjeta se atenúa (sigue visible y se puede desmarcar).
   const agotado = marcas.estado(b) === 'agotado';
   const destino = rutaDetalle(b.id);
@@ -82,12 +81,10 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
               {b.comercio}
             </Link>
           </h3>
-          <p className={estilos.ciudades}>
-            <MapPin size={12} aria-hidden />
-            <span>
-              {visibles.join(', ')}
-              {resto > 0 && <span className={estilos.resto} title={b.ciudades.join(', ')}> +{resto}</span>}
-            </span>
+          {/* Ubicación: distritos de los locales de Lima (si se conocen) y demás ciudades. */}
+          <p className={estilos.ciudades} title={ubicacion.completo}>
+            <MapPin size={13} aria-hidden />
+            <span>{ubicacion.corto}</span>
           </p>
         </div>
       </header>

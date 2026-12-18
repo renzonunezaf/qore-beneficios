@@ -10,7 +10,9 @@ import { SIN_DATO } from '@/config/textos';
 import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
 import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorModalidad';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
+import { MAX_DISTRITOS_TARJETA } from '@/config/distritos';
 import { textoDescuento, textoTope } from '@/lib/presentacion';
+import { textoUbicacion, ubicacionDe } from '@/lib/ubicacion';
 import type { CampoOrden, Orden } from '@/types/filtros';
 import { Avisos } from './Avisos';
 import { EstadoDia } from './EstadoDia';
@@ -94,7 +96,7 @@ export function TablaBeneficios({ items, orden, ordenar, conDia, conAhorro, comp
                       <Link to={rutaDetalle(b.id)} className={estilos.nombre} viewTransition>
                         {b.comercio}
                       </Link>
-                      <span className={estilos.ciudades}>{b.ciudades.join(', ')}</span>
+                      <span className={estilos.ciudades}>{textoUbicacion(ubicacionDe(b), MAX_DISTRITOS_TARJETA).completo}</span>
                       <EstiloCocina estilo={item.estilo} />
                     </div>
                   </div>

@@ -105,6 +105,74 @@
   border-radius: var(--r-lg);
 }
 
+/* Menú hamburguesa (calculadora). Un punto coral avisa que hay un monto activo. */
+.botonMenu {
+  position: relative;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  color: var(--c-texto);
+  transition:
+    background-color var(--t-rapida),
+    border-color var(--t-rapida);
+}
+
+.botonMenu:hover {
+  background: var(--c-superficie-3);
+  border-color: var(--c-borde-fuerte);
+}
+
+.botonMenu[data-activa='true']::after {
+  content: '';
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c-acento);
+  box-shadow: 0 0 0 2px var(--c-superficie-solida);
+}
+
+.calculadoraActiva {
+  display: inline-flex;
+  align-self: flex-start;
+  justify-self: start;
+  width: fit-content;
+  align-items: center;
+  border-radius: var(--r-pill);
+  background: var(--c-acento-suave);
+  color: var(--c-acento);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+.calculadoraActiva button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 var(--e-3);
+  border: 0;
+  background: none;
+  color: inherit;
+}
+
+.calculadoraActiva button + button {
+  padding: 0 var(--e-3) 0 var(--e-1);
+}
+
+.ayudaMenu {
+  margin-bottom: var(--e-3);
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
 .contador {
   display: grid;
   place-items: center;

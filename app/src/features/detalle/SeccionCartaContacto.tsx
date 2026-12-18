@@ -20,12 +20,12 @@ import {
   Globe,
   Mail,
   MapPin,
-  MessageCircle,
   Phone,
   RefreshCw,
   Search,
 } from 'lucide-react';
 import { TEXTOS_DETALLE } from '@/config/detalle';
+import { IconoWhatsapp } from '@/components/IconoWhatsapp/IconoWhatsapp';
 import { Insignia } from '@/components/Insignia/Insignia';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
 import {
@@ -220,7 +220,7 @@ function AccionesRapidas({ c }: { c: ContactoInvestigado }) {
     <div className={estilos.acciones}>
       {wsp && (
         <a className={estilos.accionWhatsapp} href={enlaceWhatsapp(wsp.numero)} target="_blank" rel="noreferrer">
-          <MessageCircle size={15} aria-hidden />
+          <IconoWhatsapp size={16} />
           {T.whatsappReservas}
         </a>
       )}
@@ -272,7 +272,7 @@ function ContactoBcp({ b }: { b: Beneficio }) {
                   <a href={s.tel}>{s.texto}</a>
                   {s.whatsapp && (
                     <a href={s.whatsapp} target="_blank" rel="noreferrer" className={detalle.whatsapp} title={T.whatsapp}>
-                      <MessageCircle size={13} aria-hidden />
+                      <IconoWhatsapp size={13} />
                       <span className="sr-only">{T.whatsapp}</span>
                     </a>
                   )}
@@ -314,7 +314,7 @@ export function SeccionCartaContacto({ beneficio: b, orden }: { beneficio: Benef
                       </a>
                       {t.whatsapp && (
                         <a href={enlaceWhatsapp(t.numero)} target="_blank" rel="noreferrer" className={detalle.whatsapp} title={T.whatsapp}>
-                          <MessageCircle size={13} aria-hidden />
+                          <IconoWhatsapp size={13} />
                           <span className="sr-only">{T.whatsapp}</span>
                         </a>
                       )}

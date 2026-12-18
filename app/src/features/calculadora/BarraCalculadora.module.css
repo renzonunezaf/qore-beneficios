@@ -14,6 +14,22 @@
   gap: var(--e-3);
 }
 
+/* Dentro del menú: sin marco propio ni ícono; el monto ocupa el espacio libre. */
+.barra[data-variante='menu'] {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.barra[data-variante='menu'] .icono {
+  display: none;
+}
+
+.barra[data-variante='menu'] .campo[data-ancho='amplio'] {
+  max-width: none;
+}
+
 .icono {
   display: grid;
   place-items: center;
@@ -106,6 +122,10 @@
 .limpiar:hover {
   background: var(--c-superficie-2);
   color: var(--c-texto);
+}
+
+.limpiar[data-oculto='true'] {
+  visibility: hidden;
 }
 
 .nota {

@@ -171,7 +171,12 @@
 }
 
 /* ---- Cabecera ---- */
-.cabecera {
+/*
+ * Sin `position`: así el área del enlace (.enlace::after) se mide contra la tarjeta entera
+ * y no contra esta cabecera; toda la tarjeta, foto incluida, abre la oferta.
+ */
+.tarjeta > .cabecera {
+  position: static;
   display: flex;
   align-items: center;
   gap: var(--e-3);
@@ -191,12 +196,21 @@
   white-space: nowrap;
 }
 
+/* Ubicación: dato clave para elegir, más visible que un texto secundario. */
 .ciudades {
   display: flex;
-  align-items: center;
-  gap: 4px;
-  font-size: var(--texto-xs);
-  color: var(--c-texto-3);
+  align-items: flex-start;
+  gap: 5px;
+  margin-top: 2px;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  color: var(--c-texto-2);
+}
+
+.ciudades svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--c-acento);
 }
 
 .resto {

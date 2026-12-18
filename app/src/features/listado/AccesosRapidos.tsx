@@ -2,7 +2,8 @@
  * Accesos directos en la tarjeta: la carta del restaurante y su WhatsApp, para no tener
  * que abrir la ficha. Solo aparecen si la investigación los encontró.
  */
-import { BookOpen, MessageCircle } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
+import { IconoWhatsapp } from '@/components/IconoWhatsapp/IconoWhatsapp';
 import { TEXTOS_LISTADO } from '@/config/listado';
 import { enlaceWhatsapp, investigadoDe, whatsappPrincipal } from '@/lib/contactoInvestigado';
 import type { Beneficio } from '@/types/beneficio';
@@ -24,7 +25,7 @@ export function AccesosRapidos({ beneficio }: { beneficio: Beneficio }) {
       )}
       {wsp && (
         <a className={estilos.whatsapp} href={enlaceWhatsapp(wsp.numero)} target="_blank" rel="noreferrer" title={T.whatsappAyuda}>
-          <MessageCircle size={13} aria-hidden />
+          <IconoWhatsapp size={14} />
           {T.whatsapp}
         </a>
       )}

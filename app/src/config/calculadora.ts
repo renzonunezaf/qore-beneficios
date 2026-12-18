@@ -31,8 +31,19 @@ export const TEXTOS_CALCULADORA = {
   grupoNoPorcentual: 'Precio fijo, soles de descuento y cortesías',
   grupoNoPorcentualAyuda:
     'Estos beneficios no se pueden calcular sobre un monto. Se muestran con su texto original.',
-  ordenRequiereMonto: 'Ingresa un monto para ordenar por ahorro.',
+  ordenRequiereMonto: 'Ingresa un monto en el menú (☰) para ordenar por ahorro.',
   calcularRequiereMonto: 'Ingresa un monto arriba para calcular el ahorro.',
+  /** Menú hamburguesa del listado, donde vive la calculadora. */
+  menu: {
+    abrir: 'Menú',
+    abrirActiva: 'Menú (calculadora activa)',
+    ayuda: 'Ingresa cuánto calculas gastar: cada beneficio mostrará cuánto ahorras y podrás ordenar por ahorro.',
+    listo: 'Listo',
+    activa: (monto: string, personas: number | null) =>
+      personas ? `Cuenta ${monto} · ${personas} ${personas === 1 ? 'persona' : 'personas'}` : `Cuenta ${monto}`,
+    editar: 'Cambiar el monto',
+    quitar: 'Quitar el monto',
+  },
 } as const;
 
 export const TEXTOS_COMPARAR = {

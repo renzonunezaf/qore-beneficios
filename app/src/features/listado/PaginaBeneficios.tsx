@@ -8,7 +8,9 @@ import { useMemo, useState } from 'react';
 import {
   ArrowDownWideNarrow,
   ArrowUpNarrowWide,
+  Calculator,
   LayoutGrid,
+  Menu,
   Rows3,
   Search,
   SlidersHorizontal,
@@ -36,7 +38,7 @@ import { evaluarDia } from '@/lib/dias';
 import { calcularFacetas } from '@/lib/facetas';
 import { contarFiltrosActivos, cumpleNivel, filtrarBeneficios } from '@/lib/filtros';
 import { diasParaVencer, estadoVigencia, estaVigente, hoyISO } from '@/lib/fechas';
-import { formatearLista } from '@/lib/formato';
+import { formatearLista, formatearSoles } from '@/lib/formato';
 import { ordenarBeneficios } from '@/lib/orden';
 import type { Beneficio } from '@/types/beneficio';
 import type { CampoOrden, Orden } from '@/types/filtros';
@@ -67,6 +69,8 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const seleccion = useComparar();
   const { favoritos, usados, accion: marcas } = useMarcas();
   const [cajonAbierto, setCajonAbierto] = useState(false);
+  const [menuAbierto, setMenuAbierto] = useState(false);
+  const M = TEXTOS_CALCULADORA.menu;
   const hoy = useMemo(() => hoyISO(), []);
 
   // Ordenar por ahorro sin monto no tiene sentido: se usa el orden inicial.
@@ -204,15 +208,31 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
             <span className={estilos.textoBoton}>{T.titulo}</span>
             {activos > 0 && <span className={estilos.contador}>{activos}</span>}
           </Boton>
+          {/* Menú hamburguesa: la calculadora de ahorro, para no ocupar espacio en el listado. */}
+          <button
+            type="button"
+            className={estilos.botonMenu}
+            onClick={() => setMenuAbierto(true)}
+            aria-label={calculadora.activa ? M.abrirActiva : M.abrir}
+            title={calculadora.activa ? M.abrirActiva : M.abrir}
+            data-activa={calculadora.activa}
+          >
+            <Menu size={18} aria-hidden />
+          </button>
         </div>
 
-        <BarraCalculadora
-          monto={calculadora.monto}
-          personas={calculadora.personas}
-          setMonto={calculadora.setMonto}
-          setPersonas={calculadora.setPersonas}
-          limpiar={calculadora.limpiar}
-        />
+        {/* Con un monto activo, se recuerda en una etiqueta compacta (y se puede quitar). */}
+        {calculadora.activa && calculadora.monto !== null && (
+          <div className={estilos.calculadoraActiva}>
+            <button type="button" onClick={() => setMenuAbierto(true)} title={M.editar}>
+              <Calculator size={14} aria-hidden />
+              {M.activa(formatearSoles(calculadora.monto), calculadora.personas)}
+            </button>
+            <button type="button" onClick={calculadora.limpiar} aria-label={M.quitar} title={M.quitar}>
+              <X size={14} aria-hidden />
+            </button>
+          </div>
+        )}
 
         <div className={estilos.resumen}>
           <p className={estilos.conteo} aria-live="polite">
@@ -310,6 +330,27 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
         }
       >
         {panel}
+      </Cajon>
+
+      <Cajon
+        abierto={menuAbierto}
+        alCerrar={() => setMenuAbierto(false)}
+        titulo={TEXTOS_CALCULADORA.titulo}
+        pie={
+          <Boton variante="primario" completo onClick={() => setMenuAbierto(false)}>
+            {M.listo}
+          </Boton>
+        }
+      >
+        <p className={estilos.ayudaMenu}>{M.ayuda}</p>
+        <BarraCalculadora
+          monto={calculadora.monto}
+          personas={calculadora.personas}
+          setMonto={calculadora.setMonto}
+          setPersonas={calculadora.setPersonas}
+          limpiar={calculadora.limpiar}
+          variante="menu"
+        />
       </Cajon>
 
       <BandejaComparar />

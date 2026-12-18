@@ -81,6 +81,9 @@
 
   --c-ahorro: #0d8a5f;
   --c-ahorro-suave: rgb(13 138 95 / 0.1);
+  /* Verde de WhatsApp (más oscuro en modo claro para que el texto se lea). */
+  --c-whatsapp: #128c4a;
+  --c-whatsapp-suave: rgb(37 211 102 / 0.14);
 
   --c-alerta: #9a5b00;
   --c-alerta-suave: rgb(242 170 60 / 0.14);
@@ -154,6 +157,8 @@
 
   --c-ahorro: #5fd6a4;
   --c-ahorro-suave: rgb(95 214 164 / 0.13);
+  --c-whatsapp: #25d366;
+  --c-whatsapp-suave: rgb(37 211 102 / 0.15);
 
   --c-alerta: #f5c26b;
   --c-alerta-suave: rgb(245 194 107 / 0.12);
