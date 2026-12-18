@@ -27,6 +27,8 @@ export const PLACES = {
     'places.websiteUri',
     'places.nationalPhoneNumber',
     'places.businessStatus',
+    // Referencias a las fotos (no las imágenes): no encarece la búsqueda, que ya es Enterprise.
+    'places.photos',
   ],
   idioma: 'es',
   region: 'PE',
@@ -38,6 +40,15 @@ export const PLACES = {
   largoConsulta: 120,
   /** Tiempo máximo de espera a Google, en milisegundos. */
   tiempoEspera: 8_000,
+  /**
+   * Fotos de cada local: se cargan solo al tocar "Ver fotos". Cada foto mostrada es una
+   * consulta paga (Place Photos); en Google Cloud hay un tope diario (GetPhotoMediaRequest).
+   */
+  fotos: {
+    url: 'https://places.googleapis.com/v1/',
+    porLocal: 3,
+    anchoMaximo: 640,
+  },
 } as const;
 
 /** Clave de Google inyectada al compilar (vacía si no se configuró). */

@@ -1,0 +1,55 @@
+.fotos {
+  display: grid;
+  gap: var(--e-2);
+}
+
+.boton {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-acento);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.galeria li {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.galeria img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--r-sm);
+  background: var(--c-superficie-2);
+}
+
+.autor {
+  font-size: 10px;
+  color: var(--c-texto-3);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.autor a {
+  color: inherit;
+}
+
+.error {
+  font-size: var(--texto-xs);
+  color: var(--c-alerta);
+}

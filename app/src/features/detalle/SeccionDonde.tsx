@@ -18,6 +18,7 @@ import { urlMaps, urlMapsCercaDeMi } from '@/lib/enlaces';
 import { formatearNumero } from '@/lib/formato';
 import type { Beneficio } from '@/types/beneficio';
 import type { Lugar } from '@/types/lugares';
+import { FotosLugar } from './FotosLugar';
 import { Seccion } from './Seccion';
 import estilos from './SeccionDonde.module.css';
 
@@ -130,6 +131,7 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
                     </ul>
                   </details>
                 )}
+                <FotosLugar lugar={l} />
                 <div className={estilos.acciones}>
                   {l.urlMaps && (
                     <a href={l.urlMaps} target="_blank" rel="noreferrer">

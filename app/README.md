@@ -62,6 +62,9 @@ La clave queda visible dentro del sitio publicado, por eso en Google Cloud (proy
 - **Tope de 30 búsquedas por día** (cuota `SearchTextRequest per day`). Con eso no se pueden
   pasar las 1,000 búsquedas gratis del mes. Al llegar al tope, la ficha lo avisa y muestra los
   enlaces a Maps hasta el día siguiente.
+- **Tope de 30 fotos por día** (cuota `GetPhotoMediaRequest per day`). Las fotos de cada local
+  se cargan solo al tocar **Ver fotos** (3 por local, con su autor, como exige Google). Con el
+  tope no se pasan las 1,000 fotos gratis del mes.
 - **Alerta de presupuesto** "Alerta S/ 5 al mes" (correo al 50 %, 90 % y 100 %). Solo avisa,
   no detiene el gasto: el freno real es el tope diario.
 

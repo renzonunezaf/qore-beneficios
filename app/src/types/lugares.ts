@@ -7,6 +7,16 @@ export interface Coordenadas {
   lng: number;
 }
 
+/** Foto de un local en Google Maps (referencia; la imagen se pide aparte). */
+export interface FotoLugar {
+  /** Nombre del recurso en Places ("places/…/photos/…"). */
+  recurso: string;
+  ancho: number | null;
+  alto: number | null;
+  /** Autores que Google exige mostrar junto a la foto. */
+  autores: Array<{ nombre: string; url: string | null }>;
+}
+
 /** Un local encontrado en Google Maps. Los campos que Google no trae quedan en `null`. */
 export interface Lugar {
   id: string;
@@ -25,6 +35,8 @@ export interface Lugar {
   telefono: string | null;
   /** "OPERATIONAL", "CLOSED_TEMPORARILY", "CLOSED_PERMANENTLY". */
   estadoNegocio: string | null;
+  /** Fotos disponibles (vacío si no hay). */
+  fotos: FotoLugar[];
 }
 
 export type RespuestaLugares =

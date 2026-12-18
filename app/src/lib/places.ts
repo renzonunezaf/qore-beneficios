@@ -5,7 +5,7 @@
  * para poder probarla. No guarda nada: los términos de Google limitan el almacenamiento.
  */
 import { PLACES } from '@/config/places';
-import type { Coordenadas, Lugar, RespuestaLugares } from '@/types/lugares';
+import type { Coordenadas, FotoLugar, Lugar, RespuestaLugares } from '@/types/lugares';
 
 /** Forma (parcial) de la respuesta de Places API (New). */
 interface LugarGoogle {
@@ -21,6 +21,39 @@ interface LugarGoogle {
   websiteUri?: string;
   nationalPhoneNumber?: string;
   businessStatus?: string;
+  photos?: Array<{
+    name?: string;
+    widthPx?: number;
+    heightPx?: number;
+    authorAttributions?: Array<{ displayName?: string; uri?: string }>;
+  }>;
+}
+
+/** Fotos de Google en el formato de la app (solo las que traen su recurso). */
+function normalizarFotos(fotos: LugarGoogle['photos']): FotoLugar[] {
+  return (fotos ?? []).flatMap((f) =>
+    f.name && /^places\/[^/]+\/photos\/[^/]+$/.test(f.name)
+      ? [
+          {
+            recurso: f.name,
+            ancho: f.widthPx ?? null,
+            alto: f.heightPx ?? null,
+            autores: (f.authorAttributions ?? []).flatMap((a) =>
+              a.displayName ? [{ nombre: a.displayName, url: a.uri && /^https:\/\//.test(a.uri) ? a.uri : null }] : [],
+            ),
+          },
+        ]
+      : [],
+  );
+}
+
+/**
+ * URL de la imagen de una foto (Place Photos). Cada carga es una consulta paga: se usa solo
+ * cuando el usuario pide ver las fotos de un local.
+ */
+export function urlFoto(foto: FotoLugar, clave: string, ancho: number = PLACES.fotos.anchoMaximo): string {
+  const p = new URLSearchParams({ maxWidthPx: String(ancho), key: clave });
+  return `${PLACES.fotos.url}${foto.recurso}/media?${p}`;
 }
 
 /** Convierte un lugar de Google al formato de la app (sin rellenar lo que falte). */
@@ -40,6 +73,7 @@ export function normalizarLugar(g: LugarGoogle): Lugar | null {
     sitioWeb: g.websiteUri ?? null,
     telefono: g.nationalPhoneNumber ?? null,
     estadoNegocio: g.businessStatus ?? null,
+    fotos: normalizarFotos(g.photos),
   };
 }
 
