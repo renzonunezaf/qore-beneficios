@@ -51,8 +51,9 @@ La clave queda visible dentro del sitio publicado, por eso en Google Cloud (proy
 `qore-beneficios`, clave "qore-beneficios Places (Worker)") tiene estas protecciones:
 
 - **Solo Places API (New).**
-- **Solo desde** `https://renzonunezaf.github.io/qore-beneficios/*`, `http://localhost:5173/*`
-  y `http://localhost:4173/*`.
+- **Solo desde** `https://renzonunezaf.github.io/*`, `http://localhost:5173/*` y
+  `http://localhost:4173/*`. (Va el dominio sin la ruta del repositorio: al llamar a Google, el
+  navegador solo envía el origen del sitio.)
 - **Tope de 30 búsquedas por día** (cuota `SearchTextRequest per day`). Con eso no se pueden
   pasar las 1,000 búsquedas gratis del mes. Al llegar al tope, la ficha lo avisa y muestra los
   enlaces a Maps hasta el día siguiente.
