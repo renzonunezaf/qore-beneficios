@@ -33,6 +33,11 @@
     "directorio": "../scraper",
     "script": "todo"
   },
+  "publicacion": {
+    "$comentario": "GitHub Pages: la app se sirve en https://<usuario>.github.io/<repositorio>/, por eso necesita esa ruta base al compilar.",
+    "base": "/qore-beneficios/",
+    "url": "https://renzonunezaf.github.io/qore-beneficios/"
+  },
   "servidor": {
     "puerto": 5173,
     "abrirNavegador": false

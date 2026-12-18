@@ -8,7 +8,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { cloudflare } from '@cloudflare/vite-plugin';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
 import { copiasCartas } from './scripts/vite-copias-cartas.ts';
@@ -23,6 +22,7 @@ interface ConfigProyecto {
     contactos: string;
     cartas: { archivos: string; indice: string; rutaServidor: string };
   };
+  publicacion: { base: string };
   servidor: { puerto: number; abrirNavegador: boolean };
 }
 
@@ -44,10 +44,9 @@ const enriquecido = (archivo: string, respaldo: string) => {
   return existsSync(ruta) ? ruta : path.join(raizApp, 'src/config', respaldo);
 };
 
-/** Vitest no necesita el entorno de Workers (y no debe arrancarlo). */
-const enPruebas = Boolean(process.env.VITEST);
-
-export default defineConfig({
+export default defineConfig(({ command, isPreview }) => ({
+  // GitHub Pages sirve la app bajo /<repositorio>/ (build y `vite preview`); en desarrollo, la raíz.
+  base: command === 'build' || isPreview ? proyecto.publicacion.base : '/',
   plugins: [
     react(),
     // Sirve las copias locales de las cartas (y permite actualizarlas desde la ficha en desarrollo).
@@ -56,8 +55,17 @@ export default defineConfig({
       directorio: path.join(directorioEnriquecido, E.cartas.archivos),
       ruta: E.cartas.rutaServidor,
     }),
-    // cloudflare(): ejecuta worker/index.ts (API /api/*) dentro de `vite dev` y prepara el despliegue.
-    ...(enPruebas ? [] : [cloudflare()]),
+    // GitHub Pages no conoce las rutas de la app (/beneficio/…): responde con 404.html,
+    // que es una copia de index.html, y la app abre la ruta pedida.
+    {
+      name: 'qore-404-github-pages',
+      apply: 'build',
+      enforce: 'post',
+      generateBundle(_, bundle) {
+        const indice = bundle['index.html'];
+        if (indice?.type === 'asset') this.emitFile({ type: 'asset', fileName: '404.html', source: indice.source });
+      },
+    },
   ],
   resolve: {
     alias: [
@@ -81,4 +89,4 @@ export default defineConfig({
     include: ['tests/**/*.test.ts', 'tests/**/*.test.mjs'],
     environment: 'node',
   },
-});
+}));

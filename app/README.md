@@ -1,0 +1,135 @@
+# Beneficios Qore · Restaurantes (app)
+
+App web para consultar y comparar los beneficios Qore del BCP en restaurantes y planificar
+salidas: filtros (nivel, día de la salida, estilo de cocina, modalidad, descuento…), ficha
+con la letra pequeña, calculadora de ahorro, comparación, favoritos y "ya usado", carta y
+contactos de los restaurantes de Lima, y locales en vivo desde Google Maps.
+
+- **En tu PC:** http://localhost:5173
+- **Publicada:** https://renzonunezaf.github.io/qore-beneficios/
+
+## Levantar la app
+
+Requisitos: Node 24 y npm. Para copiar las cartas, además Python con Playwright y Microsoft
+Edge (ya instalados en esta PC).
+
+```powershell
+cd app
+npm install
+npm run dev
+```
+
+Se abre en http://localhost:5173. Si cambias `data/beneficios-restaurantes.json`, la app se
+recarga sola. Si creas por primera vez un archivo de `data/enriquecido/`, reinicia `npm run dev`.
+
+## Publicar
+
+Cada `git push` a `main` publica la app en GitHub Pages: el flujo
+[`.github/workflows/publicar.yml`](../.github/workflows/publicar.yml) corre las pruebas,
+compila y publica. El avance se ve en la pestaña **Actions** del repositorio y tarda un par
+de minutos.
+
+En la versión publicada:
+
+- Las cartas se abren desde su enlace oficial; las **copias locales** solo están en tu PC.
+- Favoritos, "ya usado", tu nivel y el tema se guardan **en cada navegador** (no se
+  sincronizan entre el celular y la PC).
+- El sitio es público: cualquiera con el enlace puede abrirlo. Los datos son los públicos del BCP.
+
+## Google Places (dirección, horario, calificación)
+
+La app consulta Google Places API (New) directamente desde el navegador.
+
+| Dónde | Variable |
+|---|---|
+| Tu PC | `app/.env.local` → `VITE_GOOGLE_PLACES_API_KEY=…` (no se sube a git) |
+| Publicada | Secreto del repositorio `GOOGLE_PLACES_API_KEY` (Settings → Secrets → Actions) |
+
+Sin clave, la app funciona igual y muestra los botones de Google Maps.
+
+La clave queda visible dentro del sitio publicado, por eso en Google Cloud (proyecto
+`qore-beneficios`, clave "qore-beneficios Places (Worker)") tiene estas protecciones:
+
+- **Solo Places API (New).**
+- **Solo desde** `https://renzonunezaf.github.io/qore-beneficios/*`, `http://localhost:5173/*`
+  y `http://localhost:4173/*`.
+- **Tope de 30 búsquedas por día** (cuota `SearchTextRequest per day`). Con eso no se pueden
+  pasar las 1,000 búsquedas gratis del mes. Al llegar al tope, la ficha lo avisa y muestra los
+  enlaces a Maps hasta el día siguiente.
+- **Alerta de presupuesto** "Alerta S/ 5 al mes" (correo al 50 %, 90 % y 100 %). Solo avisa,
+  no detiene el gasto: el freno real es el tope diario.
+
+Cada ficha que abres hace una búsqueda (se recuerda mientras la pestaña está abierta). Los
+resultados de Google no se guardan: sus términos lo limitan.
+
+## Renovación trimestral del catálogo
+
+El BCP renueva los beneficios cada trimestre (el actual vence el 31 dic. 2026; el siguiente
+empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la vigencia.
+
+1. **Descargar el catálogo** desde el navegador (el BCP rechaza clientes que no son
+   navegador): ver "Cómo actualizarlo" en el [README del procesador](../README.md).
+2. **Procesar:** `npm run actualizar-datos` (ejecuta el procesador en `scraper/`; la app abierta
+   se recarga sola).
+3. **Estilos de cocina de los restaurantes nuevos:**
+   - `npm run cocinas:pendientes -- 5` lista los que faltan, repartidos en 5 archivos
+     (`data/enriquecido/cocinas/pendientes-N.json`).
+   - Pide a Claude que los investigue en internet y deje `resultado-N.json` (mismo formato que
+     los anteriores).
+   - `npm run cocinas:unir` valida y une. Correcciones a mano: `data/enriquecido/cocinas/ajustes.json`.
+4. **Carta y contactos de los restaurantes nuevos de Lima:** igual que el paso 3, con
+   `npm run contactos:pendientes -- 5` y `npm run contactos:unir`.
+5. **Copias de las cartas:**
+   - `npm run cartas:descargar` copia las que faltan.
+   - `npm run cartas:descargar -- --todas` revisa todas y guarda una versión nueva de las que
+     cambiaron (las anteriores se conservan).
+   - En la ficha, en desarrollo, el botón **Actualizar copia** revisa una sola.
+6. **Revisar** la app en http://localhost:5173 y **publicar** con `git push`.
+
+## Comandos
+
+| Comando | Qué hace |
+|---|---|
+| `npm run dev` | Levanta la app en http://localhost:5173 |
+| `npm run build` | Verifica tipos y compila en `dist/` (con la ruta base de GitHub Pages) |
+| `npm run preview` | Sirve el build en http://localhost:4173/qore-beneficios/ |
+| `npm test` | Pruebas unitarias (Vitest) |
+| `npm run typecheck` | Verificación de tipos |
+| `npm run actualizar-datos` | Ejecuta el procesador y regenera el JSON del BCP |
+| `npm run cocinas:pendientes [-- N]` | Restaurantes sin estilo investigado |
+| `npm run cocinas:unir` | Valida y une los estilos investigados |
+| `npm run contactos:pendientes [-- N]` | Restaurantes de Lima sin carta/contactos investigados |
+| `npm run contactos:unir` | Valida y une carta y contactos |
+| `npm run cartas:descargar [-- --todas \| --clave "<clave>"]` | Copias locales de las cartas |
+
+## Datos
+
+- **Fuente de verdad:** `data/beneficios-restaurantes.json` (lo genera el procesador; la app lo
+  lee tal cual y lo valida al cargar). Los campos tri-estado (`true`/`false`/`null`) se respetan:
+  `null` se muestra como "No indica", nunca como "No".
+- **Datos agregados por la app** (`data/enriquecido/`), investigados en internet con su fuente:
+  - `cocinas.json`: estilo de cocina de cada restaurante.
+  - `contactos.json`: carta, sitio, teléfonos, WhatsApp, redes y locales de Lima. Solo de fuentes
+    del propio restaurante y del BCP; nunca de Google Maps.
+  - `cartas/indice.json`: copias de las cartas y sus versiones. Los archivos (`cartas/archivos/`)
+    no van a git por su tamaño.
+- **Correcciones tuyas** (estilo de cocina, favoritos, usados) viven en el navegador.
+- Rutas, textos, colores y umbrales están en `proyecto.config.json`, `src/config/` y
+  `src/styles/tokens.css`.
+
+## Estructura
+
+```
+app/
+├── proyecto.config.json   rutas de datos, publicación y ajustes de los scripts
+├── src/
+│   ├── components/        piezas de interfaz reutilizables
+│   ├── features/          pantallas: listado, detalle, calculadora, comparar, marcas, resumen
+│   ├── hooks/             estado (filtros, nivel, marcas, Places…)
+│   ├── lib/               lógica pura (filtros, orden, ahorro, fechas, Places…), con pruebas
+│   ├── config/            textos, umbrales y parámetros
+│   ├── types/             tipos del esquema del README del procesador
+│   └── styles/            tokens de diseño (modo claro y oscuro) y animaciones
+├── scripts/               actualizar datos, investigar/unir cocinas y contactos, copiar cartas
+└── tests/                 pruebas unitarias
+```

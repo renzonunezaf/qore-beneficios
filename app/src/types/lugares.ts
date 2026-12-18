@@ -1,6 +1,5 @@
 /**
- * Contrato del endpoint `/api/lugares` (Worker de Cloudflare → Google Places).
- * Lo usan tanto el Worker como la app.
+ * Locales de Google Places en el formato de la app (ver lib/places.ts).
  */
 
 export interface Coordenadas {
@@ -30,6 +29,6 @@ export interface Lugar {
 
 export type RespuestaLugares =
   | { estado: 'ok'; lugares: Lugar[] }
-  /** El Worker no tiene configurada la clave de Google. */
+  /** La app se compiló sin clave de Google (VITE_GOOGLE_PLACES_API_KEY). */
   | { estado: 'sin-clave' }
   | { estado: 'error'; mensaje: string };

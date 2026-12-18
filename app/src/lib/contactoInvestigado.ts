@@ -19,10 +19,16 @@ export interface DatosInvestigados {
   copia: CopiaCarta | null;
 }
 
+/**
+ * Las copias locales de las cartas solo existen en tu PC (las sirve `npm run dev`); la
+ * versión publicada en GitHub Pages no las incluye y muestra solo el enlace a la carta.
+ */
+export const HAY_COPIAS_LOCALES = import.meta.env.DEV;
+
 export function investigadoDe(
   b: Beneficio,
   contactos = CONTACTOS_INVESTIGADOS.restaurantes,
-  cartas = INDICE_CARTAS.cartas,
+  cartas = HAY_COPIAS_LOCALES ? INDICE_CARTAS.cartas : {},
 ): DatosInvestigados {
   const clave = claveRestaurante(b);
   return { clave, contacto: contactos[clave] ?? null, copia: cartas[clave] ?? null };

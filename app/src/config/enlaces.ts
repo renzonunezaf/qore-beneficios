@@ -21,8 +21,3 @@ export const TELEFONOS = {
   /** Código de Lima para fijos escritos como "(01) 4753404". */
   codigoLima: '1',
 } as const;
-
-/** Endpoint propio (Worker de Cloudflare) que consulta Google Places. */
-export const API = {
-  lugares: '/api/lugares',
-} as const;

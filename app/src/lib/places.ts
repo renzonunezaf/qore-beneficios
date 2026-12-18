@@ -1,0 +1,104 @@
+/**
+ * Búsqueda de locales en Google Places API (New) desde el navegador.
+ *
+ * Función pura respecto de sus entradas (la clave y `fetch` se reciben como parámetros)
+ * para poder probarla. No guarda nada: los términos de Google limitan el almacenamiento.
+ */
+import { PLACES } from '@/config/places';
+import type { Coordenadas, Lugar, RespuestaLugares } from '@/types/lugares';
+
+/** Forma (parcial) de la respuesta de Places API (New). */
+interface LugarGoogle {
+  id?: string;
+  displayName?: { text?: string };
+  formattedAddress?: string;
+  location?: { latitude?: number; longitude?: number };
+  rating?: number;
+  userRatingCount?: number;
+  currentOpeningHours?: { openNow?: boolean };
+  regularOpeningHours?: { weekdayDescriptions?: string[] };
+  googleMapsUri?: string;
+  websiteUri?: string;
+  nationalPhoneNumber?: string;
+  businessStatus?: string;
+}
+
+/** Convierte un lugar de Google al formato de la app (sin rellenar lo que falte). */
+export function normalizarLugar(g: LugarGoogle): Lugar | null {
+  if (!g.id || !g.displayName?.text) return null;
+  const { latitude, longitude } = g.location ?? {};
+  return {
+    id: g.id,
+    nombre: g.displayName.text,
+    direccion: g.formattedAddress ?? null,
+    ubicacion: typeof latitude === 'number' && typeof longitude === 'number' ? { lat: latitude, lng: longitude } : null,
+    calificacion: g.rating ?? null,
+    totalCalificaciones: g.userRatingCount ?? null,
+    abiertoAhora: g.currentOpeningHours?.openNow ?? null,
+    horarios: g.regularOpeningHours?.weekdayDescriptions ?? [],
+    urlMaps: g.googleMapsUri ?? null,
+    sitioWeb: g.websiteUri ?? null,
+    telefono: g.nationalPhoneNumber ?? null,
+    estadoNegocio: g.businessStatus ?? null,
+  };
+}
+
+const coordenadaValida = (c: Coordenadas | null): c is Coordenadas =>
+  !!c && Number.isFinite(c.lat) && Number.isFinite(c.lng) && Math.abs(c.lat) <= 90 && Math.abs(c.lng) <= 180;
+
+/**
+ * Busca los locales de un restaurante.
+ * @param consulta texto ("Ache Lima Perú")
+ * @param cerca ubicación aproximada del usuario para priorizar los locales cercanos
+ * @param clave clave de Google (vacía → "sin-clave", sin llamar a Google)
+ */
+export async function buscarLugares(
+  consulta: string,
+  cerca: Coordenadas | null,
+  clave: string,
+  opciones: { fetch?: typeof fetch; signal?: AbortSignal } = {},
+): Promise<RespuestaLugares> {
+  if (!clave) return { estado: 'sin-clave' };
+  const texto = consulta.trim();
+  if (!texto || texto.length > PLACES.largoConsulta) return { estado: 'error', mensaje: 'Consulta vacía o demasiado larga.' };
+
+  const cuerpo: Record<string, unknown> = {
+    textQuery: texto,
+    languageCode: PLACES.idioma,
+    regionCode: PLACES.region,
+    pageSize: PLACES.maxResultados,
+  };
+  if (coordenadaValida(cerca)) {
+    cuerpo.locationBias = { circle: { center: { latitude: cerca.lat, longitude: cerca.lng }, radius: PLACES.radioCercania } };
+  }
+
+  const tiempo = AbortSignal.timeout(PLACES.tiempoEspera);
+  const signal = opciones.signal ? AbortSignal.any([opciones.signal, tiempo]) : tiempo;
+  try {
+    const respuesta = await (opciones.fetch ?? fetch)(PLACES.url, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Goog-Api-Key': clave,
+        'X-Goog-FieldMask': PLACES.campos.join(','),
+      },
+      body: JSON.stringify(cuerpo),
+      signal,
+    });
+    if (!respuesta.ok) {
+      // 429: se alcanzó el tope diario configurado en Google Cloud.
+      return {
+        estado: 'error',
+        mensaje:
+          respuesta.status === 429
+            ? 'Se alcanzó el tope diario de búsquedas en Google. Mañana vuelve a funcionar; mientras tanto, usa los enlaces.'
+            : `Google Places respondió ${respuesta.status}.`,
+      };
+    }
+    const datos = (await respuesta.json()) as { places?: LugarGoogle[] };
+    return { estado: 'ok', lugares: (datos.places ?? []).map(normalizarLugar).filter((l): l is Lugar => l !== null) };
+  } catch (e) {
+    if (opciones.signal?.aborted) throw e;
+    return { estado: 'error', mensaje: 'No se pudo consultar Google Places.' };
+  }
+}

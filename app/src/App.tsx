@@ -32,7 +32,10 @@ const enrutador = CARGA.ok
           { path: '*', element: <Navigate to={RUTAS.beneficios} replace /> },
         ],
       },
-    ])
+    ], {
+      // En GitHub Pages la app vive bajo /<repositorio>/ (vite.config.ts → base).
+      basename: import.meta.env.BASE_URL.replace(/\/$/, '') || '/',
+    })
   : null;
 
 export function App() {

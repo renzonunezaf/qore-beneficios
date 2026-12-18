@@ -1,5 +1,10 @@
 /// <reference types="vite/client" />
 
+interface ImportMetaEnv {
+  /** Clave de Google Places API (New): app/.env.local en tu PC, secreto del repositorio al publicar. */
+  readonly VITE_GOOGLE_PLACES_API_KEY?: string;
+}
+
 /**
  * Alias del dataset (ver vite.config.ts). Se declara como `unknown` a propósito:
  * el contenido se valida en `lib/datos.ts` antes de usarse con sus tipos.

@@ -48,7 +48,7 @@ export const TEXTOS_DETALLE = {
     buscandoUbicacion: 'Buscando tu ubicación…',
     cargando: 'Buscando en Google Maps…',
     sinClave:
-      'Para ver aquí la dirección, el horario y la calificación, configura la clave de Google Places en el Worker. Mientras tanto, usa los enlaces.',
+      'Para ver aquí la dirección, el horario y la calificación, configura la clave de Google Places (ver app/README.md). Mientras tanto, usa los enlaces.',
     sinResultados: 'Google Maps no encontró locales con ese nombre en esta ciudad.',
     abierto: 'Abierto ahora',
     cerrado: 'Cerrado ahora',
