@@ -52,6 +52,8 @@ export const ALMACENAMIENTO = {
   usados: 'qore.v1.usados',
   vista: 'qore.v1.vista',
   calculadora: 'qore.v1.calculadora',
+  /** Beneficios elegidos para comparar. */
+  comparar: 'qore.v1.comparar',
   /** Correcciones del usuario al estilo de cocina, por restaurante. */
   cocinas: 'qore.v1.cocinas',
   /** Última búsqueda del listado (sessionStorage), para volver con los mismos filtros. */

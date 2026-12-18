@@ -71,6 +71,15 @@
   background: var(--c-superficie-2);
 }
 
+.tabla tbody tr[data-comparando='true'] td {
+  background: var(--c-acento-suave);
+}
+
+.tabla .columnaComparar {
+  width: 44px;
+  padding-right: 0;
+}
+
 .comercio {
   display: flex;
   align-items: center;

@@ -14,22 +14,32 @@ import { ciudadesCortas, textoDescuento, textoTope } from '@/lib/presentacion';
 import { Avisos } from './Avisos';
 import { EstadoDia } from './EstadoDia';
 import { EstiloCocina } from './EstiloCocina';
-import type { ItemListado } from './tipos';
+import { ResumenAhorro } from '@/features/calculadora/ResumenAhorro';
+import { BotonComparar } from './BotonComparar';
+import type { AccionComparar, ItemListado } from './tipos';
 import { Vencimiento } from './Vencimiento';
 import estilos from './TarjetaBeneficio.module.css';
 
 /** Ciudades visibles antes de resumir con "+N". */
 const MAX_CIUDADES = 2;
 
-export function TarjetaBeneficio({ item }: { item: ItemListado }) {
+interface Props {
+  item: ItemListado;
+  comparar: AccionComparar;
+}
+
+export function TarjetaBeneficio({ item, comparar }: Props) {
   const { beneficio: b, estilo, dia } = item;
   const descuento = textoDescuento(b);
   const tope = textoTope(b);
   const { visibles, resto } = ciudadesCortas(b, MAX_CIUDADES);
 
   return (
-    <article className={estilos.tarjeta}>
+    <article className={estilos.tarjeta} data-comparando={comparar.seleccionado(b.id)}>
       <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" />
+      <div className={estilos.comparar}>
+        <BotonComparar id={b.id} comparar={comparar} />
+      </div>
       <header className={estilos.cabecera}>
         <div className={estilos.identidad}>
           <h3 className={estilos.comercio}>
@@ -68,6 +78,9 @@ export function TarjetaBeneficio({ item }: { item: ItemListado }) {
           </div>
         )}
       </div>
+
+      {/* Los no calculables van en un grupo aparte con su propia explicación. */}
+      {item.ahorro.tipo === 'calculado' && <ResumenAhorro resultado={item.ahorro} />}
 
       <div className={estilos.detalles}>
         <IndicadorModalidad modalidad={b.modalidad} />

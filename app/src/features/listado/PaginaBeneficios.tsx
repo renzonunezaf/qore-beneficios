@@ -1,5 +1,8 @@
 /**
- * Pantalla principal: búsqueda, filtros, orden y resultados en tarjetas o tabla.
+ * Pantalla principal: búsqueda, calculadora, filtros, orden y resultados en tarjetas o tabla.
+ *
+ * Con un monto en la calculadora, los beneficios porcentuales muestran su ahorro y se pueden
+ * ordenar por él; los de precio fijo, soles de descuento y cortesía se listan aparte.
  */
 import { useMemo, useState } from 'react';
 import {
@@ -13,15 +16,22 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { RENOVACION } from '@/config/app';
-import { FILTROS_INICIALES, OPCIONES_ORDEN, TEXTOS_FILTROS as T } from '@/config/filtros';
+import { TEXTOS_CALCULADORA } from '@/config/calculadora';
+import { FILTROS_INICIALES, OPCIONES_ORDEN, ORDEN_INICIAL, TEXTOS_FILTROS as T } from '@/config/filtros';
+import { TEXTOS_LISTADO as L } from '@/config/listado';
 import { Aviso } from '@/components/Aviso/Aviso';
 import { Boton } from '@/components/Boton/Boton';
 import { Cajon } from '@/components/Cajon/Cajon';
 import { Vacio } from '@/components/Vacio/Vacio';
+import { BarraCalculadora } from '@/features/calculadora/BarraCalculadora';
+import { BandejaComparar } from '@/features/comparar/BandejaComparar';
+import { useCalculadora } from '@/hooks/useCalculadora';
 import { useCocinas } from '@/hooks/useCocinas';
+import { useComparar } from '@/hooks/useComparar';
 import { useFiltros } from '@/hooks/useFiltros';
 import { useNivel } from '@/hooks/useNivel';
 import { useVista, type Vista } from '@/hooks/useVista';
+import { ahorroParaOrden, esCalculable } from '@/lib/ahorro';
 import { evaluarDia } from '@/lib/dias';
 import { calcularFacetas } from '@/lib/facetas';
 import { contarFiltrosActivos, cumpleNivel, filtrarBeneficios } from '@/lib/filtros';
@@ -29,7 +39,7 @@ import { diasParaVencer, estadoVigencia, estaVigente, hoyISO } from '@/lib/fecha
 import { formatearFecha, formatearLista } from '@/lib/formato';
 import { ordenarBeneficios } from '@/lib/orden';
 import type { Beneficio } from '@/types/beneficio';
-import type { CampoOrden } from '@/types/filtros';
+import type { CampoOrden, Orden } from '@/types/filtros';
 import { FiltrosActivos } from './FiltrosActivos';
 import { PanelFiltros } from './PanelFiltros';
 import { TablaBeneficios } from './TablaBeneficios';
@@ -53,8 +63,13 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const [nivel] = useNivel();
   const [vista, setVista] = useVista();
   const { resolver, estilosDe } = useCocinas();
+  const calculadora = useCalculadora();
+  const seleccion = useComparar();
   const [cajonAbierto, setCajonAbierto] = useState(false);
   const hoy = useMemo(() => hoyISO(), []);
+
+  // Ordenar por ahorro sin monto no tiene sentido: se usa el orden inicial.
+  const ordenEfectivo: Orden = orden.campo === 'ahorro' && !calculadora.activa ? { ...ORDEN_INICIAL } : orden;
 
   // Base para los contadores: nivel elegido y, si corresponde, solo vigentes.
   const base = useMemo(
@@ -63,21 +78,47 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   );
   const facetas = useMemo(() => calcularFacetas(base, estilosDe), [base, estilosDe]);
 
-  const items: ItemListado[] = useMemo(() => {
+  const { calculables, otros, total } = useMemo(() => {
     const filtrados = filtrarBeneficios(beneficios, filtros, { hoy, nivel, estilosDe });
-    return ordenarBeneficios(filtrados, orden).map((b) => ({
+    const ordenados = ordenarBeneficios(filtrados, ordenEfectivo, (b) => ahorroParaOrden(b, calculadora.monto));
+    const items: ItemListado[] = ordenados.map((b) => ({
       beneficio: b,
       estilo: resolver(b),
       dia: filtros.fecha ? evaluarDia(b, filtros.fecha) : null,
       vigencia: estadoVigencia(b, hoy),
       diasParaVencer: diasParaVencer(b, hoy),
+      ahorro: calculadora.calcular(b),
     }));
-  }, [beneficios, filtros, orden, hoy, nivel, estilosDe, resolver]);
+    // Con monto: los no porcentuales van aparte (no tienen ahorro calculable).
+    return calculadora.activa
+      ? {
+          calculables: items.filter((i) => esCalculable(i.beneficio)),
+          otros: items.filter((i) => !esCalculable(i.beneficio)),
+          total: items.length,
+        }
+      : { calculables: items, otros: [], total: items.length };
+    // Se listan campos sueltos (no objetos que cambian en cada render) para que useMemo sirva.
+  }, [
+    beneficios,
+    filtros,
+    ordenEfectivo.campo,
+    ordenEfectivo.direccion,
+    hoy,
+    nivel,
+    estilosDe,
+    resolver,
+    calculadora.activa,
+    calculadora.monto,
+    calculadora.calcular,
+  ]);
+
+  const comparar = seleccion.accion;
 
   const activos = contarFiltrosActivos(filtros, FILTROS_INICIALES);
   const totalNivel = beneficios.filter((b) => cumpleNivel(b, nivel)).length;
   const nivelParcial = nivel !== null && !nivelesCompletos.includes(nivel);
   const datosVencidos = hoy >= RENOVACION.proxima || !beneficios.some((b) => estaVigente(b, hoy) === true);
+  const conteo = L.conteo(total, totalNivel);
 
   const panel = <PanelFiltros filtros={filtros} actualizar={actualizar} facetas={facetas} hoy={hoy} />;
 
@@ -85,6 +126,26 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
     const opcion = OPCIONES_ORDEN.find((o) => o.campo === campo);
     if (opcion) ordenar({ campo, direccion: opcion.direccionInicial });
   };
+
+  const renderLista = (lista: ItemListado[]) =>
+    vista === 'tarjetas' ? (
+      <ul className={estilos.rejilla}>
+        {lista.map((item) => (
+          <li key={item.beneficio.id}>
+            <TarjetaBeneficio item={item} comparar={comparar} />
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <TablaBeneficios
+        items={lista}
+        orden={ordenEfectivo}
+        ordenar={ordenar}
+        conDia={filtros.fecha !== null}
+        conAhorro={calculadora.activa && lista.some((i) => i.ahorro.tipo === 'calculado')}
+        comparar={comparar}
+      />
+    );
 
   return (
     <div className={estilos.pagina}>
@@ -100,22 +161,18 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
         {panel}
       </aside>
 
-      <section className={estilos.contenido} aria-label="Beneficios">
+      <section className={estilos.contenido} aria-label={L.region}>
         {datosVencidos && (
-          <Aviso tono="alerta" titulo="Los datos podrían estar desactualizados">
-            El BCP renueva los beneficios cada trimestre (próxima renovación: {formatearFecha(RENOVACION.proxima)}).
-            Descarga los nuevos lotes desde{' '}
+          <Aviso tono="alerta" titulo={L.datosVencidos.titulo}>
+            {L.datosVencidos.texto(formatearFecha(RENOVACION.proxima))}{' '}
             <a href={RENOVACION.urlFuente} target="_blank" rel="noreferrer">
-              el sitio del BCP
+              {L.datosVencidos.enlace}
             </a>{' '}
-            y ejecuta <code>npm run actualizar-datos</code>.
+            {L.datosVencidos.comando} <code>npm run actualizar-datos</code>.
           </Aviso>
         )}
         {nivelParcial && (
-          <Aviso titulo={`Vista parcial para el nivel ${nivel}`}>
-            El dataset solo incluye completos los niveles {formatearLista(nivelesCompletos)}. Aquí ves los beneficios del
-            nivel {nivel} que también son de esos niveles.
-          </Aviso>
+          <Aviso titulo={L.nivelParcial.titulo(nivel)}>{L.nivelParcial.texto(formatearLista(nivelesCompletos), nivel)}</Aviso>
         )}
 
         <div className={estilos.barra}>
@@ -129,7 +186,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
               aria-label={T.buscar}
             />
             {filtros.texto && (
-              <button type="button" onClick={() => actualizar({ texto: '' })} aria-label="Borrar búsqueda">
+              <button type="button" onClick={() => actualizar({ texto: '' })} aria-label={L.borrarBusqueda}>
                 <X size={16} aria-hidden />
               </button>
             )}
@@ -144,16 +201,28 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
           </Boton>
         </div>
 
+        <BarraCalculadora
+          monto={calculadora.monto}
+          personas={calculadora.personas}
+          setMonto={calculadora.setMonto}
+          setPersonas={calculadora.setPersonas}
+          limpiar={calculadora.limpiar}
+        />
+
         <div className={estilos.resumen}>
           <p className={estilos.conteo} aria-live="polite">
-            <strong className="num">{items.length}</strong> de {totalNivel} beneficios
+            <strong className="num">{conteo.n}</strong> {conteo.resto}
           </p>
           <div className={estilos.controles}>
             <label className={estilos.orden}>
               <span className="sr-only">{T.ordenar}</span>
-              <select value={orden.campo} onChange={(e) => cambiarOrden(e.target.value as CampoOrden)}>
+              <select
+                value={ordenEfectivo.campo}
+                onChange={(e) => cambiarOrden(e.target.value as CampoOrden)}
+                title={calculadora.activa ? undefined : TEXTOS_CALCULADORA.ordenRequiereMonto}
+              >
                 {OPCIONES_ORDEN.map((o) => (
-                  <option key={o.campo} value={o.campo} disabled={o.requiereMonto}>
+                  <option key={o.campo} value={o.campo} disabled={o.requiereMonto && !calculadora.activa}>
                     {o.etiqueta}
                   </option>
                 ))}
@@ -164,11 +233,11 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
               className={estilos.direccion}
               title={T.invertir}
               aria-label={T.invertir}
-              onClick={() => ordenar({ ...orden, direccion: orden.direccion === 'asc' ? 'desc' : 'asc' })}
+              onClick={() => ordenar({ ...ordenEfectivo, direccion: ordenEfectivo.direccion === 'asc' ? 'desc' : 'asc' })}
             >
-              {orden.direccion === 'asc' ? <ArrowUpNarrowWide size={16} /> : <ArrowDownWideNarrow size={16} />}
+              {ordenEfectivo.direccion === 'asc' ? <ArrowUpNarrowWide size={16} /> : <ArrowDownWideNarrow size={16} />}
             </button>
-            <div className={estilos.vista} role="radiogroup" aria-label="Vista">
+            <div className={estilos.vista} role="radiogroup" aria-label={L.vista}>
               {OPCIONES_VISTA.map(({ valor, etiqueta, Icono }) => (
                 <button
                   key={valor}
@@ -188,7 +257,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
 
         <FiltrosActivos filtros={filtros} actualizar={actualizar} limpiar={limpiar} />
 
-        {items.length === 0 ? (
+        {total === 0 ? (
           <Vacio
             titulo={T.sinResultados}
             texto={T.sinResultadosAyuda}
@@ -200,16 +269,21 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
               )
             }
           />
-        ) : vista === 'tarjetas' ? (
-          <ul className={estilos.rejilla}>
-            {items.map((item) => (
-              <li key={item.beneficio.id}>
-                <TarjetaBeneficio item={item} />
-              </li>
-            ))}
-          </ul>
         ) : (
-          <TablaBeneficios items={items} orden={orden} ordenar={ordenar} conDia={filtros.fecha !== null} />
+          <>
+            {calculables.length > 0 && renderLista(calculables)}
+            {otros.length > 0 && (
+              <section className={estilos.grupo} aria-labelledby="grupo-no-porcentual">
+                <header>
+                  <h2 id="grupo-no-porcentual">
+                    {TEXTOS_CALCULADORA.grupoNoPorcentual} <span className="num">({otros.length})</span>
+                  </h2>
+                  <p>{TEXTOS_CALCULADORA.grupoNoPorcentualAyuda}</p>
+                </header>
+                {renderLista(otros)}
+              </section>
+            )}
+          </>
         )}
       </section>
 
@@ -225,13 +299,15 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
               </Boton>
             )}
             <Boton variante="primario" completo onClick={() => setCajonAbierto(false)}>
-              {T.verResultados(items.length)}
+              {T.verResultados(total)}
             </Boton>
           </div>
         }
       >
         {panel}
       </Cajon>
+
+      <BandejaComparar />
     </div>
   );
 }

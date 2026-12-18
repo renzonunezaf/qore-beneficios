@@ -15,7 +15,10 @@ import type { CampoOrden, Orden } from '@/types/filtros';
 import { Avisos } from './Avisos';
 import { EstadoDia } from './EstadoDia';
 import { EstiloCocina } from './EstiloCocina';
-import type { ItemListado } from './tipos';
+import { TEXTOS_LISTADO } from '@/config/listado';
+import { ResumenAhorro } from '@/features/calculadora/ResumenAhorro';
+import { BotonComparar } from './BotonComparar';
+import type { AccionComparar, ItemListado } from './tipos';
 import { Vencimiento } from './Vencimiento';
 import estilos from './TablaBeneficios.module.css';
 
@@ -25,7 +28,12 @@ interface Props {
   ordenar: (orden: Orden) => void;
   /** Muestra la columna del día elegido. */
   conDia: boolean;
+  /** Muestra la columna de ahorro (calculadora con monto). */
+  conAhorro: boolean;
+  comparar: AccionComparar;
 }
+
+const C = TEXTOS_LISTADO.columnas;
 
 function Encabezado({ campo, etiqueta, orden, ordenar }: { campo: CampoOrden; etiqueta: string } & Pick<Props, 'orden' | 'ordenar'>) {
   const activo = orden.campo === campo;
@@ -42,20 +50,24 @@ function Encabezado({ campo, etiqueta, orden, ordenar }: { campo: CampoOrden; et
   );
 }
 
-export function TablaBeneficios({ items, orden, ordenar, conDia }: Props) {
+export function TablaBeneficios({ items, orden, ordenar, conDia, conAhorro, comparar }: Props) {
   const p = { orden, ordenar };
   return (
     <div className={estilos.contenedor}>
       <table className={estilos.tabla}>
         <thead>
           <tr>
-            <Encabezado campo="nombre" etiqueta="Comercio" {...p} />
-            <Encabezado campo="descuento" etiqueta="Descuento" {...p} />
-            <Encabezado campo="tope" etiqueta="Tope" {...p} />
-            <th>Modalidad</th>
-            <Encabezado campo="vencimiento" etiqueta="Vigencia" {...p} />
-            {conDia && <th>Día elegido</th>}
-            <th>Avisos</th>
+            <th className={estilos.columnaComparar}>
+              <span className="sr-only">{C.comparar}</span>
+            </th>
+            <Encabezado campo="nombre" etiqueta={C.comercio} {...p} />
+            <Encabezado campo="descuento" etiqueta={C.descuento} {...p} />
+            <Encabezado campo="tope" etiqueta={C.tope} {...p} />
+            {conAhorro && <Encabezado campo="ahorro" etiqueta={C.ahorro} {...p} />}
+            <th>{C.modalidad}</th>
+            <Encabezado campo="vencimiento" etiqueta={C.vigencia} {...p} />
+            {conDia && <th>{C.dia}</th>}
+            <th>{C.avisos}</th>
           </tr>
         </thead>
         <tbody>
@@ -64,7 +76,10 @@ export function TablaBeneficios({ items, orden, ordenar, conDia }: Props) {
             const descuento = textoDescuento(b);
             const tope = textoTope(b);
             return (
-              <tr key={b.id}>
+              <tr key={b.id} data-comparando={comparar.seleccionado(b.id)}>
+                <td className={estilos.columnaComparar}>
+                  <BotonComparar id={b.id} comparar={comparar} compacto />
+                </td>
                 <td>
                   <div className={estilos.comercio}>
                     <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="miniatura" />
@@ -97,6 +112,11 @@ export function TablaBeneficios({ items, orden, ordenar, conDia }: Props) {
                     </span>
                   )}
                 </td>
+                {conAhorro && (
+                  <td>
+                    <ResumenAhorro resultado={item.ahorro} variante="compacto" />
+                  </td>
+                )}
                 <td>
                   <IndicadorModalidad modalidad={b.modalidad} compacto />
                 </td>

@@ -1,0 +1,128 @@
+.bandeja {
+  position: fixed;
+  left: 50%;
+  bottom: var(--e-6);
+  z-index: 15;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: var(--e-3);
+  padding: var(--e-2) var(--e-2) var(--e-2) var(--e-3);
+  border-radius: var(--r-pill);
+  border: 1px solid var(--c-borde);
+  background: color-mix(in srgb, var(--c-superficie) 94%, transparent);
+  backdrop-filter: saturate(160%) blur(12px);
+  box-shadow: var(--sombra-3);
+  animation: subir var(--t-media);
+}
+
+.elegidos {
+  display: flex;
+}
+
+.elegidos li {
+  position: relative;
+  margin-left: -8px;
+}
+
+.elegidos li:first-child {
+  margin-left: 0;
+}
+
+.elegidos li > div {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid var(--c-superficie);
+}
+
+.quitar {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--c-texto);
+  color: var(--c-superficie);
+  opacity: 0;
+  transition: opacity var(--t-rapida);
+}
+
+.elegidos li:hover .quitar,
+.quitar:focus-visible {
+  opacity: 1;
+}
+
+.texto {
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  white-space: nowrap;
+}
+
+.vaciar {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--c-texto-3);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+}
+
+.vaciar:hover {
+  color: var(--c-texto);
+}
+
+.ir {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 var(--e-4);
+  border-radius: var(--r-pill);
+  background: var(--c-acento);
+  color: var(--c-acento-texto);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  text-decoration: none;
+}
+
+.ir:hover {
+  text-decoration: none;
+  background: var(--c-acento-hover);
+}
+
+.ir[aria-disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@keyframes subir {
+  from {
+    transform: translate(-50%, 16px);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .bandeja {
+    /* Encima de la barra de navegación inferior. */
+    bottom: calc(76px + env(safe-area-inset-bottom));
+    width: calc(100vw - 2 * var(--e-4));
+    justify-content: space-between;
+  }
+
+  /* Sin espacio para el texto: la cantidad ya va en el botón. */
+  .texto {
+    display: none;
+  }
+
+  /* En celular no hay "hover": la cruz de quitar siempre visible. */
+  .quitar {
+    opacity: 1;
+  }
+}

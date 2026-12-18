@@ -4,6 +4,7 @@
 
 export const RUTAS = {
   beneficios: '/',
+  comparar: '/comparar',
   resumen: '/resumen',
 } as const;
 
@@ -16,5 +17,6 @@ export type ClaveNavegacion = keyof typeof RUTAS;
 /** Pestañas de la navegación, en orden. */
 export const NAVEGACION: ReadonlyArray<{ clave: ClaveNavegacion; ruta: string; etiqueta: string }> = [
   { clave: 'beneficios', ruta: RUTAS.beneficios, etiqueta: 'Beneficios' },
+  { clave: 'comparar', ruta: RUTAS.comparar, etiqueta: 'Comparar' },
   { clave: 'resumen', ruta: RUTAS.resumen, etiqueta: 'Resumen' },
 ];

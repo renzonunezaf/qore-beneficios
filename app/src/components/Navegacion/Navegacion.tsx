@@ -1,7 +1,7 @@
 /**
  * Navegación principal: pestañas en el encabezado (escritorio) y barra inferior (celular).
  */
-import { LayoutGrid, PieChart, type LucideIcon } from 'lucide-react';
+import { Columns3, LayoutGrid, PieChart, type LucideIcon } from 'lucide-react';
 import { NavLink, useLocation } from 'react-router';
 import { NAVEGACION, RUTAS, type ClaveNavegacion } from '@/config/rutas';
 import { busquedaRecordada } from '@/hooks/useFiltros';
@@ -9,6 +9,7 @@ import estilos from './Navegacion.module.css';
 
 const ICONOS: Record<ClaveNavegacion, LucideIcon> = {
   beneficios: LayoutGrid,
+  comparar: Columns3,
   resumen: PieChart,
 };
 

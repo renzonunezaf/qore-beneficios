@@ -1,0 +1,187 @@
+.pagina {
+  display: grid;
+  /* minmax(0, …): la columna no crece con el ancho mínimo de la tabla. */
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--e-5);
+}
+
+.cabecera {
+  display: grid;
+  gap: var(--e-4);
+}
+
+.cabecera h1 {
+  font-size: var(--texto-2xl);
+}
+
+/* Desplazamiento horizontal en pantallas angostas; `relative` contiene los .sr-only. */
+.contenedor {
+  position: relative;
+  overflow-x: auto;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  box-shadow: var(--sombra-1);
+}
+
+.tabla {
+  width: 100%;
+  min-width: calc(150px + var(--columnas) * 240px);
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: var(--texto-sm);
+}
+
+.esquina,
+.etiqueta {
+  width: 170px;
+}
+
+/* Columna de etiquetas fija al desplazar. */
+.etiqueta {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  padding: var(--e-3) var(--e-4);
+  background: var(--c-superficie-2);
+  text-align: left;
+  vertical-align: top;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--c-texto-2);
+  border-bottom: 1px solid var(--c-borde);
+}
+
+.esquina {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--c-superficie-2);
+  border-bottom: 1px solid var(--c-borde);
+}
+
+.columna {
+  padding: var(--e-3);
+  vertical-align: top;
+  text-align: left;
+  font-weight: var(--peso-normal);
+  border-bottom: 1px solid var(--c-borde);
+  border-left: 1px solid var(--c-borde);
+}
+
+.cabeceraColumna {
+  position: relative;
+  display: grid;
+  gap: var(--e-2);
+}
+
+.cabeceraColumna > div {
+  border-radius: var(--r-md);
+}
+
+.quitar {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--c-superficie) 90%, transparent);
+  color: var(--c-texto);
+  box-shadow: var(--sombra-1);
+}
+
+.nombre {
+  font-size: var(--texto-md);
+  font-weight: var(--peso-fuerte);
+  color: var(--c-texto);
+  line-height: 1.3;
+}
+
+.nombre:hover {
+  color: var(--c-acento);
+}
+
+.tabla tbody td {
+  padding: var(--e-3) var(--e-4);
+  vertical-align: top;
+  border-bottom: 1px solid var(--c-borde);
+  border-left: 1px solid var(--c-borde);
+  color: var(--c-texto-2);
+}
+
+.tabla tbody tr:last-child td,
+.tabla tbody tr:last-child th {
+  border-bottom: 0;
+}
+
+.tabla tbody td strong {
+  display: block;
+  color: var(--c-texto);
+}
+
+/* La fila de ahorro se destaca. */
+.tabla tr[data-fila='ahorro'] td,
+.tabla tr[data-fila='ahorro'] th {
+  background: color-mix(in srgb, var(--c-ahorro-suave) 55%, var(--c-superficie));
+}
+
+.descuento {
+  font-size: var(--texto-2xl);
+  font-weight: var(--peso-titulo);
+  letter-spacing: -0.02em;
+  color: var(--c-acento) !important;
+}
+
+.descuento:not([data-tipo='porcentaje']) {
+  font-size: var(--texto-lg);
+}
+
+.sub {
+  display: block;
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+}
+
+.ahorro {
+  display: grid;
+  justify-items: start;
+  gap: var(--e-2);
+}
+
+.oraciones {
+  display: grid;
+  gap: var(--e-2);
+  padding-left: var(--e-4);
+  list-style: disc;
+  font-size: var(--texto-xs);
+  line-height: 1.45;
+}
+
+.alertas {
+  display: grid;
+  gap: var(--e-2);
+  font-size: var(--texto-xs);
+  color: var(--c-alerta);
+}
+
+@media (max-width: 640px) {
+  .esquina,
+  .etiqueta {
+    width: 104px;
+  }
+
+  .tabla {
+    min-width: calc(104px + var(--columnas) * 200px);
+  }
+
+  .etiqueta {
+    padding: var(--e-3) var(--e-2);
+    font-size: 10px;
+  }
+}

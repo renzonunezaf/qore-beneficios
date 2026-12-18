@@ -1,0 +1,61 @@
+.resumen {
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+  padding: var(--e-2) var(--e-3);
+  border-radius: var(--r-md);
+  background: var(--c-ahorro-suave);
+  font-size: var(--texto-xs);
+}
+
+.resumen[data-variante='compacto'] {
+  padding: 0;
+  background: none;
+}
+
+.linea {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px var(--e-2);
+}
+
+.icono {
+  align-self: center;
+  color: var(--c-ahorro);
+}
+
+.ahorro {
+  color: var(--c-ahorro);
+}
+
+.etiqueta {
+  font-weight: var(--peso-medio);
+}
+
+.ahorro strong {
+  font-size: var(--texto-md);
+  font-weight: var(--peso-titulo);
+}
+
+.resumen[data-variante='compacto'] .ahorro strong {
+  font-size: var(--texto-sm);
+}
+
+.pagas {
+  color: var(--c-texto-2);
+}
+
+.persona {
+  color: var(--c-texto-2);
+}
+
+.noCalculable {
+  font-size: var(--texto-xs);
+}
+
+.noCalculable[data-variante='normal'] {
+  padding: var(--e-2) var(--e-3);
+  border-radius: var(--r-md);
+  border: 1px dashed var(--c-borde-fuerte);
+}

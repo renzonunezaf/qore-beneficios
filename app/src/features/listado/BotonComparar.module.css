@@ -1,0 +1,42 @@
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--c-borde);
+  background: color-mix(in srgb, var(--c-superficie) 92%, transparent);
+  backdrop-filter: blur(6px);
+  color: var(--c-texto-2);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  box-shadow: var(--sombra-1);
+  transition:
+    background-color var(--t-rapida),
+    color var(--t-rapida),
+    border-color var(--t-rapida);
+}
+
+.boton:hover:not(:disabled) {
+  color: var(--c-texto);
+  border-color: var(--c-borde-fuerte);
+}
+
+.boton[aria-pressed='true'] {
+  background: var(--c-acento);
+  border-color: var(--c-acento);
+  color: var(--c-acento-texto);
+}
+
+.boton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.boton[data-compacto='true'] {
+  width: 28px;
+  padding: 0;
+  justify-content: center;
+  box-shadow: none;
+}

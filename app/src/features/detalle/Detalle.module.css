@@ -47,6 +47,20 @@
   letter-spacing: -0.02em;
 }
 
+/* Calculadora dentro de la sección de descuento: sin marco propio. */
+.calculadora {
+  display: grid;
+  gap: var(--e-2);
+  margin-top: var(--e-4);
+}
+
+.calculadora > section {
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: none;
+}
+
 .notas {
   display: grid;
   gap: var(--e-2);

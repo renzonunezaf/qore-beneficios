@@ -6,6 +6,7 @@ import { createBrowserRouter, Navigate, RouterProvider } from 'react-router';
 import { ErrorDatos } from '@/components/ErrorDatos/ErrorDatos';
 import { Layout } from '@/components/Layout/Layout';
 import { RUTA_DETALLE, RUTAS } from '@/config/rutas';
+import { PaginaComparar } from '@/features/comparar/PaginaComparar';
 import { PaginaDetalle } from '@/features/detalle/PaginaDetalle';
 import { PanelEstadoDatos } from '@/features/estado-datos/PanelEstadoDatos';
 import { PaginaBeneficios } from '@/features/listado/PaginaBeneficios';
@@ -26,6 +27,7 @@ const enrutador = CARGA.ok
             ),
           },
           { path: RUTA_DETALLE, element: <PaginaDetalle /> },
+          { path: RUTAS.comparar, element: <PaginaComparar /> },
           { path: RUTAS.resumen, element: <PanelEstadoDatos dataset={CARGA.dataset} /> },
           { path: '*', element: <Navigate to={RUTAS.beneficios} replace /> },
         ],

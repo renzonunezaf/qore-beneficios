@@ -44,6 +44,19 @@
   color: var(--c-acento);
 }
 
+/* Botón "Comparar" sobre la portada, por encima del enlace estirado. */
+.comparar {
+  position: absolute;
+  top: var(--e-3);
+  right: var(--e-3);
+  z-index: 2;
+}
+
+.tarjeta[data-comparando='true'] {
+  border-color: var(--c-acento);
+  box-shadow: 0 0 0 1px var(--c-acento), var(--sombra-2);
+}
+
 /* Los títulos emergentes de las insignias siguen accesibles sobre el enlace. */
 .insignias {
   position: relative;

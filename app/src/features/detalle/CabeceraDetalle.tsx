@@ -11,7 +11,9 @@ import { RUTAS } from '@/config/rutas';
 import { Chip } from '@/components/Chip/Chip';
 import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
 import { Insignia } from '@/components/Insignia/Insignia';
+import { useComparar } from '@/hooks/useComparar';
 import { busquedaRecordada } from '@/hooks/useFiltros';
+import { BotonComparar } from '@/features/listado/BotonComparar';
 import type { EstiloResuelto } from '@/lib/cocina';
 import type { Beneficio } from '@/types/beneficio';
 import estilos from './CabeceraDetalle.module.css';
@@ -26,6 +28,7 @@ const ETIQUETAS = new Map(ESTILOS_COCINA.map((e) => [e.id, e.etiqueta]));
 
 export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props) {
   const [editando, setEditando] = useState(false);
+  const { accion: comparar } = useComparar();
 
   const alternar = (id: string) =>
     corregirEstilo(estilo.ids.includes(id) ? estilo.ids.filter((x) => x !== id) : [...estilo.ids, id]);
@@ -37,10 +40,13 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
           <ArrowLeft size={16} aria-hidden />
           {T.volver}
         </Link>
-        <a href={b.urlFicha} target="_blank" rel="noreferrer" className={estilos.bcp}>
-          {T.verEnBcp}
-          <ExternalLink size={14} aria-hidden />
-        </a>
+        <div className={estilos.accionesBarra}>
+          <BotonComparar id={b.id} comparar={comparar} />
+          <a href={b.urlFicha} target="_blank" rel="noreferrer" className={estilos.bcp}>
+            {T.verEnBcp}
+            <ExternalLink size={14} aria-hidden />
+          </a>
+        </div>
       </nav>
 
       <div className={estilos.portada}>

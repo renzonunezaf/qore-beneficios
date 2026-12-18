@@ -1,6 +1,7 @@
 /**
  * Datos ya calculados de cada fila del listado (se calculan una vez en la página).
  */
+import type { ResultadoAhorro } from '@/lib/ahorro';
 import type { EstiloResuelto } from '@/lib/cocina';
 import type { EvaluacionDia } from '@/lib/dias';
 import type { EstadoVigencia } from '@/lib/fechas';
@@ -13,4 +14,8 @@ export interface ItemListado {
   dia: EvaluacionDia | null;
   vigencia: EstadoVigencia;
   diasParaVencer: number | null;
+  /** Resultado de la calculadora (`sinMonto` si no hay monto). */
+  ahorro: ResultadoAhorro;
 }
+
+export type { AccionComparar } from '@/hooks/useComparar';

@@ -1,5 +1,6 @@
 .pagina {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--e-6);
   max-width: 1180px;
   margin: 0 auto;

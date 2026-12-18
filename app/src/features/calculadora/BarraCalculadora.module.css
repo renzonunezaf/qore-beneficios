@@ -1,0 +1,128 @@
+.barra {
+  display: grid;
+  gap: var(--e-2);
+  padding: var(--e-3) var(--e-4);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  box-shadow: var(--sombra-1);
+}
+
+.fila {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--e-3);
+}
+
+.icono {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: var(--r-md);
+  background: var(--c-ahorro-suave);
+  color: var(--c-ahorro);
+}
+
+.campo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+  min-width: 0;
+}
+
+.campo[data-ancho='amplio'] {
+  flex: 1;
+  max-width: 260px;
+}
+
+.campo[data-ancho='corto'] {
+  width: 96px;
+}
+
+.etiqueta {
+  font-size: 11px;
+  font-weight: var(--peso-fuerte);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--c-texto-3);
+}
+
+.entrada {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 var(--e-3);
+  border-radius: var(--r-md);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie-2);
+  transition: border-color var(--t-rapida), box-shadow var(--t-rapida);
+}
+
+.entrada:focus-within {
+  border-color: var(--c-acento);
+  box-shadow: var(--anillo-foco);
+}
+
+.prefijo {
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  color: var(--c-texto-3);
+}
+
+/* Ancho base 0: el campo crece con el espacio disponible y no impone su ancho por defecto. */
+.entrada input {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  background: none;
+  outline: none;
+  font-size: var(--texto-md);
+  font-weight: var(--peso-fuerte);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Separado de los campos (a la derecha) para que no parezca que borra solo "Personas". */
+.limpiar {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 38px;
+  margin-left: auto;
+  padding: 0 var(--e-3);
+  flex-shrink: 0;
+  border: 0;
+  border-radius: var(--r-md);
+  background: transparent;
+  color: var(--c-texto-2);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+.limpiar:hover {
+  background: var(--c-superficie-2);
+  color: var(--c-texto);
+}
+
+.nota {
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+}
+
+@media (max-width: 640px) {
+  .icono {
+    display: none;
+  }
+
+  .campo[data-ancho='amplio'] {
+    max-width: none;
+  }
+
+  .campo[data-ancho='corto'] {
+    width: 84px;
+  }
+}

@@ -10,6 +10,12 @@
   gap: var(--e-3);
 }
 
+.accionesBarra {
+  display: flex;
+  align-items: center;
+  gap: var(--e-4);
+}
+
 .volver,
 .bcp {
   display: inline-flex;
