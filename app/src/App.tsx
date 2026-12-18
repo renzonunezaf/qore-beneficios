@@ -8,7 +8,7 @@ import { Layout } from '@/components/Layout/Layout';
 import { RUTA_DETALLE, RUTAS } from '@/config/rutas';
 import { PaginaComparar } from '@/features/comparar/PaginaComparar';
 import { PaginaDetalle } from '@/features/detalle/PaginaDetalle';
-import { PanelEstadoDatos } from '@/features/estado-datos/PanelEstadoDatos';
+import { PaginaResumen } from '@/features/resumen/PaginaResumen';
 import { PaginaBeneficios } from '@/features/listado/PaginaBeneficios';
 import { useTema } from '@/hooks/useTema';
 import { CARGA } from '@/lib/datos';
@@ -28,7 +28,7 @@ const enrutador = CARGA.ok
           },
           { path: RUTA_DETALLE, element: <PaginaDetalle /> },
           { path: RUTAS.comparar, element: <PaginaComparar /> },
-          { path: RUTAS.resumen, element: <PanelEstadoDatos dataset={CARGA.dataset} /> },
+          { path: RUTAS.resumen, element: <PaginaResumen dataset={CARGA.dataset} /> },
           { path: '*', element: <Navigate to={RUTAS.beneficios} replace /> },
         ],
       },

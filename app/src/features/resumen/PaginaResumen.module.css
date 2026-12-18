@@ -1,0 +1,171 @@
+.pagina {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--e-6);
+}
+
+.cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--e-4);
+}
+
+.cabecera h1 {
+  font-size: var(--texto-3xl);
+}
+
+.subtitulo {
+  margin-top: 2px;
+  color: var(--c-texto-2);
+  font-size: var(--texto-sm);
+}
+
+/* ---- Indicadores (cifras proporcionales: sin tabular-nums) ---- */
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: var(--e-3);
+}
+
+.kpi {
+  display: grid;
+  gap: 2px;
+  padding: var(--e-4) var(--e-5);
+  border-radius: var(--r-lg);
+  background: var(--c-superficie);
+  border: 1px solid var(--c-borde);
+  box-shadow: var(--sombra-1);
+}
+
+.kpiValor {
+  font-size: var(--texto-2xl);
+  font-weight: var(--peso-titulo);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.kpiEtiqueta {
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+/* ---- Rejilla de tarjetas ---- */
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--e-4);
+  align-items: start;
+}
+
+.columna {
+  display: grid;
+  gap: var(--e-4);
+}
+
+.tarjeta {
+  min-width: 0;
+  padding: var(--e-5) var(--e-6);
+  border-radius: var(--r-lg);
+  background: var(--c-superficie);
+  border: 1px solid var(--c-borde);
+  box-shadow: var(--sombra-1);
+}
+
+.tarjeta[data-ancha='true'] {
+  grid-column: 1 / -1;
+}
+
+.cabeceraTarjeta {
+  margin-bottom: var(--e-4);
+}
+
+.cabeceraTarjeta h2 {
+  font-size: var(--texto-md);
+  font-weight: var(--peso-fuerte);
+}
+
+.cabeceraTarjeta p {
+  margin-top: 2px;
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+}
+
+.nota {
+  margin-top: var(--e-3);
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+/* ---- Próximos a vencer ---- */
+.vencimientos {
+  display: grid;
+  gap: var(--e-3);
+}
+
+.grupoFecha {
+  display: grid;
+  gap: var(--e-2);
+  padding: var(--e-3) var(--e-4);
+  border-radius: var(--r-md);
+  background: var(--c-superficie-2);
+}
+
+.fecha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--e-2);
+  font-size: var(--texto-sm);
+}
+
+.fecha svg {
+  color: var(--c-alerta);
+}
+
+.dias {
+  color: var(--c-alerta);
+  font-weight: var(--peso-medio);
+}
+
+.cantidad {
+  margin-left: auto;
+  color: var(--c-texto-2);
+  font-size: var(--texto-xs);
+}
+
+.nombres {
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+  line-height: 1.6;
+}
+
+.nombres a {
+  color: var(--c-texto);
+}
+
+@media (max-width: 900px) {
+  .rejilla {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .cabecera h1 {
+    font-size: var(--texto-2xl);
+  }
+
+  .kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--e-2);
+  }
+
+  .kpi:first-child {
+    grid-column: span 2;
+  }
+
+  .tarjeta {
+    padding: var(--e-4);
+  }
+}

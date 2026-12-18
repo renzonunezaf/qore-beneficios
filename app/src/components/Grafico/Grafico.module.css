@@ -1,0 +1,214 @@
+/*
+ * Gráficos de una serie. Color de la serie: --c-grafico-1 (validado contra las superficies
+ * clara y oscura). Los textos usan tintas de texto, nunca el color de la serie.
+ */
+
+/* ---------- Barras horizontales ---------- */
+.barras {
+  display: grid;
+  gap: 2px;
+}
+
+.filaBarra {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(96px, 34%) 1fr;
+  align-items: center;
+  gap: var(--e-3);
+  /* Zona de toque mayor que la barra. */
+  min-height: 32px;
+  padding: 0 var(--e-2);
+  border-radius: var(--r-sm);
+  color: var(--c-texto);
+  text-decoration: none;
+  outline: none;
+}
+
+a.filaBarra:hover {
+  text-decoration: none;
+}
+
+.filaBarra[data-activo='true'] {
+  background: var(--c-superficie-2);
+}
+
+.filaBarra:focus-visible {
+  box-shadow: var(--anillo-foco);
+}
+
+.barraEtiqueta {
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.barraPista {
+  display: flex;
+  align-items: center;
+  gap: var(--e-2);
+  min-width: 0;
+}
+
+/* Barra: 16 px de alto (≤ 24 px), base recta, punta redondeada. */
+.barra {
+  display: block;
+  height: 16px;
+  min-width: 2px;
+  border-radius: 0 4px 4px 0;
+  background: var(--c-grafico-1);
+  transition: filter var(--t-rapida);
+}
+
+.filaBarra[data-activo='true'] .barra {
+  filter: brightness(1.12);
+}
+
+.barraValor {
+  flex-shrink: 0;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  color: var(--c-texto);
+}
+
+/* ---------- Columnas ---------- */
+.columnas {
+  /* Altura útil de las columnas; la zona suma espacio para el valor sobre la tapa. */
+  --alto-trazado: 140px;
+  display: grid;
+  grid-template-columns: repeat(var(--cantidad), minmax(0, 1fr));
+  align-items: end;
+  gap: var(--e-2);
+  /* Línea base: hairline sólida, un paso sobre la superficie. */
+  background: linear-gradient(var(--c-borde-fuerte), var(--c-borde-fuerte)) no-repeat left calc(100% - 40px) / 100% 1px;
+}
+
+.celdaColumna {
+  position: relative;
+  display: grid;
+  grid-template-rows: calc(var(--alto-trazado) + 36px) 40px;
+  justify-items: center;
+  border-radius: var(--r-sm);
+  color: var(--c-texto);
+  text-decoration: none;
+  outline: none;
+}
+
+a.celdaColumna:hover {
+  text-decoration: none;
+}
+
+.celdaColumna[data-activo='true'] {
+  background: var(--c-superficie-2);
+}
+
+.celdaColumna:focus-visible {
+  box-shadow: var(--anillo-foco);
+}
+
+.columnaZona {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px;
+  height: 100%;
+  padding-top: var(--e-2);
+}
+
+/* Columna: 24 px de ancho máximo, tapa redondeada, base recta. */
+.columna {
+  display: block;
+  width: 24px;
+  border-radius: 4px 4px 0 0;
+  background: var(--c-grafico-1);
+  transition: filter var(--t-rapida);
+}
+
+.celdaColumna[data-activo='true'] .columna {
+  filter: brightness(1.12);
+}
+
+.columnaValor {
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+}
+
+.columnaEtiqueta {
+  align-self: center;
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+  text-align: center;
+  line-height: 1.2;
+}
+
+/* ---------- Tooltip ---------- */
+.tooltip {
+  position: absolute;
+  z-index: 5;
+  right: var(--e-2);
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  gap: 1px;
+  padding: 6px 10px;
+  border-radius: var(--r-md);
+  background: var(--c-texto);
+  color: var(--c-fondo);
+  font-size: var(--texto-xs);
+  white-space: nowrap;
+  box-shadow: var(--sombra-2);
+  pointer-events: none;
+}
+
+.tooltip strong {
+  font-size: var(--texto-sm);
+}
+
+.tooltip span {
+  opacity: 0.75;
+}
+
+.tooltip[data-posicion='arriba'] {
+  right: auto;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -100%);
+}
+
+/* ---------- Vista de tabla ---------- */
+.tablaPlegable {
+  margin-top: var(--e-3);
+  font-size: var(--texto-sm);
+}
+
+.tablaPlegable summary {
+  cursor: pointer;
+  color: var(--c-acento);
+  font-weight: var(--peso-medio);
+}
+
+.tabla {
+  width: 100%;
+  margin-top: var(--e-2);
+  border-collapse: collapse;
+}
+
+.tabla th,
+.tabla td {
+  padding: 6px var(--e-2);
+  border-bottom: 1px solid var(--c-borde);
+  text-align: left;
+  font-weight: var(--peso-normal);
+}
+
+.tabla thead th {
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  color: var(--c-texto-2);
+}
+
+.tabla .numero {
+  text-align: right;
+}

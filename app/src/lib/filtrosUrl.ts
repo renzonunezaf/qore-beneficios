@@ -63,6 +63,16 @@ export function leerOrden(p: URLSearchParams): Orden {
 }
 
 /**
+ * Enlace al listado con algunos filtros aplicados (el resto, en sus valores iniciales).
+ * @param ruta ruta del listado
+ */
+export function enlaceListado(ruta: string, cambios: Partial<Filtros>, orden: Orden = { ...ORDEN_INICIAL }): string {
+  const p = escribirEstado(new URLSearchParams(), { ...FILTROS_INICIALES, ...cambios }, orden);
+  const texto = p.toString();
+  return texto ? `${ruta}?${texto}` : ruta;
+}
+
+/**
  * Escribe filtros y orden en `base` (conserva otros parámetros ajenos, p. ej. de la calculadora).
  */
 export function escribirEstado(base: URLSearchParams, f: Filtros, orden: Orden): URLSearchParams {
