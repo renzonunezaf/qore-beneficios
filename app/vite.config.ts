@@ -8,6 +8,7 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { cloudflare } from '@cloudflare/vite-plugin';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
 
@@ -25,8 +26,12 @@ const proyecto = JSON.parse(
 const directorioDatos = path.resolve(raizApp, proyecto.datos.directorio);
 const archivoDatos = path.join(directorioDatos, proyecto.datos.archivo);
 
+/** Vitest no necesita el entorno de Workers (y no debe arrancarlo). */
+const enPruebas = Boolean(process.env.VITEST);
+
 export default defineConfig({
-  plugins: [react()],
+  // cloudflare(): ejecuta worker/index.ts (API /api/*) dentro de `vite dev` y prepara el despliegue.
+  plugins: [react(), ...(enPruebas ? [] : [cloudflare()])],
   resolve: {
     alias: [
       // Alias exacto: `import datos from '@datos-beneficios'` → JSON del procesador.

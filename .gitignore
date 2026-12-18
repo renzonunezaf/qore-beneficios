@@ -3,4 +3,7 @@ dist/
 coverage/
 *.log
 .vite/
+# Secretos locales del Worker y estado de wrangler
+.dev.vars
+.wrangler/
 .DS_Store
