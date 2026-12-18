@@ -3,9 +3,9 @@ dist/
 coverage/
 *.log
 .vite/
-# Secretos locales del Worker y estado de wrangler
-.dev.vars
-.wrangler/
+# Variables locales (la clave de Google Places vive en app/.env.local)
+.env*
+!.env.example
 .DS_Store
 # Copias locales de las cartas (pesan mucho; el índice sí va a git) y temporales
 data/enriquecido/cartas/archivos/

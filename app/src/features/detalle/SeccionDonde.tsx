@@ -1,7 +1,7 @@
 /**
  * "Dónde y cuándo": locales en Google Maps (dirección, horario, calificación, si está
- * abierto y distancia), más enlaces a Maps y a la carta. Si el Worker no tiene clave
- * de Google o falla, quedan los enlaces.
+ * abierto y distancia), más enlaces a Maps. Si la app no tiene clave de Google o la
+ * consulta falla, quedan los enlaces.
  */
 import { useMemo, useState } from 'react';
 import { Globe, LocateFixed, MapPinned, Navigation, Phone, Star } from 'lucide-react';

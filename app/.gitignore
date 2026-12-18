@@ -1,8 +1,7 @@
-# wrangler files
-.wrangler
-.dev.vars*
-!.dev.vars.example
+# Variables locales (clave de Google Places en .env.local)
 .env*
 !.env.example
-.cloudflare/
 node_modules/
+# Restos generados por la etapa con Cloudflare (no se usan)
+.cloudflare/
+.wrangler/
