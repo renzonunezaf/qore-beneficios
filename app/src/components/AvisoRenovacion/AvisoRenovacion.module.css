@@ -1,0 +1,18 @@
+.contenedor {
+  margin-bottom: var(--e-5);
+}
+
+.enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .contenedor {
+    margin-bottom: var(--e-4);
+  }
+}

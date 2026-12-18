@@ -41,6 +41,5 @@
 }
 
 .accion {
-  flex-shrink: 0;
-  align-self: center;
+  margin-top: var(--e-2);
 }

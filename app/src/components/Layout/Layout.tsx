@@ -2,7 +2,9 @@
  * Estructura común de todas las pantallas: encabezado, contenido y navegación inferior (celular).
  */
 import { Outlet } from 'react-router';
+import { AvisoRenovacion } from '@/components/AvisoRenovacion/AvisoRenovacion';
 import { Encabezado } from '@/components/Encabezado/Encabezado';
+import { CARGA } from '@/lib/datos';
 import { Navegacion } from '@/components/Navegacion/Navegacion';
 import { SelectorNivel } from '@/components/SelectorNivel/SelectorNivel';
 import { SelectorTema } from '@/components/SelectorTema/SelectorTema';
@@ -26,6 +28,7 @@ export function Layout() {
         }
       />
       <main className={estilos.principal}>
+        {CARGA.ok && <AvisoRenovacion beneficios={CARGA.dataset.beneficios} />}
         <Outlet />
       </main>
       <nav aria-label="Navegación principal">

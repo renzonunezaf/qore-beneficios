@@ -63,7 +63,6 @@ export const TEXTOS_RESUMEN = {
     procesado: 'Procesado',
     fichas: 'Fichas publicadas',
     fichasTexto: (con: number, total: number) => `${con} de ${total}`,
-    renovacion: 'Próxima renovación del BCP',
     notas: (n: number) => `Notas del procesador (${n})`,
   },
   tabla: {

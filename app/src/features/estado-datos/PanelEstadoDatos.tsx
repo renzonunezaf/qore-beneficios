@@ -5,6 +5,8 @@
 import { ExternalLink } from 'lucide-react';
 import { RENOVACION } from '@/config/app';
 import { TEXTOS_RESUMEN } from '@/config/resumen';
+import { TEXTOS_RENOVACION } from '@/config/textos';
+import { finDelPeriodo } from '@/lib/renovacion';
 import { formatearFecha, formatearFechaHora, formatearLista } from '@/lib/formato';
 import type { DatasetBeneficios } from '@/types/beneficio';
 import estilos from './PanelEstadoDatos.module.css';
@@ -14,6 +16,7 @@ const T = TEXTOS_RESUMEN.datos;
 export function PanelEstadoDatos({ dataset }: { dataset: DatasetBeneficios }) {
   const { meta, beneficios } = dataset;
   const conFicha = beneficios.filter((b) => b.fichaPublicada).length;
+  const fin = finDelPeriodo(beneficios);
 
   return (
     <section className={estilos.panel} aria-labelledby="titulo-datos">
@@ -47,8 +50,12 @@ export function PanelEstadoDatos({ dataset }: { dataset: DatasetBeneficios }) {
           <dd>{T.fichasTexto(conFicha, beneficios.length)}</dd>
         </div>
         <div>
-          <dt>{T.renovacion}</dt>
-          <dd>{formatearFecha(RENOVACION.proxima)}</dd>
+          <dt>{TEXTOS_RENOVACION.periodo}</dt>
+          <dd>{fin ? formatearFecha(fin) : '—'}</dd>
+        </div>
+        <div>
+          <dt>{TEXTOS_RENOVACION.inicioSiguiente}</dt>
+          <dd>{formatearFecha(RENOVACION.inicioSiguienteEstimado)}</dd>
         </div>
       </dl>
       {meta.notas.length > 0 && (

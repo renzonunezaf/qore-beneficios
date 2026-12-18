@@ -20,8 +20,9 @@ export function Aviso({ tono = 'info', titulo, children, accion }: Props) {
       <div className={estilos.texto}>
         <strong>{titulo}</strong>
         {children && <div className={estilos.detalle}>{children}</div>}
+        {/* La acción va debajo del texto para no estrecharlo en pantallas angostas. */}
+        {accion && <div className={estilos.accion}>{accion}</div>}
       </div>
-      {accion && <div className={estilos.accion}>{accion}</div>}
     </div>
   );
 }

@@ -15,7 +15,6 @@ import {
   X,
   type LucideIcon,
 } from 'lucide-react';
-import { RENOVACION } from '@/config/app';
 import { TEXTOS_CALCULADORA } from '@/config/calculadora';
 import { FILTROS_INICIALES, OPCIONES_ORDEN, ORDEN_INICIAL, TEXTOS_FILTROS as T } from '@/config/filtros';
 import { TEXTOS_LISTADO as L } from '@/config/listado';
@@ -37,7 +36,7 @@ import { evaluarDia } from '@/lib/dias';
 import { calcularFacetas } from '@/lib/facetas';
 import { contarFiltrosActivos, cumpleNivel, filtrarBeneficios } from '@/lib/filtros';
 import { diasParaVencer, estadoVigencia, estaVigente, hoyISO } from '@/lib/fechas';
-import { formatearFecha, formatearLista } from '@/lib/formato';
+import { formatearLista } from '@/lib/formato';
 import { ordenarBeneficios } from '@/lib/orden';
 import type { Beneficio } from '@/types/beneficio';
 import type { CampoOrden, Orden } from '@/types/filtros';
@@ -129,7 +128,6 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const activos = contarFiltrosActivos(filtros, FILTROS_INICIALES);
   const totalNivel = beneficios.filter((b) => cumpleNivel(b, nivel)).length;
   const nivelParcial = nivel !== null && !nivelesCompletos.includes(nivel);
-  const datosVencidos = hoy >= RENOVACION.proxima || !beneficios.some((b) => estaVigente(b, hoy) === true);
   const conteo = L.conteo(total, totalNivel);
 
   const panel = (
@@ -177,15 +175,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
       </aside>
 
       <section className={estilos.contenido} aria-label={L.region}>
-        {datosVencidos && (
-          <Aviso tono="alerta" titulo={L.datosVencidos.titulo}>
-            {L.datosVencidos.texto(formatearFecha(RENOVACION.proxima))}{' '}
-            <a href={RENOVACION.urlFuente} target="_blank" rel="noreferrer">
-              {L.datosVencidos.enlace}
-            </a>{' '}
-            {L.datosVencidos.comando} <code>npm run actualizar-datos</code>.
-          </Aviso>
-        )}
+        {/* El aviso de renovación / datos vencidos es global (Layout). */}
         {nivelParcial && (
           <Aviso titulo={L.nivelParcial.titulo(nivel)}>{L.nivelParcial.texto(formatearLista(nivelesCompletos), nivel)}</Aviso>
         )}

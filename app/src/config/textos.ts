@@ -62,6 +62,23 @@ export const REQUISITOS = {
   noAcumulable: 'No acumulable',
 } as const;
 
+/** Aviso de renovación trimestral del catálogo. */
+export const TEXTOS_RENOVACION = {
+  proxima: {
+    titulo: (dias: number, fin: string) =>
+      dias === 0 ? `Los beneficios actuales vencen hoy (${fin})` : `Los beneficios actuales vencen en ${dias} ${dias === 1 ? 'día' : 'días'} (${fin})`,
+    texto: (inicio: string) =>
+      `Aprovecha los de uso único que te queden. El siguiente catálogo empezaría alrededor del ${inicio} (estimado; el BCP no publica la fecha).`,
+  },
+  vencida: {
+    titulo: (fin: string) => `El periodo de estos beneficios terminó el ${fin}`,
+    texto: 'Descarga los nuevos lotes desde el sitio del BCP y ejecuta npm run actualizar-datos.',
+  },
+  enlace: 'Ver el catálogo en el BCP',
+  periodo: 'Fin del periodo actual',
+  inicioSiguiente: 'Siguiente periodo (estimado)',
+} as const;
+
 export const TEMA = {
   claro: 'Claro',
   oscuro: 'Oscuro',

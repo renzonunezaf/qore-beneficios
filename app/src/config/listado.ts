@@ -18,12 +18,6 @@ export const TEXTOS_LISTADO = {
     avisos: 'Avisos',
   },
   vista: 'Vista',
-  datosVencidos: {
-    titulo: 'Los datos podrían estar desactualizados',
-    texto: (fecha: string) => `El BCP renueva los beneficios cada trimestre (próxima renovación: ${fecha}). Descarga los nuevos lotes desde`,
-    enlace: 'el sitio del BCP',
-    comando: 'y ejecuta',
-  },
   nivelParcial: {
     titulo: (nivel: number) => `Vista parcial para el nivel ${nivel}`,
     texto: (niveles: string, nivel: number) =>

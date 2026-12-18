@@ -37,10 +37,15 @@ export const UMBRALES = {
 
 /**
  * Renovación de beneficios: el BCP los renueva cada trimestre.
- * Actualizar `proxima` después de cada renovación.
+ *
+ * El fin del periodo actual NO se configura: se calcula desde los datos (la fecha de fin
+ * más frecuente del catálogo). El sitio público no publica la fecha de la renovación;
+ * `inicioSiguienteEstimado` es un dato aportado por el usuario y debe revisarse cada trimestre.
  */
 export const RENOVACION = {
-  proxima: '2027-01-03',
+  inicioSiguienteEstimado: '2027-01-03',
+  /** Días antes del fin del periodo a partir de los cuales se muestra el aviso. */
+  diasAviso: 21,
   urlFuente: 'https://www.viabcp.com/qore/beneficios',
 } as const;
 
