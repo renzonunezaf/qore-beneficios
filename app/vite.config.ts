@@ -20,6 +20,7 @@ interface ConfigProyecto {
     directorio: string;
     cocinas: string;
     contactos: string;
+    fotos: string;
     cartas: { archivos: string; indice: string; rutaServidor: string };
   };
   publicacion: { base: string; url: string };
@@ -110,6 +111,7 @@ export default defineConfig(({ command, isPreview }) => ({
       { find: /^@datos-cocinas$/, replacement: enriquecido(E.cocinas, 'cocinas-vacio.json') },
       { find: /^@datos-contactos$/, replacement: enriquecido(E.contactos, 'contactos-vacio.json') },
       { find: /^@datos-cartas$/, replacement: enriquecido(E.cartas.indice, 'cartas-vacio.json') },
+      { find: /^@datos-fotos$/, replacement: enriquecido(E.fotos, 'fotos-vacio.json') },
       { find: /^@\//, replacement: `${path.join(raizApp, 'src')}/` },
     ],
   },

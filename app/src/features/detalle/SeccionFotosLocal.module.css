@@ -1,0 +1,149 @@
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--e-3);
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: var(--e-2);
+}
+
+.miniatura {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--c-superficie-2);
+  cursor: zoom-in;
+}
+
+.miniatura img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 500ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .miniatura:hover img {
+    transform: scale(1.05);
+  }
+}
+
+.etiqueta {
+  position: absolute;
+  left: 6px;
+  bottom: 6px;
+  padding: 2px 8px;
+  border-radius: var(--r-pill);
+  background: rgb(0 0 0 / 0.55);
+  color: #fff;
+  font-size: 11px;
+  font-weight: var(--peso-medio);
+  backdrop-filter: blur(4px);
+}
+
+.fuente {
+  margin-top: var(--e-3);
+  font-size: 11px;
+  color: var(--c-texto-3);
+}
+
+/* ---- Visor ---- */
+.visor {
+  width: min(1100px, 94vw);
+  max-width: none;
+  max-height: 94vh;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-lg);
+  background: #0c0d10;
+  color: #fff;
+  overflow: hidden;
+}
+
+.visor::backdrop {
+  background: rgb(0 0 0 / 0.75);
+  backdrop-filter: blur(6px);
+}
+
+.visor figure {
+  margin: 0;
+  display: grid;
+}
+
+.visor img {
+  display: block;
+  width: 100%;
+  max-height: calc(94vh - 56px);
+  object-fit: contain;
+  background: #000;
+}
+
+.visor figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-2);
+  padding: var(--e-3) var(--e-4);
+  font-size: var(--texto-sm);
+  color: #c1c2c8;
+}
+
+.visor figcaption strong {
+  color: #fff;
+}
+
+.visorAcciones {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e-3);
+}
+
+.visorAcciones a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #ff7d60;
+}
+
+.cerrar,
+.flechaIzq,
+.flechaDer {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 0.55);
+  color: #fff;
+  backdrop-filter: blur(4px);
+}
+
+.cerrar {
+  top: 10px;
+  right: 10px;
+}
+
+.flechaIzq,
+.flechaDer {
+  top: calc(50% - 48px);
+}
+
+.flechaIzq {
+  left: 10px;
+}
+
+.flechaDer {
+  right: 10px;
+}

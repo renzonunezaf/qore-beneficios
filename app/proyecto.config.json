@@ -11,6 +11,9 @@
     "trabajoCocinas": "cocinas",
     "contactos": "contactos.json",
     "trabajoContactos": "contactos",
+    "$fotos": "Fotos del local: enlaces a imágenes del sitio oficial de cada restaurante (no se copian).",
+    "fotos": "fotos.json",
+    "trabajoFotos": "fotos",
     "$ciudadesContactos": "Ciudades cuyos restaurantes se investigan para carta y contactos.",
     "ciudadesContactos": ["Lima"],
     "cartas": {

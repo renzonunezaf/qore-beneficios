@@ -1,0 +1,196 @@
+{
+  "restaurantes": [
+    {
+      "clave": "352 gastrobar by innside",
+      "comercio": "352 Gastrobar by INNSiDE",
+      "sitioWeb": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+      "sedesLima": [
+        "INNSiDE Lima Miraflores — Av. Ernesto Diez Canseco 352, Miraflores"
+      ],
+      "cocina": "Gastrobar del INNSiDE Miraflores: comfort food peruana con fusiones (gnocchi, lasaña de ají de gallina, wok) y vinos."
+    },
+    {
+      "clave": "500 grados",
+      "comercio": "500 grados",
+      "sitioWeb": "https://500grados.com.pe/",
+      "sedesLima": [
+        "500 Grados — Camino Real 1281 (estacionamiento: Enrique Bustamante y Ballivián 160, San Isidro, Lima)"
+      ],
+      "cocina": "Cocina de horno a leña y brasas: pizzas y masas, carnes, desayunos y brunch, almuerzos, cenas y postres."
+    },
+    {
+      "clave": "ache",
+      "comercio": "Ache",
+      "sitioWeb": "https://ache.mesa247.pe/",
+      "sedesLima": [
+        "Ache Miraflores — Av. La Paz 1055, Miraflores (estacionamiento en Grimaldo del Solar 664, Miraflores)"
+      ],
+      "cocina": "Nikkei de Hajime Kasuga en el Hilton Miraflores: makis, sashimi, nigiris, tiraditos, mariscos al wok y arroces."
+    },
+    {
+      "clave": "alma by casa andina",
+      "comercio": "Alma by Casa Andina",
+      "sitioWeb": "https://www.casa-andina.com/es/restaurantes/miraflores/alma-bar-restaurante-casa-andina-premium-miraflores",
+      "sedesLima": [
+        "Alma Bar Restaurante Miraflores (Casa Andina Premium Miraflores) — Av La Paz 463, Miraflores"
+      ],
+      "cocina": "Restaurante de los hoteles Casa Andina: cocina peruana (ceviche, lomo saltado) y, en Miraflores, buffet muy concurrido."
+    },
+    {
+      "clave": "almacen de pizzas",
+      "comercio": "Almacén de Pizzas",
+      "sitioWeb": "https://almacendepizzas.com/almacenes/san-isidro-conquistadores-790",
+      "sedesLima": [
+        "Conquistadores (San Isidro) — Avenida Los Conquistadores 790, San Isidro, Perú",
+        "La Aurora (Miraflores) — Ca. José Sabogal 293 La aurora, Miraflores"
+      ],
+      "cocina": "Pizzería argentina de pizzas gourmet en horno de barro, con fainá, opciones veganas y cerveza."
+    },
+    {
+      "clave": "amaura",
+      "comercio": "Amaura",
+      "sitioWeb": "https://amaura.pe/",
+      "sedesLima": [
+        "Amaura — Calle Santa Luisa 231, San Isidro"
+      ],
+      "cocina": "Casona en San Isidro con salones, terraza y rooftop: carta peruana e internacional, coctelería y piqueos de noche."
+    },
+    {
+      "clave": "blast smash burgers",
+      "comercio": "Blast Smash Burgers",
+      "sitioWeb": "https://www.blastsmashburgers.com/",
+      "sedesLima": [
+        "Miraflores — C. 2 de Mayo 646, Miraflores 15074, Lima",
+        "Barranco — Jr. Colina 105, Barranco 15063, Lima"
+      ],
+      "cocina": "Smash burgers (Classic, Bacon, Big, Spicy, Crispy Veggie), papas y cookies; salones en Miraflores y Barranco."
+    },
+    {
+      "clave": "burger king",
+      "comercio": "Burger King",
+      "sitioWeb": "https://www.burgerking.pe/",
+      "sedesLima": [],
+      "cocina": "Cadena internacional de comida rápida: hamburguesas a la parrilla (Whopper), combos, papas y helados."
+    },
+    {
+      "clave": "cafe de lima",
+      "comercio": "Café de Lima",
+      "sitioWeb": "https://www.cafedelima.pe/",
+      "sedesLima": [
+        "Tienda Angamos — Av. Angamos Oeste 1003, Miraflores, Lima",
+        "Tienda 28 de Julio — Av. 28 de Julio 888, Miraflores, Lima",
+        "Tienda Hotel Humano — Revett 129, Miraflores, Lima"
+      ],
+      "cocina": "Café-restaurante en Miraflores: café de especialidad, pan de masa madre, sánguches, pizzas, ensaladas y lomo saltado."
+    },
+    {
+      "clave": "caplina",
+      "comercio": "Caplina",
+      "sitioWeb": "https://caplina.com/",
+      "sedesLima": [
+        "Caplina San Isidro — Los Petirrojos 325, San Isidro"
+      ],
+      "cocina": "Cocina peruana desde 1994 en San Isidro: cebiches, tiraditos, chupes, parihuela, lomo saltado, seco y carapulcra."
+    },
+    {
+      "clave": "cataleya rooftop bar",
+      "comercio": "Cataleya Rooftop Bar",
+      "sitioWeb": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+      "sedesLima": [
+        "INNSiDE Lima Miraflores (rooftop) — Av. Ernesto Diez Canseco 392, Miraflores"
+      ],
+      "cocina": "Rooftop del INNSiDE Miraflores con piscina: coctelería clásica y de autor, vinos, tapas y piqueos, DJ los fines de semana."
+    },
+    {
+      "clave": "che cha tea bar",
+      "comercio": "Ché Chá Tea Bar",
+      "sitioWeb": "https://chechateabar.com/",
+      "sedesLima": [
+        "Sede Miraflores — Av. 28 de Julio 572 Miraflores",
+        "Sede San Isidro — Av. Pardo y Aliaga 525 San Isidro"
+      ],
+      "cocina": "Restaurante-bar de comfort food que fusiona cocina peruana con tendencias internacionales: brunch, piqueos y cócteles."
+    },
+    {
+      "clave": "chifa barrio dragon",
+      "comercio": "Chifa Barrio Dragon",
+      "sitioWeb": "https://barriodragon.pe/",
+      "sedesLima": [
+        "Barrio Dragón Miraflores — Av. 28 de julio 1420. Miraflores. Lima."
+      ],
+      "cocina": "Chifa moderno de Miraflores inspirado en el Barrio Chino: platos para compartir, combos y cócteles."
+    },
+    {
+      "clave": "chifa pong sem",
+      "comercio": "Chifa Pong Sem",
+      "sitioWeb": "https://chifapongsem.pe/",
+      "sedesLima": [
+        "Local principal — Calle 21 N° 961, Urb. Corpac · San Isidro",
+        "Chifa Pong Sem 2 — Calle 21 N° 793, Urb. Corpac · San Isidro"
+      ],
+      "cocina": "Chifa cantonés desde 1990 en Córpac, San Isidro: más de 80 platos, dim sum, sopas, arroces; carta, buffet y delivery."
+    },
+    {
+      "clave": "chinawok",
+      "comercio": "Chinawok",
+      "sitioWeb": "https://www.chinawok.com.pe/",
+      "sedesLima": [
+        "(3100) Jockey Plaza — Av. Javier Prado Este Nro. 4200 Int. FC 10 C.C. Jockey Plaza , Santiago de surco, Lima",
+        "(3102) Saga — Av. Paseo de la Republica Nro. 3220 Int. 5, San isidro, Lima",
+        "(3103) Real Plaza Primavera — Av. Angamos Este Nro. 2681 Int. pc06, Surquillo, Lima",
+        "(3105) Parque Canepa — Jr. Antonio Bazo nro. 650 int. 2 , La victoria, Lima",
+        "(3109) Open Plaza Atocongo — Av. Circunvalacion Nro. 1803 , San juan de miraflores, Lima",
+        "(3110) Plaza Vea Higuereta — Av. Aviacion Nro. 5150 int. 2 C.C. Higuereta, Santiago de surco, Lima",
+        "(3111) Patio Chinawok — Av. Larco Nro. 439 , Miraflores, Lima"
+      ],
+      "cocina": "Cadena nacional de chifa al wok: arroz chaufa, tallarines, tipakay, combos personales y familiares."
+    },
+    {
+      "clave": "chung tong",
+      "comercio": "Chung Tong",
+      "sitioWeb": "https://chifachungtong.com/",
+      "sedesLima": [
+        "Gran Chifa Chung Tong — Avenida Benavides 3590"
+      ],
+      "cocina": "Gran Chifa Chung Tong en Surco: comida china cantonesa tradicional con toque peruano y platos contemporáneos."
+    },
+    {
+      "clave": "d' tinto & bife",
+      "comercio": "D´ Tinto & Bife",
+      "sitioWeb": "https://dtintoybife.com/",
+      "sedesLima": [
+        "Local San Isidro — Av. Conquistadores 605, San isidro",
+        "Local Miraflores — Av. Republica de Panamá 6472, Miraflores",
+        "Local San Borja — Av. Aviación 3424, San Borja"
+      ],
+      "cocina": "Restaurante de carnes y vinos: parrillas y cortes premium Angus americanos y argentinos."
+    },
+    {
+      "clave": "delicass",
+      "comercio": "Delicass",
+      "sitioWeb": "https://www.delicass.com.pe/",
+      "sedesLima": [
+        "Dasso — Calle Miguel Dasso 165",
+        "Caminos del inca — Avenida Caminos del Inca 1291",
+        "Balta — Malecón Balta 624",
+        "Canaval y Moreyra — Avenida Canaval y Moreyra 370",
+        "Jockey Plaza — Avenida Javier Prado Este 4200 Int 10-E Piso 1, Frente a Cinemark",
+        "El Polo — Avenida La Encalada 1615 Int.103 z Block -D",
+        "Salaverry — Avenida General Felipe Salaverry 3100",
+        "Strip Center Santa Catalina — Carlos Villarán 500 TDA L-103, STRIP CENTER SANTA CATALINA"
+      ],
+      "cocina": "Restaurante-cafetería de comida casera: desayunos, ensaladas, empanadas, sánguches, pastas, platos de fondo y postres."
+    },
+    {
+      "clave": "dolce capriccio",
+      "comercio": "Dolce Capriccio",
+      "sitioWeb": "https://dolcecapriccio.pe/",
+      "sedesLima": [
+        "DC Miraflores — Calle 2 de Mayo 694, esquina con calle Arica",
+        "DC San Isidro — Calle Coronel Andrés Reyes 405",
+        "DC Chacarilla — Calle Monte Grande 107, Chacarilla"
+      ],
+      "cocina": "Pastelería con 25 años: tortas, cheesecakes, pies, helado artesanal y salados (empanadas, quiches), con carta de salón."
+    }
+  ]
+}

@@ -26,6 +26,12 @@ declare module '@datos-contactos' {
   export default datos;
 }
 
+/** Fotos del local (enlaces al sitio oficial); se valida en lib/fotosLocal.ts. */
+declare module '@datos-fotos' {
+  const datos: unknown;
+  export default datos;
+}
+
 /** Índice de copias locales de cartas; se valida en lib/contactosInvestigados.ts. */
 declare module '@datos-cartas' {
   const datos: unknown;

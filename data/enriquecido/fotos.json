@@ -1,0 +1,3158 @@
+{
+  "generadoEn": "2026-12-18T20:22:06.364Z",
+  "metodo": "Fotos del sitio web oficial de cada restaurante, encontradas y clasificadas (exterior, interior, plato) por agentes de IA. Se muestran enlazadas, no se copian.",
+  "restaurantes": {
+    "352 gastrobar by innside": {
+      "comercio": "352 Gastrobar by INNSiDE",
+      "sitioWeb": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+      "fotos": [
+        {
+          "url": "https://dam.melia.com/melia/file/ZXGjAfiwgUVafRCypFwr.jpg?im=RegionOfInterestCrop=(1200,675),regionOfInterest=(2150,1433.5)",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera, barra al fondo y platos servidos",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/X93GFB5agbKJNjRgWfxK.jpg?im=RegionOfInterestCrop=(1200,675),regionOfInterest=(2150,1433)",
+          "tipo": "interior",
+          "descripcion": "Lounge con paredes de vidrio, lámparas de mimbre y sofá",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/XbXg4JwBvLLonFQN9mLQ.jpg?im=RegionOfInterestCrop=(1200,674),regionOfInterest=(1433.5,2150)",
+          "tipo": "interior",
+          "descripcion": "Salón con sillas de madera, banquetas verdes y lámparas tejidas",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/qq4FmTBh6hMZ5VNt6fYb.jpg?im=RegionOfInterestCrop=(1200,675),regionOfInterest=(2150,1433.5)",
+          "tipo": "interior",
+          "descripcion": "Comedor con sillas verdes, palmeras y paredes de madera",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/1xURu2t2AjhcpFhbAo6k.jpg?im=RegionOfInterestCrop=(1200,675),regionOfInterest=(2150,1433.5)",
+          "tipo": "plato",
+          "descripcion": "Mesa servida con entradas y copas de vino blanco",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores"
+        }
+      ],
+      "notas": "Fotos de la página de restaurantes del INNSiDE Lima Miraflores (melia.com, CDN dam.melia.com); el alt de cada imagen las identifica como 352 Gastrobar. No hay foto de fachada propia del gastrobar."
+    },
+    "500 grados": {
+      "comercio": "500 grados",
+      "sitioWeb": "https://500grados.com.pe/",
+      "fotos": [
+        {
+          "url": "https://500grados.com.pe/wp-content/uploads/2023/11/horno-pizza-hongos-1536x1536.png",
+          "tipo": "plato",
+          "descripcion": "Pizza de hongos saliendo del horno a leña",
+          "pagina": "https://500grados.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://500grados.com.pe/wp-content/uploads/2023/11/carrillera-1365x2048.jpg",
+          "tipo": "plato",
+          "descripcion": "Carrillera con salsa sobre puré",
+          "pagina": "https://500grados.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://500grados.com.pe/wp-content/uploads/2023/10/Rectangle-866-5.webp",
+          "tipo": "plato",
+          "descripcion": "Jarrete de res braseado en sartén de hierro",
+          "pagina": "https://500grados.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://500grados.com.pe/wp-content/uploads/2023/10/Rectangle-866-4.webp",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con papas fritas",
+          "pagina": "https://500grados.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://500grados.com.pe/wp-content/uploads/2023/11/CLUB-SANDWICH-JUGO-DE-FRESA-RAPPI-OCT23_001-1536x1024.jpg",
+          "tipo": "plato",
+          "descripcion": "Club sándwich con papas y jugo de fresa",
+          "pagina": "https://500grados.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://500grados.com.pe/wp-content/uploads/2023/11/tostada-francesa-1536x1024.jpg",
+          "tipo": "plato",
+          "descripcion": "Tostada francesa con arándanos y huevo pochado",
+          "pagina": "https://500grados.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://500grados.com.pe/wp-content/uploads/2023/11/nutella-cheesecake-1365x2048.jpg",
+          "tipo": "plato",
+          "descripcion": "Cheesecake de Nutella",
+          "pagina": "https://500grados.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://500grados.com.pe/wp-content/uploads/2023/10/Rectangle-1851.webp",
+          "tipo": "plato",
+          "descripcion": "Cóctel rojo con frutos rojos y romero",
+          "pagina": "https://500grados.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "El sitio (una sola página) solo muestra fotos de platos y bebidas; no hay fotos del local."
+    },
+    "ache": {
+      "comercio": "Ache",
+      "sitioWeb": "https://ache.mesa247.pe/",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/tres-rollos-sac/ache16-foto.webp",
+          "tipo": "plato",
+          "descripcion": "Mesa nikkei vista desde arriba: makis, wok, costillas y arroces",
+          "pagina": "https://ache.mesa247.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/88-Seccion1FotoGrande-1627071370.png",
+          "tipo": "plato",
+          "descripcion": "Conchitas gratinadas",
+          "pagina": "https://ache.mesa247.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/88-Seccion2FotoGrande-1627071376.png",
+          "tipo": "plato",
+          "descripcion": "Asado braseado sobre crema verde con flores",
+          "pagina": "https://ache.mesa247.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/88-Seccion5FotoGrande-1627071436.png",
+          "tipo": "plato",
+          "descripcion": "Makis acevichados con topping crocante",
+          "pagina": "https://ache.mesa247.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sitio en la plataforma Mesa 24/7 (imágenes en cdn.mesa247.io). Solo hay fotos de platos; ninguna del salón ni de la fachada."
+    },
+    "alma by casa andina": {
+      "comercio": "Alma by Casa Andina",
+      "sitioWeb": "https://www.casa-andina.com/es/restaurantes/miraflores/alma-bar-restaurante-casa-andina-premium-miraflores",
+      "fotos": [
+        {
+          "url": "https://s3.us-east-1.amazonaws.com/ca-webprod/Restaurantes/45140f20-d415-4600-9ac4-b068c13474b5.webp?s=71116",
+          "tipo": "plato",
+          "descripcion": "Bife a la parrilla con papas rústicas y chimichurri",
+          "pagina": "https://www.casa-andina.com/es/restaurantes/miraflores/alma-bar-restaurante-casa-andina-premium-miraflores",
+          "sede": null
+        }
+      ],
+      "notas": "La página del restaurante en casa-andina.com (imágenes en su bucket S3 ca-webprod) solo tiene una foto útil, de un plato; la página del hotel Casa Andina Premium Miraflores tampoco muestra el salón ni la fachada del restaurante."
+    },
+    "almacen de pizzas": {
+      "comercio": "Almacén de Pizzas",
+      "sitioWeb": "https://almacendepizzas.com/almacenes/san-isidro-conquistadores-790",
+      "fotos": [
+        {
+          "url": "https://framerusercontent.com/images/pv9pyA2VWBHVI587BmL20LBaqpQ.webp?width=677&height=510",
+          "tipo": "exterior",
+          "descripcion": "Fachada de noche con letrero de neón rosado y terraza",
+          "pagina": "https://almacendepizzas.com/almacenes/san-isidro-conquistadores-790",
+          "sede": "Conquistadores (San Isidro)"
+        },
+        {
+          "url": "https://framerusercontent.com/images/riTsU3WUjTwBK6qvMhY07yeYAGY.jpg?scale-down-to=1024&width=3939&height=3172",
+          "tipo": "plato",
+          "descripcion": "Pizza recién horneada frente al horno de barro",
+          "pagina": "https://almacendepizzas.com/nuestras-pizzas",
+          "sede": null
+        },
+        {
+          "url": "https://framerusercontent.com/images/mKQay878zjiEVxwajyrCFMhEEMk.jpg?scale-down-to=1024&width=4724&height=4109",
+          "tipo": "plato",
+          "descripcion": "Pizza con burrata, jamón y rúcula",
+          "pagina": "https://almacendepizzas.com/nuestras-pizzas",
+          "sede": null
+        },
+        {
+          "url": "https://framerusercontent.com/images/P63KQ2RdcWr5b4TsBQN2gA12LlU.jpg?scale-down-to=2048&width=4724&height=7087",
+          "tipo": "plato",
+          "descripcion": "Pizza de jamón crudo y rúcula",
+          "pagina": "https://almacendepizzas.com/",
+          "sede": null
+        },
+        {
+          "url": "https://framerusercontent.com/images/8nxPSMnVAyuPjT0yhBt4g03dc.jpg?scale-down-to=1024&width=3939&height=4031",
+          "tipo": "plato",
+          "descripcion": "Pizza de mozzarella sobre tabla",
+          "pagina": "https://almacendepizzas.com/nuestras-pizzas",
+          "sede": null
+        }
+      ],
+      "notas": "El sitio es de la marca argentina; la única foto de un local de Lima es la fachada de Conquistadores 790. No aparece la sede La Aurora. Las fotos de pizzas son de la carta general de la marca."
+    },
+    "amaura": {
+      "comercio": "Amaura",
+      "sitioWeb": "https://amaura.pe/",
+      "fotos": [
+        {
+          "url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/B3d2uKVUfJlaSf6crRW5/media/68d41e620f2202bcb72f0172.png",
+          "tipo": "exterior",
+          "descripcion": "Fachada de la casona al atardecer con ventanas en arco",
+          "pagina": "https://amaura.pe/",
+          "sede": "Amaura — Calle Santa Luisa 231, San Isidro"
+        },
+        {
+          "url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://storage.googleapis.com/msgsndr/B3d2uKVUfJlaSf6crRW5/media/68d2dbfdee4bdc0f2efb406d.jpeg",
+          "tipo": "interior",
+          "descripcion": "Salón 2 con mesas vestidas y paredes de madera",
+          "pagina": "https://amaura.pe/",
+          "sede": "Amaura — Calle Santa Luisa 231, San Isidro"
+        },
+        {
+          "url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://storage.googleapis.com/msgsndr/B3d2uKVUfJlaSf6crRW5/media/68d2dbfd4b6576301c1c77a5.jpeg",
+          "tipo": "interior",
+          "descripcion": "Terraza del primer piso con árbol y sofás turquesa",
+          "pagina": "https://amaura.pe/",
+          "sede": "Amaura — Calle Santa Luisa 231, San Isidro"
+        },
+        {
+          "url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://storage.googleapis.com/msgsndr/B3d2uKVUfJlaSf6crRW5/media/68d2dbfde6849c2eaeaa19a0.jpeg",
+          "tipo": "interior",
+          "descripcion": "Barra con estantería iluminada de botellas",
+          "pagina": "https://amaura.pe/",
+          "sede": "Amaura — Calle Santa Luisa 231, San Isidro"
+        },
+        {
+          "url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://storage.googleapis.com/msgsndr/B3d2uKVUfJlaSf6crRW5/media/68d2dbfee6849cdf35aa19a6.jpeg",
+          "tipo": "interior",
+          "descripcion": "Bar del rooftop con taburetes y luz cálida",
+          "pagina": "https://amaura.pe/",
+          "sede": "Amaura — Calle Santa Luisa 231, San Isidro"
+        },
+        {
+          "url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/Ezf1a316nzm1zxPRG9Uo/media/5ff2e6fe-859b-4add-afdb-f7c03eb67ef4.webp",
+          "tipo": "plato",
+          "descripcion": "Tiradito con salsa y crocante en fuente alargada",
+          "pagina": "https://amaura.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/Ezf1a316nzm1zxPRG9Uo/media/be4ed745-5fd6-4fe4-bf91-94ba7165ebc0.webp",
+          "tipo": "plato",
+          "descripcion": "Rollitos crocantes con salsas",
+          "pagina": "https://amaura.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/Ezf1a316nzm1zxPRG9Uo/media/89d70940-2802-4b75-9c82-d812ffbc2952.webp",
+          "tipo": "plato",
+          "descripcion": "Cóctel de frutos rojos con fruta en brocheta",
+          "pagina": "https://amaura.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Imágenes servidas por el CDN del constructor del sitio (images.leadconnectorhq.com). Varias fotos de salones llevan un rótulo pequeño con el nombre del ambiente."
+    },
+    "blast smash burgers": {
+      "comercio": "Blast Smash Burgers",
+      "sitioWeb": "https://www.blastsmashburgers.com/",
+      "fotos": [
+        {
+          "url": "https://www.blastsmashburgers.com/assets/optimized/storefront-1400.8c1d5fff41a4.webp",
+          "tipo": "exterior",
+          "descripcion": "Fachada del local con ventanal verde y letrero Blast",
+          "pagina": "https://www.blastsmashburgers.com/",
+          "sede": "Miraflores — C. 2 de Mayo 646"
+        },
+        {
+          "url": "https://www.blastsmashburgers.com/assets/optimized/interior-1400.8f778091b1b2.webp",
+          "tipo": "interior",
+          "descripcion": "Interior con pared de mayólica verde, barra y taburetes",
+          "pagina": "https://www.blastsmashburgers.com/",
+          "sede": "Barranco — Jr. Colina 105"
+        },
+        {
+          "url": "https://www.blastsmashburgers.com/assets/optimized/classic_smash-900.a508d4c8a3bb.webp",
+          "tipo": "plato",
+          "descripcion": "Classic Smash",
+          "pagina": "https://www.blastsmashburgers.com/",
+          "sede": null
+        },
+        {
+          "url": "https://www.blastsmashburgers.com/assets/optimized/big_smash-900.527ee55ecb1d.webp",
+          "tipo": "plato",
+          "descripcion": "Big Smash con tres carnes",
+          "pagina": "https://www.blastsmashburgers.com/",
+          "sede": null
+        },
+        {
+          "url": "https://www.blastsmashburgers.com/assets/optimized/bacon_smash-900.e08a2412373f.webp",
+          "tipo": "plato",
+          "descripcion": "Bacon Smash con tocino crocante",
+          "pagina": "https://www.blastsmashburgers.com/",
+          "sede": null
+        },
+        {
+          "url": "https://www.blastsmashburgers.com/assets/optimized/trio-1400.4654cb683728.webp",
+          "tipo": "plato",
+          "descripcion": "Tres smash burgers vistas desde arriba",
+          "pagina": "https://www.blastsmashburgers.com/",
+          "sede": null
+        },
+        {
+          "url": "https://www.blastsmashburgers.com/assets/optimized/fries-900.3fc1036791c5.webp",
+          "tipo": "plato",
+          "descripcion": "Papas fritas crocantes",
+          "pagina": "https://www.blastsmashburgers.com/",
+          "sede": null
+        },
+        {
+          "url": "https://www.blastsmashburgers.com/assets/optimized/cookie-900.d6e43655ba70.webp",
+          "tipo": "plato",
+          "descripcion": "Cookie de chocolate chips",
+          "pagina": "https://www.blastsmashburgers.com/",
+          "sede": null
+        }
+      ],
+      "notas": null
+    },
+    "burger king": {
+      "comercio": "Burger King",
+      "sitioWeb": "https://www.burgerking.pe/",
+      "fotos": [
+        {
+          "url": "https://delosi-pidelo.s3.amazonaws.com/burger-king/products/banquete-whopper-para-2-202611130417233089.webp",
+          "tipo": "plato",
+          "descripcion": "Dos Whopper con papas fritas y gaseosa (Banquete Whopper para 2)",
+          "pagina": "https://www.burgerking.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "El sitio solo muestra banners promocionales con texto y fotos de producto; las de la carta miden menos de 500 px. Se incluye la única foto de producto grande. No hay fotos de locales."
+    },
+    "cafe de lima": {
+      "comercio": "Café de Lima",
+      "sitioWeb": "https://www.cafedelima.pe/",
+      "fotos": [
+        {
+          "url": "https://www.cafedelima.pe/images/hero.jpg",
+          "tipo": "exterior",
+          "descripcion": "Frente del café con terraza entre árboles y jardín",
+          "pagina": "https://www.cafedelima.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.cafedelima.pe/images/interior.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con barra, escalera y mural",
+          "pagina": "https://www.cafedelima.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.cafedelima.pe/images/humano-terraza.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza con mesas de madera y sillas de mimbre",
+          "pagina": "https://www.cafedelima.pe/",
+          "sede": "Tienda Hotel Humano — Revett 129, Miraflores"
+        },
+        {
+          "url": "https://www.cafedelima.pe/images/humano-lobby-bar.jpg",
+          "tipo": "interior",
+          "descripcion": "Lobby bar con barra, banquetas y paredes verdes",
+          "pagina": "https://www.cafedelima.pe/",
+          "sede": "Tienda Hotel Humano — Revett 129, Miraflores"
+        },
+        {
+          "url": "https://www.cafedelima.pe/images/lomo-saltado-humano.jpg",
+          "tipo": "plato",
+          "descripcion": "Lomo saltado con huevo frito y plátano",
+          "pagina": "https://www.cafedelima.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.cafedelima.pe/images/featured-pizza.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza Xavi con rúcula",
+          "pagina": "https://www.cafedelima.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.cafedelima.pe/images/featured-cesar.jpg",
+          "tipo": "plato",
+          "descripcion": "Ensalada César de Lima",
+          "pagina": "https://www.cafedelima.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.cafedelima.pe/images/featured-roastbeef.jpg",
+          "tipo": "plato",
+          "descripcion": "Sánguche de roast beef",
+          "pagina": "https://www.cafedelima.pe/",
+          "sede": null
+        }
+      ],
+      "notas": null
+    },
+    "caplina": {
+      "comercio": "Caplina",
+      "sitioWeb": "https://caplina.com/",
+      "fotos": [],
+      "notas": "caplina.com responde 403 con una página de verificación anti-bots («Un momento…») tanto en navegador automatizado como en WebFetch; no se intentó sortearla. Sin fotos."
+    },
+    "cataleya rooftop bar": {
+      "comercio": "Cataleya Rooftop Bar",
+      "sitioWeb": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+      "fotos": [
+        {
+          "url": "https://dam.melia.com/melia/file/TmzgCokBjrDTaCGK9iAb.jpg?im=RegionOfInterestCrop=(1200,675),regionOfInterest=(2150,1433.5)",
+          "tipo": "interior",
+          "descripcion": "Terraza del rooftop con barra, mesas altas y vista a la ciudad",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores (rooftop)"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/YuZVnBixhLUQmt1F4vLL.JPG?im=RegionOfInterestCrop=(1200,675),regionOfInterest=(2150,1433.5)",
+          "tipo": "interior",
+          "descripcion": "Patio del rooftop con sombrillas, mesas altas y lounge",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores (rooftop)"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/3HDvFRD24dv1HY1kbFGm.JPG?im=RegionOfInterestCrop=(1200,675),regionOfInterest=(2150,1433.5)",
+          "tipo": "interior",
+          "descripcion": "Rooftop de noche con luz azul y barra",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores (rooftop)"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/puhD5Xyv8Gc7T9bNsff5.JPG?im=RegionOfInterestCrop=(1200,674),regionOfInterest=(1433.5,2150)",
+          "tipo": "interior",
+          "descripcion": "Barra con taburetes y botellas bajo techo abierto",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores (rooftop)"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/SsxDDvZtFrkt9g4u2hqt.JPG?im=RegionOfInterestCrop=(1200,674),regionOfInterest=(1433.5,2150)",
+          "tipo": "interior",
+          "descripcion": "Barra iluminada al anochecer con letrero Cataleya",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores (rooftop)"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/aiFsXVPiBZ3TtV934gJC.JPG?im=RegionOfInterestCrop=(1200,674),regionOfInterest=(1433.5,2150)",
+          "tipo": "interior",
+          "descripcion": "Terraza con sombrillas grandes y taburetes junto a la barra",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes",
+          "sede": "INNSiDE Lima Miraflores (rooftop)"
+        }
+      ],
+      "notas": "Fotos de la página de restaurantes del INNSiDE Lima Miraflores (melia.com, CDN dam.melia.com); el alt de cada imagen las identifica como Cataleya Rooftop Bar. No hay fotos de cócteles ni de la entrada desde la calle."
+    },
+    "che cha tea bar": {
+      "comercio": "Ché Chá Tea Bar",
+      "sitioWeb": "https://chechateabar.com/",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/718-SeccionExtraIzquierda1FotoGrande-0-1752530891.jpg",
+          "tipo": "interior",
+          "descripcion": "Rincón con banqueta turquesa, pared roja estampada y ventana en arco",
+          "pagina": "https://chechateabar.com/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/718-SeccionGaleriaFoto4-0-1752532749.jpg",
+          "tipo": "plato",
+          "descripcion": "Panceta glaseada sobre puré de camote",
+          "pagina": "https://chechateabar.com/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/718-SeccionExtraDerecha2FotoGrande-0-1752534027.jpg",
+          "tipo": "plato",
+          "descripcion": "Platos de fondo servidos con copa de vino tinto",
+          "pagina": "https://chechateabar.com/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/718-SeccionGaleriaFoto6-0-1752532758.jpg",
+          "tipo": "plato",
+          "descripcion": "Piqueos para compartir con cócteles",
+          "pagina": "https://chechateabar.com/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/718-SeccionGaleriaFoto5-0-1752532752.jpg",
+          "tipo": "plato",
+          "descripcion": "Cóctel verde con espuma",
+          "pagina": "https://chechateabar.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Sitio en la plataforma Mesa 24/7 (imágenes en restaurantes.mesa247.la y cdn.mesa247.io). No hay foto de fachada y el sitio no indica a qué sede corresponden las fotos del salón. Ojo: las 3 URLs de restaurantes.mesa247.la responden image/jpeg en Chrome, pero curl/Python fallan el saludo TLS con ese host; si la app las sirve desde el navegador del usuario no debería haber problema."
+    },
+    "chifa barrio dragon": {
+      "comercio": "Chifa Barrio Dragon",
+      "sitioWeb": "https://barriodragon.pe/",
+      "fotos": [
+        {
+          "url": "https://barriodragon.pe/img/eres-barrio-main.png",
+          "tipo": "plato",
+          "descripcion": "Salteado de pollo con verduras, servido con palitos",
+          "pagina": "https://barriodragon.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://barriodragon.pe/img/ChaufaDragon-pic_1.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz chaufa Dragón",
+          "pagina": "https://barriodragon.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://barriodragon.pe/img/PatoAsado-pic_1.jpg",
+          "tipo": "plato",
+          "descripcion": "Pato asado laqueado en rodajas",
+          "pagina": "https://barriodragon.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://barriodragon.pe/img/KamLuWantan-pic_1.jpg",
+          "tipo": "plato",
+          "descripcion": "Kam lu wantán con langostinos y huevos de codorniz",
+          "pagina": "https://barriodragon.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://barriodragon.pe/img/TallarinTaypa-pic_1.jpg",
+          "tipo": "plato",
+          "descripcion": "Tallarín taypá con mariscos y carnes",
+          "pagina": "https://barriodragon.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://barriodragon.pe/img/FunKinChongLong-pic_1.jpg",
+          "tipo": "plato",
+          "descripcion": "Fun kin chong long en fuente de hierro",
+          "pagina": "https://barriodragon.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://barriodragon.pe/img/home-main-image.jpg",
+          "tipo": "plato",
+          "descripcion": "Chancho asado con verduras y chaufa de fondo",
+          "pagina": "https://barriodragon.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://barriodragon.pe/img/foto-larga2.jpg",
+          "tipo": "plato",
+          "descripcion": "Cócteles de la casa",
+          "pagina": "https://barriodragon.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "El sitio solo tiene fotos de platos y cócteles; ninguna del local."
+    },
+    "chifa pong sem": {
+      "comercio": "Chifa Pong Sem",
+      "sitioWeb": "https://chifapongsem.pe/",
+      "fotos": [
+        {
+          "url": "https://chifapongsem.pe/_next/image?url=%2Flandings%2Flanding0001%2Flocal%2Fsalon.jpg&w=1200&q=75",
+          "tipo": "interior",
+          "descripcion": "Salón amplio con mesas redondas y sillas tapizadas en rojo",
+          "pagina": "https://chifapongsem.pe/",
+          "sede": "Local principal — Calle 21 N° 961, Urb. Corpac · San Isidro"
+        },
+        {
+          "url": "https://chifapongsem.pe/_next/image?url=%2Flandings%2Flanding0001%2Flocal%2Fterraza.jpg&w=1200&q=75",
+          "tipo": "interior",
+          "descripcion": "Terraza techada con luces colgantes y mesas",
+          "pagina": "https://chifapongsem.pe/",
+          "sede": "Chifa Pong Sem 2 — Calle 21 N° 793, Urb. Corpac · San Isidro"
+        },
+        {
+          "url": "https://chifapongsem.pe/_next/image?url=%2Flandings%2Flanding0001%2Fmenu%2Fpiqueo-dim-sum-4-personas.jpg&w=1200&q=75",
+          "tipo": "plato",
+          "descripcion": "Piqueo de dim sum para 4 personas",
+          "pagina": "https://chifapongsem.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://chifapongsem.pe/_next/image?url=%2Flandings%2Flanding0001%2Fmenu%2Fjacau-especiales.jpg&w=1200&q=75",
+          "tipo": "plato",
+          "descripcion": "Jacau especiales",
+          "pagina": "https://chifapongsem.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://chifapongsem.pe/_next/image?url=%2Flandings%2Flanding0001%2Fmenu%2Flangostinos-al-panko.jpg&w=1200&q=75",
+          "tipo": "plato",
+          "descripcion": "Langostinos al panko con salsas",
+          "pagina": "https://chifapongsem.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://chifapongsem.pe/_next/image?url=%2Flandings%2Flanding0001%2Fmenu%2Fsiu-mai-especiales.jpg&w=1200&q=75",
+          "tipo": "plato",
+          "descripcion": "Siu mai especiales",
+          "pagina": "https://chifapongsem.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://chifapongsem.pe/_next/image?url=%2Flandings%2Flanding0001%2Fmenu%2Fpiqueo-wantan-frito.jpg&w=1200&q=75",
+          "tipo": "plato",
+          "descripcion": "Wantán frito con salsa tamarindo",
+          "pagina": "https://chifapongsem.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "No hay foto de fachada en el sitio."
+    },
+    "chinawok": {
+      "comercio": "Chinawok",
+      "sitioWeb": "https://www.chinawok.com.pe/",
+      "fotos": [
+        {
+          "url": "https://www.chinawok.com.pe/media/catalog/product/1/-/1-arroz-chaufa-de-pollo-personal.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=800&width=800&canvas=800:800&format=jpeg",
+          "tipo": "plato",
+          "descripcion": "Arroz chaufa de pollo",
+          "pagina": "https://www.chinawok.com.pe/menu/carta",
+          "sede": null
+        },
+        {
+          "url": "https://www.chinawok.com.pe/media/catalog/product/1/-/1-tallarin-taypa-personal.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=800&width=800&canvas=800:800&format=jpeg",
+          "tipo": "plato",
+          "descripcion": "Tallarín taypá",
+          "pagina": "https://www.chinawok.com.pe/menu/carta",
+          "sede": null
+        },
+        {
+          "url": "https://www.chinawok.com.pe/media/catalog/product/1/-/1-tallarin-saltado-personal.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=800&width=800&canvas=800:800&format=jpeg",
+          "tipo": "plato",
+          "descripcion": "Tallarín saltado",
+          "pagina": "https://www.chinawok.com.pe/menu/carta",
+          "sede": null
+        },
+        {
+          "url": "https://www.chinawok.com.pe/media/catalog/product/p/o/pollo_tipakay.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=800&width=800&canvas=800:800&format=jpeg",
+          "tipo": "plato",
+          "descripcion": "Pollo tipakay",
+          "pagina": "https://www.chinawok.com.pe/menu/carta",
+          "sede": null
+        },
+        {
+          "url": "https://www.chinawok.com.pe/media/catalog/product/p/o/pollo_honey_1_.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=800&width=800&canvas=800:800&format=jpeg",
+          "tipo": "plato",
+          "descripcion": "Honey chicken",
+          "pagina": "https://www.chinawok.com.pe/menu/carta",
+          "sede": null
+        }
+      ],
+      "notas": "La portada solo tiene banners de promociones con precios (excluidos). Se usan fotos de producto de la carta (fondo blanco). La página de locales no tiene fotos de tiendas."
+    },
+    "chung tong": {
+      "comercio": "Chung Tong",
+      "sitioWeb": "https://chifachungtong.com/",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1298-FotoPrincipal-1666808919.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa cantonesa con pescado al vapor, dim sum y té",
+          "pagina": "https://chifachungtong.com/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1298-Seccion1FotoGrande-1666989740.jpg",
+          "tipo": "plato",
+          "descripcion": "Sopa de fideos con pato y wantanes fritos",
+          "pagina": "https://chifachungtong.com/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1298-Seccion2FotoGrande-1666989748.jpg",
+          "tipo": "plato",
+          "descripcion": "Langostinos fritos con ají y cebollita china",
+          "pagina": "https://chifachungtong.com/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1298-Seccion3FotoGrande-1666989752.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz chaufa y tallarín sobre papel de periódico chino",
+          "pagina": "https://chifachungtong.com/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1298-Seccion5FotoGrande-1666989757.jpg",
+          "tipo": "plato",
+          "descripcion": "Cócteles en vasos de porcelana azul",
+          "pagina": "https://chifachungtong.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Sitio en la plataforma Mesa 24/7 (cdn.mesa247.io). Solo hay fotos de platos y bebidas; ninguna del local."
+    },
+    "d' tinto & bife": {
+      "comercio": "D´ Tinto & Bife",
+      "sitioWeb": "https://dtintoybife.com/",
+      "fotos": [
+        {
+          "url": "https://dtintoybife.com/assets/images/bookings.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas vestidas, piso de madera y lámparas colgantes",
+          "pagina": "https://dtintoybife.com/",
+          "sede": null
+        },
+        {
+          "url": "https://dtintoybife.com/assets/images/nosotros.webp",
+          "tipo": "interior",
+          "descripcion": "Vista desde lo alto del salón con mesas y ventanales",
+          "pagina": "https://dtintoybife.com/",
+          "sede": null
+        },
+        {
+          "url": "https://dtintoybife.com/assets/images/Cortes.jpg",
+          "tipo": "plato",
+          "descripcion": "Corte a la parrilla sobre plancha de hierro",
+          "pagina": "https://dtintoybife.com/",
+          "sede": null
+        },
+        {
+          "url": "https://dtintoybife.com/assets/images/parrillas.webp",
+          "tipo": "plato",
+          "descripcion": "Parrillada con chorizo, empanada y vino tinto",
+          "pagina": "https://dtintoybife.com/",
+          "sede": null
+        },
+        {
+          "url": "https://dtintoybife.com/assets/images/entradas.webp",
+          "tipo": "plato",
+          "descripcion": "Provoleta fundida en sartén de hierro",
+          "pagina": "https://dtintoybife.com/",
+          "sede": null
+        },
+        {
+          "url": "https://dtintoybife.com/assets/images/vinos.webp",
+          "tipo": "plato",
+          "descripcion": "Brindis con copas de vino tinto",
+          "pagina": "https://dtintoybife.com/",
+          "sede": null
+        }
+      ],
+      "notas": "El sitio no indica a qué local corresponden las fotos del salón. No hay foto de fachada. La foto de parrillas es muy pesada (4037 px, sin versiones más pequeñas en el sitio)."
+    },
+    "delicass": {
+      "comercio": "Delicass",
+      "sitioWeb": "https://www.delicass.com.pe/",
+      "fotos": [
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/GSkBdK89EuCqkMTqy-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Desayuno con huevos fritos, panes, mermelada y jugo",
+          "pagina": "https://www.delicass.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/WDKQHdWzjSdGoTh6X-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Ensalada con palta, huevo y jamón",
+          "pagina": "https://www.delicass.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/o99KXzEX8JLq7Dg8K-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Empanada de carne partida",
+          "pagina": "https://www.delicass.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/wEGd7QrsGfWzYgTMo-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Ravioles al pesto con parmesano",
+          "pagina": "https://www.delicass.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/LjhCm6RHTEKns27Hc-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Postre individual con café latte",
+          "pagina": "https://www.delicass.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/egBPG2QsDtvdabADn-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Milanesa napolitana con spaghetti",
+          "pagina": "https://www.delicass.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/x6vts7nCptsvjpoRr-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Mil hojas de fresa",
+          "pagina": "https://www.delicass.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/W4mTnEyWJotWPxQvW-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Torta fudge",
+          "pagina": "https://www.delicass.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sitio montado en la plataforma Justo (imágenes en tofuu.getjusto.com). Se excluyeron los banners con texto. No hay fotos de los locales."
+    },
+    "dolce capriccio": {
+      "comercio": "Dolce Capriccio",
+      "sitioWeb": "https://dolcecapriccio.pe/",
+      "fotos": [
+        {
+          "url": "https://dolcecapriccio.pe/wp-content/uploads/2026/09/Delicia-de-fresas-chica.png",
+          "tipo": "plato",
+          "descripcion": "Delicia de fresas con merengue",
+          "pagina": "https://dolcecapriccio.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://dolcecapriccio.pe/wp-content/uploads/2025/09/Mesa-de-trabajo-2-copia.jpg",
+          "tipo": "plato",
+          "descripcion": "Tiramisú",
+          "pagina": "https://dolcecapriccio.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://dolcecapriccio.pe/wp-content/uploads/2024/07/dc-n-6.jpg",
+          "tipo": "plato",
+          "descripcion": "Rollo de fresas con crema",
+          "pagina": "https://dolcecapriccio.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://dolcecapriccio.pe/wp-content/uploads/2025/09/Mesa-de-trabajo-2-copia-3.jpg",
+          "tipo": "plato",
+          "descripcion": "Cheesecake frío de frutos rojos",
+          "pagina": "https://dolcecapriccio.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://dolcecapriccio.pe/wp-content/uploads/2024/07/y-frutos.jpg",
+          "tipo": "plato",
+          "descripcion": "Torta de yogurt con frutos rojos",
+          "pagina": "https://dolcecapriccio.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://dolcecapriccio.pe/wp-content/uploads/2024/04/Brownie-caramel-New-York-cheesecake-1.jpg",
+          "tipo": "plato",
+          "descripcion": "Brownie caramel New York cheesecake",
+          "pagina": "https://dolcecapriccio.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://dolcecapriccio.pe/wp-content/uploads/2024/06/roco1.jpg",
+          "tipo": "plato",
+          "descripcion": "Quiche de rocoto",
+          "pagina": "https://dolcecapriccio.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://dolcecapriccio.pe/wp-content/uploads/2024/04/pastel-de-choclo-con-queso-1.jpg",
+          "tipo": "plato",
+          "descripcion": "Pastel de choclo con tres quesos",
+          "pagina": "https://dolcecapriccio.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Solo hay fotos de productos. Las páginas Tiendas y Nosotros muestran personal (excluido) y no tienen fotos de los locales."
+    },
+    "don belisario": {
+      "comercio": "Don Belisario",
+      "sitioWeb": "https://www.donbelisario.com.pe/",
+      "fotos": [
+        {
+          "url": "https://www.donbelisario.com.pe/media/catalog/product/_/-/_-pollo_papas_ensalada-fresca_1-gaseosa-500ml_salsas.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=700&width=700&canvas=700:700&format=jpeg",
+          "tipo": "plato",
+          "descripcion": "Pollo a la brasa con papas fritas, ensalada y gaseosa sobre fondo blanco",
+          "pagina": "https://www.donbelisario.com.pe/beliclasico",
+          "sede": null
+        }
+      ],
+      "notas": "Solo 1 foto de plato (fondo blanco de producto). El sitio no publica fotos de fachada ni de interior: la página de locales no tiene imágenes y el home muestra banners con texto y promociones (excluidos)."
+    },
+    "donde walter": {
+      "comercio": "Donde Walter",
+      "sitioWeb": "https://www.dondewalter.pe/",
+      "fotos": [
+        {
+          "url": "https://quickeat-api.s3.amazonaws.com/media/dondewalter/food_menu/categories/web/36_Tradici%C3%B3n_a_la_le%C3%B1a_Donde_Walter_06012023_02_14_18.webp",
+          "tipo": "plato",
+          "descripcion": "Pollo a la leña dorado con papas fritas en fuente de barro",
+          "pagina": "https://www.dondewalter.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://quickeat-api.s3.amazonaws.com/media/dondewalter/food_menu/categories/web/37_El_mostrito_y_su_familia_Donde_Walter_13042026_22_17_51.webp",
+          "tipo": "plato",
+          "descripcion": "Pollo a la leña con arroz, papas fritas y salsas",
+          "pagina": "https://www.dondewalter.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://quickeat-api.s3.amazonaws.com/media/dondewalter/food_menu/categories/web/39_Tradici%C3%B3n_a_la_parrilla_Donde_Walter_06012023_02_11_35.webp",
+          "tipo": "plato",
+          "descripcion": "Carnes a la parrilla con papas fritas y salsas",
+          "pagina": "https://www.dondewalter.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://quickeat-api.s3.amazonaws.com/media/dondewalter/food_menu/categories/web/271_Novedades_de_verano_Donde_Walter_06012023_02_15_26.webp",
+          "tipo": "plato",
+          "descripcion": "Anticuchos con papas fritas y salsas, en plato compartido",
+          "pagina": "https://www.dondewalter.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://quickeat-api.s3.amazonaws.com/media/dondewalter/food_menu/categories/web/383_Los_Pa_Llenarse_Donde_Walter_01082025_14_27_09.webp",
+          "tipo": "plato",
+          "descripcion": "Pollo y carnes a la parrilla con papas fritas en plato compartido",
+          "pagina": "https://www.dondewalter.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://quickeat-api.s3.amazonaws.com/media/dondewalter/food_menu/categories/web/2046_Ensaladas_Donde_Walter_29052026_16_42_09.webp",
+          "tipo": "plato",
+          "descripcion": "Ensalada con pollo a la parrilla, tomate y lechuga",
+          "pagina": "https://www.dondewalter.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://quickeat-api.s3.amazonaws.com/media/dondewalter/food_menu/categories/web/60_Postres_Donde_Walter_05052025_16_40_27.webp",
+          "tipo": "plato",
+          "descripcion": "Postre de flan cubierto con caramelo",
+          "pagina": "https://www.dondewalter.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://quickeat-api.s3.amazonaws.com/media/dondewalter/food_menu/categories/web/55_Bebidas_Donde_Walter_06012023_02_12_20.webp",
+          "tipo": "plato",
+          "descripcion": "Bebidas y platos de la carta sobre la mesa",
+          "pagina": "https://www.dondewalter.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Fotos de las tarjetas de categoría del home (CDN del sitio en S3, bucket dondewalter). Se descartaron las que tienen texto (Festival del Cerdo, Festival del Pollo a la leña, Promociones) y dos que no cargaron. La página de cobertura no tiene fotos de locales: no hay exterior ni interior."
+    },
+    "dunkin donuts": {
+      "comercio": "Dunkin Donuts",
+      "sitioWeb": "https://www.dunkin.pe/",
+      "fotos": [
+        {
+          "url": "https://www.dunkin.pe/media/.renditions/catalog/category/Donut-Fresa-Arcoiris.png",
+          "tipo": "plato",
+          "descripcion": "Dona rosada con glaseado y grageas de colores sobre fondo gris",
+          "pagina": "https://www.dunkin.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Solo 1 foto útil (1000x1000). El resto son miniaturas de 225-300 px, banners con texto o promociones (excluidos). La página de locales no tiene fotos de tiendas: no hay exterior ni interior."
+    },
+    "edo sushi bar": {
+      "comercio": "Edo Sushi Bar",
+      "sitioWeb": "https://www.edosushibar.com/",
+      "fotos": [
+        {
+          "url": "https://www.edosushibar.com/assets/upfiles/ABC1000x1000/MAKI%20ACEVICHADO.webp?1782781101",
+          "tipo": "plato",
+          "descripcion": "Makis acevichados con pescado y palta en plato blanco",
+          "pagina": "https://www.edosushibar.com/nuestra-carta/1/makis",
+          "sede": null
+        },
+        {
+          "url": "https://www.edosushibar.com/assets/upfiles/ABC1000x1000/MAKI%20EDO.webp?1782781102",
+          "tipo": "plato",
+          "descripcion": "Maki con palta y topping crocante de fideos en plato gris",
+          "pagina": "https://www.edosushibar.com/nuestra-carta/1/makis",
+          "sede": null
+        },
+        {
+          "url": "https://www.edosushibar.com/assets/upfiles/categ/SASHIMI%20MORIA.webp?1782781613",
+          "tipo": "plato",
+          "descripcion": "Sashimi variado de salmón, atún, pulpo y langostino en plato oscuro",
+          "pagina": "https://www.edosushibar.com/nuestra-carta/10/sashimi",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de locales: la página de locales y la de nosotros no tienen imágenes de tiendas (solo textos y logos). Las 3 fotos son de platos, de 1000 px."
+    },
+    "el bolivariano restaurant - bar": {
+      "comercio": "El Bolivariano restaurant - bar",
+      "sitioWeb": "https://elbolivariano.com/",
+      "fotos": [
+        {
+          "url": "https://elbolivariano.com/wp-content/uploads/2026/05/Zaguan-01.jpg",
+          "tipo": "interior",
+          "descripcion": "Zaguán de entrada con paredes ocre, plantas y lámparas",
+          "pagina": "https://elbolivariano.com/ambientes/",
+          "sede": "Pueblo Libre"
+        },
+        {
+          "url": "https://elbolivariano.com/wp-content/uploads/2026/06/boli-bar-4.jpg",
+          "tipo": "interior",
+          "descripcion": "Boli Bar con mesas de madera, cuadros y barra con vitrina",
+          "pagina": "https://elbolivariano.com/ambientes/",
+          "sede": "Pueblo Libre"
+        },
+        {
+          "url": "https://elbolivariano.com/wp-content/uploads/2026/06/Pergola-2.jpg",
+          "tipo": "interior",
+          "descripcion": "Pérgola con mesas bajo techo de madera e iluminación cálida",
+          "pagina": "https://elbolivariano.com/ambientes/",
+          "sede": "Pueblo Libre"
+        },
+        {
+          "url": "https://elbolivariano.com/wp-content/uploads/2026/06/Libertadores-4.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón Libertadores con mesas largas y luces colgantes",
+          "pagina": "https://elbolivariano.com/ambientes/",
+          "sede": "Pueblo Libre"
+        },
+        {
+          "url": "https://elbolivariano.com/wp-content/uploads/2021/04/ElBolivariano-ubicacion-1.jpg",
+          "tipo": "plato",
+          "descripcion": "Picada criolla con anticuchos, papa rellena y frituras",
+          "pagina": "https://elbolivariano.com/ubicacion/",
+          "sede": "Pueblo Libre"
+        },
+        {
+          "url": "https://elbolivariano.com/wp-content/uploads/2021/04/ElBolivariano-ubicacion-2.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre de chocolate con café y pocillos sobre mesa de mármol",
+          "pagina": "https://elbolivariano.com/ubicacion/",
+          "sede": "Pueblo Libre"
+        },
+        {
+          "url": "https://elbolivariano.com/wp-content/uploads/2021/04/ElBolivariano-ubicacion-3.jpg",
+          "tipo": "plato",
+          "descripcion": "Bistec con huevo frito, plátanos fritos y cebolla",
+          "pagina": "https://elbolivariano.com/ubicacion/",
+          "sede": "Pueblo Libre"
+        },
+        {
+          "url": "https://elbolivariano.com/wp-content/uploads/2021/04/ElBolivariano-ubicacion-4.jpg",
+          "tipo": "plato",
+          "descripcion": "Guiso de carne con papas y arroz blanco en plato",
+          "pagina": "https://elbolivariano.com/ubicacion/",
+          "sede": "Pueblo Libre"
+        }
+      ],
+      "notas": "Única sede (Pueblo Libre). No se encontró foto de fachada en el sitio. Interiores tomados de la página Ambientes; platos de la página Ubicación."
+    },
+    "el cevichon": {
+      "comercio": "El Cevichón",
+      "sitioWeb": "https://www.elcevichon.com/",
+      "fotos": [
+        {
+          "url": "https://www.elcevichon.com/wp-content/uploads/2020/06/Cevichon-Pulpo-a-la-Parrilla-2.jpg",
+          "tipo": "plato",
+          "descripcion": "Pulpo a la parrilla (foto de producto)",
+          "pagina": "https://www.elcevichon.com/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.elcevichon.com/wp-content/uploads/2020/10/ceviche-mixto-1-1024x1024.png",
+          "tipo": "plato",
+          "descripcion": "Ceviche mixto (foto de producto)",
+          "pagina": "https://www.elcevichon.com/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.elcevichon.com/wp-content/uploads/2020/10/risotto-con-pulpo-a-la-parrilla-1024x1024.png",
+          "tipo": "plato",
+          "descripcion": "Risotto con pulpo a la parrilla (foto de producto)",
+          "pagina": "https://www.elcevichon.com/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.elcevichon.com/wp-content/uploads/2020/06/arroz-de-marisco.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz con mariscos (foto de producto)",
+          "pagina": "https://www.elcevichon.com/carta/",
+          "sede": null
+        }
+      ],
+      "notas": "Solo fotos de producto de la carta. La página de contacto y el home no tienen fotos de locales: no hay exterior ni interior."
+    },
+    "el tambo restaurante by hotel melia": {
+      "comercio": "El Tambo Restaurante by Hotel Meliá",
+      "sitioWeb": "https://www.melia.com/es/hoteles/peru/lima/melia-lima/restaurantes/restaurante-el-tambo",
+      "fotos": [
+        {
+          "url": "https://dam.melia.com/melia/file/wJtzsuSgW8ULgu8PhpLp.jpg?im=RegionOfInterestCrop=(828,414),regionOfInterest=(1771.5,1328)",
+          "tipo": "interior",
+          "descripcion": "Restaurante con mesas de madera, sillas y ventanales",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/melia-lima/restaurantes/restaurante-el-tambo",
+          "sede": "Meliá Lima (San Isidro)"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/6P8kvj4JVqy6h5DSPWv5.jpg?im=RegionOfInterestCrop=(828,465),regionOfInterest=(1771.5,1328)",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas, columnas de madera y ventanales al jardín",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/melia-lima/restaurantes/restaurante-el-tambo",
+          "sede": "Meliá Lima (San Isidro)"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/bsjnjyrGQFKhPJyoa7PF.jpg?im=RegionOfInterestCrop=(1500,2000),regionOfInterest=(1328,1771.5)",
+          "tipo": "plato",
+          "descripcion": "Pescado y vieiras con quinoa y vegetales en plato azul",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/melia-lima/restaurantes/restaurante-el-tambo",
+          "sede": "Meliá Lima (San Isidro)"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/Nc8GYds6uHFUULpUws59.jpg?im=RegionOfInterestCrop=(1500,2000),regionOfInterest=(1433.5,2150)",
+          "tipo": "plato",
+          "descripcion": "Mesa de postres con croquembouche y cupcakes",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/melia-lima/restaurantes/restaurante-el-tambo",
+          "sede": "Meliá Lima (San Isidro)"
+        },
+        {
+          "url": "https://dam.melia.com/melia/file/rMovvmzcLJg5HECtLQjL.jpg?im=RegionOfInterestCrop=(1500,2000),regionOfInterest=(1328,1771.5)",
+          "tipo": "plato",
+          "descripcion": "Porciones de cheesecake horneado con almíbar y azúcar glas",
+          "pagina": "https://www.melia.com/es/hoteles/peru/lima/melia-lima/restaurantes/restaurante-el-tambo",
+          "sede": "Meliá Lima (San Isidro)"
+        }
+      ],
+      "notas": "Fotos de la galería del restaurante en melia.com (CDN dam.melia.com). Se verificó que abren como imagen (avif). Es la galería de la página de Meliá; no se pudo confirmar si todas son de este local. No hay fachada."
+    },
+    "fridays": {
+      "comercio": "Fridays",
+      "sitioWeb": "https://www.fridaysperu.com/",
+      "fotos": [],
+      "notas": "Sin fotos útiles. El sitio oficial fridaysperu.com solo tiene un banner promocional (excluido) y la página de locales muestra un mapa. El menú está en fridays.mesa247.pe, dominio distinto al del sitio, así que no se usó."
+    },
+    "gour meat": {
+      "comercio": "Gour Meat",
+      "sitioWeb": "https://gourmeat.com.pe/",
+      "fotos": [
+        {
+          "url": "https://gourmeat.com.pe/wp-content/uploads/2026/08/1.jpg",
+          "tipo": "plato",
+          "descripcion": "Tomahawk a la parrilla con humo sobre tabla negra",
+          "pagina": "https://gourmeat.com.pe/nosotros/",
+          "sede": null
+        },
+        {
+          "url": "https://gourmeat.com.pe/wp-content/uploads/2026/08/3.jpg",
+          "tipo": "plato",
+          "descripcion": "Tres cortes de carne apilados sobre tabla con humo",
+          "pagina": "https://gourmeat.com.pe/nosotros/",
+          "sede": null
+        },
+        {
+          "url": "https://gourmeat.com.pe/wp-content/uploads/2026/08/RB_GourMeat-1024x1024.jpg",
+          "tipo": "plato",
+          "descripcion": "Cortes de carne a la parrilla con romero y sal",
+          "pagina": "https://gourmeat.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "No hay fotos de local en el sitio (contacto y nosotros sin fotos de tiendas). Se excluyó 2.jpg porque es un banner con texto publicitario. Las fotos no indican sede."
+    },
+    "huascar combate peruano": {
+      "comercio": "Huascar Combate Peruano",
+      "sitioWeb": "https://www.huascar.pe/",
+      "fotos": [
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/nNcszHrkS4WQBekea-1400-x.webp",
+          "tipo": "plato",
+          "descripcion": "Ceviche en copa con cancha y cerveza sobre mantel",
+          "pagina": "https://www.huascar.pe/locales",
+          "sede": null
+        }
+      ],
+      "notas": "Solo 1 foto útil. La imagen se sirve desde el CDN de Justo (plataforma de pedidos que usa el sitio, carpeta del restaurante), no del dominio huascar.pe: revisar si se acepta. El sitio no tiene fotos de fachada ni de salón."
+    },
+    "johnny rockets": {
+      "comercio": "Johnny Rockets",
+      "sitioWeb": "https://www.johnnyrocketsperu.com/",
+      "fotos": [
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/dCry9ao5sDRA8PoTH-800-x.webp",
+          "tipo": "interior",
+          "descripcion": "Salón diner con personal uniformado y letrero de Hamburgers",
+          "pagina": "https://www.johnnyrocketsperu.com/nosotros",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/yqLLZYpavvKCMghLY-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "SmokeHouse Double con tocino, queso y papas fritas",
+          "pagina": "https://www.johnnyrocketsperu.com/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/r3cWk53jo6fbJSkGE-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Malteada Oreo Cookies & Cream en vaso",
+          "pagina": "https://www.johnnyrocketsperu.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Las imágenes vienen del CDN de Justo (plataforma de pedidos del sitio). La foto de salón muestra personal en primer plano, así que puede no cumplir la regla de personas; revisar. Fotos sin sede indicada. Banners y promociones excluidos."
+    },
+    "jose antonio": {
+      "comercio": "José Antonio",
+      "sitioWeb": "https://joseantonio.com.pe/",
+      "fotos": [
+        {
+          "url": "https://joseantonio.com.pe/assets/salon-sanisidro-DkhV7HOo.webp",
+          "tipo": "exterior",
+          "descripcion": "Fachada blanca con tejas y macetas de la sede San Isidro",
+          "pagina": "https://joseantonio.com.pe/",
+          "sede": "San Isidro (Bernardo Monteagudo 200)"
+        },
+        {
+          "url": "https://joseantonio.com.pe/assets/salon-san-borja-DD5SPYpN.webp",
+          "tipo": "exterior",
+          "descripcion": "Fachada de casona con escalinata y jardín, sede San Borja",
+          "pagina": "https://joseantonio.com.pe/",
+          "sede": "San Borja (Av. La Floresta 124)"
+        },
+        {
+          "url": "https://joseantonio.com.pe/assets/salon-interior-BFBv8jwG.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas largas de madera, cuadros y plantas",
+          "pagina": "https://joseantonio.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://joseantonio.com.pe/assets/barra-de-piscos-DFdN2MtB.webp",
+          "tipo": "interior",
+          "descripcion": "Barra de madera tallada con botellas de pisco",
+          "pagina": "https://joseantonio.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://joseantonio.com.pe/lomo-jose-antonio.webp",
+          "tipo": "plato",
+          "descripcion": "Lomo José Antonio con huevo frito y papas fritas",
+          "pagina": "https://joseantonio.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://joseantonio.com.pe/aji-de-gallina.webp",
+          "tipo": "plato",
+          "descripcion": "Ají de gallina con arroz blanco y aceituna",
+          "pagina": "https://joseantonio.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Buena cobertura del sitio oficial. La imagen de salón de San Borja del sitio aparece con texto alternativo de salón, pero se ve la fachada; se clasificó como exterior. Las dos fachadas están identificadas por sede; interiores sin sede confirmada."
+    },
+    "juicy lucy": {
+      "comercio": "Juicy Lucy",
+      "sitioWeb": "https://www.juicylucy.pe/",
+      "fotos": [
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/2Mx5ckavjNKX299QT-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con tocino, cebolla y queso en pan con ajonjolí",
+          "pagina": "https://www.juicylucy.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/fxwpweWdmPuWnrCmf-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con aros de cebolla y queso sobre fondo negro",
+          "pagina": "https://www.juicylucy.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/TrTnasXBCbzKMYXAB-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa de producto sobre fondo negro",
+          "pagina": "https://www.juicylucy.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/aX5RhR2ERx6d9fP2j-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa de producto sobre fondo negro",
+          "pagina": "https://www.juicylucy.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin sedes en la entrada y la página de locales no tiene fotos de tiendas: no hay exterior ni interior. Imágenes del CDN de Justo (plataforma de pedidos del sitio)."
+    },
+    "kaldis specialty coffee": {
+      "comercio": "Kaldis Specialty Coffee",
+      "sitioWeb": "https://kaldis.com.pe/",
+      "fotos": [
+        {
+          "url": "https://kaldis.com.pe/wp-content/uploads/2026/05/IMG_2860-scaled.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada de vidrio con logo KALDIS y plantas en la entrada",
+          "pagina": "https://kaldis.com.pe/locales/",
+          "sede": null
+        },
+        {
+          "url": "https://kaldis.com.pe/wp-content/uploads/2026/05/Espacios-Grimaldo-2-2.png",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas blancas, taburetes y estantes de cafés",
+          "pagina": "https://kaldis.com.pe/locales/",
+          "sede": "Grimaldo (Miraflores)"
+        },
+        {
+          "url": "https://kaldis.com.pe/wp-content/uploads/2026/05/IMG_3847-scaled.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera, bancas y barra",
+          "pagina": "https://kaldis.com.pe/locales/",
+          "sede": null
+        },
+        {
+          "url": "https://kaldis.com.pe/wp-content/uploads/2026/05/IMG_4063-scaled.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera, sillas y barra KALDIS",
+          "pagina": "https://kaldis.com.pe/locales/",
+          "sede": null
+        },
+        {
+          "url": "https://kaldis.com.pe/wp-content/uploads/2026/04/IMG_0450-2-scaled.jpg",
+          "tipo": "plato",
+          "descripcion": "Croissants rellenos de colores en platos blancos",
+          "pagina": "https://kaldis.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://kaldis.com.pe/wp-content/uploads/2026/04/Mocaccino-1-1024x1024.png",
+          "tipo": "plato",
+          "descripcion": "Café con leche con arte latte en taza blanca",
+          "pagina": "https://kaldis.com.pe/nosotros/",
+          "sede": null
+        },
+        {
+          "url": "https://kaldis.com.pe/wp-content/uploads/2026/04/Coldbrew-6-1024x1024.png",
+          "tipo": "plato",
+          "descripcion": "Dos bebidas frías en vasos con flores",
+          "pagina": "https://kaldis.com.pe/cafeteria/",
+          "sede": null
+        },
+        {
+          "url": "https://kaldis.com.pe/wp-content/uploads/2026/04/Empanada-pollo-y-champ-2-2-1024x1024.jpg",
+          "tipo": "plato",
+          "descripcion": "Empanada de pollo y champiñón en plato blanco",
+          "pagina": "https://kaldis.com.pe/cafeteria/",
+          "sede": null
+        }
+      ],
+      "notas": "Fotos de locales en la página de locales (sin sede confirmada para la fachada ni para 2 interiores). La foto de exterior no identifica la sede; las de la página Espacios corresponden a Grimaldo. Hay muchas más fotos en el sitio, pero solo se usaron las verificadas."
+    },
+    "kauza restaurante": {
+      "comercio": "Kauza Restaurante",
+      "sitioWeb": "https://kauza.com.pe/",
+      "fotos": [
+        {
+          "url": "https://kauza.com.pe/_astro/location-san-isidro.lnGDrPpF_1Wou8q.avif",
+          "tipo": "exterior",
+          "descripcion": "Fachada blanca con letrero KAUZA y plantas",
+          "pagina": "https://kauza.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://kauza.com.pe/_astro/location-miraflores.BWaWf4DU_16t6Il.avif",
+          "tipo": "exterior",
+          "descripcion": "Fachada con toldo y terraza frente a la calle",
+          "pagina": "https://kauza.com.pe/",
+          "sede": "Miraflores"
+        },
+        {
+          "url": "https://kauza.com.pe/_astro/events-terraza.Cah3Chcj_2q8wng.avif",
+          "tipo": "interior",
+          "descripcion": "Terraza con mesas verdes y muro de plantas",
+          "pagina": "https://kauza.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://kauza.com.pe/_astro/events-barra.PyBfW9HO_Z25p0W3.avif",
+          "tipo": "interior",
+          "descripcion": "Barra iluminada con estantes de botellas",
+          "pagina": "https://kauza.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://kauza.com.pe/_astro/dish-ceviche-mixto.CcrdfZ32_nhmCB.avif",
+          "tipo": "plato",
+          "descripcion": "Ceviche mixto con chicharrón y choclo en bowl de piedra",
+          "pagina": "https://kauza.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://kauza.com.pe/_astro/dish-arroz-con-mariscos.BG4ymbiS_3Re1n.avif",
+          "tipo": "plato",
+          "descripcion": "Arroz con mariscos verde en sartén negra",
+          "pagina": "https://kauza.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://kauza.com.pe/_astro/dish-causa-al-lomo.D46UyBYF_v65Or.avif",
+          "tipo": "plato",
+          "descripcion": "Causa con lomo y brotes sobre plato de piedra",
+          "pagina": "https://kauza.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Buena cobertura del sitio oficial. Fotos de fachada y de terraza/barra identificadas; las de platos son de la portada. Los interiores no tienen sede confirmada."
+    },
+    "kfc": {
+      "comercio": "KFC",
+      "sitioWeb": "https://www.kfc.com.pe/",
+      "fotos": [
+        {
+          "url": "https://delosi-pidelo.s3.amazonaws.com/kfc/products/combo-clasico-202611022249205575.jpg",
+          "tipo": "plato",
+          "descripcion": "Combo clásico con pollo frito, papas, ensalada y gaseosa",
+          "pagina": "https://www.kfc.com.pe/carta/combos",
+          "sede": null
+        },
+        {
+          "url": "https://delosi-pidelo.s3.amazonaws.com/kfc/products/combo-twister-xl-peruano-202609010432385440.jpg",
+          "tipo": "plato",
+          "descripcion": "Twister XL con papas fritas y gaseosa",
+          "pagina": "https://www.kfc.com.pe/carta/twister-xl",
+          "sede": null
+        },
+        {
+          "url": "https://delosi-pidelo.s3.amazonaws.com/kfc/products/doom-burger-202611191549087904.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con pollo frito, queso y pan negro",
+          "pagina": "https://www.kfc.com.pe/carta/doom-menu",
+          "sede": null
+        }
+      ],
+      "notas": "Fotos de producto desde el bucket S3 del sitio (delosi-pidelo). El buscador de tiendas no muestra fotos y el sitio es de pedido en línea: no hay exterior ni interior. Se excluyó Mega Supremo porque tiene un rótulo promocional."
+    },
+    "kion": {
+      "comercio": "Kion",
+      "sitioWeb": "https://www.kionperuvianchinese.com/",
+      "fotos": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64e4dedd958c1e5aa64d1b1b/3645ddc5-b7e8-415e-9f50-a59c4087f76e/Kion3455-b.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con varios platos de chifa: dim sum, fideos y arroz",
+          "pagina": "https://www.kionperuvianchinese.com/",
+          "sede": null
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64e4dedd958c1e5aa64d1b1b/756d2bed-e10b-4adb-835f-216fe2de6f6f/10+(3).jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con platos de chifa, wantanes y arroz frito",
+          "pagina": "https://www.kionperuvianchinese.com/",
+          "sede": null
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64e4dedd958c1e5aa64d1b1b/987c5626-3705-4c0c-9298-95b9bab9f927/KION1.png?format=2500w",
+          "tipo": "plato",
+          "descripcion": "Platos de chifa con dim sum, arroz y cerveza",
+          "pagina": "https://www.kionperuvianchinese.com/",
+          "sede": null
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64e4dedd958c1e5aa64d1b1b/228934d0-59e9-4f24-8e25-ded9a1ab519f/WEB-KION-NUEVO-16.png",
+          "tipo": "plato",
+          "descripcion": "Platos de chifa: salteados, dim sum y arroz",
+          "pagina": "https://www.kionperuvianchinese.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de locales: las páginas de contacto y menú no muestran fotos de tiendas. Las sedes (Balboa, La Mar, El Polo) no se pueden asociar a las fotos. Imágenes de Squarespace (CDN del sitio)."
+    },
+    "kouxin chifa bar": {
+      "comercio": "kouXin Chifa Bar",
+      "sitioWeb": "https://www.kouxinchifabar.pe/",
+      "fotos": [
+        {
+          "url": "https://framerusercontent.com/images/Kfc6sRZ3bfIqEhm4wVpWMEJPsc.jpg?width=4800&height=3200",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas y sillas rojas y mural colorido en la pared",
+          "pagina": "https://www.kouxinchifabar.pe/",
+          "sede": "Miraflores"
+        },
+        {
+          "url": "https://framerusercontent.com/images/ZLKuOPgUFitvtAcgPA2E97NE.jpg?scale-down-to=1024&width=4200&height=2800",
+          "tipo": "plato",
+          "descripcion": "Mesa con varios platos chifa y bebidas",
+          "pagina": "https://www.kouxinchifabar.pe/",
+          "sede": "Miraflores"
+        },
+        {
+          "url": "https://framerusercontent.com/images/ulcY9O30zTPikblaHY9qeEM5gM.jpg?scale-down-to=2048&width=1480&height=2220",
+          "tipo": "plato",
+          "descripcion": "Dim sum de pollo en canastilla de bambú",
+          "pagina": "https://www.kouxinchifabar.pe/",
+          "sede": "Miraflores"
+        },
+        {
+          "url": "https://framerusercontent.com/images/HY1aWZgZFukX3TC0Vu2ZywK1DY.jpg?scale-down-to=2048&width=2000&height=2500",
+          "tipo": "plato",
+          "descripcion": "Variedad de platos chifa: wantanes, arroz y salteados",
+          "pagina": "https://www.kouxinchifabar.pe/",
+          "sede": "Miraflores"
+        },
+        {
+          "url": "https://framerusercontent.com/images/7CS0X4BvZz4llmbo2BpUnS3jf4.jpg?scale-down-to=2048&width=1440&height=2161",
+          "tipo": "plato",
+          "descripcion": "Arroz chaufa con trozos de pollo en bowl rojo",
+          "pagina": "https://www.kouxinchifabar.pe/",
+          "sede": "Miraflores"
+        },
+        {
+          "url": "https://framerusercontent.com/images/y1RvcmubhHxfhlAsmuwBqUQQE.jpg?width=1200&height=800",
+          "tipo": "plato",
+          "descripcion": "Ensalada de pepino con hierbas en bowl azul",
+          "pagina": "https://www.kouxinchifabar.pe/",
+          "sede": "Miraflores"
+        }
+      ],
+      "notas": "Única sede en la entrada (Miraflores). Sitio en Framer con imágenes en framerusercontent.com (CDN del sitio). No se encontró fachada. Las fotos de platos son de la portada."
+    },
+    "la bistecca pasta grill": {
+      "comercio": "La Bistecca Pasta Grill",
+      "sitioWeb": "https://www.labisteccalima.com/",
+      "fotos": [
+        {
+          "url": "https://www.labisteccalima.com/wp-content/uploads/2026/03/san-miguel-local-nueva.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas blancas y sillas oscuras",
+          "pagina": "https://www.labisteccalima.com/locales/",
+          "sede": "San Miguel (C.C. Plaza San Miguel)"
+        },
+        {
+          "url": "https://www.labisteccalima.com/wp-content/uploads/2026/11/estaciones-parrilla.webp",
+          "tipo": "plato",
+          "descripcion": "Cortes de carne y costillas a la parrilla con llamas",
+          "pagina": "https://www.labisteccalima.com/estaciones-buffet-ilimitado/",
+          "sede": null
+        },
+        {
+          "url": "https://www.labisteccalima.com/wp-content/uploads/2026/11/estaciones-dim-sum.webp",
+          "tipo": "plato",
+          "descripcion": "Dim sum y wantanes en plato blanco",
+          "pagina": "https://www.labisteccalima.com/estaciones-buffet-ilimitado/",
+          "sede": null
+        },
+        {
+          "url": "https://www.labisteccalima.com/wp-content/uploads/2026/11/estaciones-criollos.webp",
+          "tipo": "plato",
+          "descripcion": "Tallarines salteados y camarones en plato de buffet",
+          "pagina": "https://www.labisteccalima.com/estaciones-buffet-ilimitado/",
+          "sede": null
+        },
+        {
+          "url": "https://www.labisteccalima.com/wp-content/uploads/2026/11/estaciones-postres.webp",
+          "tipo": "plato",
+          "descripcion": "Fuente de chocolate con postres en la estación de dulces",
+          "pagina": "https://www.labisteccalima.com/estaciones-buffet-ilimitado/",
+          "sede": null
+        }
+      ],
+      "notas": "Hay fotos de otras sedes en la página de locales (fotos más pequeñas, en miniatura) que no se usaron. Del exterior solo hay una foto con personas en primer plano del local de San Isidro; se excluyó por la regla de personas."
+    },
+    "la bodega de la trattoria": {
+      "comercio": "La Bodega de la Trattoria",
+      "sitioWeb": "https://mambrino.com.pe/bodega-de-la-trattoria",
+      "fotos": [
+        {
+          "url": "https://framerusercontent.com/images/OWUuQAa1CJcPueBzcTlP5tcUU.png?width=2880&height=1352",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas puestas, espejos dorados y lámparas de pared",
+          "pagina": "https://www.mambrino.com.pe/bodega-de-la-trattoria",
+          "sede": null
+        },
+        {
+          "url": "https://framerusercontent.com/images/vfczVyD35THzsPdwmoMKnSqah2c.png?width=2880&height=1352",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera y sillas oscuras, vista general",
+          "pagina": "https://www.mambrino.com.pe/bodega-de-la-trattoria",
+          "sede": null
+        },
+        {
+          "url": "https://framerusercontent.com/images/mpde37cWp9DcaCO2lDRVuvtTkw.png?width=2880&height=1352",
+          "tipo": "plato",
+          "descripcion": "Filete de salmón con salsa y puré cremoso en plato blanco",
+          "pagina": "https://www.mambrino.com.pe/bodega-de-la-trattoria",
+          "sede": null
+        },
+        {
+          "url": "https://framerusercontent.com/images/WjW2tWimkqH3SOm8l0dWDHOaKo8.png?width=2880&height=1352",
+          "tipo": "plato",
+          "descripcion": "Crème brûlée con fresas en plato decorado",
+          "pagina": "https://www.mambrino.com.pe/bodega-de-la-trattoria",
+          "sede": null
+        }
+      ],
+      "notas": "No hay foto de fachada en el sitio. La sección Locales no muestra imágenes de las sedes. Las imágenes del sitio (Framer) tienen 1920 px de ancho; se usó la URL tal como aparece en la página."
+    },
+    "la bonbonniere": {
+      "comercio": "La Bonbonniere",
+      "sitioWeb": "https://www.labonbonniere.pe/",
+      "fotos": [],
+      "notas": "Sin fotos utilizables. El slider de inicio (Revslider) no tiene imágenes reales en el HTML; las páginas /carta/ y /locales/ no contienen fotos de local ni de platos. marisa-coque.jpg (dos personas en primer plano) se excluyó por la regla de personas."
+    },
+    "la cabrera": {
+      "comercio": "La Cabrera",
+      "sitioWeb": "https://lacabreraperu.com/",
+      "fotos": [
+        {
+          "url": "https://lacabreraperu.com/wp-content/uploads/2021/11/LaCabreraMira-1.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas puestas, lámparas cálidas y cuadros en la pared",
+          "pagina": "https://lacabreraperu.com/",
+          "sede": "Miraflores"
+        },
+        {
+          "url": "https://lacabreraperu.com/wp-content/uploads/2021/11/1-1.jpg",
+          "tipo": "plato",
+          "descripcion": "Corte de carne a la parrilla con cocción rosada sobre pizarra",
+          "pagina": "https://lacabreraperu.com/la-parrilla/",
+          "sede": null
+        },
+        {
+          "url": "https://lacabreraperu.com/wp-content/uploads/2021/11/Parrilla-1.jpg",
+          "tipo": "plato",
+          "descripcion": "Cortes de carne a la parrilla con salsas y naranjas",
+          "pagina": "https://lacabreraperu.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin foto de fachada ni de la sede de Surco. La foto del salón (LaCabreraMira-1.jpg) mide 626 px de ancho, la menor resolución disponible en el sitio; se incluyó por ser mayor de 500 px. La sede de Miraflores se infiere del nombre del archivo."
+    },
+    "la crocante": {
+      "comercio": "La Crocante",
+      "sitioWeb": "https://www.lacrocante.com/",
+      "fotos": [
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/zpHvrff6oJRYas6Zq-x-1400.webp",
+          "tipo": "plato",
+          "descripcion": "Tabla de picoteo con panes, dips, quesos y encurtidos",
+          "pagina": "https://www.lacrocante.com/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/WcpRMQcd7vSMn6CSA-x-1400.webp",
+          "tipo": "plato",
+          "descripcion": "Pastelería surtida: tortas, brownies y galletas en empaques",
+          "pagina": "https://www.lacrocante.com/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/F2D265x2zNK3fcp2D-800-x.webp",
+          "tipo": "plato",
+          "descripcion": "Frasco de paté o mermelada salada con pan tostado",
+          "pagina": "https://www.lacrocante.com/",
+          "sede": null
+        },
+        {
+          "url": "https://tofuu.getjusto.com/orioneat-local/resized2/HD7NG8LDMdFgRcmkx-1400-x.webp",
+          "tipo": "plato",
+          "descripcion": "Dulcecitos de chocolate en capacillos sobre fondo claro",
+          "pagina": "https://www.lacrocante.com/locales",
+          "sede": null
+        }
+      ],
+      "notas": "No hay fotos de tiendas (exterior ni interior) en el sitio; la página de locales solo muestra mapa y datos. Las imágenes están alojadas en tofuu.getjusto.com, la plataforma de pedidos que usa el propio sitio (Powered by Justo). Se excluyó la foto PmhhxvDhKgSYXaptZ por no verificarla bien."
+    },
+    "la cuadra de salvador": {
+      "comercio": "La Cuadra de Salvador",
+      "sitioWeb": "https://lacuadradesalvador.pe/",
+      "fotos": [
+        {
+          "url": "https://lacuadradesalvador.pe/wp-content/uploads/2020/06/barranco-1.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada de casona con ventanas de madera y plantas en la entrada",
+          "pagina": "https://lacuadradesalvador.pe/locales/barranco/",
+          "sede": "Barranco"
+        },
+        {
+          "url": "https://lacuadradesalvador.pe/wp-content/uploads/2020/06/san-isidro.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas vestidas, árbol central y luces colgantes",
+          "pagina": "https://lacuadradesalvador.pe/locales/san-isidro/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://lacuadradesalvador.pe/wp-content/uploads/2020/06/SanIsidro-2.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón privado con mesa larga, sillas de cuero y lámpara",
+          "pagina": "https://lacuadradesalvador.pe/locales/san-isidro/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://lacuadradesalvador.pe/wp-content/uploads/2024/04/chacarilla.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas, sillas de mimbre, plantas y paredes de madera",
+          "pagina": "https://lacuadradesalvador.pe/locales/chacarilla/",
+          "sede": "Chacarilla"
+        },
+        {
+          "url": "https://lacuadradesalvador.pe/wp-content/uploads/2024/06/1.jpg",
+          "tipo": "plato",
+          "descripcion": "Cortes de carne madurada sobre tabla de madera con etiquetas",
+          "pagina": "https://lacuadradesalvador.pe/carne-dry-aged-carne-madurada-cuadra-de-salvador/",
+          "sede": null
+        },
+        {
+          "url": "https://lacuadradesalvador.pe/wp-content/uploads/2024/06/2.jpg",
+          "tipo": "plato",
+          "descripcion": "Cortes de carne madurada con etiquetas de cartón",
+          "pagina": "https://lacuadradesalvador.pe/carne-dry-aged-carne-madurada-cuadra-de-salvador/",
+          "sede": null
+        },
+        {
+          "url": "https://lacuadradesalvador.pe/wp-content/uploads/2022/09/DSC2362-1-scaled.jpg",
+          "tipo": "plato",
+          "descripcion": "Cóctel rojo con hielo y crema sobre base de madera",
+          "pagina": "https://lacuadradesalvador.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Se omitió la foto de la sede La Molina (la-molina.jpg) porque muestra a una persona en primer plano con un plato. La foto de la sede de Barranco es una fachada de noche. Sin foto de Barranco interior ni de La Molina local. Las URL son de 1280 a 2560 px de ancho, tal como aparecen en el sitio."
+    },
+    "la nacional": {
+      "comercio": "La Nacional",
+      "sitioWeb": "https://lanacional.pe/",
+      "fotos": [
+        {
+          "url": "https://lanacional.pe/wp-content/uploads/2026/08/La-Mar_La-Nacional.webp",
+          "tipo": "exterior",
+          "descripcion": "Fachada nocturna con letrero iluminado y entrada de vidrio",
+          "pagina": "https://lanacional.pe/carta/",
+          "sede": "La Mar (Miraflores)"
+        },
+        {
+          "url": "https://lanacional.pe/wp-content/uploads/2026/08/Chacarilla_La-Nacional.webp",
+          "tipo": "exterior",
+          "descripcion": "Fachada de edificio con vidrio y letrero del local",
+          "pagina": "https://lanacional.pe/carta/",
+          "sede": "Chacarilla"
+        },
+        {
+          "url": "https://lanacional.pe/wp-content/uploads/2026/08/Puruchuco_La-Nacional.webp",
+          "tipo": "exterior",
+          "descripcion": "Entrada con plantas, luces colgantes y menú en caballete",
+          "pagina": "https://lanacional.pe/carta/",
+          "sede": "Puruchuco"
+        },
+        {
+          "url": "https://lanacional.pe/wp-content/uploads/2026/08/La-Mar-scaled.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera largas, barra al fondo y techo de madera",
+          "pagina": "https://lanacional.pe/carta/",
+          "sede": "La Mar (Miraflores)"
+        },
+        {
+          "url": "https://lanacional.pe/wp-content/uploads/2026/08/Santa-Anita_-La-Nacional.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas y sillas de madera y murales en la pared",
+          "pagina": "https://lanacional.pe/carta/",
+          "sede": "Santa Anita"
+        },
+        {
+          "url": "https://lanacional.pe/wp-content/uploads/2026/08/Ceviche-Tradicional-La-Nacional-Comida-Peruana.png",
+          "tipo": "plato",
+          "descripcion": "Ceviche tradicional en bowl de barro con camote, choclo y maíz",
+          "pagina": "https://lanacional.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://lanacional.pe/wp-content/uploads/2026/08/Lomo-Saltado-scaled.webp",
+          "tipo": "plato",
+          "descripcion": "Lomo saltado con papas fritas en plato blanco",
+          "pagina": "https://lanacional.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://lanacional.pe/wp-content/uploads/2026/08/Aji-de-Gallina-scaled.webp",
+          "tipo": "plato",
+          "descripcion": "Ají de gallina con huevo, aceitunas y arroz",
+          "pagina": "https://lanacional.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Se omitió La Rambla (exterior, lanacional.pe/carta/) por el límite de 8 fotos. Las sedes de Puruchuco y Chacarilla se identifican por el nombre del archivo; el letrero de Chacarilla no es legible en la foto. Las imágenes son de 1024 a 2560 px de ancho, tal como aparecen en el sitio."
+    },
+    "la picada ceviche": {
+      "comercio": "La Picada Ceviche",
+      "sitioWeb": "https://lapicadacebicheria.com/",
+      "fotos": [
+        {
+          "url": "https://lapicadacebicheria.com/wp-content/uploads/2026/06/Surco2-copia.webp",
+          "tipo": "interior",
+          "descripcion": "Barra con clientes sentados y televisor encendido",
+          "pagina": "https://lapicadacebicheria.com/surco/",
+          "sede": "Surco (Valle Hermoso)"
+        },
+        {
+          "url": "https://lapicadacebicheria.com/wp-content/uploads/2026/07/Magdalena3-copia.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas, clientes sentados y pantallas al fondo",
+          "pagina": "https://lapicadacebicheria.com/magdalena/",
+          "sede": "Magdalena"
+        },
+        {
+          "url": "https://lapicadacebicheria.com/wp-content/uploads/2026/06/Cebiche-La-Picada-copia.webp",
+          "tipo": "plato",
+          "descripcion": "Cebiche con pescado, camote y choclo en plato blanco",
+          "pagina": "https://lapicadacebicheria.com/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://lapicadacebicheria.com/wp-content/uploads/2026/06/Causa-Pulpo-copia.webp",
+          "tipo": "plato",
+          "descripcion": "Causa rellena con pulpo y palta sobre plato blanco",
+          "pagina": "https://lapicadacebicheria.com/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://lapicadacebicheria.com/wp-content/uploads/2026/06/Tacu-Tacu-Mariscos-copia.webp",
+          "tipo": "plato",
+          "descripcion": "Tacu tacu con mariscos y cebolla morada en bandeja blanca",
+          "pagina": "https://lapicadacebicheria.com/carta/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de fachada ni de exteriores. Interiores de Surco y Magdalena tienen clientes sentados al fondo; se incluyeron por no ser el foco. Se descartaron Surco1-copia y Magdalena2-copia (personal en primer plano) y Tiradito-Rocoto-copia (persona sosteniendo el plato)."
+    },
+    "la piccolina": {
+      "comercio": "La Piccolina",
+      "sitioWeb": "https://www.trattorialapiccolina.pe/",
+      "fotos": [
+        {
+          "url": "https://www.trattorialapiccolina.pe/brand/r35/salguero-original.webp",
+          "tipo": "exterior",
+          "descripcion": "Fachada verde con letrero La Piccolina y ventanas con plantas",
+          "pagina": "https://www.trattorialapiccolina.pe/",
+          "sede": "Simón Salguero (Surco)"
+        },
+        {
+          "url": "https://www.trattorialapiccolina.pe/brand/r27/carta-real-pizza-960.webp",
+          "tipo": "plato",
+          "descripcion": "Pizza con jamón, champiñones y queso sobre tabla de madera",
+          "pagina": "https://www.trattorialapiccolina.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.trattorialapiccolina.pe/brand/r27/carta-real-pasta-960.webp",
+          "tipo": "plato",
+          "descripcion": "Pasta cremosa con tocino en plato blanco",
+          "pagina": "https://www.trattorialapiccolina.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Pocas fotos disponibles: no hay imagen de interior en el sitio. Sitio hecho en SPA; las imágenes están en /brand/ del propio dominio. Se descartaron winter-garden.webp (328 px, menor de 500) y locales-sin-fachada-portada.webp (persona cocinando en primer plano). Las fachadas de las otras sedes no aparecen en el sitio."
+    },
+    "la plaza bar & grill by casa andina": {
+      "comercio": "La Plaza Bar & Grill by Casa Andina",
+      "sitioWeb": "https://www.casa-andina.com/es/restaurantes/la-plaza-bar-and-grill",
+      "fotos": [
+        {
+          "url": "https://s3.us-east-1.amazonaws.com/ca-webprod/media/restaurante-hotel-san-isidro-1.jpg?s=161059",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas amarillas, ventanales y barra con pantalla al fondo",
+          "pagina": "https://www.casa-andina.com/es/restaurantes/la-plaza-bar-and-grill",
+          "sede": "San Isidro (Casa Andina Premium San Isidro)"
+        },
+        {
+          "url": "https://s3.us-east-1.amazonaws.com/ca-webprod/Restaurantes/bb00f6c4-b256-4921-a33e-66bcf5133594.jpg?s=135010",
+          "tipo": "plato",
+          "descripcion": "Tabla de piqueos: carnes, croquetas, aceitunas y salsas",
+          "pagina": "https://www.casa-andina.com/es/restaurantes/la-plaza-bar-and-grill",
+          "sede": null
+        },
+        {
+          "url": "https://s3.us-east-1.amazonaws.com/ca-webprod/media/d015792c-c729-4941-b0de-cbf8ca5c1bba.jpg?s=63386",
+          "tipo": "plato",
+          "descripcion": "Varios platos sobre tablas de madera: piqueos, tacos y bowls",
+          "pagina": "https://www.casa-andina.com/es/restaurantes/la-plaza-bar-and-grill",
+          "sede": null
+        }
+      ],
+      "notas": "No hay fotos de la sede de Miraflores (Calle Schell) ni de fachadas. Las imágenes están en el bucket de Casa Andina (s3.us-east-1.amazonaws.com/ca-webprod), que el propio sitio usa. Se descartaron: plaza-restaurante-casa-andina.png (logo), 8bd2da2b (persona en primer plano), promociones (flyers) y Ambientes/…ayacucho (sede fuera de Lima). La foto de la sede de San Isidro es un salón del hotel."
+    },
+    "la plazita": {
+      "comercio": "La Plazita",
+      "sitioWeb": "https://laplazita.pe/",
+      "fotos": [
+        {
+          "url": "https://laplazita.pe/wp-content/themes/webdev/img/bar.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra de madera con taburetes y estantes verdes con botellas",
+          "pagina": "https://laplazita.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://laplazita.pe/wp-content/themes/webdev/img/terraza.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza con mesas de madera, plantas y lámparas de mimbre",
+          "pagina": "https://laplazita.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://laplazita.pe/wp-content/themes/webdev/img/t1.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza con mesas, sillas de mimbre y plantas altas",
+          "pagina": "https://laplazita.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://laplazita.pe/wp-content/themes/webdev/img/imgentrada.jpg",
+          "tipo": "plato",
+          "descripcion": "Mini hamburguesas con pan de sésamo sobre tabla de madera",
+          "pagina": "https://laplazita.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://laplazita.pe/wp-content/themes/webdev/img/p1.jpg",
+          "tipo": "plato",
+          "descripcion": "Carne asada con papas en tabla de pizarra y salsa aparte",
+          "pagina": "https://laplazita.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://laplazita.pe/wp-content/themes/webdev/img/imgpostre.jpg",
+          "tipo": "plato",
+          "descripcion": "Porción de tarta con frutos rojos y flor comestible",
+          "pagina": "https://laplazita.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "No hay fotos de fachada ni de la sede de La Molina. Las fotos de interior no indican sede; pueden corresponder a Miraflores (Av. San Fernando), pero no está confirmado en la imagen. Se omitió IMG_1110.JPG por baja resolución (512 px)."
+    },
+    "la vaca loca": {
+      "comercio": "La Vaca Loca",
+      "sitioWeb": "https://lavacaloca.pe/",
+      "fotos": [
+        {
+          "url": "https://lavacaloca.pe/wp-content/uploads/2026/08/imagen-de-la-terraza-la-vaca-loca-1.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza con mesas y sillas verdes bajo toldo, plantas y barra al fondo",
+          "pagina": "https://lavacaloca.pe/",
+          "sede": "Miraflores (Av. Santa Cruz 900)"
+        },
+        {
+          "url": "https://lavacaloca.pe/wp-content/uploads/2025/10/parrillasenvacalocaimagen5.webp",
+          "tipo": "plato",
+          "descripcion": "Bife a la parrilla con papas fritas y ensalada en plato blanco",
+          "pagina": "https://lavacaloca.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://lavacaloca.pe/wp-content/uploads/2025/10/Lomosaltadovacaloca.webp",
+          "tipo": "plato",
+          "descripcion": "Lomo saltado con papas, huevo frito y bebida en plato de madera",
+          "pagina": "https://lavacaloca.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://lavacaloca.pe/wp-content/uploads/2025/10/platosvacaloca4.webp",
+          "tipo": "plato",
+          "descripcion": "Pulpo a la parrilla con pimientos sobre plancha de hierro",
+          "pagina": "https://lavacaloca.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://lavacaloca.pe/wp-content/uploads/2026/08/tomahawk-a-la-parrilla-la-vaca-loca.webp",
+          "tipo": "plato",
+          "descripcion": "Cortes de carne tipo tomahawk sobre brasas con llamas",
+          "pagina": "https://lavacaloca.pe/nosotros/",
+          "sede": null
+        }
+      ],
+      "notas": "No hay foto de fachada. Solo hay una sede en Miraflores. Se descartó portada-vaca-loca-restaurante-miraflores.webp porque tiene el logo y texto superpuesto (banner). Las imágenes de los platos son de 600 a 2520 px de ancho, tal como aparecen en el sitio."
+    },
+    "longhorn grill & drinks": {
+      "comercio": "LongHorn Grill & Drinks",
+      "sitioWeb": "https://www.longhorn.com.pe/",
+      "fotos": [
+        {
+          "url": "https://www.longhorn.com.pe/images/01imagen.JPG",
+          "tipo": "plato",
+          "descripcion": "Parrilla con costillas y bandeja de vegetales salteados",
+          "pagina": "https://www.longhorn.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.longhorn.com.pe/images/02imagen.JPG",
+          "tipo": "plato",
+          "descripcion": "Cortes de carne a la parrilla sobre brasas",
+          "pagina": "https://www.longhorn.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.longhorn.com.pe/images/03imagen.JPG",
+          "tipo": "plato",
+          "descripcion": "Bife a la parrilla con corte al medio y sal sobre tabla de madera",
+          "pagina": "https://www.longhorn.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.longhorn.com.pe/images/04imagen.JPG",
+          "tipo": "plato",
+          "descripcion": "Pasta con carne y queso en plato blanco",
+          "pagina": "https://www.longhorn.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sitio con solo cuatro fotos en la página de inicio, todas de platos. Sin fotos de local (exterior ni interior) ni de sedes. El sitio no indica las sedes de Lima (sedesLima vacío)."
+    },
+    "lucio caffe": {
+      "comercio": "Lucio Caffé",
+      "sitioWeb": "https://www.mambrino.com.pe/lucio-cafe",
+      "fotos": [],
+      "notas": "Sitio de una sola página (mambrino.com.pe/lucio-cafe) con cinco imágenes de producto (sándwiches, tarta de fresa, hamburguesa, platos). Todas tienen una etiqueta de texto (p. ej. 'TARTA DE FRESA', 'DOBLE SMASH BURGER') sobre fondo crema, por lo que se excluyeron como banners con texto. No hay fotos de fachada ni de salones; el sitio no tiene página de sedes."
+    },
+    "macchia": {
+      "comercio": "Macchia",
+      "sitioWeb": "https://macchia.pe/",
+      "fotos": [],
+      "notas": "El sitio macchia.pe es una tienda de pedidos (PeruEats). No tiene fotos de producto ni del local; la única imagen de cabecera está en dg.perueat.com, cuyo certificado TLS no es válido (ERR_CERT_COMMON_NAME_INVALID), así que no se pudo verificar. No se usó."
+    },
+    "maki lovers": {
+      "comercio": "Maki Lovers",
+      "sitioWeb": "https://www.makilovers.pe/",
+      "fotos": [],
+      "notas": "La página de inicio (makilovers.pe) es una landing sin fotos: solo muestra los teléfonos de Carabayllo, Comas y Pro, y un enlace a la carta en Google Drive (PDF, no una imagen del sitio). Sin fotos de local ni de platos."
+    },
+    "masa sobre mesa": {
+      "comercio": "Masa Sobre Mesa",
+      "sitioWeb": "https://masasobremesa.com/",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2105-SeccionExtraDerecha2FotoGrande-0-1758921353.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada de muro claro con puerta de madera y letrero ovalado",
+          "pagina": "https://masasobremesa.com/",
+          "sede": "Miraflores (Arica 399)"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2105-SeccionGaleriaFoto1-0-1758921998.jpg",
+          "tipo": "interior",
+          "descripcion": "Mostrador de madera con luces empotradas y pasillo al fondo",
+          "pagina": "https://masasobremesa.com/",
+          "sede": "Miraflores (Arica 399)"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2105-FotoPrincipal-0-1758920184.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con tomate, albahaca y queso sobre bandeja metálica",
+          "pagina": "https://masasobremesa.com/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2105-Seccion2FotoGrande-0-1758920198.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con cebolla morada, queso y hierbas sobre fondo degradado",
+          "pagina": "https://masasobremesa.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Se descartaron: Seccion1 (grupo de personas en mesa), GaleriaFoto3 (persona preparando pizza), GaleriaFoto2 (manos sosteniendo pizza) y Seccion3 (imagen en blanco). Las imágenes están en cdn.mesa247.io, el CDN de la plataforma de la web del propio restaurante (id 2105 de su sitio)."
+    },
+    "mattoni": {
+      "comercio": "Mattoni",
+      "sitioWeb": "https://mattoni.com.pe/",
+      "fotos": [
+        {
+          "url": "https://mattoni.com.pe/cdn/shop/collections/MATTONI_900x.jpg",
+          "tipo": "plato",
+          "descripcion": "Tarta de nueces pecan con cobertura de nueces en plato blanco",
+          "pagina": "https://mattoni.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://mattoni.com.pe/cdn/shop/collections/WhatsApp_Image_2025-11-05_at_15.49.42-8484535_1080x.jpg",
+          "tipo": "plato",
+          "descripcion": "Pan de masa madre con semillas sobre bandeja de madera",
+          "pagina": "https://mattoni.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "No hay fotos de la sede de Miraflores (Av. Santa Cruz 1310) ni del salón; el sitio es una tienda Shopify con foto de producto. Se descartaron fotos de envases y productos de tienda (frasco de salsa Cacio e Pepe, granola, tocino). Las imágenes de platos son las únicas que muestran comida preparada; la de pan es de masa madre a la venta, por lo que es una foto de producto de la carta."
+    },
+    "mercado 28": {
+      "comercio": "Mercado 28",
+      "sitioWeb": "https://www.mercado28.pe/",
+      "fotos": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64a59a333ef1690947fc57d8/1688574553692-107U4EFD5I1W0CZOM69J/DSC01755.jpg",
+          "tipo": "interior",
+          "descripcion": "Patio techado del food hall con toldos de colores y mesas llenas",
+          "pagina": "https://www.mercado28.pe/mercado28miraflores",
+          "sede": "Miraflores"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64a59a333ef1690947fc57d8/aacd11be-3a2d-42da-895d-aa8c25815c92/DSC02696.jpg",
+          "tipo": "interior",
+          "descripcion": "Vista desde arriba del food hall con banderines y barra al fondo",
+          "pagina": "https://www.mercado28.pe/",
+          "sede": "Miraflores"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64a59a333ef1690947fc57d8/1688574535145-WBNDM1OW50FOLZ72JMPG/DSC00020.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa de madera con varios platos de comida servidos, vista desde arriba",
+          "pagina": "https://www.mercado28.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64a59a333ef1690947fc57d8/cfa4262d-55c5-4ec0-8833-ca794b66754a/mercado32182.jpg",
+          "tipo": "plato",
+          "descripcion": "Milanesa apanada con papas y vegetales en bandeja, con limonada",
+          "pagina": "https://www.mercado28.pe/mercado28miraflores",
+          "sede": null
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64a59a333ef1690947fc57d8/64040e74-e5f3-494c-a646-ae8f5829b9dc/mercado23011.jpg",
+          "tipo": "plato",
+          "descripcion": "Fideos salteados con verduras en sartén de hierro y arroz al costado",
+          "pagina": "https://www.mercado28.pe/mercado28miraflores",
+          "sede": null
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/64a59a333ef1690947fc57d8/5c3ca49a-457f-4004-9965-dfa18cffcca0/mercado32192.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife a la parrilla con papas fritas y ensalada de tomate",
+          "pagina": "https://www.mercado28.pe/mercado28miraflores",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de fachada ni del exterior del mercado. Los dos interiores muestran público en segundo plano (no en primer plano); se incluyeron. Se descartó mercado32230 (alitas en balde con la marca 'TENIENTE' impresa) por llevar texto de marca. Las imágenes son de Squarespace (images.squarespace-cdn.com), CDN del propio sitio."
+    },
+    "mesa de piedra restaurante cultural": {
+      "comercio": "Mesa de Piedra Restaurante Cultural",
+      "sitioWeb": "https://www.mesadepiedra.com/",
+      "fotos": [
+        {
+          "url": "https://www.mesadepiedra.com/Imagenes/IMG03.jpg",
+          "tipo": "exterior",
+          "descripcion": "Jardín campestre con arroyo de piedras, puente de madera y árboles",
+          "pagina": "https://www.mesadepiedra.com/",
+          "sede": "Cieneguilla (Km 27.5)"
+        },
+        {
+          "url": "https://www.mesadepiedra.com/Imagenes/IMG01.jpg",
+          "tipo": "plato",
+          "descripcion": "Platos de comida andina servidos sobre manteles de colores",
+          "pagina": "https://www.mesadepiedra.com/",
+          "sede": null
+        },
+        {
+          "url": "https://www.mesadepiedra.com/Imagenes/IMG04-responsive.jpg",
+          "tipo": "plato",
+          "descripcion": "Plato con carne frita, salsa y ají servido en plato blanco",
+          "pagina": "https://www.mesadepiedra.com/",
+          "sede": null
+        }
+      ],
+      "notas": "No hay fotos del salón interior. Se descartaron IMG02 y IMG05 (personas en primer plano con trajes típicos y con animales). Las versiones 'responsive' del sitio muestran otras fotos (llamas), por eso se usaron las originales o IMG04-responsive, verificada. Se omitió IMG04.jpg (postre de fruta) por ser redundante con el plato."
+    },
+    "mumis arequipa": {
+      "comercio": "Mumis Arequipa",
+      "sitioWeb": "https://mumis.pe/",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1266-SeccionExtraDerecha2FotoGrande-0-1777563230.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con banquetas de cuero y estantes con libros",
+          "pagina": "https://mumis.mesa247.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1266-SeccionGaleriaFoto2-0-1777561521.jpg",
+          "tipo": "plato",
+          "descripcion": "Ensalada con higos, aguacate, rúcula y aderezo cremoso",
+          "pagina": "https://mumis.mesa247.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1266-SeccionGaleriaFoto4-0-1777561530.jpg",
+          "tipo": "plato",
+          "descripcion": "Plato de arroz con mariscos, pulpo y camarones",
+          "pagina": "https://mumis.mesa247.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1266-SeccionGaleriaFoto6-0-1777561539.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre de chocolate con crocante de nueces y caramelo",
+          "pagina": "https://mumis.mesa247.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1266-Seccion3FotoGrande-0-1777559189.jpg",
+          "tipo": "plato",
+          "descripcion": "Tallarines con salsa de carne y bebida de frutas",
+          "pagina": "https://mumis.mesa247.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sitio mumis.pe redirige a mumis.mesa247.pe (plataforma del restaurante); imágenes en cdn.mesa247.io. Sin fotos de fachada en la página. Los FotoPrincipal (restaurantes.mesa247.la) no respondieron por SSL desde aquí. Fotos de platos revisadas visualmente."
+    },
+    "nanka": {
+      "comercio": "Nanka",
+      "sitioWeb": "https://www.nanka.pe/",
+      "fotos": [
+        {
+          "url": "https://static.wixstatic.com/media/a93fd0_aa9bf1a92b3a474886a14f13186f2092~mv2.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada de madera y vidrio con terraza y sombrillas",
+          "pagina": "https://www.nanka.pe/",
+          "sede": "Nanka San Isidro"
+        },
+        {
+          "url": "https://static.wixstatic.com/media/a93fd0_32fa6392dabc43cbb19918639d2f183d~mv2.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con plantas colgantes, mesas de madera y sillas negras",
+          "pagina": "https://www.nanka.pe/",
+          "sede": "Nanka San Isidro"
+        },
+        {
+          "url": "https://static.wixstatic.com/media/a93fd0_37fcf859506645d8b8e6215f48dd88cb~mv2.jpg",
+          "tipo": "interior",
+          "descripcion": "Mesas con plantas y ventanales de la terraza interior",
+          "pagina": "https://www.nanka.pe/",
+          "sede": "Nanka San Isidro"
+        },
+        {
+          "url": "https://static.wixstatic.com/media/a93fd0_fa0636bfea574c7690325698ba2ea681~mv2.jpg",
+          "tipo": "plato",
+          "descripcion": "Carpaccio de res con tomate y pan crocante",
+          "pagina": "https://www.nanka.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Solo 5 fotos en la página de inicio; se tomaron en su versión original de Wix. Descartadas: textura de fondo y miniaturas de íconos."
+    },
+    "nau": {
+      "comercio": "Nau",
+      "sitioWeb": "https://theplacetobe.pe/restaurantes/nau-nikkei-rooftop/",
+      "fotos": [
+        {
+          "url": "https://theplacetobe.pe/wp-content/uploads/2025/07/6-nau-min-scaled.webp",
+          "tipo": "plato",
+          "descripcion": "Tabla de sashimi, nigiris y makis con salsa de soya",
+          "pagina": "https://theplacetobe.pe/restaurantes/nau-nikkei-rooftop/",
+          "sede": "NAU Nikkei Rooftop (InterContinental Miraflores, piso 21)"
+        }
+      ],
+      "notas": "El sitioWeb verificado (theplacetobe.pe) es una guía de restaurantes, no la web del local: la foto es de esa guía y no de NAU directamente, revisar si conviene. La foto no se pudo descargar por 403 pero sí se abrió y se vio en el navegador. Las otras imágenes de la ficha son de stock (Pexels) o de otros locales y se descartaron. Sin fachada ni salón propios."
+    },
+    "nina": {
+      "comercio": "NINA",
+      "sitioWeb": "https://theplacetobe.pe/restaurantes/nina-lima/",
+      "fotos": [],
+      "notas": "La ficha en theplacetobe.pe no tiene fotos del local ni de platos. Sus únicos enlaces externos son Instagram (prohibido) y revistas en issuu. No se encontró sitio propio con fotos."
+    },
+    "norkys": {
+      "comercio": "Norkys",
+      "sitioWeb": "https://www.norkys.pe/",
+      "fotos": [
+        {
+          "url": "https://norkys.pe/api/media/file/portada-pollo-a-la-brasa-1200x900.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo a la brasa con papas fritas, ensalada y arroz chaufa",
+          "pagina": "https://norkys.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://norkys.pe/api/media/file/mostrito-brasa-1920x1281.jpg",
+          "tipo": "plato",
+          "descripcion": "Cuarto de pollo a la brasa con papas fritas y arroz chaufa",
+          "pagina": "https://norkys.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://norkys.pe/api/media/file/portada-parrillas-1200x900.jpg",
+          "tipo": "plato",
+          "descripcion": "Parrilla mixta con chorizos, carnes, pollo y papas fritas",
+          "pagina": "https://norkys.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de fachada ni de salón en la web; la página de locales solo muestra mapas y direcciones. Las imágenes de la web se sirven por /api/media/file/ y responden como image/jpeg."
+    },
+    "nt taco": {
+      "comercio": "NT Taco",
+      "sitioWeb": "https://noritaco.com/lima/",
+      "fotos": [
+        {
+          "url": "https://noritaco.com/wp-content/uploads/2025/01/NT-TACO9560-scaled.webp",
+          "tipo": "plato",
+          "descripcion": "Nigiris, makis y bebidas verdes y naranjas sobre mesa azul",
+          "pagina": "https://noritaco.com/lima/",
+          "sede": "NT Taco Miraflores"
+        },
+        {
+          "url": "https://noritaco.com/wp-content/uploads/2023/08/nt-taco.jpg",
+          "tipo": "plato",
+          "descripcion": "Cajas con makis, nigiris y tacos nikkei con salsas",
+          "pagina": "https://noritaco.com/lima/",
+          "sede": "NT Taco Miraflores"
+        },
+        {
+          "url": "https://noritaco.com/wp-content/uploads/2023/08/nt-taco-2.jpg",
+          "tipo": "plato",
+          "descripcion": "Cajas con makis, tacos y nigiris de salmón y palta",
+          "pagina": "https://noritaco.com/lima/",
+          "sede": "NT Taco Miraflores"
+        }
+      ],
+      "notas": "Sin fotos de fachada ni de salón en la página Lima; solo fotos de platos en formato caja. Se descartó un PNG de fondo (NT_Back-1.png) y la miniatura de 490 px."
+    },
+    "olivar bistro by sonesta hotel miraflores": {
+      "comercio": "Olivar Bistro by Sonesta Hotel Miraflores",
+      "sitioWeb": "https://www.sonestamiraflores.com/restaurantes",
+      "fotos": [
+        {
+          "url": "https://res.cloudinary.com/logicaghl/image/upload/w_600,h_1000,dpr_2,g_auto,c_fill,q_70,f_webp/P_and_M_Rest_El_Olivar_Son_Mira_b3596fff62.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con sillas grises, mesas de mármol y velas de pared",
+          "pagina": "https://www.sonestamiraflores.com/restaurantes",
+          "sede": "El Olivar Bistró Bar (Sonesta Miraflores)"
+        },
+        {
+          "url": "https://res.cloudinary.com/logicaghl/image/upload/w_600,h_1000,dpr_2,g_auto,c_fill,q_70,f_webp/P_and_M_Rest_El_Olivar_Son_Mira_3_70d619f83b.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de mármol, sillas grises y paredes iluminadas",
+          "pagina": "https://www.sonestamiraflores.com/restaurantes",
+          "sede": "El Olivar Bistró Bar (Sonesta Miraflores)"
+        },
+        {
+          "url": "https://res.cloudinary.com/logicaghl/image/upload/w_600,h_1000,dpr_2,g_auto,c_fill,q_70,f_webp/P_and_M_Rest_El_Olivar_Son_Mira_4_e38c2416c7.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra de buffet del desayuno con vitrinas y utensilios",
+          "pagina": "https://www.sonestamiraflores.com/restaurantes",
+          "sede": "El Olivar Bistró Bar (Sonesta Miraflores)"
+        },
+        {
+          "url": "https://res.cloudinary.com/logicaghl/image/upload/w_600,h_1000,dpr_2,g_auto,c_fill,q_70,f_webp/P_and_M_Rest_El_Olivar_Son_Mira_7_7246a647e6.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con banquetas naranjas y mesas de mármol",
+          "pagina": "https://www.sonestamiraflores.com/restaurantes",
+          "sede": "El Olivar Bistró Bar (Sonesta Miraflores)"
+        }
+      ],
+      "notas": "Fotos en cloudinary del grupo hotelero (res.cloudinary.com/logicaghl), usado por la web del hotel. Sin fotos de platos ni de fachada. Descartados: banderas de idioma e íconos."
+    },
+    "oliver": {
+      "comercio": "Oliver",
+      "sitioWeb": "https://www.mambrino.com.pe/oliver",
+      "fotos": [
+        {
+          "url": "https://framerusercontent.com/images/hAIZk7KKYdt7n5sRxb4OZBvNWpY.png?scale-down-to=1024&width=2040&height=816",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con queso cheddar y papas fritas en plato blanco",
+          "pagina": "https://www.mambrino.com.pe/oliver",
+          "sede": null
+        }
+      ],
+      "notas": "La página de Oliver en mambrino.com.pe solo tiene una foto de plato (galería). No hay fachada ni salón en la página; las sedes Miraflores y Mega Plaza no tienen fotos propias publicadas aquí. Descartados: íconos y miniaturas de 40 px."
+    },
+    "ozu asian & peruvian cuisine": {
+      "comercio": "Ozu Asian & Peruvian Cuisine",
+      "sitioWeb": "https://ozu-nikkei-thai-cuisine.cluvi.pe/",
+      "fotos": [
+        {
+          "url": "https://images-mini.cluvi.com/ipzpup8DN1/w_1200_ipzpup8DN1_imagen_sucursal__-24.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza con pared verde, lámparas metálicas y mesas de madera",
+          "pagina": "https://ozu-nikkei-thai-cuisine.cluvi.pe/",
+          "sede": "Ozu Surco"
+        }
+      ],
+      "notas": "La página es de pedidos (cluvi.pe) y solo tiene una foto de sucursal. Sin fotos de fachada ni de platos en la página. Descartada una miniatura de Instagram (foto-ig-ozu.png)."
+    },
+    "panchita": {
+      "comercio": "Panchita",
+      "sitioWeb": "https://www.panchita.pe/",
+      "fotos": [
+        {
+          "url": "https://www.panchita.pe/_gatsby/file/4445f7a8c1f5ecd37e028a249d6dc7ed/Foto3_Desktop.webp?u=https%3A%2F%2Fadmin.panchita.pe%2Fwp-content%2Fuploads%2F2024%2F07%2FFoto3_Desktop.webp",
+          "tipo": "interior",
+          "descripcion": "Decoración de madera con figuras de cerámica y comensales al fondo",
+          "pagina": "https://www.panchita.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.panchita.pe/_gatsby/file/db6ca14565caf2cb773b9f0e656e97fa/Panchi7953-1-scaled.jpg?u=https%3A%2F%2Fadmin.panchita.pe%2Fwp-content%2Fuploads%2F2026%2F07%2FPanchi7953-1-scaled.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con variedad de platos criollos: estofados, cuy, pan y arroz",
+          "pagina": "https://www.panchita.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.panchita.pe/_gatsby/file/4b08ac17474f2ca7e439d3a281ba0646/Foto1_Desktop.webp?u=https%3A%2F%2Fadmin.panchita.pe%2Fwp-content%2Fuploads%2F2024%2F07%2FFoto1_Desktop.webp",
+          "tipo": "plato",
+          "descripcion": "Anticuchos con choclo, papas y salsas criollas",
+          "pagina": "https://www.panchita.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.panchita.pe/_gatsby/file/fb22e19035de43d55492b02236a79555/Panchi7966.png?u=https%3A%2F%2Fadmin.panchita.pe%2Fwp-content%2Fuploads%2F2026%2F08%2FPanchi7966.png",
+          "tipo": "plato",
+          "descripcion": "Bebida tipo pisco sour con espuma y platos criollos al fondo",
+          "pagina": "https://www.panchita.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de fachada. Descartadas las imágenes de otros locales del grupo (El Bodegón, Tanta, La Mar, Astrid y Gastón, Barra Chalaca) y los banners de fondo."
+    },
+    "papa johns": {
+      "comercio": "Papa Johns",
+      "sitioWeb": "https://www.papajohns.com.pe/",
+      "fotos": [],
+      "notas": "La página de inicio de papajohns.com.pe solo tiene banners promocionales con precios y personas (p. ej. PAPA-COMBOS con 'desde S/ 45.90'), que la regla excluye, y fotos de categorías con texto. No se encontraron fotos de salón ni de fachada en la web; no se revisaron las páginas de locales."
+    },
+    "papacho's": {
+      "comercio": "Papacho's",
+      "sitioWeb": "https://papachos.com/",
+      "fotos": [
+        {
+          "url": "https://papachos.com/wp-content/uploads/2022/01/img-home-2.png",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera, mural de neón y estantes",
+          "pagina": "https://papachos.com/",
+          "sede": null
+        },
+        {
+          "url": "https://papachos.com/wp-content/uploads/2022/01/img-home-3.png",
+          "tipo": "interior",
+          "descripcion": "Salón con letrero de neón de hamburguesas y mesas de madera",
+          "pagina": "https://papachos.com/",
+          "sede": null
+        },
+        {
+          "url": "https://papachos.com/wp-content/uploads/2022/01/img-home-1.png",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con tocino, pepinillos y papas fritas",
+          "pagina": "https://papachos.com/",
+          "sede": null
+        }
+      ],
+      "notas": "La web no indica en qué sede se tomaron las fotos de salón (la única sede de la lista es Real Plaza Salaverry). Sin fotos de fachada. Descartada la foto de carne en la plancha (no es un plato terminado) y las miniaturas de Instagram."
+    },
+    "pasion ceviche": {
+      "comercio": "Pasión Ceviche",
+      "sitioWeb": "https://pasionceviche.com/home",
+      "fotos": [
+        {
+          "url": "https://assets.cdn.filesafe.space/26J6pLLso5iTFWYjdG9a/media/6798028ab67a2133ad083e66.jpeg",
+          "tipo": "exterior",
+          "descripcion": "Fachada blanca del local con balcón de plantas y letrero",
+          "pagina": "https://pasionceviche.com/home",
+          "sede": "Pasión Ceviche San Isidro (C. Armando Blondet 250)"
+        },
+        {
+          "url": "https://assets.cdn.filesafe.space/26J6pLLso5iTFWYjdG9a/media/675b1b3b2ca280ad98854629.jpeg",
+          "tipo": "plato",
+          "descripcion": "Ceviche de pescado con camote asado, choclo y ají",
+          "pagina": "https://pasionceviche.com/home",
+          "sede": "Pasión Ceviche San Isidro"
+        }
+      ],
+      "notas": "Las fotos vienen del CDN de la plataforma del propio sitio (assets.cdn.filesafe.space). Se descartaron las fotos de salón y de la bandeja porque tenían personas o manos en primer plano. No hay foto de interior limpia."
+    },
+    "pescados capitales": {
+      "comercio": "Pescados Capitales",
+      "sitioWeb": "https://pescadoscapitales.com/",
+      "fotos": [
+        {
+          "url": "https://pescadoscapitales.com/wp-content/uploads/2026/06/pescados-capitales-cocina-marina-peruana.webp",
+          "tipo": "plato",
+          "descripcion": "Ceviche con chifles sobre salsa roja en plato de cerámica negra",
+          "pagina": "https://pescadoscapitales.com/",
+          "sede": null
+        },
+        {
+          "url": "https://pescadoscapitales.com/wp-content/uploads/2026/07/cebiche-clasico.webp",
+          "tipo": "plato",
+          "descripcion": "Ceviche clásico con camote, choclo y cebolla morada",
+          "pagina": "https://pescadoscapitales.com/",
+          "sede": null
+        },
+        {
+          "url": "https://pescadoscapitales.com/wp-content/uploads/2026/07/torta-de-choclo.webp",
+          "tipo": "plato",
+          "descripcion": "Tostadas con ceviche, palta y camote en bandeja verde",
+          "pagina": "https://pescadoscapitales.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de fachada ni de salón en la página. Descartada la foto de patacones porque tiene una mano en primer plano. El archivo 'torta-de-choclo' muestra tostadas de ceviche, por eso se describe por lo que se ve. Algunas imágenes de la web parecen generadas o de estudio; conviene confirmar con el restaurante."
+    },
+    "piadineria": {
+      "comercio": "Piadineria",
+      "sitioWeb": "https://www.lapiadineria.pe/",
+      "fotos": [
+        {
+          "url": "https://www.lapiadineria.pe/images/local_sanisidro.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera, banquetas verdes y mostrador de piadinas",
+          "pagina": "https://www.lapiadineria.pe/",
+          "sede": "La Piadinería San Isidro"
+        },
+        {
+          "url": "https://www.lapiadineria.pe/fotos/3.jpg",
+          "tipo": "plato",
+          "descripcion": "Piadinas dulces con fresas, plátano y Nutella",
+          "pagina": "https://www.lapiadineria.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.lapiadineria.pe/fotos/5.jpg",
+          "tipo": "plato",
+          "descripcion": "Piadina de carne en tiras con rúcula y salsa sobre tabla de madera",
+          "pagina": "https://www.lapiadineria.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Galería fotos/1 a 20 revisada parcialmente (1 a 6): se descartaron las fotos con manos o brazos de personas en primer plano (1, 2, 4). Sin fachada."
+    },
+    "picnic": {
+      "comercio": "Picnic",
+      "sitioWeb": "https://www.rafaelosterling.pe/picnic",
+      "fotos": [
+        {
+          "url": "https://www.rafaelosterling.pe/media/pages/picnic/00d86167ef-1785888155/dscf8288.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra de cócteles con botellas iluminadas y ventanal con plantas",
+          "pagina": "https://www.rafaelosterling.pe/picnic",
+          "sede": "Picnic San Isidro"
+        },
+        {
+          "url": "https://www.rafaelosterling.pe/media/pages/picnic/b6dccd9459-1785888325/dscf4204.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo frito con glaseado, lima y encurtido de rábano",
+          "pagina": "https://www.rafaelosterling.pe/picnic",
+          "sede": "Picnic San Isidro"
+        },
+        {
+          "url": "https://www.rafaelosterling.pe/media/pages/picnic/97bef6dcf2-1785888337/dscf4558.jpg",
+          "tipo": "plato",
+          "descripcion": "Cóctel de espuma blanca con toques de ají naranja",
+          "pagina": "https://www.rafaelosterling.pe/picnic",
+          "sede": "Picnic San Isidro"
+        },
+        {
+          "url": "https://www.rafaelosterling.pe/media/pages/picnic/29e8decdb5-1785888318/dscf4031.jpg",
+          "tipo": "plato",
+          "descripcion": "Ensalada de tomates de colores, rabanitos y albahaca",
+          "pagina": "https://www.rafaelosterling.pe/picnic",
+          "sede": "Picnic San Isidro"
+        },
+        {
+          "url": "https://www.rafaelosterling.pe/media/pages/picnic/d200b88e29-1785888326/dscf4428.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con queso, pepinillos y salsa sobre papel",
+          "pagina": "https://www.rafaelosterling.pe/picnic",
+          "sede": "Picnic San Isidro"
+        }
+      ],
+      "notas": "Sin foto de fachada usable: la única fachada tiene a una persona caminando en primer plano, por eso se descartó. Descartada la foto de la mesa con platos porque tiene una mano de persona en primer plano. Fotos servidas desde rafaelosterling.pe/media/pages/picnic."
+    },
+    "pizza hut": {
+      "comercio": "Pizza Hut",
+      "sitioWeb": "https://www.pizzahut.com.pe/",
+      "fotos": [
+        {
+          "url": "https://delosi-pidelo.s3.amazonaws.com/pizza-hut/products/palitos-a-la-siciliana-6-un-202603230439004224.webp",
+          "tipo": "plato",
+          "descripcion": "Palitos a la siciliana con salsa cremosa sobre plato blanco",
+          "pagina": "https://www.pizzahut.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://delosi-pidelo.s3.amazonaws.com/pizza-hut/products/pan-al-ajo-4-un-202603230441061163.webp",
+          "tipo": "plato",
+          "descripcion": "Cuatro panes al ajo tostados sobre tabla de madera",
+          "pagina": "https://www.pizzahut.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Las fotos son de producto sobre fondo blanco, servidas desde el bucket de la plataforma del propio sitio (delosi-pidelo.s3.amazonaws.com). Descartadas las fotos de combos y pizzas porque llevan textos de promoción ('Exclusivo Web') o composiciones de campaña. Sin fotos de fachada ni salón en la página."
+    },
+    "pizzarte": {
+      "comercio": "Pizzarte",
+      "sitioWeb": "https://pizzarte.pe/",
+      "fotos": [
+        {
+          "url": "https://pizzarte.pe/cdn/shop/files/12_1024x.jpg?v=1785455883",
+          "tipo": "plato",
+          "descripcion": "Pizza de jamón con queso mozzarella sobre fondo blanco",
+          "pagina": "https://pizzarte.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://pizzarte.pe/cdn/shop/files/19_1024x.jpg?v=1786232823",
+          "tipo": "plato",
+          "descripcion": "Pizza de jamón y salami con hierbas secas",
+          "pagina": "https://pizzarte.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://pizzarte.pe/cdn/shop/files/5_1024x.jpg?v=1785455520",
+          "tipo": "plato",
+          "descripcion": "Pizza hawaiana con jamón, piña y queso",
+          "pagina": "https://pizzarte.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://pizzarte.pe/cdn/shop/files/13_1024x.jpg?v=1785454572",
+          "tipo": "plato",
+          "descripcion": "Pizza de jamón, tomate y albahaca",
+          "pagina": "https://pizzarte.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://pizzarte.pe/cdn/shop/files/8_f2dce404-6cff-475f-a970-2502c52404da_1024x.jpg?v=1785455962",
+          "tipo": "plato",
+          "descripcion": "Pizza de carne, champiñones y pimientos asados",
+          "pagina": "https://pizzarte.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://pizzarte.pe/cdn/shop/files/9_11154c24-256f-4534-b524-6fcb6158c119_1024x.jpg?v=1785455240",
+          "tipo": "plato",
+          "descripcion": "Pizza de pepperoni con queso sobre masa artesanal",
+          "pagina": "https://pizzarte.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Fotos de producto en fondo blanco, servidas desde el CDN de Shopify del propio sitio (pizzarte.pe/cdn/shop/files), tamaño 1024 px. Sin fotos de fachada ni de salón en la web. Fotos de pizzas, sin personas ni textos."
+    },
+    "poke boss": {
+      "comercio": "Poke Boss",
+      "sitioWeb": "https://www.pokeboss.pe/",
+      "fotos": [
+        {
+          "url": "https://storage.googleapis.com/media-fooddelivery-prod/fooddelivery/stores/images/banners/692dcec621208bf11918655e/$0718121D79.JPG",
+          "tipo": "plato",
+          "descripcion": "Bowl de poke con atún, mango, salsa cremosa y chips de camote",
+          "pagina": "https://www.pokeboss.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "La web es de pedidos (fooddelivery) y sus fotos de producto miden unos 500 px, por debajo del mínimo, así que se descartaron (ceviche bowl, tuna poke, kumu poke). Sin fotos de fachada ni salón en la página. La foto incluida es la banner de tienda del propio sitio, sin personas ni textos."
+    },
+    "pollizos": {
+      "comercio": "Pollizos",
+      "sitioWeb": "https://pollizos.com/",
+      "fotos": [
+        {
+          "url": "https://pollizos.com/wp-content/uploads/2025/07/E29CDDC8.png",
+          "tipo": "plato",
+          "descripcion": "Pollo a la brasa, papas fritas con hongos y ensalada en mesa",
+          "pagina": "https://pollizos.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Fotos de local en el sitio con menos de 500 px de ancho (fotos de galería de inicio y de nosotros) y capturas de carta o de Instagram, excluidas. Sin fachada ni salón de calidad."
+    },
+    "popeyes": {
+      "comercio": "Popeyes",
+      "sitioWeb": "https://www.popeyes.com.pe/",
+      "fotos": [
+        {
+          "url": "https://www.popeyes.com.pe/media/catalog/category/PP2146468440.png",
+          "tipo": "plato",
+          "descripcion": "Combo con pollo frito, papas, nuggets y bebida sobre fondo blanco",
+          "pagina": "https://www.popeyes.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.popeyes.com.pe/media/catalog/category/2146467665_1.png",
+          "tipo": "plato",
+          "descripcion": "Combo con pollo frito en caja, papas, nuggets y bebida",
+          "pagina": "https://www.popeyes.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de exterior ni interior: el sitio solo muestra fotos de producto (combos) y banners promocionales, que se excluyen. La página /locales/ no tiene fotos de los locales."
+    },
+    "r18 restaurante & bar": {
+      "comercio": "R18 Restaurante & Bar",
+      "sitioWeb": "https://r18restaurantebar.pe/",
+      "fotos": [
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2137-6e36bafa/DSC06940%20%281%29.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra con televisores, estantes de licores y letrero circular R18",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        },
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2817-debfefaa/DSC02516%20%281%29.jpg",
+          "tipo": "plato",
+          "descripcion": "Dos tragos con limón e higo sobre la barra del bar",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        },
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2820-27d60fb6/DSC04660%20%281%29.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con carne, cebolla caramelizada y lechuga",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        },
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2813-a5a74c59/DSC04552.jpg",
+          "tipo": "plato",
+          "descripcion": "Brochetas de carne a la parrilla con papas, choclo y tres salsas",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        },
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2819-b75761b0/DSC02936.jpg",
+          "tipo": "plato",
+          "descripcion": "Porción de cheesecake con salsa de frutos rojos y flor comestible",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        }
+      ],
+      "notas": "Sin foto de fachada en el sitio. Se excluyeron miniaturas de video, un cuadro decorativo y el logo."
+    },
+    "restaurant chifa lung fung": {
+      "comercio": "Restaurant Chifa Lung Fung",
+      "sitioWeb": "https://www.lungfung.com.pe/",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-Seccion1FotoGrande-0-1772656405.jpg",
+          "tipo": "exterior",
+          "descripcion": "Entrada del restaurante con letrero iluminado Lung Fung",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-Seccion3FotoGrande-0-1772657386.jpg",
+          "tipo": "plato",
+          "descripcion": "Tallarines salteados con camarones, verduras y huevo en trozos",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-SeccionGaleriaFoto1-0-1772665175.jpg",
+          "tipo": "plato",
+          "descripcion": "Trozos de carne en salsa agridulce con vegetales y arvejas",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-SeccionGaleriaFoto2-0-1772665179.jpg",
+          "tipo": "plato",
+          "descripcion": "Cóctel tipo martini servido en copa",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-SeccionGaleriaFoto3-0-1772665184.jpg",
+          "tipo": "plato",
+          "descripcion": "Trozos fritos bañados en salsa dorada con rodajas de lima",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-SeccionGaleriaFoto4-0-1772665188.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz chaufa con camarones, trozos de chancho y cebollín",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        }
+      ],
+      "notas": "Sin foto de interior en el sitio. La foto de portada (restaurantes.mesa247.la) no se pudo descargar; la fachada usada es la de la sección 1."
+    },
+    "restaurante zonico by hotel nhow lima": {
+      "comercio": "Restaurante Zönico by Hotel nhow Lima",
+      "sitioWeb": "https://zonico.mesa247.pe/",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2078-FotoPrincipal-0-1755634040.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre dorado en plato verde con arándanos y crumble",
+          "pagina": "https://zonico.mesa247.pe/",
+          "sede": "Hotel nhow Lima (piso 3)"
+        }
+      ],
+      "notas": "Solo hay una foto en el sitio (plato). La página de inicio tiene HTML mínimo, posiblemente cargado por JavaScript; no se hallaron fachada ni salón. /home devuelve 404."
+    },
+    "salchicheria alemana haus": {
+      "comercio": "Salchichería Alemana Haus",
+      "sitioWeb": "https://salchicheriahaus.mesa247.pe/",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-SeccionExtraDerecha2FotoGrande-0-1786654513.jpeg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera, sillas tipo Thonet y azulejos verdes",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-Seccion1FotoGrande-0-1786652976.jpg",
+          "tipo": "plato",
+          "descripcion": "Pan relleno de queso fundido con salchichas a la parrilla",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-Seccion3FotoGrande-0-1786652367.jpg",
+          "tipo": "plato",
+          "descripcion": "Salchicha a la parrilla servida en un tenedor",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-SeccionGaleriaFoto1-0-1786654466.jpg",
+          "tipo": "plato",
+          "descripcion": "Jarras de cerveza y tabla con sándwich al fondo",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-SeccionGaleriaFoto2-0-1786654470.jpg",
+          "tipo": "plato",
+          "descripcion": "Ensalada verde con jamón, tomate cherry y aderezo cremoso",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-SeccionGaleriaFoto3-0-1786654476.jpg",
+          "tipo": "plato",
+          "descripcion": "Cóctel anaranjado con cáscara de naranja grabada HAUS",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        }
+      ],
+      "notas": "Sin foto de exterior: la imagen principal del sitio es una ilustración de fondo, no una fachada. Se excluyeron una foto de plato con logo (sin comida) y una de mano sirviendo cerveza con letreros de decoración."
+    },
+    "sapiens": {
+      "comercio": "Sapiens",
+      "sitioWeb": "https://sapienslima.com.pe/",
+      "fotos": [
+        {
+          "url": "https://sapienslima.com.pe/wp-content/uploads/2023/10/carta-imagen1-1024x795.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas bajo cúpulas de mimbre y sillas oscuras",
+          "pagina": "https://sapienslima.com.pe/carta/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://sapienslima.com.pe/wp-content/uploads/2026/09/MESA-SAPIENS-JUN26_002-1024x683.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con paella, pastas, carnes, pescado y vino",
+          "pagina": "https://sapienslima.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://sapienslima.com.pe/wp-content/uploads/2023/11/LIMA-SOUR-2-1024x1536.jpg",
+          "tipo": "plato",
+          "descripcion": "Cóctel con capa de fruta roja y superficie caramelizada",
+          "pagina": "https://sapienslima.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://sapienslima.com.pe/wp-content/uploads/2023/10/carta-imagen2-1066x1536.webp",
+          "tipo": "plato",
+          "descripcion": "Cóctel tipo martini claro en copa, con cuchara bar",
+          "pagina": "https://sapienslima.com.pe/carta/",
+          "sede": "San Isidro"
+        }
+      ],
+      "notas": "Sin foto de fachada. La foto de cocina con el chef (Rectangle-19) se excluyó porque el chef aparece en primer plano."
+    },
+    "senor limon": {
+      "comercio": "Señor Limón",
+      "sitioWeb": "https://senorlimon.com/",
+      "fotos": [
+        {
+          "url": "https://senorlimon.com/wp-content/uploads/2026/11/ceviche-delivery.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche de pescado con camote, choclo y lechuga",
+          "pagina": "https://senorlimon.com/",
+          "sede": null
+        },
+        {
+          "url": "https://senorlimon.com/wp-content/uploads/2026/04/ceviche-senor-limon-1.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche amarillo con camote, choclo y hierbas",
+          "pagina": "https://senorlimon.com/cebiches/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fachada ni interior: las únicas fotos de locales (LOCALES-04 a 08 y exec-*) son volantes con teléfonos y texto, excluidas por la regla de textos y precios. Portada descartada (aviso de pedido telefónico). Los platos no son de una sede concreta. Se necesitan fotos reales de un local para cubrir exterior e interior."
+    },
+    "tanta": {
+      "comercio": "Tanta",
+      "sitioWeb": "https://tantaperu.com/",
+      "fotos": [],
+      "notas": "Sin fotos utilizables verificadas. Las fotos de la home y de la carta están alojadas en admin.tantaperu.com, que falla la conexión TLS desde aquí (curl código 35), así que no pude verificar sus URLs y no las incluí. La única foto de local en tantaperu.com (_gatsby San-Miguel.webp, 2048x1365, interior) muestra comensales en primer plano con rostros visibles, excluida por la regla de personas. Los d"
+    },
+    "the market": {
+      "comercio": "The Market",
+      "sitioWeb": "https://theplacetobe.pe/restaurantes/the-market-lima/",
+      "fotos": [
+        {
+          "url": "https://theplacetobe.pe/wp-content/uploads/2025/01/Fotos-Lima-052.webp",
+          "tipo": "plato",
+          "descripcion": "Ensalada verde con pollo, mango y betarraga, con aderezo cremoso",
+          "pagina": "https://theplacetobe.pe/restaurantes/the-market-lima/",
+          "sede": "Miraflores (Hotel Real InterContinental)"
+        },
+        {
+          "url": "https://theplacetobe.pe/wp-content/uploads/2025/01/Fotos-Lima-026.webp",
+          "tipo": "plato",
+          "descripcion": "Mesa de desayuno buffet con huevos, tostadas, panqueques y jugos",
+          "pagina": "https://theplacetobe.pe/restaurantes/the-market-lima/",
+          "sede": "Miraflores (Hotel Real InterContinental)"
+        },
+        {
+          "url": "https://theplacetobe.pe/wp-content/uploads/2025/01/IMG_5867.webp",
+          "tipo": "plato",
+          "descripcion": "Cóctel Moscow Mule en taza de cobre con lima y menta",
+          "pagina": "https://theplacetobe.pe/restaurantes/the-market-lima/",
+          "sede": "Miraflores (Hotel Real InterContinental)"
+        }
+      ],
+      "notas": "No se encontró foto de fachada ni de salón en la página oficial. Descartadas: web-2.webp (banner con precios), Fotos-Lima-108 (es de otro restaurante, Ciro), IHG FOTO-3 y FOTO-4 (pastel y pizza de un artículo que mezcla restaurantes, sin certeza de que sean de The Market), 1-tmktl-min.webp (buffet de 8256 px, sin variante de 800 a 1600 px verificada en la página). Las fotos de Bogotá no aplican a "
+    },
+    "tony roma's": {
+      "comercio": "Tony Roma's",
+      "sitioWeb": "https://www.tonyromas.com.pe/",
+      "fotos": [],
+      "notas": "Sitio bloqueado: www.tonyromas.com.pe y tonyromas.com.pe responden 403 Forbidden a curl, con cabecera de navegador en la segunda prueba. No se intentó eludir el bloqueo. Para este lote hay que revisar la web a mano o con otro acceso."
+    },
+    "trattoria mambrino": {
+      "comercio": "Trattoria Mambrino",
+      "sitioWeb": "https://www.mambrino.com.pe/trattotia-di-mambrino",
+      "fotos": [
+        {
+          "url": "https://framerusercontent.com/images/eHjYIaEnsMSxYO1c1tXBL4eY9oE.png?scale-down-to=1024&width=3840&height=2160",
+          "tipo": "plato",
+          "descripcion": "Platos de pasta, camarones, pizza y cócteles sobre mesa blanca",
+          "pagina": "https://www.mambrino.com.pe/trattotia-di-mambrino",
+          "sede": null
+        }
+      ],
+      "notas": "Solo una foto válida de plato: la variante de 1024 px del CDN de Framer, que es el mismo CDN del propio sitio. No hay fachada ni interior: las imágenes de ambiente disponibles miden 420 px de ancho (menos de 500), o son texto (cartel de La Trattoria con dirección antigua en Manuel Bonilla 106), o muestran comensales en primer plano. Falta confirmar fotos de sedes."
+    },
+    "tunupa cusco 3 al 4": {
+      "comercio": "Tunupa Cusco 3 al 4",
+      "sitioWeb": "https://tunuparestaurantes.com/",
+      "fotos": [
+        {
+          "url": "https://tunuparestaurantes.com/wp-content/uploads/2025/03/tunupa-restaurante-restaurant-cusco-1536x1023.webp",
+          "tipo": "interior",
+          "descripcion": "Salón junto al ventanal, mesas con copas y vista a la calle",
+          "pagina": "https://tunuparestaurantes.com/",
+          "sede": null
+        },
+        {
+          "url": "https://tunuparestaurantes.com/wp-content/uploads/2025/05/Restaurante-Tunupa-Plaza-Armas-Cusco-Bebidas.webp",
+          "tipo": "interior",
+          "descripcion": "Barra con botellas iluminadas y taburetes",
+          "pagina": "https://tunuparestaurantes.com/menu-en/",
+          "sede": null
+        },
+        {
+          "url": "https://tunuparestaurantes.com/wp-content/uploads/2025/05/Tunupa-Plaza-Armas-Cusco-Arbol-Yunza-Postre.webp",
+          "tipo": "plato",
+          "descripcion": "Postre en forma de árbol con helado, chocolate y fresas",
+          "pagina": "https://tunuparestaurantes.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin sede en sedesLima; fotos del local de Cusco (Plaza de Armas). No se encontró foto de fachada/exterior en las páginas revisadas (home, menu-en, discover-cusco). Las fotos de desfile, ceremonia y valle sagrado se descartaron por no ser del local o no ser comida."
+    },
+    "udon asian food": {
+      "comercio": "Udon Asian Food",
+      "sitioWeb": "https://www.udon.pe/",
+      "fotos": [
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/01/udon-jockey-plaza.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada del local en Jockey Plaza con letrero UDON y mesas visibles",
+          "pagina": "https://www.udon.pe/",
+          "sede": "Jockey Plaza"
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/01/beef-yakiudon-udon-peru.jpg",
+          "tipo": "plato",
+          "descripcion": "Yakiudon de res con verduras y cebollín en bowl azul",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/04/tonkotsu-ramen.png",
+          "tipo": "plato",
+          "descripcion": "Tonkotsu ramen con huevo, chashu y hongos shiitake",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/04/gyozas-cerdo.jpg",
+          "tipo": "plato",
+          "descripcion": "Gyozas de cerdo servidas en vaporera de bambú con salsa de soya",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/04/oyako-don.jpg",
+          "tipo": "plato",
+          "descripcion": "Oyako don: pollo, huevo y cebolla sobre arroz",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/04/salmon-avocado-roll.jpg",
+          "tipo": "plato",
+          "descripcion": "Maki de salmón y palta con salsa de soya en plato rectangular",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin foto de interior separada: la única foto del local (fachada) muestra también parte del salón. Se usó la URL original (2884 px) porque la página no ofrece variante más pequeña de esa imagen. Las fotos de platos de 756 px están por debajo del rango 800-1600 pero se incluyen por ser las que usa el sitio."
+    },
+    "up burger": {
+      "comercio": "Up Burger",
+      "sitioWeb": "https://www.upburger.pe/",
+      "fotos": [],
+      "notas": "Sin fotos utilizables. El sitio upburger.pe sirve sus imágenes desde tofuu.getjusto.com (plataforma de pedidos), no desde su dominio. Las imágenes revisadas son banners promocionales de combo con precio, o logos, y se excluyeron. No se encontraron fotos de local ni de platos sin texto. Las enlaces a Rappi y PedidosYa se ignoraron."
+    },
+    "villa chicken": {
+      "comercio": "Villa Chicken",
+      "sitioWeb": "https://villachicken.com.pe/villaweb/",
+      "fotos": [],
+      "notas": "Sin fotos utilizables. Las imágenes del sitio villachicken.com.pe/villaweb son logos, banners promocionales y un marcador de posición gris (700x710). Las miniaturas cart-img miden 170 px. Las demás imágenes salen de portal.villachicken.com.pe, que es un servidor de contenido de la marca y no se usó. Las subpáginas locales y carta no tenían fotos reales."
+    },
+    "yamakawa": {
+      "comercio": "Yamakawa",
+      "sitioWeb": "https://yamakawa.pe/",
+      "fotos": [
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-86541a2376e2.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche nikkei con choclo, camote y algas sobre plato blanco",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-03b234e564a9.png",
+          "tipo": "plato",
+          "descripcion": "Sopa de mariscos con choros y hierbas en bowl de cerámica",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-36cf89e1990e.jpg",
+          "tipo": "plato",
+          "descripcion": "Yuca frita dorada con salsa cremosa de hierbas",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-06f953f6df02.jpg",
+          "tipo": "plato",
+          "descripcion": "Lomo saltado con papas fritas y arroz blanco",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-65bff9dba328.jpg",
+          "tipo": "plato",
+          "descripcion": "Combo chifa con arroz chaufa, ceviche y calamares apanados",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de exterior ni de interior utilizables: la única foto del local (assets/uploads/20261103-7663bb29c5a9.jpg) muestra al personal en primer plano, así que se excluyó. Las URL de platos vienen de los fondos CSS de la página principal (background-image) y tienen 1000 a 1350 px de ancho."
+    },
+    "yunta": {
+      "comercio": "Yunta",
+      "sitioWeb": "https://yuntasurquillo.com/",
+      "fotos": [
+        {
+          "url": "https://yuntasurquillo.com/wp-content/uploads/2024/12/retocada-4.jpg",
+          "tipo": "plato",
+          "descripcion": "Corte de carne a la parrilla con romero y sal gruesa",
+          "pagina": "https://yuntasurquillo.com/",
+          "sede": null
+        },
+        {
+          "url": "https://yuntasurquillo.com/wp-content/uploads/2024/12/retocada-2.jpg",
+          "tipo": "plato",
+          "descripcion": "Dos tragos de pisco en tabla de madera sobre la barra",
+          "pagina": "https://yuntasurquillo.com/",
+          "sede": null
+        },
+        {
+          "url": "https://yuntasurquillo.com/wp-content/uploads/2024/12/retocada-6.jpg",
+          "tipo": "plato",
+          "descripcion": "Trago de pisco con jengibre, menta y lima sobre tabla de madera",
+          "pagina": "https://yuntasurquillo.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de exterior ni de interior utilizables: las fotos del local (presentacion_restaurante, retocada-1, retocada-3 y retocada-5) tienen personas en primer plano y se excluyeron. retocada-7 son botellas de licor, no platos. Las fotos de platos son de 900x1350 px, dentro del rango."
+    },
+    "yuuki": {
+      "comercio": "Yuuki",
+      "sitioWeb": "https://yuuki.pe/",
+      "fotos": [
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-san-isidro-1.webp",
+          "tipo": "exterior",
+          "descripcion": "Fachada de Yuuki con letrero rojo, toldo a rayas y puerta de vidrio",
+          "pagina": "https://yuuki.pe/",
+          "sede": "San Isidro — Av. Dos de Mayo 585"
+        },
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-encalada-1.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mascotas kawaii de gran tamaño y luces de neón",
+          "pagina": "https://yuuki.pe/",
+          "sede": "Surco (Encalada) — Av. Primavera 1551"
+        },
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-encalada-2.webp",
+          "tipo": "interior",
+          "descripcion": "Comensales en mesas del salón con platos y luces de neón",
+          "pagina": "https://yuuki.pe/",
+          "sede": "Surco (Encalada) — Av. Primavera 1551"
+        },
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-surco-1.webp",
+          "tipo": "interior",
+          "descripcion": "Salón naranja con carteles de manga, figuras y comensales",
+          "pagina": "https://yuuki.pe/",
+          "sede": "Surco"
+        },
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-surco-2.webp",
+          "tipo": "interior",
+          "descripcion": "Vitrina con peluches kawaii y pasillo con mesas de madera",
+          "pagina": "https://yuuki.pe/",
+          "sede": "Surco"
+        }
+      ],
+      "notas": "Sin fotos de platos: los menús (MENU-01 a MENU-12) son capturas de carta y se excluyeron; los banners y popups son promociones; las imágenes de pedidos son de PedidosYa (tercero), y se ignoraron. El nombre de archivo local-surco no permite saber si la foto es de Aviación o de Encalada; por eso la sede se dejó como 'Surco'. La foto de la sede Surco (Aviación) del home (yuuki-surco-aviacion.png) es "
+    }
+  }
+}

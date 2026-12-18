@@ -1,0 +1,208 @@
+{
+  "restaurantes": [
+    {
+      "clave": "pollizos",
+      "comercio": "Pollizos",
+      "sitioWeb": "https://pollizos.com/",
+      "sedesLima": [
+        "Miraflores — Av. General Mendiburu 874, Miraflores"
+      ],
+      "cocina": "Pollería moderna de pollo a la brasa con piqueos, pollo frito, sánguches, ensaladas y cócteles de pisco."
+    },
+    {
+      "clave": "popeyes",
+      "comercio": "Popeyes",
+      "sitioWeb": "https://www.popeyes.com.pe/",
+      "sedesLima": [
+        "Centro Cívico — Av. Garcilaso de la Vega N° 1337, Lima",
+        "Real Plaza Pro — Av. Alfredo Mendiola INT. LCN 10, 7042, San Martin de Porres",
+        "Real Plaza Chorrillos — Av. Guardia Civil 1035, Chorrillos",
+        "Strip La Mar — Av. Universitaria Mza. D-6 Lote. 1 Urb Pando, San Miguel",
+        "Metro Canadá — Av. Canadá N°1110, La Victoria",
+        "Magdalena — Av. Javier Prado Oeste 880, Magdalena del Mar",
+        "Larco — Av. José Larco 467, Miraflores",
+        "Real Plaza Primavera — Avenida Angamos Este N 2681, MZ 1, LT B-1, C.H - Torres de Limatambo, San Borja"
+      ],
+      "cocina": "Cadena estadounidense de pollo frito estilo cajún: combos, tenders, alitas, nuggets, sánguches y acompañamientos."
+    },
+    {
+      "clave": "r18 restaurante & bar",
+      "comercio": "R18 Restaurante & Bar",
+      "sitioWeb": "https://r18restaurantebar.pe/",
+      "sedesLima": [
+        "Centro de Lima — Jr. Ica 143 - Centro de Lima"
+      ],
+      "cocina": "Restaurante-bar del Centro de Lima con cocina criolla (lomo saltado, causa, arroz con pollo, seco) y coctelería de autor."
+    },
+    {
+      "clave": "restaurant chifa lung fung",
+      "comercio": "Restaurant Chifa Lung Fung",
+      "sitioWeb": "https://www.lungfung.com.pe/",
+      "sedesLima": [
+        "San Isidro — Av. República de Panamá 3165, San Isidro, Lima"
+      ],
+      "cocina": "Chifa tradicional de San Isidro, de casi 60 años, con cocina cantonesa y chino-peruana clásica."
+    },
+    {
+      "clave": "restaurante zonico by hotel nhow lima",
+      "comercio": "Restaurante Zönico by Hotel nhow Lima",
+      "sitioWeb": "https://zonico.mesa247.pe/",
+      "sedesLima": [
+        "Hotel nhow Lima (piso 3) — Calle Atahualpa No. 155 Miraflores"
+      ],
+      "cocina": "Restaurante de autor del hotel nhow Lima: cocina latinoamericana contemporánea con insumos amazónicos (ceviches de tumbo, cocona)."
+    },
+    {
+      "clave": "salchicheria alemana haus",
+      "comercio": "Salchichería Alemana Haus",
+      "sitioWeb": "https://salchicheriahaus.mesa247.pe/",
+      "sedesLima": [
+        "San Isidro — Calle Pardo & Aliaga 525 - 535, San Isidro"
+      ],
+      "cocina": "Restaurante alemán de la marca de embutidos: salchichas, currywurst, schnitzel, spätzle y fondue, con cervezas."
+    },
+    {
+      "clave": "sapiens",
+      "comercio": "Sapiens",
+      "sitioWeb": "https://sapienslima.com.pe/",
+      "sedesLima": [
+        "San Isidro — Pardo y Aliaga 689, San Isidro, Lima, Perú"
+      ],
+      "cocina": "Cocina de fuego de Jaime Pesaque en San Isidro: carnes, mariscos, pescados y verduras a la brasa y ahumados."
+    },
+    {
+      "clave": "senor limon",
+      "comercio": "Señor Limón",
+      "sitioWeb": "https://senorlimon.com/",
+      "sedesLima": [
+        "San Isidro - Conquistadores — Av. Conquistadores 299, San Isidro",
+        "San Isidro - Prescott 415 — Av. Guillermo Prescott 415, San Isidro",
+        "San Isidro - Prescott 370 — Av. Guillermo Prescott 370, San Isidro",
+        "La Molina - Constructores — Av. Constructores 958, La Molina",
+        "La Molina - Javier Prado — Av. Javier Prado Este 5335, La Molina",
+        "San Miguel - La Mar — Av. La Mar 2311, San Miguel",
+        "San Miguel - Universitaria — Av. Universitaria 722, San Miguel",
+        "Cercado de Lima — Av. Naciones Unidas 1160, Cercado de Lima"
+      ],
+      "cocina": "Cevichería de San Isidro: ceviches, leche de tigre, tiraditos, jalea, pulpo y arroz con mariscos."
+    },
+    {
+      "clave": "tanta",
+      "comercio": "Tanta",
+      "sitioWeb": "https://tantaperu.com/",
+      "sedesLima": [
+        "San Isidro — Pancho Fierro 115, San Isidro",
+        "Miraflores — Av. Vasco Núñez de Balboa 660, Miraflores",
+        "Larcomar — Malecón de la Reserva 610, Miraflores",
+        "Rambla — Jirón Carpaccio 290, San Borja",
+        "Jockey Plaza — CC Jockey Plaza - Local R01, Surco",
+        "El Polo — El Polo 695, Surco",
+        "Chacarilla — Prol. Primavera 698, Surco",
+        "San Miguel — CC Plaza San Miguel, Local 256"
+      ],
+      "cocina": "Cadena de Gastón Acurio de cocina peruana casera y moderna: criollos, piqueos, sánguches, desayunos, postres y bar."
+    },
+    {
+      "clave": "the market",
+      "comercio": "The Market",
+      "sitioWeb": "https://theplacetobe.pe/restaurantes/the-market-lima/",
+      "sedesLima": [
+        "Miraflores (Hotel Real InterContinental Lima Miraflores) — Malecón de la Reserva No. 751 y 767 (tercer piso), Miraflores, Lima."
+      ],
+      "cocina": "Restaurante del InterContinental Miraflores: cocina internacional y peruana tipo 'arma tu plato', con buffet de desayuno y temáticos."
+    },
+    {
+      "clave": "tony roma's",
+      "comercio": "Tony Roma's",
+      "sitioWeb": "https://www.tonyromas.com.pe/",
+      "sedesLima": [
+        "Miraflores — Av. General Mendiburu 1007, Miraflores"
+      ],
+      "cocina": "Cadena estadounidense famosa por sus costillas BBQ baby back y aros de cebolla; también carnes, mariscos y hamburguesas."
+    },
+    {
+      "clave": "trattoria mambrino",
+      "comercio": "Trattoria Mambrino",
+      "sitioWeb": "https://www.mambrino.com.pe/trattotia-di-mambrino",
+      "sedesLima": [
+        "San Isidro — Av. Pardo y Aliaga 656, San Isidro",
+        "Miraflores (Larcomar) — CC Larcomar, Malecón de la Reserva 610",
+        "Surco (Jockey Plaza) — CC Jockey Plaza, Av. Javier Prado Este 4200"
+      ],
+      "cocina": "Trattoria italiana clásica con pastas caseras y ñoquis, en San Isidro, Larcomar y Jockey Plaza."
+    },
+    {
+      "clave": "tunupa cusco 3 al 4",
+      "comercio": "Tunupa Cusco 3 al 4",
+      "sitioWeb": "https://tunuparestaurantes.com/",
+      "sedesLima": [],
+      "cocina": "Restaurante cusqueño frente a la Plaza de Armas: cocina peruana y novoandina, con buffet y carta y show folclórico."
+    },
+    {
+      "clave": "udon asian food",
+      "comercio": "Udon Asian Food",
+      "sitioWeb": "https://www.udon.pe/",
+      "sedesLima": [
+        "Jockey Plaza — Jockey Plaza Av. Javier Prado Este 4200, Santiago de Surco 15023, Perú"
+      ],
+      "cocina": "Cadena española de noodles asiáticos: udon, ramen, yakisoba, izakayas y platos de arroz, en el Jockey Plaza."
+    },
+    {
+      "clave": "up burger",
+      "comercio": "Up Burger",
+      "sitioWeb": "https://www.upburger.pe/",
+      "sedesLima": [
+        "Plaza San Miguel — Plaza San Miguel",
+        "Mega Plaza — Mega Plaza",
+        "Jockey Plaza — Jockey Plaza"
+      ],
+      "cocina": "Hamburguesería limeña de smash burgers de res artesanal, sánguches de pollo, papas y milkshakes."
+    },
+    {
+      "clave": "villa chicken",
+      "comercio": "Villa Chicken",
+      "sitioWeb": "https://villachicken.com.pe/villaweb/",
+      "sedesLima": [
+        "San Borja — AV. AVIACIÓN 2752",
+        "Surco El Polo — AV. EL POLO 245",
+        "Surco Doña Rosa — CALLE DOÑA ROSA 144",
+        "Miraflores — CALLE DOS DE MAYO 618",
+        "Jesús María Mariátegui — AV. MARIÁTEGUI 912",
+        "Cercado de Lima — JR. ICA 157",
+        "Magdalena — AV JAVIER PRADO OESTE 410, MAGDALENA DEL MAR 15076",
+        "San Miguel — AV. LA MAR 2251"
+      ],
+      "cocina": "Cadena de pollo a la leña/brasa con parrillas y acompañamientos, en Lima, Ica y Tarapoto."
+    },
+    {
+      "clave": "yamakawa",
+      "comercio": "Yamakawa",
+      "sitioWeb": "https://yamakawa.pe/",
+      "sedesLima": [
+        "Miraflores — Ca. Arica 125, Miraflores 15074, Miraflores, Lima",
+        "Pueblo Libre — Av. José Leguía y Meléndez 1099a, Pueblo Libre 15084, Pueblo Libre, Lima"
+      ],
+      "cocina": "Cevichería nikkei desde 1969: ceviches, tiraditos, pescados y mariscos con sazón japonesa-peruana."
+    },
+    {
+      "clave": "yunta",
+      "comercio": "Yunta",
+      "sitioWeb": "https://yuntasurquillo.com/",
+      "sedesLima": [
+        "Surquillo — Av. Santa Rosa 345 – Surquillo"
+      ],
+      "cocina": "Parrilla de Surquillo con cortes premium a la brasa (tomahawk, entraña, picanha), pastas y coctelería."
+    },
+    {
+      "clave": "yuuki",
+      "comercio": "Yuuki",
+      "sitioWeb": "https://yuuki.pe/",
+      "sedesLima": [
+        "Surco (Aviación) — Av. Aviación 4839",
+        "San Isidro — Av. Dos de Mayo 585",
+        "Surco (Encalada) — Av. Primavera 1551"
+      ],
+      "cocina": "Restaurante panasiático: platos japoneses, coreanos, tailandeses y vietnamitas como bentos, makis, ramen, bibimbap y tteokbokki."
+    }
+  ]
+}

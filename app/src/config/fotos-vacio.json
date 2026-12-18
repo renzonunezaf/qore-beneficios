@@ -1,0 +1,6 @@
+{
+  "$comentario": "Respaldo cuando aún no existe data/enriquecido/fotos.json (ver npm run fotos:unir).",
+  "generadoEn": null,
+  "metodo": null,
+  "restaurantes": {}
+}

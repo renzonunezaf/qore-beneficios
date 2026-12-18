@@ -1,0 +1,208 @@
+{
+  "restaurantes": [
+    {
+      "clave": "la bodega de la trattoria",
+      "comercio": "La Bodega de la Trattoria",
+      "sitioWeb": "https://mambrino.com.pe/bodega-de-la-trattoria",
+      "sedesLima": [
+        "General Borgoño (Miraflores) — Av. General Borgoño 784",
+        "Bodega Armendáriz (Miraflores) — Av. Armendáriz 299",
+        "Bodega Dos de Mayo (San Isidro) — Av. Dos de Mayo 715",
+        "Bodega La Rambla (San Borja) — CC. La Rambla, Jr. Carpaccio 251 (cruce con Morelli)",
+        "Bodega Real Plaza Primavera (San Borja) — CC. Real Plaza Primavera, Av. Angamos Este 2681",
+        "Bodega Primavera (Surco) — Av. Primavera 712",
+        "Bodega Jockey Plaza (Surco) — CC. Jockey Plaza Boulevard",
+        "San Miguel — CC. Plaza San Miguel, Av. La Marina 2000"
+      ],
+      "cocina": "Cadena de cocina italiana moderna e informal: pastas, pizzas, carnes, hamburguesas y ensaladas."
+    },
+    {
+      "clave": "la bonbonniere",
+      "comercio": "La Bonbonniere",
+      "sitioWeb": "https://www.labonbonniere.pe/",
+      "sedesLima": [
+        "San Isidro — Calle Burgos 415 (primer piso)",
+        "C.C. Larcomar, Miraflores — Malecón de la Reserva 610"
+      ],
+      "cocina": "Café restaurante limeño: carta amplia de platos peruanos e internacionales (lomo saltado, pastas), desayunos y postres."
+    },
+    {
+      "clave": "la cabrera",
+      "comercio": "La Cabrera",
+      "sitioWeb": "https://lacabreraperu.com/",
+      "sedesLima": [
+        "Miraflores — Calle Enrique Palacios 140",
+        "Surco — El Polo 284, Urb. Monterrico"
+      ],
+      "cocina": "Parrilla argentina de origen porteño: cortes de carne (entraña, ojo de bife), guarniciones y vinos."
+    },
+    {
+      "clave": "la crocante",
+      "comercio": "La Crocante",
+      "sitioWeb": "https://www.lacrocante.com/",
+      "sedesLima": [
+        "Tienda Miraflores",
+        "Tienda San Isidro",
+        "Tienda Chacarilla (Surco)"
+      ],
+      "cocina": "Pastelería y bodega gourmet: galletas, brownies, cheesecakes, quiches y pastelería salada."
+    },
+    {
+      "clave": "la cuadra de salvador",
+      "comercio": "La Cuadra de Salvador",
+      "sitioWeb": "https://lacuadradesalvador.pe/",
+      "sedesLima": [
+        "Barranco — Jirón Centenario 105",
+        "San Isidro — Santa Luisa 265",
+        "Chacarilla — Av. Primavera 1053",
+        "La Molina — Av. Javier Prado 5850"
+      ],
+      "cocina": "Steakhouse peruano con carnes importadas y maduradas, anticuchos y algunos platos criollos."
+    },
+    {
+      "clave": "la nacional",
+      "comercio": "La Nacional",
+      "sitioWeb": "https://lanacional.pe/",
+      "sedesLima": [
+        "La Mar – Miraflores",
+        "Chacarilla",
+        "Puruchuco",
+        "La Rambla",
+        "Santa Anita",
+        "MegaPlaza"
+      ],
+      "cocina": "Cadena limeña de cocina criolla contemporánea: clásicos peruanos con técnicas modernas y coctelería peruana."
+    },
+    {
+      "clave": "la picada ceviche",
+      "comercio": "La Picada Ceviche",
+      "sitioWeb": "https://lapicadacebicheria.com/",
+      "sedesLima": [
+        "Surco · Valle Hermoso — Calle Los Laureles 165, Urb. Valle Hermoso, Santiago de Surco",
+        "Magdalena — Calle Flora Tristán 574, Magdalena del Mar"
+      ],
+      "cocina": "Cebichería: cebiches, tiraditos, causa de pulpo, tacu tacu de mariscos, leche de tigre y chicharrón de langostinos."
+    },
+    {
+      "clave": "la piccolina",
+      "comercio": "La Piccolina",
+      "sitioWeb": "https://www.trattorialapiccolina.pe/",
+      "sedesLima": [
+        "Simón Salguero — Calle Simón Salguero 625 (Santiago de Surco)",
+        "La Encalada — Av. La Encalada 895 (Santiago de Surco)",
+        "Chacarilla — Jr. Monterrey 269 (Santiago de Surco)",
+        "San Borja — Calle Morelli 235 · frente a La Rambla",
+        "San Isidro — Av. Camino Real 141"
+      ],
+      "cocina": "Cadena de trattorias ítalo-peruanas: pizzas artesanales, pastas y platos italianos con toques peruanos."
+    },
+    {
+      "clave": "la plaza bar & grill by casa andina",
+      "comercio": "La Plaza Bar & Grill by Casa Andina",
+      "sitioWeb": "https://www.casa-andina.com/es/restaurantes/la-plaza-bar-and-grill",
+      "sedesLima": [
+        "San Isidro (Casa Andina Premium San Isidro) — Amador Merino Reyna 320, San Isidro",
+        "Miraflores — Calle Schell 452, Miraflores"
+      ],
+      "cocina": "Restaurante-bar de los hoteles Casa Andina: piqueos, hamburguesas, platos peruanos (lomo saltado) e internacionales y tragos."
+    },
+    {
+      "clave": "la plazita",
+      "comercio": "La Plazita",
+      "sitioWeb": "https://laplazita.pe/",
+      "sedesLima": [
+        "Miraflores — San Fernando 380, Miraflores",
+        "La Molina"
+      ],
+      "cocina": "Restaurante ecléctico con terraza en Miraflores: ceviche, causa, carpaccio, vitello tonnato, ensaladas, fondos y cócteles."
+    },
+    {
+      "clave": "la vaca loca",
+      "comercio": "La Vaca Loca",
+      "sitioWeb": "https://lavacaloca.pe/",
+      "sedesLima": [
+        "Miraflores — Av. Santa Cruz N° 900, Miraflores, Lima"
+      ],
+      "cocina": "Parrilla de cortes argentinos y americanos con guarniciones, pastas, ensaladas, vinos y postres; hoy en Av. Santa Cruz 900, Miraflores."
+    },
+    {
+      "clave": "longhorn grill & drinks",
+      "comercio": "LongHorn Grill & Drinks",
+      "sitioWeb": "https://www.longhorn.com.pe/",
+      "sedesLima": [],
+      "cocina": "Cadena peruana de parrillas en malls: parrilladas, costillas BBQ, bifes, chuletas, pastas y coctelería."
+    },
+    {
+      "clave": "lucio caffe",
+      "comercio": "Lucio Caffé",
+      "sitioWeb": "https://www.mambrino.com.pe/lucio-cafe",
+      "sedesLima": [
+        "Lucio Armendáriz (Miraflores) — Av. Armendáriz 215",
+        "Lucio Angamos (Miraflores) — Av. Angamos 1095, Cruce con Av. Santa Cruz",
+        "Lucio 28 de Julio (Miraflores) — Strip Mall El Paso 28 de Julio 2do nivel, Cruce Av. Paseo de la República con Av. 28 de Julio",
+        "Lucio Larcomar (Miraflores) — CC Larcomar, Malecón de la reserva 610",
+        "Lucio Dos de Mayo (San Isidro) — Av. Dos de Mayo 694",
+        "Lucio Real Plaza Primavera (San Borja) — CC. Real Plaza Primavera, Av. Angamos Este 2681",
+        "Lucio Caminos del Inca (Surco) — Av. Caminos del Inca 1320",
+        "Lucio Primavera (Surco) — Av. Primavera 712"
+      ],
+      "cocina": "Cadena de cafeterías-panadería: desayunos, sándwiches, ensaladas, pastas ligeras, menú de almuerzo, jugos y postres."
+    },
+    {
+      "clave": "macchia",
+      "comercio": "Macchia",
+      "sitioWeb": "https://macchia.pe/",
+      "sedesLima": [
+        "Miraflores — Av. Benavides 2059, Miraflores, Lima - Perú"
+      ],
+      "cocina": "Dulcería-café en Miraflores y San Isidro: tortas, mini tortas, brownies, alfajores, opciones saladas y café."
+    },
+    {
+      "clave": "maki lovers",
+      "comercio": "Maki Lovers",
+      "sitioWeb": "https://www.makilovers.pe/",
+      "sedesLima": [
+        "Carabayllo",
+        "Comas",
+        "Pro (Los Olivos)"
+      ],
+      "cocina": "Cadena de Lima Norte de makis fríos y calientes, sushi y ramen de estilo nikkei."
+    },
+    {
+      "clave": "masa sobre mesa",
+      "comercio": "Masa Sobre Mesa",
+      "sitioWeb": "https://masasobremesa.com/",
+      "sedesLima": [
+        "Miraflores — Arica 399, Miraflores"
+      ],
+      "cocina": "Pizzería en Miraflores con pizzas creativas de sabores peruanos y clásicos para compartir, más postres como bomba de pistacho."
+    },
+    {
+      "clave": "mattoni",
+      "comercio": "Mattoni",
+      "sitioWeb": "https://mattoni.com.pe/",
+      "sedesLima": [
+        "Mattoni Miraflores — Av. Santa Cruz 1310, Miraflores 15074, Lima, Perú"
+      ],
+      "cocina": "Restaurante italiano y market en Miraflores: pastas frescas, lasaña, pan de masa madre, carnes, postres y helados artesanales."
+    },
+    {
+      "clave": "mercado 28",
+      "comercio": "Mercado 28",
+      "sitioWeb": "https://www.mercado28.pe/",
+      "sedesLima": [
+        "Mercado 28 Miraflores — Av Vasco Nuñez de Balboa 755 (con 28 de Julio), Segundo Piso, Miraflores, Lima"
+      ],
+      "cocina": "Food hall en Miraflores con puestos de comida peruana, cebiches, sushi, hamburguesas, poke, tacos, shawarma, postres y bar."
+    },
+    {
+      "clave": "mesa de piedra restaurante cultural",
+      "comercio": "Mesa de Piedra Restaurante Cultural",
+      "sitioWeb": "https://www.mesadepiedra.com/",
+      "sedesLima": [
+        "Mesa de Piedra Cieneguilla — Km 27.5 de la carretera Lima - Huarochirí, Cieneguilla"
+      ],
+      "cocina": "Restaurante campestre en Cieneguilla de comida peruana y andina: pachamanca, cuy, camarones de río y picarones."
+    }
+  ]
+}

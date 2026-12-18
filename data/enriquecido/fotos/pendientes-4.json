@@ -1,0 +1,201 @@
+{
+  "restaurantes": [
+    {
+      "clave": "mumis arequipa",
+      "comercio": "Mumis Arequipa",
+      "sitioWeb": "https://mumis.pe/",
+      "sedesLima": [],
+      "cocina": "Osteria de pasta artesanal con sabores arequipeños (cappelletti de rocoto, ñoquis con ocopa) y cócteles."
+    },
+    {
+      "clave": "nanka",
+      "comercio": "Nanka",
+      "sitioWeb": "https://www.nanka.pe/",
+      "sedesLima": [
+        "Nanka San Isidro — Ca. Manuel Bañón 260, San Isidro"
+      ],
+      "cocina": "Restaurante de fusión con insumos orgánicos: platos peruanos (lomo saltado, arroz con pato, cebiche) junto a pizzas y pulpo."
+    },
+    {
+      "clave": "nau",
+      "comercio": "Nau",
+      "sitioWeb": "https://theplacetobe.pe/restaurantes/nau-nikkei-rooftop/",
+      "sedesLima": [
+        "NAU Nikkei Rooftop (Real InterContinental Lima Miraflores, piso 21) — Malecón de la Reserva No. 751 y 767 (piso 21), Miraflores, Lima."
+      ],
+      "cocina": "Rooftop nikkei del InterContinental Lima Miraflores: sushi, sashimi, rolls nikkei y cebiche con coctelería."
+    },
+    {
+      "clave": "nina",
+      "comercio": "NINA",
+      "sitioWeb": "https://theplacetobe.pe/restaurantes/nina-lima/",
+      "sedesLima": [
+        "NINA (Hotel Indigo Lima Miraflores) — Calle Alcanfores 1332 (primer piso), Miraflores, Lima."
+      ],
+      "cocina": "Restaurante de cocina peruana en Miraflores (Hotel Indigo): arroz con pato, ají de gallina y cócteles de autor."
+    },
+    {
+      "clave": "norkys",
+      "comercio": "Norkys",
+      "sitioWeb": "https://www.norkys.pe/",
+      "sedesLima": [
+        "Norkys Panamá — Av. Republica de Panama Nro. 6488 Urb. San Antonio, Miraflores",
+        "Norkys Viñedos — Av. Los Proceres Nro. 1084 (Hipermercados Tottus - Los Viñedos), Santiago de Surco",
+        "Norkys Bolichera — Av. Los Proceres Nro. 203 Urb. Los Proceres, Santiago de Surco",
+        "Norkys Lince — Av. Arequipa Nro. 2299, Lince",
+        "Norkys Aviación 29 — Av. Aviacion Nro. 2968 Urb. San Borja Sur, San Borja",
+        "Norkys Marina 17 — Av. La Marina Nro. 1705 Urb. San Miguel de Campillo, San Miguel",
+        "Norkys Molina — Av. Los Constructores Nro. 174 Urb. El Sol, La Molina",
+        "Norkys Salaverry — Av. General Felipe Salaverry Nro. 943, Jesús María"
+      ],
+      "cocina": "Cadena nacional de pollerías: pollo a la brasa con papas fritas, parrillas y algunos platos criollos."
+    },
+    {
+      "clave": "nt taco",
+      "comercio": "NT Taco",
+      "sitioWeb": "https://noritaco.com/lima/",
+      "sedesLima": [
+        "NT Taco Miraflores — Av. Santa Cruz 855"
+      ],
+      "cocina": "Nikkei casual y callejero en Miraflores: nori tacos, hand rolls, nigiris, onigiris, gyozas y bowls."
+    },
+    {
+      "clave": "olivar bistro by sonesta hotel miraflores",
+      "comercio": "Olivar Bistro by Sonesta Hotel Miraflores",
+      "sitioWeb": "https://www.sonestamiraflores.com/restaurantes",
+      "sedesLima": [
+        "El Olivar Bistró – Bar (Sonesta Hotel Miraflores, primer piso) — Calle Alcanfores 290 Miraflores, Lima, Perú"
+      ],
+      "cocina": "Bistró-bar del hotel Sonesta Miraflores (El Olivar Bistró Bar), con desayunos y cocina de hotel."
+    },
+    {
+      "clave": "oliver",
+      "comercio": "Oliver",
+      "sitioWeb": "https://www.mambrino.com.pe/oliver",
+      "sedesLima": [
+        "Oliver Miraflores — Strip Mall El Paso 28 de Julio, 2do nivel, cruce de Av. Paseo de la República con Av. 28 de Julio",
+        "Oliver Independencia (Mega Plaza) — CC Mega Plaza, 2do nivel, Av. Alfredo Mendiola 3698"
+      ],
+      "cocina": "Bistró casual de estilo americano y cosmopolita: costillas, hamburguesas, pastas, lomo saltado, menú ejecutivo y tragos."
+    },
+    {
+      "clave": "ozu asian & peruvian cuisine",
+      "comercio": "Ozu Asian & Peruvian Cuisine",
+      "sitioWeb": "https://ozu-nikkei-thai-cuisine.cluvi.pe/",
+      "sedesLima": [
+        "Ozu Surco — Av. Alfredo Benavides 4862, Santiago de Surco"
+      ],
+      "cocina": "Fusión asiático-peruana en Surco: platos thai y chinos (parrilla thai, wantanes) más makis nikkei."
+    },
+    {
+      "clave": "panchita",
+      "comercio": "Panchita",
+      "sitioWeb": "https://www.panchita.pe/",
+      "sedesLima": [
+        "Panchita Miraflores — Calle 2 de Mayo 298, Miraflores, Lima.",
+        "Panchita Chacarilla — Av. Primavera 557, San Borja, Lima."
+      ],
+      "cocina": "Restaurante criollo de Gastón Acurio en Miraflores: anticuchos, lomo saltado, cuy, papa rellena, piqueos y picarones."
+    },
+    {
+      "clave": "papa johns",
+      "comercio": "Papa Johns",
+      "sitioWeb": "https://www.papajohns.com.pe/",
+      "sedesLima": [
+        "Papa Johns Espinar — Av. Comandante Espinar 294, Miraflores, Miraflores, Lima, Lima, 150122, PE",
+        "Benavides 2019 — Av. Benavides 2019, Miraflores, Lima, Lima, 150122, PE",
+        "Jesús María — Av. Guiseppi Garibaldi 393, Jesus maria, Lima, Lima, 150113, PE",
+        "Benavides 4951 — Av. Benavides 4951, Urb. Las Gardenias, Santiago de surco, Lima, Lima, 150140, PE",
+        "(7138) Aramburú — Av. Aramburú 855, San isidro, Lima, Lima, 150131, PE",
+        "Marina 2372 — Av. La Marina 2372, San miguel, Lima, Lima, 150136, PE",
+        "Aviación San Borja — Av. Aviación 3364 Urb. Las Magnolias, San borja, Lima, Lima, 150130, PE",
+        "(7128) Barranco — Av. Pedro de Osma 108, Barranco, Lima, Lima, 150104, PE"
+      ],
+      "cocina": "Cadena estadounidense de pizzas para delivery, recojo y salón, con decenas de locales en Lima y provincias."
+    },
+    {
+      "clave": "papacho's",
+      "comercio": "Papacho's",
+      "sitioWeb": "https://papachos.com/",
+      "sedesLima": [
+        "Papacho's Salaverry — CC Real Plaza Salaverry"
+      ],
+      "cocina": "Hamburguesería del Grupo Acurio con burgers 'peruanizadas', sánguches, nachos, chaufa y papas."
+    },
+    {
+      "clave": "pasion ceviche",
+      "comercio": "Pasión Ceviche",
+      "sitioWeb": "https://pasionceviche.com/home",
+      "sedesLima": [
+        "Pasión Ceviche San Isidro — C. Armando Blondet 250, San Isidro 15073, Perú"
+      ],
+      "cocina": "Cevichería de San Isidro: ceviches, leche de tigre, arroz con mariscos, pulpo al olivo y platos criollos como arroz con pato."
+    },
+    {
+      "clave": "pescados capitales",
+      "comercio": "Pescados Capitales",
+      "sitioWeb": "https://pescadoscapitales.com/",
+      "sedesLima": [
+        "Pescados Capitales Miraflores — Av. Mariscal La Mar 1337 Miraflores, Lima",
+        "Pescados Capitales Chacarilla — Av. Primavera 1065 Chacarilla, San Borja, Lima"
+      ],
+      "cocina": "Cevichería de Miraflores y Chacarilla: ceviches, tiraditos, causas, chupe, jaleas y parrillas/ahumados marinos."
+    },
+    {
+      "clave": "piadineria",
+      "comercio": "Piadineria",
+      "sitioWeb": "https://www.lapiadineria.pe/",
+      "sedesLima": [
+        "La Piadineria San Isidro — Calle Santo Toribio Via Central 163, San Isidro (Lima)"
+      ],
+      "cocina": "Local de piadinas italianas (pan plano relleno, p. ej. de salmón) para comer al paso o llevar, en San Isidro."
+    },
+    {
+      "clave": "picnic",
+      "comercio": "Picnic",
+      "sitioWeb": "https://www.rafaelosterling.pe/picnic",
+      "sedesLima": [
+        "Picnic San Isidro — Tudela y Varela 191 San Isidro, Lima 15073, Perú"
+      ],
+      "cocina": "Restaurante de comfort food global en San Isidro: Korean fried chicken, spaghetti con albóndigas, schnitzel, ceviche y postres."
+    },
+    {
+      "clave": "pizza hut",
+      "comercio": "Pizza Hut",
+      "sitioWeb": "https://www.pizzahut.com.pe/",
+      "sedesLima": [
+        "PH 21 Larcomar — Malecon De La Reserva 610 Tienda 235",
+        "PH 01 Espinar — Calle 2 De Mayo N° 794",
+        "PHD 14 La Merced — Av. Benavides 2192 Cruce Con Av. La Merced - Miraflores",
+        "PHD 12 Aramburú — Av. Aramburú 804",
+        "PH 14 Jockey Plaza FC — Av. Javier Prado Este 4200, Jockey Plaza (Segundo piso)",
+        "PH 64 Real Plaza Salaverry — Av. General Felipe Salaverry N° 2370",
+        "PH 06 Plaza San Miguel — Av. La Marina 2010",
+        "PH 24 Mega Plaza — Av. Alfredo Mendiola CC Mega Plaza 3698"
+      ],
+      "cocina": "Cadena estadounidense de pizzas (pan pizza, combos, pastas y postres) con salón y delivery en todo el Perú."
+    },
+    {
+      "clave": "pizzarte",
+      "comercio": "Pizzarte",
+      "sitioWeb": "https://pizzarte.pe/",
+      "sedesLima": [
+        "Pizzarte Mariscal La Mar — Av. Mariscal la Mar 1172 Miraflores",
+        "Pizzarte Alcanfores — Calle Alcanfores 425 Miraflores",
+        "Pizzarte Punta Hermosa — Isla Ballesta 527 Punta Hermosa"
+      ],
+      "cocina": "Pizzería artesanal en Miraflores (Av. Mariscal La Mar y Calle Alcanfores): variedad de pizzas, también veganas, y algunas pastas."
+    },
+    {
+      "clave": "poke boss",
+      "comercio": "Poke Boss",
+      "sitioWeb": "https://www.pokeboss.pe/",
+      "sedesLima": [
+        "San Isidro (Plaza República) — Calle República de Colombia 717, San Isidro",
+        "Miraflores — Calle Grimaldo del Solar 247, Tda. 108, Miraflores",
+        "Surco (CC El Polo 2) — Av. El Polo 670, Surco"
+      ],
+      "cocina": "Poke bowls hawaianos con toques peruanos: bases, proteínas, vegetales, frutas, salsas y toppings; formato rápido."
+    }
+  ]
+}

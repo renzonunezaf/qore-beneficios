@@ -3,8 +3,15 @@
   gap: var(--e-2);
 }
 
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-2) var(--e-4);
+}
+
 .boton {
   justify-self: start;
+  text-decoration: none;
   display: inline-flex;
   align-items: center;
   gap: 5px;

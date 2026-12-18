@@ -63,6 +63,7 @@ export const TEXTOS_DETALLE = {
     fotos: {
       ver: 'Ver fotos',
       ocultar: 'Ocultar fotos',
+      todasEnMaps: 'Más fotos en Google Maps (exterior, interior, comida)',
       autor: 'Foto',
       alt: (local: string, n: number) => `Foto ${n} de ${local}`,
       error: 'No se pudieron cargar las fotos. Puede que se haya alcanzado el tope diario; mañana vuelven. Mientras tanto, usa "Cómo llegar".',
@@ -70,6 +71,18 @@ export const TEXTOS_DETALLE = {
     },
     atribucion: 'Dirección, horario y calificación: Google Maps. Las distancias son en línea recta.',
     aviso: 'Verifica que el local sea el correcto: los resultados vienen de una búsqueda por nombre.',
+  },
+  fotosLocal: {
+    titulo: 'Fotos del local',
+    todas: 'Todas',
+    tipos: { exterior: 'Exterior', interior: 'Interior', plato: 'Platos' },
+    fuente: 'Fotos del sitio oficial de',
+    ampliar: (descripcion: string) => `Ampliar: ${descripcion}`,
+    verEnSitio: 'Ver en el sitio oficial',
+    cerrar: 'Cerrar',
+    anterior: 'Foto anterior',
+    siguiente: 'Foto siguiente',
+    posicion: (i: number, n: number) => `${i} de ${n}`,
   },
   contacto: {
     titulo: 'Carta y contacto',

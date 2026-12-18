@@ -93,9 +93,13 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
    - `npm run cartas:descargar -- --todas` revisa todas y guarda una versión nueva de las que
      cambiaron (las anteriores se conservan).
    - En la ficha, en desarrollo, el botón **Actualizar copia** revisa una sola.
-6. **Imagen para compartir:** `npm run imagen-compartir` la regenera con las cifras del nuevo
+6. **Fotos del local de los restaurantes nuevos** (del sitio oficial, enlazadas, no copiadas):
+   `npm run fotos:pendientes -- 5`, investigar con agentes (`resultado-N.json`) y
+   `npm run fotos:unir`, que comprueba que cada enlace siga cargando. Nunca fotos de Google
+   Maps, redes sociales ni delivery.
+7. **Imagen para compartir:** `npm run imagen-compartir` la regenera con las cifras del nuevo
    catálogo (`public/compartir.jpg`).
-7. **Revisar** la app en http://localhost:5173 y **publicar** con `git push`.
+8. **Revisar** la app en http://localhost:5173 y **publicar** con `git push`.
 
 ## Comandos
 
@@ -112,6 +116,8 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
 | `npm run contactos:pendientes [-- N]` | Restaurantes de Lima sin carta/contactos investigados |
 | `npm run contactos:unir` | Valida y une carta y contactos |
 | `npm run cartas:descargar [-- --todas \| --clave "<clave>"]` | Copias locales de las cartas |
+| `npm run fotos:pendientes [-- N]` | Restaurantes con sitio web sin fotos del local investigadas |
+| `npm run fotos:unir [-- --sin-red]` | Valida, comprueba y une las fotos del local |
 | `npm run imagen-compartir` | Imagen de vista previa para compartir el enlace (WhatsApp) |
 
 ## Datos

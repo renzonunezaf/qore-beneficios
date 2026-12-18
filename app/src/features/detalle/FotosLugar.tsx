@@ -3,7 +3,7 @@
  * es una consulta con tope diario). Se muestran con sus autores, como exige Google.
  */
 import { useState } from 'react';
-import { Images } from 'lucide-react';
+import { ExternalLink, Images } from 'lucide-react';
 import { CLAVE_PLACES, PLACES } from '@/config/places';
 import { TEXTOS_DETALLE } from '@/config/detalle';
 import { urlFoto } from '@/lib/places';
@@ -20,10 +20,19 @@ export function FotosLugar({ lugar }: { lugar: Lugar }) {
 
   return (
     <div className={estilos.fotos}>
-      <button type="button" className={estilos.boton} onClick={() => setAbierto(!abierto)} aria-expanded={abierto}>
-        <Images size={14} aria-hidden />
-        {abierto ? T.ocultar : `${T.ver} (${fotos.length})`}
-      </button>
+      <div className={estilos.botones}>
+        <button type="button" className={estilos.boton} onClick={() => setAbierto(!abierto)} aria-expanded={abierto}>
+          <Images size={14} aria-hidden />
+          {abierto ? T.ocultar : `${T.ver} (${fotos.length})`}
+        </button>
+        {/* En Google Maps las fotos se separan en Exterior, Interior y Comida. */}
+        {lugar.urlMaps && (
+          <a className={estilos.boton} href={lugar.urlMaps} target="_blank" rel="noreferrer">
+            {T.todasEnMaps}
+            <ExternalLink size={12} aria-hidden />
+          </a>
+        )}
+      </div>
       {abierto &&
         (fallidas >= fotos.length ? (
           <p className={estilos.error}>{T.error}</p>

@@ -20,6 +20,7 @@ import { CabeceraDetalle } from './CabeceraDetalle';
 import { SeccionDonde } from './SeccionDonde';
 import { SeccionCondiciones, SeccionDescuento, SeccionLetraPequena, SeccionRestricciones } from './SeccionesCondiciones';
 import { SeccionCartaContacto } from './SeccionCartaContacto';
+import { SeccionFotosLocal } from './SeccionFotosLocal';
 import { SeccionAlertas, SeccionPago, SeccionVigencia } from './SeccionesLaterales';
 import estilos from './PaginaDetalle.module.css';
 
@@ -28,12 +29,13 @@ const ORDEN = {
   descuento: 1,
   vigencia: 2,
   letraPequena: 3,
-  cartaContacto: 4,
-  donde: 5,
-  restricciones: 6,
-  pago: 7,
-  alertas: 8,
-  condiciones: 9,
+  fotos: 4,
+  cartaContacto: 5,
+  donde: 6,
+  restricciones: 7,
+  pago: 8,
+  alertas: 9,
+  condiciones: 10,
 } as const;
 
 export function PaginaDetalle() {
@@ -76,6 +78,7 @@ export function PaginaDetalle() {
       <div className={estilos.columnas}>
         <div className={estilos.principal}>
           <SeccionDescuento beneficio={b} orden={ORDEN.descuento} />
+          <SeccionFotosLocal beneficio={b} orden={ORDEN.fotos} />
           {conFicha && <SeccionLetraPequena beneficio={b} orden={ORDEN.letraPequena} />}
           {conFicha && <SeccionRestricciones beneficio={b} orden={ORDEN.restricciones} />}
           {conFicha && <SeccionCondiciones beneficio={b} orden={ORDEN.condiciones} />}

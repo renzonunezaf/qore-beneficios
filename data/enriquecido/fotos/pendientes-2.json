@@ -1,0 +1,228 @@
+{
+  "restaurantes": [
+    {
+      "clave": "don belisario",
+      "comercio": "Don Belisario",
+      "sitioWeb": "https://www.donbelisario.com.pe/",
+      "sedesLima": [
+        "Larco (Miraflores) — Av. Larco 469, Miraflores (Frente a la Municipalidad de Miraflores)",
+        "Alcanfores (Miraflores) — Av. Benavides con Alcanfores, Miraflores (frente al Casino Fiesta)",
+        "Surco (Av. Aviación) — Av. Aviación 5051, Santiago de Surco 15038",
+        "Real Plaza Salaverry — Av. Salaverry 2370, Jesús María (C.C. Real Plaza Salaverry)",
+        "Plaza Lima Norte — Av. Alfredo Mendiola 1400, Independencia 15311 (C.C. Plaza Lima Norte)",
+        "Real Plaza Pro — Av. Alfredo Mendiola 7042, San Martín de Porres 15304 (C.C. Real Plaza Pro)",
+        "Real Plaza Puruchuco — Av. Nicolas Ayllon N° 4770, Ate (C.C. Real Plaza Puruchuco)"
+      ],
+      "cocina": "Cadena limeña de pollo a la brasa estilo casual, con parrillas y acompañamientos criollos."
+    },
+    {
+      "clave": "donde walter",
+      "comercio": "Donde Walter",
+      "sitioWeb": "https://www.dondewalter.pe/",
+      "sedesLima": [
+        "Santa Clara — Jose Santos Chocano 167",
+        "Chaclacayo — Av. Nicolás Ayllón 1478",
+        "Surco — Caminos del Inca 1478"
+      ],
+      "cocina": "Pollería familiar de pollo a la leña con papas nativas, más parrillas, chancho, panceta, caja china y platos criollos."
+    },
+    {
+      "clave": "dunkin donuts",
+      "comercio": "Dunkin Donuts",
+      "sitioWeb": "https://www.dunkin.pe/",
+      "sedesLima": [
+        "Larco (Miraflores) — Av. José Larco 847, Miraflores",
+        "Benavides (Miraflores) — Av. Benavides Nº 2200, Miraflores",
+        "Dos de Mayo (San Isidro) — Av. Dos de Mayo Nº 1410, San Isidro",
+        "Angamos (San Borja) — Av. Angamos 2681, San Borja",
+        "Barranco — Av. Pedro de Osma Nº 108, Barranco",
+        "Jockey Plaza (Surco) — Av. Javier Prado Este Nº 4200, Santiago de Surco",
+        "La Rambla Brasil (Jesús María) — Av. Brasil N° 778 Centro Comecial La Rambla, Jesus Maria",
+        "San Miguel — Av. La Marina 2355, San Miguel, Lima"
+      ],
+      "cocina": "Cadena estadounidense de donas, café y desayunos, con decenas de tiendas en Lima y provincias."
+    },
+    {
+      "clave": "edo sushi bar",
+      "comercio": "Edo Sushi Bar",
+      "sitioWeb": "https://www.edosushibar.com/",
+      "sedesLima": [
+        "Magdalena — Avenida Juan de Aliaga 295, Urb Orrantia del Mar, Magdalena del Mar, Perú",
+        "Miraflores — Calle Berlin 601, Urb Jose Balta, Miraflores, Perú",
+        "San Borja - La Rambla — Carpaccio 220, Urb San Borja, Cercado de Lima, Perú",
+        "La Molina — Calle las Caobas 180, La Molina, La Molina, Perú",
+        "Basadre - San Isidro — Avenida Jorge Basadre Grohmann 275, San Isidro, San Isidro, Perú",
+        "Surco - Trigal — Calle Los Antares 320, Santiago de Surco, Perú",
+        "Surco - Jockey Plaza — Avenida Javier Prado Este N° 4200, Santiago de Surco 15023, Provincia de Lima, Perú",
+        "Surco - El Polo — AV. EL POLO 695 SEGUNDO PISO - TIENDA 21 SURCO"
+      ],
+      "cocina": "Cadena de sushi nikkei en Lima: makis acevichados, sashimi, nigiris, ramen y combos."
+    },
+    {
+      "clave": "el bolivariano restaurant - bar",
+      "comercio": "El Bolivariano restaurant - bar",
+      "sitioWeb": "https://elbolivariano.com/",
+      "sedesLima": [
+        "Pueblo Libre — Rosa Toledo 289 - 291, Pueblo Libre, Lima, Perú"
+      ],
+      "cocina": "Clásico criollo de Pueblo Libre desde 1990: cocina peruana tradicional en porciones grandes, pisco sour y platos marinos."
+    },
+    {
+      "clave": "el cevichon",
+      "comercio": "El Cevichón",
+      "sitioWeb": "https://www.elcevichon.com/",
+      "sedesLima": [
+        "Miraflores — Calle Federico Villarreal 290, Miraflores",
+        "La Rotonda (La Molina) — Av. La Molina 1167-136 C.C. La Rotonda La Molina.",
+        "Óvalo Monumental (La Molina) — Av. Huarochiri 125 (Ovalo Monumental) La Molina.",
+        "Asturias (Ate) — Av. Asturias 496 Mayorazgo(Frente a Backus) Ate."
+      ],
+      "cocina": "Cevichería: ceviches, tiraditos, causas, arroz con mariscos, jalea, chaufa de mariscos y pulpo a la parrilla."
+    },
+    {
+      "clave": "el tambo restaurante by hotel melia",
+      "comercio": "El Tambo Restaurante by Hotel Meliá",
+      "sitioWeb": "https://www.melia.com/es/hoteles/peru/lima/melia-lima/restaurantes/restaurante-el-tambo",
+      "sedesLima": [
+        "Meliá Lima (San Isidro) — Av. Salaverry, 2599, Lima"
+      ],
+      "cocina": "Restaurante del hotel Meliá Lima: cocina peruana clásica y de autor con toques mediterráneos, a la carta y buffet temático."
+    },
+    {
+      "clave": "fridays",
+      "comercio": "Fridays",
+      "sitioWeb": "https://www.fridaysperu.com/",
+      "sedesLima": [
+        "Fridays Óvalo Gutiérrez — Av. Sta. Cruz 824 Miraflores, Perú",
+        "Fridays Larcomar — Larcomar, Mal. de la Reserva, Miraflores 15074, Perú",
+        "Fridays Jockey Plaza — Av. Javier Prado Este 4200 Santiago de Surco, Perú",
+        "Fridays Primavera, Chacarilla — Av. Primavera 737 San Borja, Perú",
+        "Fridays La Rambla San Borja — Jr. Vittore E. Carpaccio 230 San Borja, Perú",
+        "Fridays Real Plaza Salaverry — Avenida General Felipe Salaverry 2370 Jesús María, Perú",
+        "Fridays Open La Marina — Av. la Marina 2355 San Miguel, Perú",
+        "Fridays Óvalo Monitor — Lote 14, Av. Las Palmeras Mza. B1, La Molina 15023, Perú"
+      ],
+      "cocina": "Cadena estadounidense de casual dining: costillas BBQ, alitas, hamburguesas, piqueos y coctelería."
+    },
+    {
+      "clave": "gour meat",
+      "comercio": "Gour Meat",
+      "sitioWeb": "https://gourmeat.com.pe/",
+      "sedesLima": [
+        "Miraflores — Av. La Mar 1097",
+        "San Borja — Av. Primavera 283"
+      ],
+      "cocina": "Carnicería boutique convertida en parrilla: cortes premium argentinos, uruguayos y americanos a la parrilla."
+    },
+    {
+      "clave": "huascar combate peruano",
+      "comercio": "Huascar Combate Peruano",
+      "sitioWeb": "https://www.huascar.pe/",
+      "sedesLima": [
+        "Huáscar Surquillo — Jirón Luís Varela y Orbegoso 275",
+        "Huáscar Surco — Jirón Ciudad Real 285"
+      ],
+      "cocina": "Restaurante de comida casera criolla y marina: ceviche norteño, arroz con mariscos, tacu tacu, ají de gallina y tríos."
+    },
+    {
+      "clave": "johnny rockets",
+      "comercio": "Johnny Rockets",
+      "sitioWeb": "https://www.johnnyrocketsperu.com/",
+      "sedesLima": [
+        "MegaPlaza — Avenida El Pacífico 3698, Independencia, Perú",
+        "Plaza San Miguel — CC Plaza San Miguel"
+      ],
+      "cocina": "Cadena estadounidense de hamburguesas en ambiente diner retro: burgers, papas con chili y queso y malteadas."
+    },
+    {
+      "clave": "jose antonio",
+      "comercio": "José Antonio",
+      "sitioWeb": "https://joseantonio.com.pe/",
+      "sedesLima": [
+        "Sede San Isidro — Calle Bernardo Monteagudo 200, Orrantia del Mar",
+        "Sede San Borja — Av. La Floresta 124, Chacarilla"
+      ],
+      "cocina": "Clásico de comida criolla peruana desde 1972: tacu tacu, lomo saltado, picarones y show de marinera."
+    },
+    {
+      "clave": "juicy lucy",
+      "comercio": "Juicy Lucy",
+      "sitioWeb": "https://www.juicylucy.pe/",
+      "sedesLima": [],
+      "cocina": "Cadena peruana de hamburguesas premium rellenas de queso fundido, con varios locales en Lima."
+    },
+    {
+      "clave": "kaldis specialty coffee",
+      "comercio": "Kaldis Specialty Coffee",
+      "sitioWeb": "https://kaldis.com.pe/",
+      "sedesLima": [
+        "Recavarren — Calle General Recavarren 598, Miraflores 15074, Lima",
+        "Grimaldo — Calle Grimaldo del Solar 247, Miraflores 15074, Lima",
+        "Aramburú — Av. Andrés Aramburú 1147, San Isidro 15072, Lima",
+        "Juan de Aliaga — Av. Juan de Aliaga 435, Magdalena 15076, Lima",
+        "Teatro Británico — Calle Bellavista 527, Miraflores"
+      ],
+      "cocina": "Cafetería de café de especialidad peruano con bebidas de café, infusiones, postres y bocados."
+    },
+    {
+      "clave": "kauza restaurante",
+      "comercio": "Kauza Restaurante",
+      "sitioWeb": "https://kauza.com.pe/",
+      "sedesLima": [
+        "San Isidro — Av. Los Conquistadores 1266, San Isidro 15073",
+        "Miraflores — C. Tarata 248, Miraflores 15074"
+      ],
+      "cocina": "Restaurante peruano especializado en causas, con ceviche, lomo saltado, tacu tacu y platos para compartir."
+    },
+    {
+      "clave": "kfc",
+      "comercio": "KFC",
+      "sitioWeb": "https://www.kfc.com.pe/",
+      "sedesLima": [
+        "KFC Benavides - Miraflores — AV. JOSE ANTONIO ENCINAS 144",
+        "KFC Barranco — AV. PEDRO DE OSMA 106",
+        "KFC Saga San Isidro — AV. PASEO DE LA REPUBLICA 3220",
+        "KFC Las Flores - San Isidro — AVENIDA JAVIER PRADO OESTE 1650",
+        "KFC Lince — AV. AREQUIPA 1989",
+        "KFC Real Plaza Salaverry (patio de comidas) — AV. GENERAL FELIPE SALAVERRY 2370",
+        "KFC Plaza San Miguel (primer piso) — AVENIDA LA MARINA 2018",
+        "KFC Plaza Center La Molina — AV. RAUL FERRERO REBAGLIATI 1205"
+      ],
+      "cocina": "Cadena estadounidense de pollo frito: combos de presas, papas, sánguches de pollo y postres."
+    },
+    {
+      "clave": "kion",
+      "comercio": "Kion",
+      "sitioWeb": "https://www.kionperuvianchinese.com/",
+      "sedesLima": [
+        "Balboa (Miraflores) — Vasco Núñez de Balboa 737",
+        "La Mar (Miraflores) — Mariscal La Mar 901",
+        "El Polo (Surco) — El Polo 765"
+      ],
+      "cocina": "Chifa contemporáneo (cocina china-peruana): chaufas, tallarines saltados, wantanes y dim sum."
+    },
+    {
+      "clave": "kouxin chifa bar",
+      "comercio": "kouXin Chifa Bar",
+      "sitioWeb": "https://www.kouxinchifabar.pe/",
+      "sedesLima": [
+        "Miraflores — Av. Armendáriz 524, Miraflores, Lima, Perú"
+      ],
+      "cocina": "Chifa bar de los creadores de Primos: chaufas (incluso con pollo a la brasa), wantanes, pollo chijaukay y coctelería de autor."
+    },
+    {
+      "clave": "la bistecca pasta grill",
+      "comercio": "La Bistecca Pasta Grill",
+      "sitioWeb": "https://www.labisteccalima.com/",
+      "sedesLima": [
+        "San Isidro — Av. Conquistadores 1048, San Isidro",
+        "San Borja — Av. Primavera 545, San Borja",
+        "Salaverry — C.C. Real Plaza Salaverry, 4to nivel",
+        "San Miguel — C.C. Plaza San Miguel, 3er nivel",
+        "Jockey Plaza — C.C. Jockey Plaza, 2do Nivel Food Court",
+        "Megaplaza — C.C. Megaplaza, 2do nivel Plaza Gastronómica"
+      ],
+      "cocina": "Buffet ilimitado con cocina show y más de 15 estaciones: pastas, parrilla, mariscos, comida peruana y postres."
+    }
+  ]
+}

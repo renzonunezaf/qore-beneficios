@@ -1,0 +1,504 @@
+{
+  "restaurantes": [
+    {
+      "clave": "pollizos",
+      "comercio": "Pollizos",
+      "fotos": [
+        {
+          "url": "https://pollizos.com/wp-content/uploads/2025/07/E29CDDC8.png",
+          "tipo": "plato",
+          "descripcion": "Pollo a la brasa, papas fritas con hongos y ensalada en mesa",
+          "pagina": "https://pollizos.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Fotos de local en el sitio con menos de 500 px de ancho (fotos de galería de inicio y de nosotros) y capturas de carta o de Instagram, excluidas. Sin fachada ni salón de calidad."
+    },
+    {
+      "clave": "popeyes",
+      "comercio": "Popeyes",
+      "fotos": [
+        {
+          "url": "https://www.popeyes.com.pe/media/catalog/category/PP2146468440.png",
+          "tipo": "plato",
+          "descripcion": "Combo con pollo frito, papas, nuggets y bebida sobre fondo blanco",
+          "pagina": "https://www.popeyes.com.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://www.popeyes.com.pe/media/catalog/category/2146467665_1.png",
+          "tipo": "plato",
+          "descripcion": "Combo con pollo frito en caja, papas, nuggets y bebida",
+          "pagina": "https://www.popeyes.com.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de exterior ni interior: el sitio solo muestra fotos de producto (combos) y banners promocionales, que se excluyen. La página /locales/ no tiene fotos de los locales."
+    },
+    {
+      "clave": "r18 restaurante & bar",
+      "comercio": "R18 Restaurante & Bar",
+      "fotos": [
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2137-6e36bafa/DSC06940%20%281%29.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra con televisores, estantes de licores y letrero circular R18",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        },
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2817-debfefaa/DSC02516%20%281%29.jpg",
+          "tipo": "plato",
+          "descripcion": "Dos tragos con limón e higo sobre la barra del bar",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        },
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2820-27d60fb6/DSC04660%20%281%29.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con carne, cebolla caramelizada y lechuga",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        },
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2813-a5a74c59/DSC04552.jpg",
+          "tipo": "plato",
+          "descripcion": "Brochetas de carne a la parrilla con papas, choclo y tres salsas",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        },
+        {
+          "url": "https://r18restaurantebar.pe/web/image/2819-b75761b0/DSC02936.jpg",
+          "tipo": "plato",
+          "descripcion": "Porción de cheesecake con salsa de frutos rojos y flor comestible",
+          "pagina": "https://r18restaurantebar.pe/",
+          "sede": "Centro de Lima"
+        }
+      ],
+      "notas": "Sin foto de fachada en el sitio. Se excluyeron miniaturas de video, un cuadro decorativo y el logo."
+    },
+    {
+      "clave": "restaurant chifa lung fung",
+      "comercio": "Restaurant Chifa Lung Fung",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-Seccion1FotoGrande-0-1772656405.jpg",
+          "tipo": "exterior",
+          "descripcion": "Entrada del restaurante con letrero iluminado Lung Fung",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-Seccion3FotoGrande-0-1772657386.jpg",
+          "tipo": "plato",
+          "descripcion": "Tallarines salteados con camarones, verduras y huevo en trozos",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-SeccionGaleriaFoto1-0-1772665175.jpg",
+          "tipo": "plato",
+          "descripcion": "Trozos de carne en salsa agridulce con vegetales y arvejas",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-SeccionGaleriaFoto2-0-1772665179.jpg",
+          "tipo": "plato",
+          "descripcion": "Cóctel tipo martini servido en copa",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-SeccionGaleriaFoto3-0-1772665184.jpg",
+          "tipo": "plato",
+          "descripcion": "Trozos fritos bañados en salsa dorada con rodajas de lima",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/1444-SeccionGaleriaFoto4-0-1772665188.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz chaufa con camarones, trozos de chancho y cebollín",
+          "pagina": "https://www.lungfung.com.pe/",
+          "sede": "San Isidro"
+        }
+      ],
+      "notas": "Sin foto de interior en el sitio. La foto de portada (restaurantes.mesa247.la) no se pudo descargar; la fachada usada es la de la sección 1."
+    },
+    {
+      "clave": "restaurante zonico by hotel nhow lima",
+      "comercio": "Restaurante Zönico by Hotel nhow Lima",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2078-FotoPrincipal-0-1755634040.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre dorado en plato verde con arándanos y crumble",
+          "pagina": "https://zonico.mesa247.pe/",
+          "sede": "Hotel nhow Lima (piso 3)"
+        }
+      ],
+      "notas": "Solo hay una foto en el sitio (plato). La página de inicio tiene HTML mínimo, posiblemente cargado por JavaScript; no se hallaron fachada ni salón. /home devuelve 404."
+    },
+    {
+      "clave": "salchicheria alemana haus",
+      "comercio": "Salchichería Alemana Haus",
+      "fotos": [
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-SeccionExtraDerecha2FotoGrande-0-1786654513.jpeg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera, sillas tipo Thonet y azulejos verdes",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-Seccion1FotoGrande-0-1786652976.jpg",
+          "tipo": "plato",
+          "descripcion": "Pan relleno de queso fundido con salchichas a la parrilla",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-Seccion3FotoGrande-0-1786652367.jpg",
+          "tipo": "plato",
+          "descripcion": "Salchicha a la parrilla servida en un tenedor",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-SeccionGaleriaFoto1-0-1786654466.jpg",
+          "tipo": "plato",
+          "descripcion": "Jarras de cerveza y tabla con sándwich al fondo",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-SeccionGaleriaFoto2-0-1786654470.jpg",
+          "tipo": "plato",
+          "descripcion": "Ensalada verde con jamón, tomate cherry y aderezo cremoso",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://cdn.mesa247.io/archivos/webpages/2483-SeccionGaleriaFoto3-0-1786654476.jpg",
+          "tipo": "plato",
+          "descripcion": "Cóctel anaranjado con cáscara de naranja grabada HAUS",
+          "pagina": "https://salchicheriahaus.mesa247.pe/",
+          "sede": "San Isidro"
+        }
+      ],
+      "notas": "Sin foto de exterior: la imagen principal del sitio es una ilustración de fondo, no una fachada. Se excluyeron una foto de plato con logo (sin comida) y una de mano sirviendo cerveza con letreros de decoración."
+    },
+    {
+      "clave": "sapiens",
+      "comercio": "Sapiens",
+      "fotos": [
+        {
+          "url": "https://sapienslima.com.pe/wp-content/uploads/2023/10/carta-imagen1-1024x795.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas bajo cúpulas de mimbre y sillas oscuras",
+          "pagina": "https://sapienslima.com.pe/carta/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://sapienslima.com.pe/wp-content/uploads/2026/09/MESA-SAPIENS-JUN26_002-1024x683.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con paella, pastas, carnes, pescado y vino",
+          "pagina": "https://sapienslima.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://sapienslima.com.pe/wp-content/uploads/2023/11/LIMA-SOUR-2-1024x1536.jpg",
+          "tipo": "plato",
+          "descripcion": "Cóctel con capa de fruta roja y superficie caramelizada",
+          "pagina": "https://sapienslima.com.pe/",
+          "sede": "San Isidro"
+        },
+        {
+          "url": "https://sapienslima.com.pe/wp-content/uploads/2023/10/carta-imagen2-1066x1536.webp",
+          "tipo": "plato",
+          "descripcion": "Cóctel tipo martini claro en copa, con cuchara bar",
+          "pagina": "https://sapienslima.com.pe/carta/",
+          "sede": "San Isidro"
+        }
+      ],
+      "notas": "Sin foto de fachada. La foto de cocina con el chef (Rectangle-19) se excluyó porque el chef aparece en primer plano."
+    },
+    {
+      "clave": "senor limon",
+      "comercio": "Señor Limón",
+      "fotos": [
+        {
+          "url": "https://senorlimon.com/wp-content/uploads/2026/11/ceviche-delivery.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche de pescado con camote, choclo y lechuga",
+          "pagina": "https://senorlimon.com/",
+          "sede": null
+        },
+        {
+          "url": "https://senorlimon.com/wp-content/uploads/2026/04/ceviche-senor-limon-1.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche amarillo con camote, choclo y hierbas",
+          "pagina": "https://senorlimon.com/cebiches/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fachada ni interior: las únicas fotos de locales (LOCALES-04 a 08 y exec-*) son volantes con teléfonos y texto, excluidas por la regla de textos y precios. Portada descartada (aviso de pedido telefónico). Los platos no son de una sede concreta. Se necesitan fotos reales de un local para cubrir exterior e interior."
+    },
+    {
+      "clave": "tanta",
+      "comercio": "Tanta",
+      "fotos": [],
+      "notas": "Sin fotos utilizables verificadas. Las fotos de la home y de la carta están alojadas en admin.tantaperu.com, que falla la conexión TLS desde aquí (curl código 35), así que no pude verificar sus URLs y no las incluí. La única foto de local en tantaperu.com (_gatsby San-Miguel.webp, 2048x1365, interior) muestra comensales en primer plano con rostros visibles, excluida por la regla de personas. Los demás archivos _gatsby (barra-chalaca, el-bodegon, papachos, etc.) son logos o banners menores de 500 px."
+    },
+    {
+      "clave": "the market",
+      "comercio": "The Market",
+      "fotos": [
+        {
+          "url": "https://theplacetobe.pe/wp-content/uploads/2025/01/Fotos-Lima-052.webp",
+          "tipo": "plato",
+          "descripcion": "Ensalada verde con pollo, mango y betarraga, con aderezo cremoso",
+          "pagina": "https://theplacetobe.pe/restaurantes/the-market-lima/",
+          "sede": "Miraflores (Hotel Real InterContinental)"
+        },
+        {
+          "url": "https://theplacetobe.pe/wp-content/uploads/2025/01/Fotos-Lima-026.webp",
+          "tipo": "plato",
+          "descripcion": "Mesa de desayuno buffet con huevos, tostadas, panqueques y jugos",
+          "pagina": "https://theplacetobe.pe/restaurantes/the-market-lima/",
+          "sede": "Miraflores (Hotel Real InterContinental)"
+        },
+        {
+          "url": "https://theplacetobe.pe/wp-content/uploads/2025/01/IMG_5867.webp",
+          "tipo": "plato",
+          "descripcion": "Cóctel Moscow Mule en taza de cobre con lima y menta",
+          "pagina": "https://theplacetobe.pe/restaurantes/the-market-lima/",
+          "sede": "Miraflores (Hotel Real InterContinental)"
+        }
+      ],
+      "notas": "No se encontró foto de fachada ni de salón en la página oficial. Descartadas: web-2.webp (banner con precios), Fotos-Lima-108 (es de otro restaurante, Ciro), IHG FOTO-3 y FOTO-4 (pastel y pizza de un artículo que mezcla restaurantes, sin certeza de que sean de The Market), 1-tmktl-min.webp (buffet de 8256 px, sin variante de 800 a 1600 px verificada en la página). Las fotos de Bogotá no aplican a Lima."
+    },
+    {
+      "clave": "tony roma's",
+      "comercio": "Tony Roma's",
+      "fotos": [],
+      "notas": "Sitio bloqueado: www.tonyromas.com.pe y tonyromas.com.pe responden 403 Forbidden a curl, con cabecera de navegador en la segunda prueba. No se intentó eludir el bloqueo. Para este lote hay que revisar la web a mano o con otro acceso."
+    },
+    {
+      "clave": "trattoria mambrino",
+      "comercio": "Trattoria Mambrino",
+      "fotos": [
+        {
+          "url": "https://framerusercontent.com/images/eHjYIaEnsMSxYO1c1tXBL4eY9oE.png?scale-down-to=1024&width=3840&height=2160",
+          "tipo": "plato",
+          "descripcion": "Platos de pasta, camarones, pizza y cócteles sobre mesa blanca",
+          "pagina": "https://www.mambrino.com.pe/trattotia-di-mambrino",
+          "sede": null
+        }
+      ],
+      "notas": "Solo una foto válida de plato: la variante de 1024 px del CDN de Framer, que es el mismo CDN del propio sitio. No hay fachada ni interior: las imágenes de ambiente disponibles miden 420 px de ancho (menos de 500), o son texto (cartel de La Trattoria con dirección antigua en Manuel Bonilla 106), o muestran comensales en primer plano. Falta confirmar fotos de sedes."
+    },
+    {
+      "clave": "tunupa cusco 3 al 4",
+      "comercio": "Tunupa Cusco 3 al 4",
+      "fotos": [
+        {
+          "url": "https://tunuparestaurantes.com/wp-content/uploads/2025/03/tunupa-restaurante-restaurant-cusco-1536x1023.webp",
+          "tipo": "interior",
+          "descripcion": "Salón junto al ventanal, mesas con copas y vista a la calle",
+          "pagina": "https://tunuparestaurantes.com/",
+          "sede": null
+        },
+        {
+          "url": "https://tunuparestaurantes.com/wp-content/uploads/2025/05/Restaurante-Tunupa-Plaza-Armas-Cusco-Bebidas.webp",
+          "tipo": "interior",
+          "descripcion": "Barra con botellas iluminadas y taburetes",
+          "pagina": "https://tunuparestaurantes.com/menu-en/",
+          "sede": null
+        },
+        {
+          "url": "https://tunuparestaurantes.com/wp-content/uploads/2025/05/Tunupa-Plaza-Armas-Cusco-Arbol-Yunza-Postre.webp",
+          "tipo": "plato",
+          "descripcion": "Postre en forma de árbol con helado, chocolate y fresas",
+          "pagina": "https://tunuparestaurantes.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin sede en sedesLima; fotos del local de Cusco (Plaza de Armas). No se encontró foto de fachada/exterior en las páginas revisadas (home, menu-en, discover-cusco). Las fotos de desfile, ceremonia y valle sagrado se descartaron por no ser del local o no ser comida."
+    },
+    {
+      "clave": "udon asian food",
+      "comercio": "Udon Asian Food",
+      "fotos": [
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/01/udon-jockey-plaza.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada del local en Jockey Plaza con letrero UDON y mesas visibles",
+          "pagina": "https://www.udon.pe/",
+          "sede": "Jockey Plaza"
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/01/beef-yakiudon-udon-peru.jpg",
+          "tipo": "plato",
+          "descripcion": "Yakiudon de res con verduras y cebollín en bowl azul",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/04/tonkotsu-ramen.png",
+          "tipo": "plato",
+          "descripcion": "Tonkotsu ramen con huevo, chashu y hongos shiitake",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/04/gyozas-cerdo.jpg",
+          "tipo": "plato",
+          "descripcion": "Gyozas de cerdo servidas en vaporera de bambú con salsa de soya",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/04/oyako-don.jpg",
+          "tipo": "plato",
+          "descripcion": "Oyako don: pollo, huevo y cebolla sobre arroz",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        },
+        {
+          "url": "https://www.udon.pe/wp-content/uploads/2026/04/salmon-avocado-roll.jpg",
+          "tipo": "plato",
+          "descripcion": "Maki de salmón y palta con salsa de soya en plato rectangular",
+          "pagina": "https://www.udon.pe/restaurante/jockey/carta/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin foto de interior separada: la única foto del local (fachada) muestra también parte del salón. Se usó la URL original (2884 px) porque la página no ofrece variante más pequeña de esa imagen. Las fotos de platos de 756 px están por debajo del rango 800-1600 pero se incluyen por ser las que usa el sitio."
+    },
+    {
+      "clave": "up burger",
+      "comercio": "Up Burger",
+      "fotos": [],
+      "notas": "Sin fotos utilizables. El sitio upburger.pe sirve sus imágenes desde tofuu.getjusto.com (plataforma de pedidos), no desde su dominio. Las imágenes revisadas son banners promocionales de combo con precio, o logos, y se excluyeron. No se encontraron fotos de local ni de platos sin texto. Las enlaces a Rappi y PedidosYa se ignoraron."
+    },
+    {
+      "clave": "villa chicken",
+      "comercio": "Villa Chicken",
+      "fotos": [],
+      "notas": "Sin fotos utilizables. Las imágenes del sitio villachicken.com.pe/villaweb son logos, banners promocionales y un marcador de posición gris (700x710). Las miniaturas cart-img miden 170 px. Las demás imágenes salen de portal.villachicken.com.pe, que es un servidor de contenido de la marca y no se usó. Las subpáginas locales y carta no tenían fotos reales."
+    },
+    {
+      "clave": "yamakawa",
+      "comercio": "Yamakawa",
+      "fotos": [
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-86541a2376e2.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche nikkei con choclo, camote y algas sobre plato blanco",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-03b234e564a9.png",
+          "tipo": "plato",
+          "descripcion": "Sopa de mariscos con choros y hierbas en bowl de cerámica",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-36cf89e1990e.jpg",
+          "tipo": "plato",
+          "descripcion": "Yuca frita dorada con salsa cremosa de hierbas",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-06f953f6df02.jpg",
+          "tipo": "plato",
+          "descripcion": "Lomo saltado con papas fritas y arroz blanco",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        },
+        {
+          "url": "https://yamakawa.pe/assets/uploads/20261119-65bff9dba328.jpg",
+          "tipo": "plato",
+          "descripcion": "Combo chifa con arroz chaufa, ceviche y calamares apanados",
+          "pagina": "https://yamakawa.pe/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de exterior ni de interior utilizables: la única foto del local (assets/uploads/20261103-7663bb29c5a9.jpg) muestra al personal en primer plano, así que se excluyó. Las URL de platos vienen de los fondos CSS de la página principal (background-image) y tienen 1000 a 1350 px de ancho."
+    },
+    {
+      "clave": "yunta",
+      "comercio": "Yunta",
+      "fotos": [
+        {
+          "url": "https://yuntasurquillo.com/wp-content/uploads/2024/12/retocada-4.jpg",
+          "tipo": "plato",
+          "descripcion": "Corte de carne a la parrilla con romero y sal gruesa",
+          "pagina": "https://yuntasurquillo.com/",
+          "sede": null
+        },
+        {
+          "url": "https://yuntasurquillo.com/wp-content/uploads/2024/12/retocada-2.jpg",
+          "tipo": "plato",
+          "descripcion": "Dos tragos de pisco en tabla de madera sobre la barra",
+          "pagina": "https://yuntasurquillo.com/",
+          "sede": null
+        },
+        {
+          "url": "https://yuntasurquillo.com/wp-content/uploads/2024/12/retocada-6.jpg",
+          "tipo": "plato",
+          "descripcion": "Trago de pisco con jengibre, menta y lima sobre tabla de madera",
+          "pagina": "https://yuntasurquillo.com/",
+          "sede": null
+        }
+      ],
+      "notas": "Sin fotos de exterior ni de interior utilizables: las fotos del local (presentacion_restaurante, retocada-1, retocada-3 y retocada-5) tienen personas en primer plano y se excluyeron. retocada-7 son botellas de licor, no platos. Las fotos de platos son de 900x1350 px, dentro del rango."
+    },
+    {
+      "clave": "yuuki",
+      "comercio": "Yuuki",
+      "fotos": [
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-san-isidro-1.webp",
+          "tipo": "exterior",
+          "descripcion": "Fachada de Yuuki con letrero rojo, toldo a rayas y puerta de vidrio",
+          "pagina": "https://yuuki.pe/",
+          "sede": "San Isidro — Av. Dos de Mayo 585"
+        },
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-encalada-1.webp",
+          "tipo": "interior",
+          "descripcion": "Salón con mascotas kawaii de gran tamaño y luces de neón",
+          "pagina": "https://yuuki.pe/",
+          "sede": "Surco (Encalada) — Av. Primavera 1551"
+        },
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-encalada-2.webp",
+          "tipo": "interior",
+          "descripcion": "Comensales en mesas del salón con platos y luces de neón",
+          "pagina": "https://yuuki.pe/",
+          "sede": "Surco (Encalada) — Av. Primavera 1551"
+        },
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-surco-1.webp",
+          "tipo": "interior",
+          "descripcion": "Salón naranja con carteles de manga, figuras y comensales",
+          "pagina": "https://yuuki.pe/",
+          "sede": "Surco"
+        },
+        {
+          "url": "https://yuuki.pe/wp-content/uploads/2026/11/local-surco-2.webp",
+          "tipo": "interior",
+          "descripcion": "Vitrina con peluches kawaii y pasillo con mesas de madera",
+          "pagina": "https://yuuki.pe/",
+          "sede": "Surco"
+        }
+      ],
+      "notas": "Sin fotos de platos: los menús (MENU-01 a MENU-12) son capturas de carta y se excluyeron; los banners y popups son promociones; las imágenes de pedidos son de PedidosYa (tercero), y se ignoraron. El nombre de archivo local-surco no permite saber si la foto es de Aviación o de Encalada; por eso la sede se dejó como 'Surco'. La foto de la sede Surco (Aviación) del home (yuuki-surco-aviacion.png) es un logo, así que se excluyó."
+    }
+  ]
+}
