@@ -29,6 +29,7 @@ import { useCalculadora } from '@/hooks/useCalculadora';
 import { useCocinas } from '@/hooks/useCocinas';
 import { useComparar } from '@/hooks/useComparar';
 import { useFiltros } from '@/hooks/useFiltros';
+import { useMarcas } from '@/hooks/useMarcas';
 import { useNivel } from '@/hooks/useNivel';
 import { useVista, type Vista } from '@/hooks/useVista';
 import { ahorroParaOrden, esCalculable } from '@/lib/ahorro';
@@ -65,6 +66,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const { resolver, estilosDe } = useCocinas();
   const calculadora = useCalculadora();
   const seleccion = useComparar();
+  const { favoritos, usados, accion: marcas } = useMarcas();
   const [cajonAbierto, setCajonAbierto] = useState(false);
   const hoy = useMemo(() => hoyISO(), []);
 
@@ -77,9 +79,17 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
     [beneficios, nivel, filtros.soloVigentes, hoy],
   );
   const facetas = useMemo(() => calcularFacetas(base, estilosDe), [base, estilosDe]);
+  const conteoMarcas = useMemo(
+    () => ({
+      favoritos: base.filter((b) => favoritos.has(b.id)).length,
+      usados: base.filter((b) => usados.has(b.id)).length,
+      noUsados: base.filter((b) => !usados.has(b.id)).length,
+    }),
+    [base, favoritos, usados],
+  );
 
   const { calculables, otros, total } = useMemo(() => {
-    const filtrados = filtrarBeneficios(beneficios, filtros, { hoy, nivel, estilosDe });
+    const filtrados = filtrarBeneficios(beneficios, filtros, { hoy, nivel, estilosDe, favoritos, usados });
     const ordenados = ordenarBeneficios(filtrados, ordenEfectivo, (b) => ahorroParaOrden(b, calculadora.monto));
     const items: ItemListado[] = ordenados.map((b) => ({
       beneficio: b,
@@ -107,6 +117,8 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
     nivel,
     estilosDe,
     resolver,
+    favoritos,
+    usados,
     calculadora.activa,
     calculadora.monto,
     calculadora.calcular,
@@ -120,7 +132,9 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const datosVencidos = hoy >= RENOVACION.proxima || !beneficios.some((b) => estaVigente(b, hoy) === true);
   const conteo = L.conteo(total, totalNivel);
 
-  const panel = <PanelFiltros filtros={filtros} actualizar={actualizar} facetas={facetas} hoy={hoy} />;
+  const panel = (
+    <PanelFiltros filtros={filtros} actualizar={actualizar} facetas={facetas} hoy={hoy} conteoMarcas={conteoMarcas} />
+  );
 
   const cambiarOrden = (campo: CampoOrden) => {
     const opcion = OPCIONES_ORDEN.find((o) => o.campo === campo);
@@ -132,7 +146,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
       <ul className={estilos.rejilla}>
         {lista.map((item) => (
           <li key={item.beneficio.id}>
-            <TarjetaBeneficio item={item} comparar={comparar} />
+            <TarjetaBeneficio item={item} comparar={comparar} marcas={marcas} />
           </li>
         ))}
       </ul>
@@ -144,6 +158,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
         conDia={filtros.fecha !== null}
         conAhorro={calculadora.activa && lista.some((i) => i.ahorro.tipo === 'calculado')}
         comparar={comparar}
+        marcas={marcas}
       />
     );
 

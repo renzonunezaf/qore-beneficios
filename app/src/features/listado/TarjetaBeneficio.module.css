@@ -52,6 +52,47 @@
   z-index: 2;
 }
 
+/* Favorito y "ya usado" sobre la portada, a la izquierda. */
+.marcas {
+  position: absolute;
+  top: var(--e-3);
+  left: var(--e-3);
+  z-index: 2;
+}
+
+/* Uso único ya usado: foto y cifras atenuadas, con sello. */
+.portada {
+  position: relative;
+}
+
+.tarjeta[data-agotado='true'] .portada img {
+  filter: grayscale(0.85);
+  opacity: 0.55;
+}
+
+.tarjeta[data-agotado='true'] .cifras,
+.tarjeta[data-agotado='true'] .detalles {
+  opacity: 0.6;
+}
+
+.sello {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  transform: translate(-50%, -50%) rotate(-4deg);
+  padding: 4px 14px;
+  border-radius: var(--r-pill);
+  border: 2px solid var(--c-texto);
+  background: var(--c-superficie);
+  color: var(--c-texto);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-titulo);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
 .tarjeta[data-comparando='true'] {
   border-color: var(--c-acento);
   box-shadow: 0 0 0 1px var(--c-acento), var(--sombra-2);

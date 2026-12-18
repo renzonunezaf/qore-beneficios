@@ -76,8 +76,19 @@
 }
 
 .tabla .columnaComparar {
-  width: 44px;
+  width: 112px;
   padding-right: 0;
+}
+
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+/* Uso único ya usado: fila atenuada. */
+.tabla tbody tr[data-agotado='true'] td > *:not(.acciones) {
+  opacity: 0.55;
 }
 
 .comercio {

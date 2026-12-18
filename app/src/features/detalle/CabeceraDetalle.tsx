@@ -14,6 +14,11 @@ import { Insignia } from '@/components/Insignia/Insignia';
 import { useComparar } from '@/hooks/useComparar';
 import { busquedaRecordada } from '@/hooks/useFiltros';
 import { BotonComparar } from '@/features/listado/BotonComparar';
+import { BotonesMarca } from '@/features/marcas/BotonesMarca';
+import { InsigniaUso } from '@/features/marcas/InsigniaUso';
+import { useMarcas } from '@/hooks/useMarcas';
+import { TEXTOS_MARCAS } from '@/config/marcas';
+import { hoyISO } from '@/lib/fechas';
 import type { EstiloResuelto } from '@/lib/cocina';
 import type { Beneficio } from '@/types/beneficio';
 import estilos from './CabeceraDetalle.module.css';
@@ -29,6 +34,8 @@ const ETIQUETAS = new Map(ESTILOS_COCINA.map((e) => [e.id, e.etiqueta]));
 export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props) {
   const [editando, setEditando] = useState(false);
   const { accion: comparar } = useComparar();
+  const { accion: marcas } = useMarcas();
+  const fechaUso = marcas.fechaUso(b.id);
 
   const alternar = (id: string) =>
     corregirEstilo(estilo.ids.includes(id) ? estilo.ids.filter((x) => x !== id) : [...estilo.ids, id]);
@@ -42,8 +49,11 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
         </Link>
         <div className={estilos.accionesBarra}>
           <BotonComparar id={b.id} comparar={comparar} />
-          <a href={b.urlFicha} target="_blank" rel="noreferrer" className={estilos.bcp}>
-            {T.verEnBcp}
+          <a href={b.urlFicha} target="_blank" rel="noreferrer" className={estilos.bcp} aria-label={T.verEnBcp}>
+            <span className={estilos.largo}>{T.verEnBcp}</span>
+            <span className={estilos.corto} aria-hidden>
+              {T.verEnBcpCorto}
+            </span>
             <ExternalLink size={14} aria-hidden />
           </a>
         </div>
@@ -80,6 +90,22 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
             <Pencil size={12} aria-hidden />
             {editando ? T.cocina.listo : T.cocina.editar}
           </button>
+        </div>
+
+        <div className={estilos.marcas}>
+          <BotonesMarca id={b.id} marcas={marcas} variante="completo" />
+          {fechaUso && (
+            <label className={estilos.fechaUso}>
+              {TEXTOS_MARCAS.fechaUso}
+              <input
+                type="date"
+                value={fechaUso}
+                max={hoyISO()}
+                onChange={(e) => e.target.value && marcas.marcarUsado(b.id, e.target.value)}
+              />
+            </label>
+          )}
+          <InsigniaUso beneficio={b} marcas={marcas} variante="nota" />
         </div>
 
         {editando && (

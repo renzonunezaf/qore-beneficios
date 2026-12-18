@@ -14,7 +14,11 @@ import { ciudadesCortas, textoDescuento, textoTope } from '@/lib/presentacion';
 import { Avisos } from './Avisos';
 import { EstadoDia } from './EstadoDia';
 import { EstiloCocina } from './EstiloCocina';
+import { TEXTOS_MARCAS } from '@/config/marcas';
 import { ResumenAhorro } from '@/features/calculadora/ResumenAhorro';
+import { BotonesMarca } from '@/features/marcas/BotonesMarca';
+import { InsigniaUso } from '@/features/marcas/InsigniaUso';
+import type { AccionMarcas } from '@/hooks/useMarcas';
 import { BotonComparar } from './BotonComparar';
 import type { AccionComparar, ItemListado } from './tipos';
 import { Vencimiento } from './Vencimiento';
@@ -26,17 +30,26 @@ const MAX_CIUDADES = 2;
 interface Props {
   item: ItemListado;
   comparar: AccionComparar;
+  marcas: AccionMarcas;
 }
 
-export function TarjetaBeneficio({ item, comparar }: Props) {
+export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
   const { beneficio: b, estilo, dia } = item;
   const descuento = textoDescuento(b);
   const tope = textoTope(b);
   const { visibles, resto } = ciudadesCortas(b, MAX_CIUDADES);
+  // Uso único ya usado: la tarjeta se atenúa (sigue visible y se puede desmarcar).
+  const agotado = marcas.estado(b) === 'agotado';
 
   return (
-    <article className={estilos.tarjeta} data-comparando={comparar.seleccionado(b.id)}>
-      <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" />
+    <article className={estilos.tarjeta} data-comparando={comparar.seleccionado(b.id)} data-agotado={agotado}>
+      <div className={estilos.portada}>
+        <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" />
+        {agotado && <span className={estilos.sello}>{TEXTOS_MARCAS.yaUsado}</span>}
+      </div>
+      <div className={estilos.marcas}>
+        <BotonesMarca id={b.id} marcas={marcas} variante="flotante" />
+      </div>
       <div className={estilos.comparar}>
         <BotonComparar id={b.id} comparar={comparar} />
       </div>
@@ -96,6 +109,7 @@ export function TarjetaBeneficio({ item, comparar }: Props) {
             </Insignia>
           )}
           {dia && <EstadoDia evaluacion={dia} />}
+          <InsigniaUso beneficio={b} marcas={marcas} />
           <Avisos beneficio={b} />
         </div>
       </footer>

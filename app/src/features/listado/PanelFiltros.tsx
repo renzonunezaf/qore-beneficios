@@ -3,11 +3,18 @@
  * y dentro del cajón (celular).
  */
 import type { ReactNode } from 'react';
-import { CalendarDays, X } from 'lucide-react';
+import { CalendarDays, Circle, CircleCheck, Heart, X } from 'lucide-react';
+import { TEXTOS_MARCAS } from '@/config/marcas';
 import { UMBRALES } from '@/config/app';
 import { ESTILOS_COCINA, SIN_ESTILO, TEXTOS_COCINA } from '@/config/cocinas';
 import { NOMBRES_DIAS, TEXTOS_DIA } from '@/config/dias';
-import { OPCIONES_CUENTA_SUELDO, OPCIONES_FICHA, OPCIONES_USO, TEXTOS_FILTROS as T } from '@/config/filtros';
+import {
+  OPCIONES_CUENTA_SUELDO,
+  OPCIONES_FICHA,
+  OPCIONES_MARCA,
+  OPCIONES_USO,
+  TEXTOS_FILTROS as T,
+} from '@/config/filtros';
 import { MODALIDADES, TIPOS_DESCUENTO } from '@/config/textos';
 import { Chip } from '@/components/Chip/Chip';
 import { ICONOS_MODALIDAD } from '@/components/IndicadorModalidad/IndicadorModalidad';
@@ -19,7 +26,7 @@ import { diaDeSemana } from '@/lib/dias';
 import { proximoDiaDeSemana, sumarDias } from '@/lib/fechas';
 import { formatearPorcentaje } from '@/lib/formato';
 import type { FechaISO, TipoDescuento } from '@/types/beneficio';
-import type { ClaveModalidad, Filtros } from '@/types/filtros';
+import type { ClaveModalidad, FiltroMarca, Filtros } from '@/types/filtros';
 import estilos from './PanelFiltros.module.css';
 
 interface Props {
@@ -27,6 +34,8 @@ interface Props {
   actualizar: (cambios: Partial<Filtros>) => void;
   facetas: Facetas;
   hoy: FechaISO;
+  /** Cantidad por opción de "Mis marcas" (dentro de la base visible). */
+  conteoMarcas: Record<Exclude<FiltroMarca, 'todos'>, number>;
 }
 
 /** Alterna un valor dentro de una lista. */
@@ -35,6 +44,12 @@ const alternar = <T,>(lista: readonly T[], valor: T): T[] =>
 
 const MODALIDADES_ORDEN: readonly ClaveModalidad[] = ['salon', 'paraLlevar', 'delivery'];
 const TIPOS_ORDEN: readonly TipoDescuento[] = ['porcentaje', 'precio_fijo_soles', 'soles_de_descuento', 'cortesia', 'otro'];
+const ICONOS_MARCA: Record<Exclude<FiltroMarca, 'todos'>, ReactNode> = {
+  favoritos: <Heart size={14} aria-hidden />,
+  noUsados: <Circle size={14} aria-hidden />,
+  usados: <CircleCheck size={14} aria-hidden />,
+};
+
 /** Viernes, sábado y domingo: atajos para planificar el fin de semana. */
 const DIAS_ATAJO = [5, 6, 0] as const;
 
@@ -48,7 +63,7 @@ function Grupo({ titulo, ayuda, children }: { titulo: string; ayuda?: string; ch
   );
 }
 
-export function PanelFiltros({ filtros: f, actualizar, facetas, hoy }: Props) {
+export function PanelFiltros({ filtros: f, actualizar, facetas, hoy, conteoMarcas }: Props) {
   const manana = sumarDias(hoy, 1);
   const atajos: Array<{ fecha: FechaISO; etiqueta: string }> = [
     { fecha: hoy, etiqueta: 'Hoy' },
@@ -66,6 +81,25 @@ export function PanelFiltros({ filtros: f, actualizar, facetas, hoy }: Props) {
 
   return (
     <div className={estilos.panel}>
+      <Grupo titulo={TEXTOS_MARCAS.filtro} ayuda={TEXTOS_MARCAS.guardadoLocal}>
+        <div className={estilos.chips}>
+          {OPCIONES_MARCA.filter((o) => o.valor !== 'todos').map((o) => {
+            const valor = o.valor as Exclude<FiltroMarca, 'todos'>;
+            return (
+              <Chip
+                key={valor}
+                activo={f.marca === valor}
+                cantidad={conteoMarcas[valor]}
+                icono={ICONOS_MARCA[valor]}
+                alCambiar={() => actualizar({ marca: f.marca === valor ? 'todos' : valor })}
+              >
+                {o.etiqueta}
+              </Chip>
+            );
+          })}
+        </div>
+      </Grupo>
+
       <Grupo titulo={TEXTOS_DIA.filtro} ayuda={TEXTOS_DIA.ayuda}>
         <div className={estilos.chips}>
           {atajos.map((a) => (

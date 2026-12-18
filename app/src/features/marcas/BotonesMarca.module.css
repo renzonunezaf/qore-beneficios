@@ -1,0 +1,64 @@
+.grupo {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 30px;
+  min-width: 30px;
+  padding: 0;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  color: var(--c-texto-3);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  transition:
+    background-color var(--t-rapida),
+    color var(--t-rapida),
+    border-color var(--t-rapida),
+    transform var(--t-rapida);
+}
+
+.boton:hover {
+  color: var(--c-texto);
+  border-color: var(--c-borde-fuerte);
+}
+
+.boton:active {
+  transform: scale(0.94);
+}
+
+.boton[data-tipo='favorito'][aria-pressed='true'] {
+  color: var(--c-favorito);
+  border-color: color-mix(in srgb, var(--c-favorito) 40%, var(--c-borde));
+}
+
+.boton[data-tipo='usado'][aria-pressed='true'] {
+  color: var(--c-ahorro);
+  border-color: color-mix(in srgb, var(--c-ahorro) 40%, var(--c-borde));
+}
+
+/* Sobre la foto de la tarjeta: fondo translúcido. */
+.grupo[data-variante='flotante'] .boton {
+  background: color-mix(in srgb, var(--c-superficie) 88%, transparent);
+  backdrop-filter: blur(6px);
+  box-shadow: var(--sombra-1);
+}
+
+.grupo[data-variante='compacto'] .boton {
+  height: 28px;
+  min-width: 28px;
+  border-color: transparent;
+  background: transparent;
+}
+
+/* En la ficha: botones con texto. */
+.grupo[data-variante='completo'] .boton {
+  padding: 0 var(--e-3);
+  height: 32px;
+}

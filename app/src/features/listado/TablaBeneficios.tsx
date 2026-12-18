@@ -17,6 +17,9 @@ import { EstadoDia } from './EstadoDia';
 import { EstiloCocina } from './EstiloCocina';
 import { TEXTOS_LISTADO } from '@/config/listado';
 import { ResumenAhorro } from '@/features/calculadora/ResumenAhorro';
+import { BotonesMarca } from '@/features/marcas/BotonesMarca';
+import { InsigniaUso } from '@/features/marcas/InsigniaUso';
+import type { AccionMarcas } from '@/hooks/useMarcas';
 import { BotonComparar } from './BotonComparar';
 import type { AccionComparar, ItemListado } from './tipos';
 import { Vencimiento } from './Vencimiento';
@@ -31,6 +34,7 @@ interface Props {
   /** Muestra la columna de ahorro (calculadora con monto). */
   conAhorro: boolean;
   comparar: AccionComparar;
+  marcas: AccionMarcas;
 }
 
 const C = TEXTOS_LISTADO.columnas;
@@ -50,7 +54,7 @@ function Encabezado({ campo, etiqueta, orden, ordenar }: { campo: CampoOrden; et
   );
 }
 
-export function TablaBeneficios({ items, orden, ordenar, conDia, conAhorro, comparar }: Props) {
+export function TablaBeneficios({ items, orden, ordenar, conDia, conAhorro, comparar, marcas }: Props) {
   const p = { orden, ordenar };
   return (
     <div className={estilos.contenedor}>
@@ -76,9 +80,12 @@ export function TablaBeneficios({ items, orden, ordenar, conDia, conAhorro, comp
             const descuento = textoDescuento(b);
             const tope = textoTope(b);
             return (
-              <tr key={b.id} data-comparando={comparar.seleccionado(b.id)}>
+              <tr key={b.id} data-comparando={comparar.seleccionado(b.id)} data-agotado={marcas.estado(b) === 'agotado'}>
                 <td className={estilos.columnaComparar}>
-                  <BotonComparar id={b.id} comparar={comparar} compacto />
+                  <div className={estilos.acciones}>
+                    <BotonComparar id={b.id} comparar={comparar} compacto />
+                    <BotonesMarca id={b.id} marcas={marcas} variante="compacto" />
+                  </div>
                 </td>
                 <td>
                   <div className={estilos.comercio}>
@@ -126,6 +133,7 @@ export function TablaBeneficios({ items, orden, ordenar, conDia, conAhorro, comp
                 {conDia && <td>{item.dia && <EstadoDia evaluacion={item.dia} />}</td>}
                 <td>
                   <div className={estilos.avisos}>
+                    <InsigniaUso beneficio={b} marcas={marcas} />
                     <Avisos beneficio={b} />
                   </div>
                 </td>

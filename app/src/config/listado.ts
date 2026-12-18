@@ -7,7 +7,7 @@ export const TEXTOS_LISTADO = {
   conteo: (n: number, total: number) => ({ n, resto: `de ${total} ${total === 1 ? 'beneficio' : 'beneficios'}` }),
   borrarBusqueda: 'Borrar búsqueda',
   columnas: {
-    comparar: 'Comparar',
+    comparar: 'Comparar, favorito y uso',
     comercio: 'Comercio',
     descuento: 'Descuento',
     tope: 'Tope',

@@ -102,6 +102,31 @@
   font-weight: var(--peso-medio);
 }
 
+.marcas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--e-3);
+  margin-top: var(--e-1);
+}
+
+.fechaUso {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e-2);
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+}
+
+.fechaUso input {
+  height: 30px;
+  padding: 0 var(--e-2);
+  border-radius: var(--r-md);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  font-size: var(--texto-sm);
+}
+
 .editor {
   display: grid;
   gap: var(--e-3);
@@ -126,7 +151,23 @@
   font-weight: var(--peso-medio);
 }
 
+.bcp {
+  white-space: nowrap;
+}
+
+.corto {
+  display: none;
+}
+
 @media (max-width: 640px) {
+  .largo {
+    display: none;
+  }
+
+  .corto {
+    display: inline;
+  }
+
   .portada > div[data-variante] {
     aspect-ratio: 16 / 8;
   }

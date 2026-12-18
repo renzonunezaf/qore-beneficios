@@ -5,6 +5,7 @@
 export const TEXTOS_DETALLE = {
   volver: 'Beneficios',
   verEnBcp: 'Ver ficha en el BCP',
+  verEnBcpCorto: 'Ficha BCP',
   noEncontrado: 'No encontramos este beneficio',
   noEncontradoAyuda: 'Puede que el dataset se haya actualizado y ya no exista.',
   fichaNoPublicada: 'Ficha no publicada por el BCP',

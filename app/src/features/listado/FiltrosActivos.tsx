@@ -4,7 +4,13 @@
 import { X } from 'lucide-react';
 import { UMBRALES } from '@/config/app';
 import { ESTILOS_COCINA, SIN_ESTILO } from '@/config/cocinas';
-import { FILTROS_INICIALES, OPCIONES_CUENTA_SUELDO, OPCIONES_FICHA, TEXTOS_FILTROS as T } from '@/config/filtros';
+import {
+  FILTROS_INICIALES,
+  OPCIONES_CUENTA_SUELDO,
+  OPCIONES_FICHA,
+  OPCIONES_MARCA,
+  TEXTOS_FILTROS as T,
+} from '@/config/filtros';
 import { MODALIDADES, TIPOS_DESCUENTO, TIPOS_USO } from '@/config/textos';
 import { diaDeSemana } from '@/lib/dias';
 import { NOMBRES_DIAS } from '@/config/dias';
@@ -63,6 +69,12 @@ export function FiltrosActivos({ filtros: f, actualizar, limpiar }: Props) {
       clave: 'ficha',
       etiqueta: `Fichas ${OPCIONES_FICHA.find((o) => o.valor === f.ficha)?.etiqueta.toLowerCase()}`,
       quitar: { ficha: 'todas' },
+    });
+  if (f.marca !== 'todos')
+    chips.push({
+      clave: 'marca',
+      etiqueta: OPCIONES_MARCA.find((o) => o.valor === f.marca)?.etiqueta ?? f.marca,
+      quitar: { marca: 'todos' },
     });
   if (f.soloVigentes !== FILTROS_INICIALES.soloVigentes)
     chips.push({ clave: 'vigentes', etiqueta: 'Incluye no vigentes', quitar: { soloVigentes: FILTROS_INICIALES.soloVigentes } });

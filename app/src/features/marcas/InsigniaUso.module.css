@@ -1,0 +1,8 @@
+.nota {
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+}
+
+.nota[data-estado='incierto'] {
+  color: var(--c-alerta);
+}
