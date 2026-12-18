@@ -1,0 +1,15 @@
+{
+  "name": "qore-beneficios-procesador",
+  "version": "1.0.0",
+  "description": "Convierte el catálogo público de beneficios Qore (BCP) y sus fichas de detalle en un dataset JSON y CSV.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "importar": "node src/importar.js",
+    "procesar": "node src/index.js",
+    "todo": "node src/importar.js && node src/index.js"
+  },
+  "dependencies": {
+    "node-html-parser": "^6.1.13"
+  }
+}

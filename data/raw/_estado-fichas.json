@@ -1,0 +1,957 @@
+{
+  "/qore/beneficios/alado": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/352-gastrobar": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/alma-by-casa-andina": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/blast-smash": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/burger-king-1": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/bouchon": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/caña-terraza-marina": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/callejon-ugarte-arequipa": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/carameliza-trujillo": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/chifa-barrio": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/citron-1-5": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/china-wok": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/d-tinto-&-bife-50": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/d-tinto-&-bife-20": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/doña-paulina-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/donde-walter": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/dunkin-donuts-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/el-tambo": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/Cocina-Nikkei-50": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/KFC": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/KFC-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/Kafi-Wasi-Arequipa": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/Kuna": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/sono": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/la-bistecca-30": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/La-Criolla-Picanteria-Arequipa": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/la-tabasquena": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/La73-de-Barranco-30": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/locos-asado": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/LongHorn-Grill-Drinks-24": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/LongHorn-Grill-Drinks-25": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/mad-burger-1": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/mandarin-restaurant": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/manta-arequipa": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/master-10-coffee": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/master-10-coffee-gratis": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/naf-naf-piura": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/Nau": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/norkys-s": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/oliver-bistro": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/oliver-2": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/ose-lounge": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/ozu-2": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "https://www.viabcp.com/qore/beneficios/panchita-3": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/papa-johns-1": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/papa-johns-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/papa-johns-3": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/parrillas-don-eduardo-trujillo": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:32:24.707Z"
+  },
+  "/qore/beneficios/pescados-capitales": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/el-cedro": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/picnic": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/pizza-hut-1": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/pizza-hut-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/pizza-hut-3": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/poke-51-1-5": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/poke-51-2-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/popeyes": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/Presto-Italoperuana": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/rasson": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/resserva-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/capriccio": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/san-remo": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/sapiens": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/señor-limon-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/the-market": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/Tinta-Mar-Arequipa": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/tony-romas-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/tony-roma-1": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/trattoria-mambrino-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-grieta": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/13-monjas": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/villa_chicken": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/yaku-wasi-restaurante-cusco": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/yamakawa": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/Kauxin-chifa-bar-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/melt-full-time": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/chicken-bar": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/mad burguer-1-5": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/maki-lovers": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/Mesa-de-Piedra-Restaurante-Cultural": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/pasion-ceviche": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-jora restaurante": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/resserva-3": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/500-grados-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/ache-2-5-postre": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/el-tablon-40": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-plaza-bar-y-grill": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/restaurant-chifa-lung-fung": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/amore-50": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/el-bolivariano-restaurant-bar": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/fridays": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/casa-sarao-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/macchia": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/ache-25": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/chinawok": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/delicass": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/mattoni": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/cafe-de-lima": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la73-de-barranco": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/masa-sobre-mesa": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/jose-antonio-50": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/caplina": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/jose-antonio-25": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/casa-lola": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-paca": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/nina-1": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/amarena": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-baguette": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-catalina-arequipa-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-piccolina-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-bonbonniere": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/burger-king-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/pankos-sangucheria-peruana-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-crocante": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/kaldis-specialty": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "https://www.viabcp.com/qore/beneficios/papachos-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/lucio-caffe": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/pollizos": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/edo-sushi-bar-20": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/lucio-caffe-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-huaca-pucllana": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/huascar-combate-peru": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/master-10-coffee-30": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/omatsu-nikkei-2-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/kanagawa-trujillo": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/tanta-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/mis-costillitas-arequipa-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/Pezcadores-Arequipa": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/pizzarte": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/bon-beef": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-vaca-loca": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-piccolina": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/fuego": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-bodega-de-la-trattoria-30": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/nt-taco": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/nina-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/che-cha-tea-bar": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/amore-20": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/cataleya-roof-bar": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/edo-sushi-bar-50": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-picada-cevicheria": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/pankos-sangucheria-peruana-1": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/chifa-pong-sem": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/ache-3-4": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/almacen-de-pizzas-1-5": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/almacen-pizzas-3-4": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/amaura-1-5": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/amaura-3-4": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/applebees-2-4": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/cafe-de-lima-4-5": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/cataleya-50": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/dolce-capriccio": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/don-belisario-1-5": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/ekeko-grill-peruano-3-4": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/el-cevichon-2": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/el-cevichon-3-4": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/gour-met-3-4": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/ignacio-taberna-criolla-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/ihop-2-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/johnny-rockets-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/juicy-lucy-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/kion-1-2": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/kion-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-bistecca-pasta-grill-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-cabrera-2": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-catalina-arequipa-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-cava-del-asador-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-nacional-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-plazita-1-5": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-plazita-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/la-principal": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/maralla-cevicheria-arequipa": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/mares-arequipa-2-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/matsuei": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/mercado-28": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/mumis-arequipa": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/nanka": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/nanka-postre": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/osso-burger-2-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/origenes-sabor-y-tradicion-chiclayo": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/ozu-asian": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/papachos-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/qarbon-parrilla-2-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/r18-restaurant-2-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/salchicheria-alemana": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/sapiens-3-5": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/teresita-el-legado": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/tunupa-cuzco-3": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/issei-cocina-nikkei": {
+    "status": 200,
+    "ok": true,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios-cuenta-sueldo/lucio-caffe-2": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  },
+  "/qore/beneficios/kouxin-chifa-bar-3-4": {
+    "status": 404,
+    "ok": false,
+    "descargadoEn": "2026-12-18T14:36:26.532Z"
+  }
+}
