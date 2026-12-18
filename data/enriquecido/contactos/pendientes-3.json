@@ -1,0 +1,632 @@
+{
+  "ciudades": [
+    "Lima"
+  ],
+  "restaurantes": [
+    {
+      "clave": "la bistecca pasta grill",
+      "comercio": "La Bistecca Pasta Grill",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-bistecca-pasta-grill-3-4",
+        "https://www.viabcp.com/qore/beneficios/la-bistecca-30"
+      ],
+      "cocina": {
+        "descripcionBreve": "Buffet ilimitado con cocina show y más de 15 estaciones: pastas, parrilla, mariscos, comida peruana y postres.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Bistecca San Isidro",
+            "url": "https://www.google.com/maps/search/La+Bistecca+San+Isidro"
+          }
+        ],
+        "notas": "Maps: 'Buffet libre', Av. Los Conquistadores 1048, San Isidro."
+      }
+    },
+    {
+      "clave": "la bodega de la trattoria",
+      "comercio": "La Bodega de la Trattoria",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-bodega-de-la-trattoria-30"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena de cocina italiana moderna e informal: pastas, pizzas, carnes, hamburguesas y ensaladas.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Bodega de la Trattoria Lima",
+            "url": "https://www.google.com/maps/search/La+Bodega+de+la+Trattoria+Lima"
+          }
+        ],
+        "notas": "Maps: 'Restaurante italiano' (Av. Armendáriz 299, Av. Primavera, entre otros)."
+      }
+    },
+    {
+      "clave": "la bonbonniere",
+      "comercio": "La Bonbonniere",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-bonbonniere"
+      ],
+      "cocina": {
+        "descripcionBreve": "Café restaurante limeño: carta amplia de platos peruanos e internacionales (lomo saltado, pastas), desayunos y postres.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Bonbonniere (San Isidro)",
+            "url": "https://www.google.com/maps/search/La+Bonbonniere+Calle+Burgos+415+San+Isidro"
+          },
+          {
+            "titulo": "Google Maps - La Bonbonniere Lima",
+            "url": "https://www.google.com/maps/search/La+Bonbonniere+Lima"
+          }
+        ],
+        "notas": "Se invirtió el orden: Maps lo clasifica como 'Restaurante' y el propietario lo describe con menú de platos tradicionales y contemporáneos; lo de café/postres es secundario. Locales en C. Burgos 415 (San Isidro) y Larcomar."
+      }
+    },
+    {
+      "clave": "la cabrera",
+      "comercio": "La Cabrera",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-cabrera-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Parrilla argentina de origen porteño: cortes de carne (entraña, ojo de bife), guarniciones y vinos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Cabrera Miraflores",
+            "url": "https://www.google.com/maps/search/La+Cabrera+Miraflores+Lima"
+          }
+        ],
+        "notas": "Calle Enrique Palacios 140, Miraflores (lacabreraperu.com)."
+      }
+    },
+    {
+      "clave": "la crocante",
+      "comercio": "La Crocante",
+      "ciudades": [
+        "Arequipa",
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-crocante"
+      ],
+      "cocina": {
+        "descripcionBreve": "Pastelería y bodega gourmet: galletas, brownies, cheesecakes, quiches y pastelería salada.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Crocante Lima",
+            "url": "https://www.google.com/maps/search/La+Crocante+Lima"
+          }
+        ],
+        "notas": "Maps: 'Cafetería' (C. Monte Grande 191, Chacarilla) y 'Delicatessen' (Lord Nelson 301). No se confirmó local en Arequipa."
+      }
+    },
+    {
+      "clave": "la cuadra de salvador",
+      "comercio": "La Cuadra de Salvador",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chicken-bar"
+      ],
+      "cocina": {
+        "descripcionBreve": "Steakhouse peruano con carnes importadas y maduradas, anticuchos y algunos platos criollos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Cuadra de Salvador Lima",
+            "url": "https://www.google.com/maps/search/La+Cuadra+de+Salvador+Lima"
+          },
+          {
+            "titulo": "BCP Qore - ficha del beneficio",
+            "url": "https://www.viabcp.com/qore/beneficios/chicken-bar"
+          }
+        ],
+        "notas": "Verificado: la ficha BCP con slug 'chicken-bar' sí muestra 'La Cuadra de Salvador' (30% dscto.). Maps: 'Restaurante especializado en filetes' (Jr. Centenario 105, Av. Primavera 1057, C. Santa Luisa 265, Javier Prado Este 5850). El secundario 'criolla' viene de la clasificación previa (prensa), no reverificado en carta."
+      }
+    },
+    {
+      "clave": "la nacional",
+      "comercio": "La Nacional",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-nacional-3-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena limeña de cocina criolla contemporánea: clásicos peruanos con técnicas modernas y coctelería peruana.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Nacional Lima",
+            "url": "https://www.google.com/maps/search/La+Nacional+restaurante+Lima"
+          }
+        ],
+        "notas": "Maps: 'Restaurante peruano' (La Mar, Chacarilla, Centro Cívico, La Rambla, Santa Anita)."
+      }
+    },
+    {
+      "clave": "la picada ceviche",
+      "comercio": "La Picada Ceviche",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-picada-cevicheria"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cebichería: cebiches, tiraditos, causa de pulpo, tacu tacu de mariscos, leche de tigre y chicharrón de langostinos.",
+        "fuentes": [
+          {
+            "titulo": "La Picada Cebichería (sitio oficial)",
+            "url": "https://lapicadacebicheria.com/"
+          },
+          {
+            "titulo": "Google Maps - La Picada Cebichería Lima",
+            "url": "https://www.google.com/maps/search/La+Picada+Cebicheria+Lima"
+          }
+        ],
+        "notas": "Locales en Los Laureles 165 (Valle Hermoso, Surco) y Flora Tristán 574 (Magdalena); horario de almuerzo."
+      }
+    },
+    {
+      "clave": "la piccolina",
+      "comercio": "La Piccolina",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [
+        "Para realizar los pedidos por delivery el cliente deberá llamar al teléfono y/o WhatsApp: Simón Salguero (01) 2736005, 990222804, Encalada (01) 4343450, 986996430, Chacarilla (01) 2137258, 980434956, San Borja (01) 7175151, 988783577, Surquillo (01) 5101890, 900455833 y San Isidro (01) 7012333, 941651265.",
+        "Para realizar los pedidos por delivery el cliente deberá llamar al teléfono y/o WhatsApp: Simón Salguero (01) 2736005, 990222804, Encalada (01) 4343450, 986996430, Chacarilla (01) 2137258, 955400347, San Borja (01) 7175151, 988783577, Surquillo (01) 5101890, 900455833 y San Isidro (01) 7012333, 941651265."
+      ],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-piccolina-2",
+        "https://www.viabcp.com/qore/beneficios/la-piccolina"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena de trattorias ítalo-peruanas: pizzas artesanales, pastas y platos italianos con toques peruanos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Piccolina Lima",
+            "url": "https://www.google.com/maps/search/La+Piccolina+Lima"
+          }
+        ],
+        "notas": "Maps: 'Restaurante italiano' (Salguero, San Isidro, La Encalada, Chacarilla)."
+      }
+    },
+    {
+      "clave": "la plaza bar & grill by casa andina",
+      "comercio": "La Plaza Bar & Grill by Casa Andina",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-plaza-bar-y-grill"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante-bar de los hoteles Casa Andina: piqueos, hamburguesas, platos peruanos (lomo saltado) e internacionales y tragos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Plaza Bar & Grill San Isidro",
+            "url": "https://www.google.com/maps/search/La+Plaza+Bar+Grill+Casa+Andina+San+Isidro"
+          },
+          {
+            "titulo": "OpenTable - La Plaza Bar & Grill San Isidro",
+            "url": "https://www.opentable.com/r/la-plaza-bar-and-grill-san-isidro-lima"
+          }
+        ],
+        "notas": "Local en Lima: C. Amador Merino Reyna 320, dentro de Casa Andina Premium San Isidro. OpenTable lo cataloga como International/Peruvian. La carta varía por sede. Las demás ciudades corresponden a hoteles Casa Andina."
+      }
+    },
+    {
+      "clave": "la plazita",
+      "comercio": "La Plazita",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-plazita-1-5",
+        "https://www.viabcp.com/qore/beneficios/la-plazita-3-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante ecléctico con terraza en Miraflores: ceviche, causa, carpaccio, vitello tonnato, ensaladas, fondos y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Plazita Lima",
+            "url": "https://www.google.com/maps/search/La+Plazita+Miraflores+San+Fernando"
+          },
+          {
+            "titulo": "La Plazita - carta oficial",
+            "url": "https://laplazita.pe/docs/carta.html"
+          }
+        ],
+        "notas": "San Fernando 380, Miraflores. Maps: 'comida ecléctica'; la carta oficial (2026) abre con cócteles de autor. Ya no figura como cerrado."
+      }
+    },
+    {
+      "clave": "la principal",
+      "comercio": "La Principal",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-principal"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cafetería-bistró: sándwiches, desayunos y brunch, platos de fondo, café de especialidad y postres como tiramisú.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Principal (San Isidro)",
+            "url": "https://www.google.com/maps/search/La+Principal+Republica+de+Colombia+305+San+Isidro"
+          }
+        ],
+        "notas": "Av. República de Colombia 305, San Isidro (se asume este local; la entrada no trae dirección)."
+      }
+    },
+    {
+      "clave": "la vaca loca",
+      "comercio": "La Vaca Loca",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-vaca-loca"
+      ],
+      "cocina": {
+        "descripcionBreve": "Parrilla de cortes argentinos y americanos con guarniciones, pastas, ensaladas, vinos y postres; hoy en Av. Santa Cruz 900, Miraflores.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La Vaca Loca",
+            "url": "https://www.google.com/maps/search/La+Vaca+Loca+Larcomar+Lima"
+          },
+          {
+            "titulo": "Journey Machu Picchu - Restaurantes de Larcomar",
+            "url": "https://journeymachupicchu.com/?p=14698"
+          }
+        ],
+        "notas": "Google Maps marca el local de Larcomar como 'Cerrado permanentemente'; el local activo (categoría Parrilla) está en Av. Santa Cruz 900, Miraflores."
+      }
+    },
+    {
+      "clave": "la73 de barranco",
+      "comercio": "LA73 de Barranco",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la73-de-barranco",
+        "https://www.viabcp.com/qore/beneficios/La73-de-Barranco-30"
+      ],
+      "cocina": {
+        "descripcionBreve": "Bistró de Barranco de cocina de mercado peruana contemporánea: cebiche carretillero, pulpo a la parrilla, ravioles y churros.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - La 73",
+            "url": "https://www.google.com/maps/search/La+73+Barranco+Lima"
+          },
+          {
+            "titulo": "Limeo - La 73",
+            "url": "https://limeo.pe/en/restaurante/la-73"
+          }
+        ],
+        "notas": "Se invirtió el orden (antes internacional+criolla): Google Maps lo clasifica como 'Restaurante peruano' y sus platos populares son cebiche carretillero, lomo saltado y churros; conserva toques de bistró (ravioles, carpaccio, crème brûlée)."
+      }
+    },
+    {
+      "clave": "locos x el asado",
+      "comercio": "Locos x el Asado",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/locos-asado"
+      ],
+      "cocina": {
+        "descripcionBreve": "Parrilla argentina (marca del youtuber Laucha Luchetti) en el Hilton Miraflores: entraña, ojo de bife, mollejas, matambre y milanesas.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Locos x el Asado",
+            "url": "https://www.google.com/maps/search/Locos+x+el+Asado+Miraflores+Lima"
+          },
+          {
+            "titulo": "Time Out Buenos Aires",
+            "url": "https://www.timeout.com/es/buenos-aires/fuegos-parrilla-locos-x-el-asado-san-isidro-laucha-luchetti-cerveza-imperial"
+          }
+        ],
+        "notas": "Ficha de Maps: 'Restaurante argentino', Av. La Paz 1079, Miraflores (dentro del Hilton Lima Miraflores); opiniones centradas en cortes de carne y parrilla."
+      }
+    },
+    {
+      "clave": "longhorn grill & drinks",
+      "comercio": "LongHorn Grill & Drinks",
+      "ciudades": [
+        "Lima",
+        "Cajamarca",
+        "Chiclayo",
+        "Huancayo"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/LongHorn-Grill-Drinks-25",
+        "https://www.viabcp.com/qore/beneficios/LongHorn-Grill-Drinks-24"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena peruana de parrillas en malls: parrilladas, costillas BBQ, bifes, chuletas, pastas y coctelería.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - LongHorn Grill & Drinks Lima",
+            "url": "https://www.google.com/maps/search/LongHorn+Grill+Drinks+Lima"
+          },
+          {
+            "titulo": "Wanderlog - LongHorn San Miguel",
+            "url": "https://wanderlog.com/place/details/4086535/longhorn-grill--drinks-san-miguel"
+          }
+        ],
+        "notas": "Locales en Lima: San Isidro, Jockey Plaza, Centro Cívico, Salaverry, San Miguel, entre otros. Cadena peruana, no LongHorn Steakhouse de EE. UU."
+      }
+    },
+    {
+      "clave": "lucio caffe",
+      "comercio": "Lucio Caffé",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/lucio-caffe"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena de cafeterías-panadería: desayunos, sándwiches, ensaladas, pastas ligeras, menú de almuerzo, jugos y postres.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Lucio Caffé Lima",
+            "url": "https://www.google.com/maps/search/Lucio+Caffe+Lima"
+          },
+          {
+            "titulo": "Wanderlog - Lucio Caffé",
+            "url": "https://wanderlog.com/place/details/2000702"
+          }
+        ],
+        "notas": "Varios locales en Lima (Angamos Oeste, Armendáriz, Caminos del Inca, Dos de Mayo, 28 de Julio)."
+      }
+    },
+    {
+      "clave": "macchia",
+      "comercio": "Macchia",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/macchia"
+      ],
+      "cocina": {
+        "descripcionBreve": "Dulcería-café en Miraflores y San Isidro: tortas, mini tortas, brownies, alfajores, opciones saladas y café.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Macchia",
+            "url": "https://www.google.com/maps/search/Macchia+Benavides+Miraflores"
+          },
+          {
+            "titulo": "El Comercio - Provecho",
+            "url": "https://elcomercio.pe/provecho/listas-y-rankings/halloween-peru-conoce-estas-5-propuestas-diferentes-de-postres-para-celebrar-este-31-de-octubre-dulces-cafeterias-miraflores-surco-san-isidro-noticia/"
+          }
+        ],
+        "notas": "Maps: 'Pastelería', Av. Benavides 2059, Miraflores."
+      }
+    },
+    {
+      "clave": "mad burger",
+      "comercio": "Mad Burger",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/omatsu-nikkei-2-4",
+        "https://www.viabcp.com/qore/beneficios/mad-burger-1",
+        "https://www.viabcp.com/qore/beneficios/mad burguer-1-5"
+      ],
+      "cocina": {
+        "descripcionBreve": "Hamburguesería del chef Jaime Pesaque: smash burgers, sánguches de pollo crocante, hot dogs y papas.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Mad Burger La Mar",
+            "url": "https://www.google.com/maps/search/Mad+Burger+Lima"
+          },
+          {
+            "titulo": "Wanderlog - Mad Burger",
+            "url": "https://wanderlog.com/place/details/3675301"
+          }
+        ],
+        "notas": "Una de sus fichas BCP tiene slug 'omatsu-nikkei-2-4', que parece de otro comercio (Omatsu, nikkei)."
+      }
+    },
+    {
+      "clave": "maki lovers",
+      "comercio": "Maki Lovers",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/maki-lovers"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena de Lima Norte de makis fríos y calientes, sushi y ramen de estilo nikkei.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Maki Lovers",
+            "url": "https://www.google.com/maps/search/Maki+Lovers+Lima"
+          },
+          {
+            "titulo": "Restaurant Guru - Maki Lovers Carabayllo",
+            "url": "https://es.restaurantguru.com/Maki-Lovers-Carabayllo-Carabayllo-District"
+          }
+        ],
+        "notas": "Maps muestra locales en Comas (Micaela Bastidas 822), Carabayllo y Los Olivos (Próceres de Huandoy), categoría 'Japonesa'."
+      }
+    },
+    {
+      "clave": "mandarin restaurant buffet internacional",
+      "comercio": "Mandarin Restaurant Buffet Internacional",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mandarin-restaurant"
+      ],
+      "cocina": {
+        "descripcionBreve": "Buffet en San Borja con platos chino-peruanos, cebiche, sushi, comida criolla y variedad de postres; también salón de eventos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Mandarín Centro de Convenciones Buffet",
+            "url": "https://www.google.com/maps/search/Buffet+Mandarin+Javier+Prado+San+Borja"
+          },
+          {
+            "titulo": "Wanderlog - Buffet Mandarín",
+            "url": "https://wanderlog.com/place/details/1298110"
+          }
+        ],
+        "notas": "Maps: 'Restaurante chino', Av. Javier Prado Este 1860, San Borja."
+      }
+    },
+    {
+      "clave": "mares arequipa",
+      "comercio": "Mares Arequipa",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mares-arequipa-2-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante marino en Umacollo (Arequipa): cebiches, leche de tigre, arroces con mariscos y picantes de mar.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Mares",
+            "url": "https://www.google.com/maps/search/Mares+restaurante+Umacollo+Arequipa"
+          },
+          {
+            "titulo": "Minube - Mares",
+            "url": "https://www.minube.com/rincon/mares-a720761"
+          }
+        ],
+        "notas": "La entrada indica Lima, pero el local está en Arequipa (Ricardo Palma 111, Umacollo); no se halló local en Lima."
+      }
+    },
+    {
+      "clave": "masa sobre mesa",
+      "comercio": "Masa Sobre Mesa",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/masa-sobre-mesa"
+      ],
+      "cocina": {
+        "descripcionBreve": "Pizzería en Miraflores con pizzas creativas de sabores peruanos y clásicos para compartir, más postres como bomba de pistacho.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Masa Sobre Mesa",
+            "url": "https://www.google.com/maps/search/Masa+Sobre+Mesa+pizzeria+Lima"
+          },
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/masa-sobre-mesa-noticia/"
+          }
+        ],
+        "notas": "Maps: 'Pizzería', Ca. Arica 399, Miraflores."
+      }
+    },
+    {
+      "clave": "master 10 coffee burger",
+      "comercio": "Master 10 Coffee Burger",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/master-10-coffee-30",
+        "https://www.viabcp.com/qore/beneficios/master-10-coffee",
+        "https://www.viabcp.com/qore/beneficios/master-10-coffee-gratis"
+      ],
+      "cocina": {
+        "descripcionBreve": "Hamburguesería en Los Olivos con burgers de carne Angus, alitas, jugos y café de especialidad.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Master 10",
+            "url": "https://www.google.com/maps/search/Master+10+Los+Olivos+Lima"
+          },
+          {
+            "titulo": "Portal Los Olivos - Master 10",
+            "url": "https://portallosolivos.com/master-10/"
+          }
+        ],
+        "notas": "Maps: 'Hamburguesería', Av. Santiago Antúnez de Mayolo 1381, Los Olivos (Portal Los Olivos da otra dirección, Av. Las Palmeras 4083)."
+      }
+    },
+    {
+      "clave": "matsuei",
+      "comercio": "Matsuei",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/matsuei"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante japonés-nikkei histórico de Miraflores: sushi, sashimi, nigiris, makis acevichados, ramen y tempura.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Matsuei Peru",
+            "url": "https://www.google.com/maps/search/Matsuei+Miraflores+Lima"
+          },
+          {
+            "titulo": "Wanderlog - Matsuei",
+            "url": "https://wanderlog.com/place/details/1179337/matsuei"
+          }
+        ],
+        "notas": null
+      }
+    }
+  ]
+}

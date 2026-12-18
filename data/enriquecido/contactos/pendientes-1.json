@@ -1,0 +1,623 @@
+{
+  "ciudades": [
+    "Lima"
+  ],
+  "restaurantes": [
+    {
+      "clave": "352 gastrobar by innside",
+      "comercio": "352 Gastrobar by INNSiDE",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/352-gastrobar"
+      ],
+      "cocina": {
+        "descripcionBreve": "Gastrobar del INNSiDE Miraflores: comfort food peruana con fusiones (gnocchi, lasaña de ají de gallina, wok) y vinos.",
+        "fuentes": [
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/352-gastrobar-presenta-carta-de-comfort-food-peruana-maridada-con-vinos-del-mundo-noticia/"
+          },
+          {
+            "titulo": "Google Maps - 352 Gastrobar",
+            "url": "https://www.google.com/maps/search/352+Gastrobar+Innside+Miraflores"
+          }
+        ],
+        "notas": "El estilo solo lo confirma la prensa (Correo); Google Maps lo lista como 'Restaurante' genérico en Av. Ernesto Diez Canseco 352, Miraflores."
+      }
+    },
+    {
+      "clave": "500 grados",
+      "comercio": "500 grados",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/500-grados-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cocina de horno a leña y brasas: pizzas y masas, carnes, desayunos y brunch, almuerzos, cenas y postres.",
+        "fuentes": [
+          {
+            "titulo": "500 Grados (sitio oficial)",
+            "url": "https://500grados.com.pe/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "ache",
+      "comercio": "Ache",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [
+        "Para acceder al delivery el cliente deberá realizar sus pedidos a los números 988128511 y 938240246 vía WhatsApp.",
+        "Un (01) postre Gratis."
+      ],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ache-3-4",
+        "https://www.viabcp.com/qore/beneficios/ache-25",
+        "https://www.viabcp.com/qore/beneficios/ache-2-5-postre"
+      ],
+      "cocina": {
+        "descripcionBreve": "Nikkei de Hajime Kasuga en el Hilton Miraflores: makis, sashimi, nigiris, tiraditos, mariscos al wok y arroces.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Ache",
+            "url": "https://www.google.com/maps/search/Ache+restaurante+Av+La+Paz+1055+Miraflores"
+          },
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/ache-mucho-mas-que-un-restaurante-nikkei-gastronomia-noticia/"
+          }
+        ],
+        "notas": "Av. La Paz 1055, Miraflores (dentro del Hilton Lima Miraflores)."
+      }
+    },
+    {
+      "clave": "alma by casa andina",
+      "comercio": "Alma by Casa Andina",
+      "ciudades": [
+        "Arequipa",
+        "Cusco",
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/alma-by-casa-andina"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante de los hoteles Casa Andina: cocina peruana (ceviche, lomo saltado) y, en Miraflores, buffet muy concurrido.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Alma Cocina Viva (Casa Andina Premium Miraflores)",
+            "url": "https://www.google.com/maps/search/Alma+Bar+Restaurante+Casa+Andina+Miraflores"
+          },
+          {
+            "titulo": "Foodle - Alma Bar Restaurante",
+            "url": "https://foodle.pro/restaurants/lima/alma-bar-restaurante"
+          }
+        ],
+        "notas": "CAMBIO: secundario 'internacional' → 'buffet'. En Lima (Av. La Paz 463, Miraflores) figura en Maps como 'Alma Cocina Viva'; las reseñas hablan sobre todo del buffet. La web de Casa Andina no mostró contenido. Hay sedes también en Arequipa y Cusco."
+      }
+    },
+    {
+      "clave": "almacen de pizzas",
+      "comercio": "Almacén de Pizzas",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/almacen-de-pizzas-1-5",
+        "https://www.viabcp.com/qore/beneficios/almacen-pizzas-3-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Pizzería argentina de pizzas gourmet en horno de barro, con fainá, opciones veganas y cerveza.",
+        "fuentes": [
+          {
+            "titulo": "Almacén de Pizzas (sitio oficial)",
+            "url": "https://almacendepizzas.com/"
+          },
+          {
+            "titulo": "Spinach Guide - Almacén de Pizzas (Asia)",
+            "url": "https://spinach.guide/venues/almacen-de-pizzas-223535/"
+          }
+        ],
+        "notas": "La web oficial es de la cadena argentina y no lista sedes peruanas; se confirmó un local en Paseo Claro, Asia (Lima provincias). No se pudo confirmar el local de Miraflores/San Isidro (Tripadvisor bloqueado)."
+      }
+    },
+    {
+      "clave": "amarena",
+      "comercio": "Amarena",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/amarena"
+      ],
+      "cocina": {
+        "descripcionBreve": "Café de especialidad en Miraflores con brunch todo el día: tostadas de palta, arepas, pulled pork, shakshuka y carrot cake.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Amarena La Mar",
+            "url": "https://www.google.com/maps/search/Amarena+Av+La+Mar+438+Miraflores"
+          },
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/amarena-un-cafe-con-mucho-talento-femenino-noticia/"
+          }
+        ],
+        "notas": "Locales en Av. Mariscal La Mar 438 y Av. Bolognesi 506, Miraflores."
+      }
+    },
+    {
+      "clave": "amaura",
+      "comercio": "Amaura",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/bouchon",
+        "https://www.viabcp.com/qore/beneficios/amaura-1-5",
+        "https://www.viabcp.com/qore/beneficios/amaura-3-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Casona en San Isidro con salones, terraza y rooftop: carta peruana e internacional, coctelería y piqueos de noche.",
+        "fuentes": [
+          {
+            "titulo": "Amaura (sitio oficial)",
+            "url": "https://amaura.pe/"
+          }
+        ],
+        "notas": "La web oficial define la carta como 'peruana e internacional'; el rooftop funciona como bar de cócteles."
+      }
+    },
+    {
+      "clave": "amore",
+      "comercio": "Amore",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/amore-50",
+        "https://www.viabcp.com/qore/beneficios/amore-20"
+      ],
+      "cocina": {
+        "descripcionBreve": "Bistró de autor en Miraflores y La Molina: ceviche, lomo saltado, pulpo, paella, pastas, pizza y postres.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Amore Miraflores",
+            "url": "https://www.google.com/maps/search/Amore+restaurante+Miraflores+Lima"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/amore-miraflores"
+          }
+        ],
+        "notas": "Mezcla casi pareja de criolla y mediterránea/de autor (mesa 24/7 lo cataloga 'De Autor'). C. Atahualpa 175, Miraflores."
+      }
+    },
+    {
+      "clave": "applebee's",
+      "comercio": "Applebee's",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/applebees-2-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena estadounidense de casual dining: costillas, alitas, steaks, hamburguesas, pancakes y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Applebee's La Rambla",
+            "url": "https://www.google.com/maps/search/Applebee's+Lima"
+          }
+        ],
+        "notas": "Locales en La Rambla San Borja y Av. Primavera (Surco, formato dual con IHOP). Maps lo etiqueta 'tex-mex' pero la propuesta es americana."
+      }
+    },
+    {
+      "clave": "blast smash burgers",
+      "comercio": "Blast Smash Burgers",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/blast-smash"
+      ],
+      "cocina": {
+        "descripcionBreve": "Smash burgers (Classic, Bacon, Big, Spicy, Crispy Veggie), papas y cookies; salones en Miraflores y Barranco.",
+        "fuentes": [
+          {
+            "titulo": "Blast Smash Burgers (sitio oficial)",
+            "url": "https://www.blastsmashburgers.com/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "bon beef",
+      "comercio": "Bon Beef",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/bon-beef"
+      ],
+      "cocina": {
+        "descripcionBreve": "Hamburguesas de carne Angus y cortes de carne; local activo en Patio Panorama (Surco).",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Bon Beef",
+            "url": "https://www.google.com/maps/search/Bon+Beef+hamburguesas"
+          }
+        ],
+        "notas": "El local de Miraflores (Av. Armendáriz 480) figura como cerrado permanentemente; sigue abierto Bon Beef Patio Panorama (Surco). OJO: bonbeef.pe fue bloqueado por el antivirus como página de phishing; no usar ese enlace."
+      }
+    },
+    {
+      "clave": "bouchon",
+      "comercio": "Bouchon",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/melt-full-time"
+      ],
+      "cocina": {
+        "descripcionBreve": "Café bistró de Miraflores (by Citron), cocina mediterránea: desayunos, steaks, pastas, pizzas, pescado meunière y vinos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Bouchon Restaurante",
+            "url": "https://www.google.com/maps/search/Bouchon+2+de+Mayo+715+Miraflores"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/bouchon"
+          }
+        ],
+        "notas": "C. 2 de Mayo 715, Miraflores. La ficha BCP asociada se llama 'melt-full-time' (slug que no corresponde al nombre)."
+      }
+    },
+    {
+      "clave": "burger king",
+      "comercio": "Burger King",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/burger-king-2",
+        "https://www.viabcp.com/qore/beneficios/burger-king-1"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena internacional de comida rápida: hamburguesas a la parrilla (Whopper), combos, papas y helados.",
+        "fuentes": [
+          {
+            "titulo": "Burger King Perú (sitio oficial)",
+            "url": "https://www.burgerking.pe/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "cafe de lima",
+      "comercio": "Café de Lima",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/cafe-de-lima",
+        "https://www.viabcp.com/qore/beneficios/cafe-de-lima-4-5"
+      ],
+      "cocina": {
+        "descripcionBreve": "Café-restaurante en Miraflores: café de especialidad, pan de masa madre, sánguches, pizzas, ensaladas y lomo saltado.",
+        "fuentes": [
+          {
+            "titulo": "Café de Lima (sitio oficial)",
+            "url": "https://www.cafedelima.pe/"
+          }
+        ],
+        "notas": "Tiendas en Av. Angamos Oeste 1003, Av. 28 de Julio 888 y Hotel Humano (Revett 129), Miraflores."
+      }
+    },
+    {
+      "clave": "caplina",
+      "comercio": "Caplina",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [
+        "Para realizar los pedidos el cliente deberá comunicarse a los números: (01) 4753404, (01) 2249224 y 914290000."
+      ],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/caplina"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cocina peruana desde 1994 en San Isidro: cebiches, tiraditos, chupes, parihuela, lomo saltado, seco y carapulcra.",
+        "fuentes": [
+          {
+            "titulo": "Caplina - carta online (sitio oficial)",
+            "url": "https://caplina.com/cartaonline.php"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/caplina"
+          }
+        ],
+        "notas": "CAMBIO de orden: marina+criolla → criolla+marina. La carta oficial se presenta como 'Auténtica cocina peruana' y combina mariscos con muchos clásicos criollos de carne. Los Petirrojos 325, Córpac."
+      }
+    },
+    {
+      "clave": "casa lola",
+      "comercio": "Casa Lola",
+      "ciudades": [
+        "Arequipa",
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/casa-lola"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cafetería en casona de Barranco: café de especialidad, brunch todo el día, tostadas francesas y opciones veganas y sin gluten.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Casa Lola",
+            "url": "https://www.google.com/maps/search/Casa+Lola+Barranco"
+          },
+          {
+            "titulo": "El Comercio - Provecho",
+            "url": "https://elcomercio.pe/provecho/restaurantes/cafeterias-en-barranco-casa-lola-la-cafeteria-que-nacio-por-un-antojo-de-granola-y-hoy-ofrece-una-variada-propuesta-jr-domeyer-barranco-cafe-gastronomia-noticia/"
+          }
+        ],
+        "notas": "CAMBIO de orden: saludable+cafe → cafe+saludable. Es ante todo cafetería de brunch y comfort food; lo vegano/sin gluten es una línea, no toda la carta. No se halló local en Arequipa; el local está en Jr. Domeyer 219, Barranco."
+      }
+    },
+    {
+      "clave": "cataleya rooftop bar",
+      "comercio": "Cataleya Rooftop Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/cataleya-50",
+        "https://www.viabcp.com/qore/beneficios/cataleya-roof-bar"
+      ],
+      "cocina": {
+        "descripcionBreve": "Rooftop del INNSiDE Miraflores con piscina: coctelería clásica y de autor, vinos, tapas y piqueos, DJ los fines de semana.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Cataleya Rooftop",
+            "url": "https://www.google.com/maps/search/Cataleya+Rooftop+Bar+Miraflores"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/cataleya-rooftop-bar"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "che cha tea bar",
+      "comercio": "Ché Chá Tea Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/che-cha-tea-bar"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante-bar de comfort food que fusiona cocina peruana con tendencias internacionales: brunch, piqueos y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "Ché Chá (sitio oficial)",
+            "url": "https://chechateabar.com/"
+          }
+        ],
+        "notas": "Locales en Av. 28 de Julio 572 (Miraflores) y Av. Pardo y Aliaga 525 (San Isidro)."
+      }
+    },
+    {
+      "clave": "chifa barrio dragon",
+      "comercio": "Chifa Barrio Dragon",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chifa-barrio"
+      ],
+      "cocina": {
+        "descripcionBreve": "Chifa moderno de Miraflores inspirado en el Barrio Chino: platos para compartir, combos y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Chifa Barrio Dragón",
+            "url": "https://www.google.com/maps/search/Chifa+Barrio+Dragon+Miraflores"
+          },
+          {
+            "titulo": "Club El Comercio",
+            "url": "https://clubelcomercio.pe/chifa-barrio-dragn-19758"
+          }
+        ],
+        "notas": "Av. 28 de Julio 1420, Miraflores."
+      }
+    },
+    {
+      "clave": "chifa pong sem",
+      "comercio": "Chifa Pong Sem",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chifa-pong-sem"
+      ],
+      "cocina": {
+        "descripcionBreve": "Chifa cantonés desde 1990 en Córpac, San Isidro: más de 80 platos, dim sum, sopas, arroces; carta, buffet y delivery.",
+        "fuentes": [
+          {
+            "titulo": "Chifa Pong Sem (sitio oficial)",
+            "url": "https://chifapongsem.pe/"
+          }
+        ],
+        "notas": "Dos locales en Calle 21, Urb. Córpac, San Isidro."
+      }
+    },
+    {
+      "clave": "chinawok",
+      "comercio": "Chinawok",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chinawok",
+        "https://www.viabcp.com/qore/beneficios/china-wok"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena nacional de chifa al wok: arroz chaufa, tallarines, tipakay, combos personales y familiares.",
+        "fuentes": [
+          {
+            "titulo": "Chinawok (sitio oficial)",
+            "url": "https://www.chinawok.com.pe/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "chung tong",
+      "comercio": "Chung Tong",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-baguette"
+      ],
+      "cocina": {
+        "descripcionBreve": "Gran Chifa Chung Tong en Surco: comida china cantonesa tradicional con toque peruano y platos contemporáneos.",
+        "fuentes": [
+          {
+            "titulo": "Gran Chifa Chung Tong (sitio oficial)",
+            "url": "https://chifachungtong.com/"
+          }
+        ],
+        "notas": "Av. Benavides 3590. La ficha BCP asociada se llama 'la-baguette' (slug que no corresponde al comercio)."
+      }
+    },
+    {
+      "clave": "citron",
+      "comercio": "Citron",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/citron-1-5"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante de fusión mediterránea en Miraflores: tapas, carpaccio, croquetas, entrecôte, brunch y algunos platos peruanos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Citron Restaurante",
+            "url": "https://www.google.com/maps/search/Citron+Miraflores+Mariscal+La+Mar"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/citron"
+          }
+        ],
+        "notas": "CAMBIO: se quitó el secundario 'arabe'. Los platos destacados en Maps (tapas, carpaccio, callos, strogonoff, entrecôte, lomo saltado) son de cocina mediterránea/europea ecléctica, no de Medio Oriente (solo aparecen shakshuka y pan naan). Marca madre de Bouchon. Av. Mariscal La Mar 1300."
+      }
+    },
+    {
+      "clave": "d' tinto & bife",
+      "comercio": "D´ Tinto & Bife",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/d-tinto-&-bife-50",
+        "https://www.viabcp.com/qore/beneficios/d-tinto-&-bife-20"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante de carnes y vinos: parrillas y cortes premium Angus americanos y argentinos.",
+        "fuentes": [
+          {
+            "titulo": "D'Tinto & Bife (sitio oficial)",
+            "url": "https://dtintoybife.com/"
+          }
+        ],
+        "notas": "Locales en San Isidro, Miraflores y San Borja."
+      }
+    },
+    {
+      "clave": "delicass",
+      "comercio": "Delicass",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/delicass"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante-cafetería de comida casera: desayunos, ensaladas, empanadas, sánguches, pastas, platos de fondo y postres.",
+        "fuentes": [
+          {
+            "titulo": "Delicass (sitio oficial)",
+            "url": "https://www.delicass.com.pe/"
+          }
+        ],
+        "notas": "Primer local en Miguel Dasso, San Isidro (1999)."
+      }
+    }
+  ]
+}

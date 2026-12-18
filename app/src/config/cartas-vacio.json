@@ -1,0 +1,5 @@
+{
+  "$comentario": "Respaldo cuando aún no existe data/enriquecido/cartas/indice.json (ver npm run cartas:descargar).",
+  "actualizadoEn": null,
+  "cartas": {}
+}

@@ -1,0 +1,617 @@
+{
+  "ciudades": [
+    "Lima"
+  ],
+  "restaurantes": [
+    {
+      "clave": "dolce capriccio",
+      "comercio": "Dolce Capriccio",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/dolce-capriccio"
+      ],
+      "cocina": {
+        "descripcionBreve": "Pastelería con 25 años: tortas, cheesecakes, pies, helado artesanal y salados (empanadas, quiches), con carta de salón.",
+        "fuentes": [
+          {
+            "titulo": "Dolce Capriccio (sitio oficial)",
+            "url": "https://dolcecapriccio.pe/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "don belisario",
+      "comercio": "Don Belisario",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/don-belisario-1-5"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena limeña de pollo a la brasa estilo casual, con parrillas y acompañamientos criollos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Don Belisario Lima",
+            "url": "https://www.google.com/maps/search/Don+Belisario+Lima"
+          }
+        ],
+        "notas": "Varios locales activos en Lima (Larco, Higuereta, Alcanfores, Real Plaza Salaverry, Plaza Norte, Real Plaza Pro); el de Mall Plaza Bellavista figura cerrado."
+      }
+    },
+    {
+      "clave": "dona paulina",
+      "comercio": "Doña Paulina",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/doña-paulina-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Chicharronería de origen malecino: pan con chicharrón, salchicha huachana, tamales, sánguches criollos y desayunos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Doña Paulina",
+            "url": "https://www.google.com/maps/search/Do%C3%B1a+Paulina+Surco"
+          }
+        ],
+        "notas": "El local de Alcanfores 715 (Miraflores) figura cerrado permanentemente; hay uno activo en El Polo 297 (Surco). La 'mala' de la descripción BCP es el distrito de Mala."
+      }
+    },
+    {
+      "clave": "donde walter",
+      "comercio": "Donde Walter",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/donde-walter"
+      ],
+      "cocina": {
+        "descripcionBreve": "Pollería familiar de pollo a la leña con papas nativas, más parrillas, chancho, panceta, caja china y platos criollos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Donde Walter",
+            "url": "https://www.google.com/maps/search/Donde+Walter+polleria+Lima"
+          },
+          {
+            "titulo": "El Peruano",
+            "url": "https://elperuano.pe/notas-suplemento/articulo/97-constancia-y-receta-familiar-aseguraron-el-exito-de-su-negocio-gastronomico"
+          }
+        ],
+        "notas": "La descripcionBcp (empresa inmobiliaria) es errónea, no corresponde al restaurante. Locales en Santa Clara (Ate), Surco (Caminos del Inca) y Chaclacayo."
+      }
+    },
+    {
+      "clave": "dunkin donuts",
+      "comercio": "Dunkin Donuts",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/dunkin-donuts-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena estadounidense de donas, café y desayunos, con decenas de tiendas en Lima y provincias.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Dunkin Lima",
+            "url": "https://www.google.com/maps/search/Dunkin+Lima"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "edo sushi bar",
+      "comercio": "Edo Sushi Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [
+        "Para realizar el pedido el cliente deberá comunicarse al número: (01) 4344545.",
+        "Validar zonas de cobertura de reparto en https://www.google.com/maps/d/edit?mid=1N2LeS3F2Nn2MYSOI7Qa9mx4tStlJiXCa."
+      ],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/edo-sushi-bar-50",
+        "https://www.viabcp.com/qore/beneficios/edo-sushi-bar-20"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena de sushi nikkei en Lima: makis acevichados, sashimi, nigiris, ramen y combos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Edo Sushi Bar Lima",
+            "url": "https://www.google.com/maps/search/Edo+Sushi+Bar+Lima"
+          },
+          {
+            "titulo": "Wanderlog",
+            "url": "https://wanderlog.com/place/details/3495625/edo-sushi-bar"
+          }
+        ],
+        "notas": "Sedes en Miraflores (C. Berlín 601), San Isidro (Av. Basadre 275) y Surco (Jr. Trigal)."
+      }
+    },
+    {
+      "clave": "ekeko grill peruano",
+      "comercio": "Ekeko Grill Peruano",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ekeko-grill-peruano-3-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante casual de parrilla peruana (carnes a la brasa) con platos criollos, pastas y sánguches.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Ekeko Grill Peruano",
+            "url": "https://www.google.com/maps/search/Ekeko+Grill+Peruano+Lima"
+          },
+          {
+            "titulo": "Mall Aventura - Ekeko Grill Peruano",
+            "url": "https://mallaventura.pe/arequipa/marca/ekeko-grill-peruano"
+          }
+        ],
+        "notas": "Estilo confirmado (Maps lo categoriza 'Parrilla'), pero la ciudad del BCP parece errónea: todos sus locales están en Arequipa (Mall Aventura, Mall Plaza Cayma, Arequipa Center) y Cusco (Real Plaza); no se halló local en Lima."
+      }
+    },
+    {
+      "clave": "el bolivariano restaurant - bar",
+      "comercio": "El Bolivariano restaurant - bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-bolivariano-restaurant-bar"
+      ],
+      "cocina": {
+        "descripcionBreve": "Clásico criollo de Pueblo Libre desde 1990: cocina peruana tradicional en porciones grandes, pisco sour y platos marinos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - El Bolivariano",
+            "url": "https://www.google.com/maps/search/El+Bolivariano+Pueblo+Libre"
+          },
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/la-buena-mesa-desde-hace-26-anos-718078/"
+          }
+        ],
+        "notas": "C. Rosa Toledo 289-291, Pueblo Libre."
+      }
+    },
+    {
+      "clave": "el cevichon",
+      "comercio": "El Cevichón",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-cevichon-3-4",
+        "https://www.viabcp.com/qore/beneficios/el-cevichon-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cevichería: ceviches, tiraditos, causas, arroz con mariscos, jalea, chaufa de mariscos y pulpo a la parrilla.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - El Cevichón (Miraflores)",
+            "url": "https://www.google.com/maps/search/El+Cevichon+Miraflores+Lima"
+          },
+          {
+            "titulo": "Rappi - El Cevichón",
+            "url": "https://www.rappi.com.pe/restaurantes/25799-el-cevichon"
+          }
+        ],
+        "notas": "Local en Federico Villarreal 290, Miraflores (elcevichon.com). No confundir con El Cevichón de Chimbote."
+      }
+    },
+    {
+      "clave": "el tambo restaurante by hotel melia",
+      "comercio": "El Tambo Restaurante by Hotel Meliá",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-tambo"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante del hotel Meliá Lima: cocina peruana clásica y de autor con toques mediterráneos, a la carta y buffet temático.",
+        "fuentes": [
+          {
+            "titulo": "Meliá - Restaurante El Tambo",
+            "url": "https://www.melia.com/es/hoteles/peru/lima/melia-lima/restaurantes/restaurante-el-tambo"
+          },
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/melia-lima-renueva-la-carta-de-el-tambo-restaurante-con-fusion-mediterranea-y-alma-peruana-noticia/"
+          }
+        ],
+        "notas": "Se invirtió el orden: el sitio oficial lo define como 'cocina local' (peruana clásica + autor); la carta renovada añade fusión mediterránea. Av. Salaverry 2599, San Isidro."
+      }
+    },
+    {
+      "clave": "focaccia",
+      "comercio": "Focaccia",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/fuego"
+      ],
+      "cocina": {
+        "descripcionBreve": "Local italiano informal en San Isidro: focaccias, paninis, pizzas y café.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Focaccia (Av. Santo Toribio 163, San Isidro)",
+            "url": "https://www.google.com/maps/search/Focaccia+Centro+Empresarial+Real+San+Isidro"
+          },
+          {
+            "titulo": "BCP Qore - ficha del beneficio",
+            "url": "https://www.viabcp.com/qore/beneficios/fuego"
+          }
+        ],
+        "notas": "La ficha BCP con slug 'fuego' sí muestra el nombre 'Focaccia' (15% en toda la carta), aunque sin dirección; se asume el local de San Isidro (Maps: restaurante italiano). Hay otros homónimos en Lima (La Focaccia Trattoria), también italianos."
+      }
+    },
+    {
+      "clave": "fridays",
+      "comercio": "Fridays",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/fridays"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena estadounidense de casual dining: costillas BBQ, alitas, hamburguesas, piqueos y coctelería.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Fridays Larcomar",
+            "url": "https://www.google.com/maps/search/Fridays+Larcomar+Miraflores"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "gour meat",
+      "comercio": "Gour Meat",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/gour-met-3-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Carnicería boutique convertida en parrilla: cortes premium argentinos, uruguayos y americanos a la parrilla.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Gour Meat Lima",
+            "url": "https://www.google.com/maps/search/Gour+Meat+Lima"
+          }
+        ],
+        "notas": "Maps muestra 'Gour Meat (Carnes y Parrillas)' en Av. Primavera 283, San Borja, y 'GourMeat Parrilla Argentina' en Av. Mariscal La Mar 1097, Miraflores."
+      }
+    },
+    {
+      "clave": "huascar combate peruano",
+      "comercio": "Huascar Combate Peruano",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/huascar-combate-peru"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante de comida casera criolla y marina: ceviche norteño, arroz con mariscos, tacu tacu, ají de gallina y tríos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Huáscar Combate Peruano (Surquillo)",
+            "url": "https://www.google.com/maps/search/Huascar+Combate+Peruano+Surquillo"
+          },
+          {
+            "titulo": "Huáscar (sitio oficial)",
+            "url": "https://www.huascar.pe/"
+          }
+        ],
+        "notas": "Maps: 'Restaurante peruano', Jr. Luis Varela y Orbegoso 275, Surquillo. La carta del sitio oficial no cargó productos."
+      }
+    },
+    {
+      "clave": "ignacio taberna criolla",
+      "comercio": "Ignacio Taberna Criolla",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ignacio-taberna-criolla-3-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Taberna criolla en Barranco: arroz con pato, olluquito, lomo saltado, ceviche y clásicos limeños.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Ignacio Taberna Criolla",
+            "url": "https://www.google.com/maps/search/Ignacio+Taberna+Criolla+Barranco"
+          }
+        ],
+        "notas": "Rosendo Vidaurre 485, Barranco."
+      }
+    },
+    {
+      "clave": "ihop",
+      "comercio": "Ihop",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ihop-2-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena estadounidense de desayunos y diner: pancakes, omelettes, waffles, hash browns y platos de cena.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - IHOP (Av. Primavera, Surco)",
+            "url": "https://www.google.com/maps/search/IHOP+Lima"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "issei cocina nikkei",
+      "comercio": "ISSEI Cocina Nikkei",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Cocina-Nikkei-50"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante nikkei: makis, sushi y platos de fusión japonesa-peruana.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Issei Cocina Nikkei",
+            "url": "https://www.google.com/maps/search/ISSEI+Cocina+Nikkei+Lima"
+          }
+        ],
+        "notas": "Corrección de la nota previa: en Lima es un local en el C.C. La Rotonda, La Molina (Maps: restaurante japonés), no el concepto ISSEI de Radisson."
+      }
+    },
+    {
+      "clave": "johnny rockets",
+      "comercio": "Johnny Rockets",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/johnny-rockets-3-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena estadounidense de hamburguesas en ambiente diner retro: burgers, papas con chili y queso y malteadas.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Johnny Rockets Lima",
+            "url": "https://www.google.com/maps/search/Johnny+Rockets+Lima"
+          }
+        ],
+        "notas": "Locales en Av. Emilio Cavenecia 122 (San Isidro), Av. Universitaria 2000 y Mega Plaza."
+      }
+    },
+    {
+      "clave": "jose antonio",
+      "comercio": "José Antonio",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/jose-antonio-50",
+        "https://www.viabcp.com/qore/beneficios/jose-antonio-25"
+      ],
+      "cocina": {
+        "descripcionBreve": "Clásico de comida criolla peruana desde 1972: tacu tacu, lomo saltado, picarones y show de marinera.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - José Antonio (San Isidro)",
+            "url": "https://www.google.com/maps/search/Restaurante+Jose+Antonio+San+Isidro"
+          }
+        ],
+        "notas": "C. Bernardo Monteagudo 200, San Isidro (joseantonio.com.pe)."
+      }
+    },
+    {
+      "clave": "juicy lucy",
+      "comercio": "Juicy Lucy",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/juicy-lucy-3-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena peruana de hamburguesas premium rellenas de queso fundido, con varios locales en Lima.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Juicy Lucy Lima",
+            "url": "https://www.google.com/maps/search/Juicy+Lucy+Lima"
+          }
+        ],
+        "notas": "Locales en Larco, Benavides, Pardo y Aliaga, La Rambla, Dos de Mayo, entre otros."
+      }
+    },
+    {
+      "clave": "kaldis specialty coffee",
+      "comercio": "Kaldis Specialty Coffee",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kaldis-specialty"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cafetería de café de especialidad peruano con bebidas de café, infusiones, postres y bocados.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Kaldis Specialty Coffee Lima",
+            "url": "https://www.google.com/maps/search/Kaldis+Specialty+Coffee+Lima"
+          }
+        ],
+        "notas": "Locales en Recavarren y Grimaldo del Solar (Miraflores) y Av. Aramburú (San Isidro)."
+      }
+    },
+    {
+      "clave": "kauza restaurante",
+      "comercio": "Kauza Restaurante",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/sono"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante peruano especializado en causas, con ceviche, lomo saltado, tacu tacu y platos para compartir.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Kauza Restaurante Miraflores",
+            "url": "https://www.google.com/maps/search/Kauza+Restaurante+Miraflores"
+          },
+          {
+            "titulo": "BCP Qore - ficha del beneficio",
+            "url": "https://www.viabcp.com/qore/beneficios/sono"
+          }
+        ],
+        "notas": "Verificado: la ficha BCP con slug 'sono' sí corresponde a 'Kauza Restaurante' (20% a la carta). Local en C. Tarata 248, Miraflores."
+      }
+    },
+    {
+      "clave": "kfc",
+      "comercio": "KFC",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/KFC",
+        "https://www.viabcp.com/qore/beneficios/KFC-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena estadounidense de pollo frito: combos de presas, papas, sánguches de pollo y postres.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - KFC Miraflores",
+            "url": "https://www.google.com/maps/search/KFC+Miraflores+Lima"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "kion",
+      "comercio": "Kion",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kion-3-4",
+        "https://www.viabcp.com/qore/beneficios/kion-1-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Chifa contemporáneo (cocina china-peruana): chaufas, tallarines saltados, wantanes y dim sum.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - KION peruvian chinese (Miraflores)",
+            "url": "https://www.google.com/maps/search/Kion+chifa+Miraflores+Lima"
+          }
+        ],
+        "notas": "Locales en Av. Vasco Núñez de Balboa 737 y Av. Mariscal La Mar 901 (Miraflores). La marca también tiene local en Cusco."
+      }
+    },
+    {
+      "clave": "kouxin chifa bar",
+      "comercio": "kouXin Chifa Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kouxin-chifa-bar-3-4",
+        "https://www.viabcp.com/qore/beneficios/Kauxin-chifa-bar-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Chifa bar de los creadores de Primos: chaufas (incluso con pollo a la brasa), wantanes, pollo chijaukay y coctelería de autor.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - KOU-XIN (Miraflores)",
+            "url": "https://www.google.com/maps/search/KOU-XIN+Av.+Armendariz+524+Miraflores"
+          },
+          {
+            "titulo": "Google Maps - búsqueda kouXin Chifa Bar",
+            "url": "https://www.google.com/maps/search/kouXin+Chifa+Bar+Lima"
+          }
+        ],
+        "notas": "Maps: 'Restaurante chino' en Av. Armendáriz 524, Miraflores (kouxinchifabar.pe). La coctelería de autor la menciona El Comercio; la comida es el eje."
+      }
+    }
+  ]
+}

@@ -4,6 +4,13 @@
 
 export const TEXTOS_LISTADO = {
   region: 'Beneficios',
+  /** Accesos directos de la tarjeta (carta y WhatsApp investigados). */
+  accesos: {
+    carta: 'Carta',
+    cartaNoOficial: 'Carta no oficial (publicada en una app de delivery)',
+    whatsapp: 'WhatsApp',
+    whatsappAyuda: 'Escribir al restaurante por WhatsApp',
+  },
   conteo: (n: number, total: number) => ({ n, resto: `de ${total} ${total === 1 ? 'beneficio' : 'beneficios'}` }),
   borrarBusqueda: 'Borrar búsqueda',
   columnas: {

@@ -1,15 +1,15 @@
 /**
  * Secciones de la columna lateral: vigencia (y si vale el día de la salida),
- * contacto clicable, pago y requisitos, y alertas de datos.
+ * pago y requisitos, y alertas de datos. La carta y el contacto están en
+ * SeccionCartaContacto.
  */
 import { useState } from 'react';
-import { CalendarDays, CreditCard, MessageCircle, Phone, TriangleAlert } from 'lucide-react';
+import { CalendarDays, CreditCard, TriangleAlert } from 'lucide-react';
 import { TEXTOS_DETALLE as T } from '@/config/detalle';
 import { NOMBRES_DIAS, TEXTOS_DIA } from '@/config/dias';
 import { MEDIO_PAGO, REQUISITOS, SIN_DATO, TIPOS_USO } from '@/config/textos';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
 import { ValorTriEstado } from '@/components/ValorTriEstado/ValorTriEstado';
-import { segmentarContacto } from '@/lib/contacto';
 import { diaDeSemana, evaluarDia } from '@/lib/dias';
 import { diasParaVencer, estadoVigencia } from '@/lib/fechas';
 import { formatearFecha } from '@/lib/formato';
@@ -87,43 +87,6 @@ export function SeccionVigencia({ beneficio: b, orden, hoy, fechaInicial }: Prop
           </ul>
         )}
       </div>
-    </Seccion>
-  );
-}
-
-export function SeccionContacto({ beneficio: b, orden }: { beneficio: Beneficio; orden: number }) {
-  return (
-    <Seccion titulo={T.contacto.titulo} Icono={Phone} orden={orden}>
-      {b.contacto.length === 0 ? (
-        <NoIndica texto={b.fichaPublicada ? T.contacto.vacio : T.fichaNoPublicada} />
-      ) : (
-        <ul className={estilos.oraciones}>
-          {b.contacto.map((oracion, i) => (
-            <li key={i}>
-              {segmentarContacto(oracion).map((s, j) => {
-                if (s.tipo === 'texto') return <span key={j}>{s.texto}</span>;
-                if (s.tipo === 'telefono')
-                  return (
-                    <span key={j} className={estilos.telefono}>
-                      <a href={s.tel}>{s.texto}</a>
-                      {s.whatsapp && (
-                        <a href={s.whatsapp} target="_blank" rel="noreferrer" className={estilos.whatsapp} title={T.contacto.whatsapp}>
-                          <MessageCircle size={13} aria-hidden />
-                          <span className="sr-only">{T.contacto.whatsapp}</span>
-                        </a>
-                      )}
-                    </span>
-                  );
-                return (
-                  <a key={j} href={s.href} target={s.tipo === 'enlace' ? '_blank' : undefined} rel="noreferrer">
-                    {s.texto}
-                  </a>
-                );
-              })}
-            </li>
-          ))}
-        </ul>
-      )}
     </Seccion>
   );
 }

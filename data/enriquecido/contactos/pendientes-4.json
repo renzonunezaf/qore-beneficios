@@ -1,0 +1,623 @@
+{
+  "ciudades": [
+    "Lima"
+  ],
+  "restaurantes": [
+    {
+      "clave": "mattoni",
+      "comercio": "Mattoni",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mattoni"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante italiano y market en Miraflores: pastas frescas, lasaña, pan de masa madre, carnes, postres y helados artesanales.",
+        "fuentes": [
+          {
+            "titulo": "Mattoni (sitio oficial)",
+            "url": "https://mattoni.com.pe/"
+          },
+          {
+            "titulo": "Google Maps - Mattoni",
+            "url": "https://www.google.com/maps/search/Mattoni+Santa+Cruz+1310+Miraflores"
+          }
+        ],
+        "notas": "Secundario 'cafe' por su panadería de masa madre, postres y helados artesanales (abre desde las 7:30)."
+      }
+    },
+    {
+      "clave": "mercado 28",
+      "comercio": "Mercado 28",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mercado-28"
+      ],
+      "cocina": {
+        "descripcionBreve": "Food hall en Miraflores con puestos de comida peruana, cebiches, sushi, hamburguesas, poke, tacos, shawarma, postres y bar.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Mercado 28 Miraflores",
+            "url": "https://www.google.com/maps/search/Mercado+28+Miraflores+Lima"
+          },
+          {
+            "titulo": "Living in Peru - Puestos de Mercado 28",
+            "url": "https://livinginperu.com/these-are-the-17-food-stands-at-mercado-28"
+          }
+        ],
+        "notas": "Patio gastronómico de oferta variada (Maps: 'mercado de alimentos ... platos internacionales'); no hay estilo 'food hall' en la lista."
+      }
+    },
+    {
+      "clave": "mesa de piedra restaurante cultural",
+      "comercio": "Mesa de Piedra Restaurante Cultural",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [
+        "Para mayor información o reservas comunicarse al número de whatsapp: ‎+51 984 723 356 o www.mesadepiedra.com."
+      ],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Mesa-de-Piedra-Restaurante-Cultural"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante campestre en Cieneguilla de comida peruana y andina: pachamanca, cuy, camarones de río y picarones.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Mesa de Piedra Restaurante Cultural",
+            "url": "https://www.google.com/maps/search/Mesa+de+Piedra+Restaurante+Cultural+Cieneguilla"
+          },
+          {
+            "titulo": "Juancho's Travels in Peru (blog)",
+            "url": "https://juanchos-travels-in-peru.blogspot.com/search/label/Cieneguilla"
+          }
+        ],
+        "notas": "Maps: 'Restaurante peruano', Nueva Toledo km 27.5, Cieneguilla; plato popular: pachamanca andina."
+      }
+    },
+    {
+      "clave": "mumis arequipa",
+      "comercio": "Mumis Arequipa",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mumis-arequipa"
+      ],
+      "cocina": {
+        "descripcionBreve": "Osteria de pasta artesanal con sabores arequipeños (cappelletti de rocoto, ñoquis con ocopa) y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "The Infatuation - Mumis",
+            "url": "https://www.theinfatuation.com/arequipa/reviews/mumis"
+          },
+          {
+            "titulo": "Google Maps - Mumis",
+            "url": "https://www.google.com/maps/search/Mumis+Lima"
+          }
+        ],
+        "notas": "El restaurante está en Arequipa (C. Sucre 211); no tiene local en Lima aunque la entrada lo liste en Lima."
+      }
+    },
+    {
+      "clave": "nanka",
+      "comercio": "Nanka",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/nanka",
+        "https://www.viabcp.com/qore/beneficios/nanka-postre"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante de fusión con insumos orgánicos: platos peruanos (lomo saltado, arroz con pato, cebiche) junto a pizzas y pulpo.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Nanka",
+            "url": "https://www.google.com/maps/search/Nanka+restaurante+Lima"
+          }
+        ],
+        "notas": "Maps: 'Restaurante de fusión', C. Manuel Bañón 260, San Isidro. La ficha 'nanka-postre' sería un beneficio de postres del mismo restaurante."
+      }
+    },
+    {
+      "clave": "nau",
+      "comercio": "Nau",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Nau"
+      ],
+      "cocina": {
+        "descripcionBreve": "Rooftop nikkei del InterContinental Lima Miraflores: sushi, sashimi, rolls nikkei y cebiche con coctelería.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - NAU Nikkei Rooftop",
+            "url": "https://www.google.com/maps/search/NAU+rooftop+InterContinental+Miraflores"
+          }
+        ],
+        "notas": "Maps: 'Restaurante japonés', Malecón de la Reserva 751, Miraflores."
+      }
+    },
+    {
+      "clave": "nina",
+      "comercio": "NINA",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/nina-1"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante de cocina peruana en Miraflores (Hotel Indigo): arroz con pato, ají de gallina y cócteles de autor.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - NINA",
+            "url": "https://www.google.com/maps/search/NINA+restaurante+Hotel+Indigo+Miraflores"
+          }
+        ],
+        "notas": "Maps: 'Restaurante peruano', Calle Alcanfores 1332, Miraflores."
+      }
+    },
+    {
+      "clave": "norkys",
+      "comercio": "Norkys",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/norkys-s"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena nacional de pollerías: pollo a la brasa con papas fritas, parrillas y algunos platos criollos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Norkys Lima",
+            "url": "https://www.google.com/maps/search/Norkys+Lima"
+          }
+        ],
+        "notas": "Locales en Lima como Av. República de Panamá 6488, Av. Los Próceres 1048 y Av. México 1530."
+      }
+    },
+    {
+      "clave": "nt taco",
+      "comercio": "NT Taco",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/nt-taco"
+      ],
+      "cocina": {
+        "descripcionBreve": "Nikkei casual y callejero en Miraflores: nori tacos, hand rolls, nigiris, onigiris, gyozas y bowls.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - NT Taco Miraflores",
+            "url": "https://www.google.com/maps/search/NT+Taco+Miraflores"
+          }
+        ],
+        "notas": "Maps: Av. Santa Cruz 855 (Torre Pardo y Aliaga), Miraflores; el propietario lo define como restaurante nikkei. Su carta incluye algún plato asiático no japonés (pad thai)."
+      }
+    },
+    {
+      "clave": "olivar bistro by sonesta hotel miraflores",
+      "comercio": "Olivar Bistro by Sonesta Hotel Miraflores",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/oliver-bistro"
+      ],
+      "cocina": {
+        "descripcionBreve": "Bistró-bar del hotel Sonesta Miraflores (El Olivar Bistró Bar), con desayunos y cocina de hotel.",
+        "fuentes": [
+          {
+            "titulo": "Sonesta Hotel Miraflores",
+            "url": "https://www.sonesta.com/sonesta-hotels-resorts/per/lima/sonesta-hotel-miraflores"
+          }
+        ],
+        "notas": "El sitio de Sonesta confirma que el hotel (Calle Alcanfores 290, Miraflores) tiene 'El Olivar Bistró Bar', pero no publica su carta; el tipo de cocina se infiere. No confundir con El Olivar Restaurant Bar del Sonesta El Olivar (San Isidro), que es lo que devuelve Google Maps. La ficha BCP 'oliver-bistro' da 404 y su slug podría confundirse con el restaurante Oliver."
+      }
+    },
+    {
+      "clave": "oliver",
+      "comercio": "Oliver",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/oliver-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Bistró casual de estilo americano y cosmopolita: costillas, hamburguesas, pastas, lomo saltado, menú ejecutivo y tragos.",
+        "fuentes": [
+          {
+            "titulo": "Oliver (sitio oficial, Mambrino)",
+            "url": "https://mambrino.com.pe/oliver"
+          },
+          {
+            "titulo": "Google Maps - Oliver Restaurante",
+            "url": "https://www.google.com/maps/search/Oliver+restaurante+Mega+Plaza+Independencia"
+          }
+        ],
+        "notas": "El sitio oficial lo define como 'American - bistró cosmopolita'. Locales: Strip Mall El Paso 28 de Julio (Miraflores) y Mega Plaza (Independencia)."
+      }
+    },
+    {
+      "clave": "osso burger",
+      "comercio": "Osso Burger",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/osso-burger-2-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Hamburguesería 'fast good' de Renzo Garibaldi (Osso) con carne de su carnicería: burgers con queso y papas fritas.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - OSSO Burger",
+            "url": "https://www.google.com/maps/search/Osso+Burger+Lima"
+          }
+        ],
+        "notas": "Maps: 'Hamburguesería' en Real Plaza Salaverry, Jesús María."
+      }
+    },
+    {
+      "clave": "osso restaurante",
+      "comercio": "Osso Restaurante",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/origenes-sabor-y-tradicion-chiclayo"
+      ],
+      "cocina": {
+        "descripcionBreve": "Carnicería-restaurante de Renzo Garibaldi: cortes madurados a la parrilla, entraña, picaña, chorizos y sliders.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - OSSO San Isidro",
+            "url": "https://www.google.com/maps/search/Osso+restaurante+Renzo+Garibaldi+Lima"
+          },
+          {
+            "titulo": "Google Maps - Osso La Molina",
+            "url": "https://www.google.com/maps/search/Osso+Carniceria+y+Salumeria+La+Molina"
+          }
+        ],
+        "notas": "Local activo: Av. Santo Toribio 173, San Isidro. El local de La Molina figura 'Cerrado permanentemente' en Maps. La ficha BCP asociada apunta a 'origenes-sabor-y-tradicion-chiclayo', que parece de otro comercio."
+      }
+    },
+    {
+      "clave": "ozu asian & peruvian cuisine",
+      "comercio": "Ozu Asian & Peruvian Cuisine",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ozu-2",
+        "https://www.viabcp.com/qore/beneficios/ozu-asian"
+      ],
+      "cocina": {
+        "descripcionBreve": "Fusión asiático-peruana en Surco: platos thai y chinos (parrilla thai, wantanes) más makis nikkei.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Ozu Asian Peruvian Cuisine",
+            "url": "https://www.google.com/maps/search/Ozu+Asian+Peruvian+Cuisine+Lima"
+          }
+        ],
+        "notas": "Maps: 'Restaurante especializado en fusión asiática', Av. Benavides 4862; su carta en línea se titula 'Ozu nikkei thai cuisine'."
+      }
+    },
+    {
+      "clave": "panchita",
+      "comercio": "Panchita",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.comhttps://www.viabcp.com/qore/beneficios/panchita-3"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante criollo de Gastón Acurio en Miraflores: anticuchos, lomo saltado, cuy, papa rellena, piqueos y picarones.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Panchita Miraflores",
+            "url": "https://www.google.com/maps/search/Panchita+Miraflores"
+          }
+        ],
+        "notas": "Maps: 'Restaurante peruano', C. 2 de Mayo 298, Miraflores. Una URL de ficha BCP está mal formada (dominio duplicado)."
+      }
+    },
+    {
+      "clave": "pankos sangucheria peruana",
+      "comercio": "Pankos Sanguchería Peruana",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pankos-sangucheria-peruana-1",
+        "https://www.viabcp.com/qore/beneficios/pankos-sangucheria-peruana-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Sanguchería peruana en San Isidro: butifarra, pan con chicharrón, jamón, pollo y katsu sando.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - PANKOS Sanguchería Peruana",
+            "url": "https://www.google.com/maps/search/Pankos+Sangucheria+Peruana"
+          }
+        ],
+        "notas": "Maps: Av. Dos de Mayo 455, San Isidro; popular: butifarra."
+      }
+    },
+    {
+      "clave": "papa johns",
+      "comercio": "Papa Johns",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/papa-johns-2",
+        "https://www.viabcp.com/qore/beneficios/papa-johns-1",
+        "https://www.viabcp.com/qore/beneficios/papa-johns-3"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena estadounidense de pizzas para delivery, recojo y salón, con decenas de locales en Lima y provincias.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Papa John's Miraflores",
+            "url": "https://www.google.com/maps/search/Papa+Johns+Miraflores+Lima"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "papacho's",
+      "comercio": "Papacho's",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/papachos-3-4",
+        "https://www.viabcp.comhttps://www.viabcp.com/qore/beneficios/papachos-2"
+      ],
+      "cocina": {
+        "descripcionBreve": "Hamburguesería del Grupo Acurio con burgers 'peruanizadas', sánguches, nachos, chaufa y papas.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps - Papacho's",
+            "url": "https://www.google.com/maps/search/Papachos+Lima"
+          }
+        ],
+        "notas": "Maps: 'Hamburguesería' (Real Plaza Salaverry, entre otros). Una de sus URLs de ficha BCP está mal formada (dominio duplicado)."
+      }
+    },
+    {
+      "clave": "pasion ceviche",
+      "comercio": "Pasión Ceviche",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pasion-ceviche"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cevichería de San Isidro: ceviches, leche de tigre, arroz con mariscos, pulpo al olivo y platos criollos como arroz con pato.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps – Pasión Ceviche",
+            "url": "https://www.google.com/maps/search/Pasion+Ceviche+San+Isidro+Lima"
+          },
+          {
+            "titulo": "Mesa 24/7 – Pasión Ceviche",
+            "url": "https://www.mesa247.pe/en/lima/restaurant/pasion-ceviche"
+          }
+        ],
+        "notas": "C. Armando Blondet 250, San Isidro. Maps lo cataloga como restaurante peruano; mesa247 como pescados y mariscos."
+      }
+    },
+    {
+      "clave": "pescados capitales",
+      "comercio": "Pescados Capitales",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pescados-capitales"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cevichería de Miraflores y Chacarilla: ceviches, tiraditos, causas, chupe, jaleas y parrillas/ahumados marinos.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps – Pescados Capitales Miraflores",
+            "url": "https://www.google.com/maps/search/Pescados+Capitales+Mariscal+La+Mar+Miraflores"
+          },
+          {
+            "titulo": "Caretas – Pescados Capitales",
+            "url": "https://caretas.pe/edicion_2741/pescados-capitales-la-renovacion-silenciosa-del-buen-pecar/"
+          },
+          {
+            "titulo": "TableJourney – Pescados Capitales",
+            "url": "https://tablejourney.com/peru/lima/restaurants/pescados-capitales/"
+          }
+        ],
+        "notas": "Av. Mariscal La Mar 1337 (Miraflores) y Av. Primavera 1067 (Chacarilla). OpenTable y Frommer's no cargaron."
+      }
+    },
+    {
+      "clave": "piadineria",
+      "comercio": "Piadineria",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-cedro"
+      ],
+      "cocina": {
+        "descripcionBreve": "Local de piadinas italianas (pan plano relleno, p. ej. de salmón) para comer al paso o llevar, en San Isidro.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps – La Piadineria",
+            "url": "https://www.google.com/maps/search/Piadineria+Lima+Peru"
+          }
+        ],
+        "notas": "Ahora sí se halló el local en Lima: La Piadineria, Av. Santo Toribio 163 (Edificio Torre Real Seis), San Isidro; Maps lo cataloga como restaurante italiano. La ficha BCP apunta a 'el-cedro' (enlace probablemente erróneo; la página BCP no mostró contenido)."
+      }
+    },
+    {
+      "clave": "picnic",
+      "comercio": "Picnic",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/picnic"
+      ],
+      "cocina": {
+        "descripcionBreve": "Restaurante de comfort food global en San Isidro: Korean fried chicken, spaghetti con albóndigas, schnitzel, ceviche y postres.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps – Picnic",
+            "url": "https://www.google.com/maps/search/Picnic+Tudela+y+Varela+San+Isidro"
+          },
+          {
+            "titulo": "Pearl – Picnic",
+            "url": "https://joinpearl.co/restaurants/lima/picnic"
+          }
+        ],
+        "notas": "Av. Tudela y Varela 191, San Isidro."
+      }
+    },
+    {
+      "clave": "pizza hut",
+      "comercio": "Pizza Hut",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pizza-hut-1",
+        "https://www.viabcp.com/qore/beneficios/pizza-hut-2",
+        "https://www.viabcp.com/qore/beneficios/pizza-hut-3"
+      ],
+      "cocina": {
+        "descripcionBreve": "Cadena estadounidense de pizzas (pan pizza, combos, pastas y postres) con salón y delivery en todo el Perú.",
+        "fuentes": [
+          {
+            "titulo": "Pizza Hut Perú – sitio oficial",
+            "url": "https://www.pizzahut.com.pe/"
+          }
+        ],
+        "notas": "Sitio oficial abierto con navegador (WebFetch daba 403). Las notas de Perú Retail de la clasificación previa no cargaron."
+      }
+    },
+    {
+      "clave": "pizzarte",
+      "comercio": "Pizzarte",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pizzarte"
+      ],
+      "cocina": {
+        "descripcionBreve": "Pizzería artesanal en Miraflores (Av. Mariscal La Mar y Calle Alcanfores): variedad de pizzas, también veganas, y algunas pastas.",
+        "fuentes": [
+          {
+            "titulo": "Google Maps – Pizzarte",
+            "url": "https://www.google.com/maps/search/Pizzarte+Lima"
+          },
+          {
+            "titulo": "El Comercio – Pizzarte",
+            "url": "https://elcomercio.pe/desde-la-redaccion/antojo-de-pizza-ahorra-hasta-50-gracias-a-pizzarte-noticia/"
+          }
+        ],
+        "notas": "Locales actuales en Maps: Av. Mariscal La Mar 1172 y Calle Alcanfores 425 (ambos Miraflores); la nota de 2022 mencionaba Surco (Av. Primavera)."
+      }
+    },
+    {
+      "clave": "poke 51",
+      "comercio": "Poke 51",
+      "ciudades": [
+        "Lima"
+      ],
+      "contactoBcp": [],
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/poke-51-1-5",
+        "https://www.viabcp.com/qore/beneficios/poke-51-2-4"
+      ],
+      "cocina": {
+        "descripcionBreve": "Poke bar nikkei en Miraflores: poke bowls de pescados y mariscos, acevichado, langostinos al panko y makis.",
+        "fuentes": [
+          {
+            "titulo": "Pearl – Poke 51",
+            "url": "https://joinpearl.co/restaurants/lima/poke-51"
+          }
+        ],
+        "notas": "Av. Mariscal La Mar 1263, Miraflores. OpenTable no cargó; solo se abrió un agregador."
+      }
+    }
+  ]
+}

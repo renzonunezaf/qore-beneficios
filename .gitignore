@@ -7,3 +7,6 @@ coverage/
 .dev.vars
 .wrangler/
 .DS_Store
+# Copias locales de las cartas (pesan mucho; el índice sí va a git) y temporales
+data/enriquecido/cartas/archivos/
+data/enriquecido/cartas/.temporal/

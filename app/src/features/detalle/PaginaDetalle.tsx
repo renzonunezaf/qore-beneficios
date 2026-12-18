@@ -19,7 +19,8 @@ import { leerFiltros } from '@/lib/filtrosUrl';
 import { CabeceraDetalle } from './CabeceraDetalle';
 import { SeccionDonde } from './SeccionDonde';
 import { SeccionCondiciones, SeccionDescuento, SeccionLetraPequena, SeccionRestricciones } from './SeccionesCondiciones';
-import { SeccionAlertas, SeccionContacto, SeccionPago, SeccionVigencia } from './SeccionesLaterales';
+import { SeccionCartaContacto } from './SeccionCartaContacto';
+import { SeccionAlertas, SeccionPago, SeccionVigencia } from './SeccionesLaterales';
 import estilos from './PaginaDetalle.module.css';
 
 /** Orden de las secciones en el celular (de más a menos útil para planificar). */
@@ -27,9 +28,9 @@ const ORDEN = {
   descuento: 1,
   vigencia: 2,
   letraPequena: 3,
-  donde: 4,
-  restricciones: 5,
-  contacto: 6,
+  cartaContacto: 4,
+  donde: 5,
+  restricciones: 6,
   pago: 7,
   alertas: 8,
   condiciones: 9,
@@ -87,8 +88,8 @@ export function PaginaDetalle() {
         </div>
         <aside className={estilos.lateral}>
           <SeccionVigencia beneficio={b} orden={ORDEN.vigencia} hoy={hoy} fechaInicial={filtrosListado.fecha} />
+          <SeccionCartaContacto beneficio={b} orden={ORDEN.cartaContacto} />
           <SeccionDonde beneficio={b} orden={ORDEN.donde} ciudadInicial={filtrosListado.ciudades[0] ?? null} />
-          <SeccionContacto beneficio={b} orden={ORDEN.contacto} />
           <SeccionPago beneficio={b} orden={ORDEN.pago} />
           <SeccionAlertas beneficio={b} orden={ORDEN.alertas} />
         </aside>

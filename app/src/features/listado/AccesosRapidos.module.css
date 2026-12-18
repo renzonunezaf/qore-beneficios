@@ -1,0 +1,45 @@
+/* Por encima del enlace estirado de la tarjeta (z-index 1). */
+.accesos {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.accesos a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie-2);
+  color: var(--c-texto);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  transition:
+    background-color var(--t-rapida),
+    border-color var(--t-rapida);
+}
+
+.accesos a:hover {
+  background: var(--c-superficie-3);
+  border-color: var(--c-borde-fuerte);
+}
+
+.accesos a svg {
+  color: var(--c-acento);
+}
+
+.accesos .whatsapp {
+  border-color: transparent;
+  background: var(--c-ahorro-suave);
+  color: var(--c-ahorro);
+}
+
+.accesos .whatsapp svg {
+  color: currentColor;
+}

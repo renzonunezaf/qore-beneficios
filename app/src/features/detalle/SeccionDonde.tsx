@@ -4,7 +4,7 @@
  * de Google o falla, quedan los enlaces.
  */
 import { useMemo, useState } from 'react';
-import { BookOpen, Globe, LocateFixed, MapPinned, Navigation, Phone, Star } from 'lucide-react';
+import { Globe, LocateFixed, MapPinned, Navigation, Phone, Star } from 'lucide-react';
 import { REGION } from '@/config/app';
 import { TEXTOS_DETALLE as T } from '@/config/detalle';
 import { ENLACES } from '@/config/enlaces';
@@ -14,7 +14,7 @@ import { NoIndica } from '@/components/NoIndica/NoIndica';
 import { useLugares } from '@/hooks/useLugares';
 import { useUbicacion } from '@/hooks/useUbicacion';
 import { distanciaMetros, formatearDistancia } from '@/lib/distancia';
-import { urlCarta, urlMaps, urlMapsCercaDeMi } from '@/lib/enlaces';
+import { urlMaps, urlMapsCercaDeMi } from '@/lib/enlaces';
 import { formatearNumero } from '@/lib/formato';
 import type { Beneficio } from '@/types/beneficio';
 import type { Lugar } from '@/types/lugares';
@@ -167,10 +167,6 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
         <a href={urlMapsCercaDeMi(b.comercio)} target="_blank" rel="noreferrer">
           <LocateFixed size={15} aria-hidden />
           {T.donde.cercaDeMi}
-        </a>
-        <a href={urlCarta(b.comercio, ciudad)} target="_blank" rel="noreferrer">
-          <BookOpen size={15} aria-hidden />
-          {T.donde.carta}
         </a>
       </div>
     </Seccion>

@@ -11,12 +11,18 @@ import { fileURLToPath } from 'node:url';
 import { cloudflare } from '@cloudflare/vite-plugin';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
+import { copiasCartas } from './scripts/vite-copias-cartas';
 
 const raizApp = path.dirname(fileURLToPath(import.meta.url));
 
 interface ConfigProyecto {
   datos: { directorio: string; archivo: string };
-  enriquecido: { directorio: string; cocinas: string };
+  enriquecido: {
+    directorio: string;
+    cocinas: string;
+    contactos: string;
+    cartas: { archivos: string; indice: string; rutaServidor: string };
+  };
   servidor: { puerto: number; abrirNavegador: boolean };
 }
 
@@ -26,25 +32,41 @@ const proyecto = JSON.parse(
 
 const directorioDatos = path.resolve(raizApp, proyecto.datos.directorio);
 const archivoDatos = path.join(directorioDatos, proyecto.datos.archivo);
-const directorioEnriquecido = path.resolve(raizApp, proyecto.enriquecido.directorio);
-// Si aún no se investigaron los estilos de cocina, se usa un archivo vacío.
-const archivoCocinasInvestigadas = path.join(directorioEnriquecido, proyecto.enriquecido.cocinas);
-const archivoCocinas = existsSync(archivoCocinasInvestigadas)
-  ? archivoCocinasInvestigadas
-  : path.join(raizApp, 'src/config/cocinas-vacio.json');
+const E = proyecto.enriquecido;
+const directorioEnriquecido = path.resolve(raizApp, E.directorio);
+
+/**
+ * Datos agregados por la app (no del BCP). Si aún no existen, se usa un respaldo vacío.
+ * Se resuelve al arrancar: tras crear el archivo por primera vez hay que reiniciar `npm run dev`.
+ */
+const enriquecido = (archivo: string, respaldo: string) => {
+  const ruta = path.join(directorioEnriquecido, archivo);
+  return existsSync(ruta) ? ruta : path.join(raizApp, 'src/config', respaldo);
+};
 
 /** Vitest no necesita el entorno de Workers (y no debe arrancarlo). */
 const enPruebas = Boolean(process.env.VITEST);
 
 export default defineConfig({
-  // cloudflare(): ejecuta worker/index.ts (API /api/*) dentro de `vite dev` y prepara el despliegue.
-  plugins: [react(), ...(enPruebas ? [] : [cloudflare()])],
+  plugins: [
+    react(),
+    // Sirve las copias locales de las cartas (y permite actualizarlas desde la ficha en desarrollo).
+    copiasCartas({
+      raizApp,
+      directorio: path.join(directorioEnriquecido, E.cartas.archivos),
+      ruta: E.cartas.rutaServidor,
+    }),
+    // cloudflare(): ejecuta worker/index.ts (API /api/*) dentro de `vite dev` y prepara el despliegue.
+    ...(enPruebas ? [] : [cloudflare()]),
+  ],
   resolve: {
     alias: [
       // Alias exacto: `import datos from '@datos-beneficios'` → JSON del procesador.
       { find: /^@datos-beneficios$/, replacement: archivoDatos },
-      // Estilos de cocina investigados (datos agregados por la app, no del BCP).
-      { find: /^@datos-cocinas$/, replacement: archivoCocinas },
+      // Estilos de cocina, carta y contactos investigados (datos agregados por la app).
+      { find: /^@datos-cocinas$/, replacement: enriquecido(E.cocinas, 'cocinas-vacio.json') },
+      { find: /^@datos-contactos$/, replacement: enriquecido(E.contactos, 'contactos-vacio.json') },
+      { find: /^@datos-cartas$/, replacement: enriquecido(E.cartas.indice, 'cartas-vacio.json') },
       { find: /^@\//, replacement: `${path.join(raizApp, 'src')}/` },
     ],
   },
@@ -55,7 +77,8 @@ export default defineConfig({
     fs: { allow: [raizApp, directorioDatos, directorioEnriquecido] },
   },
   test: {
-    include: ['tests/**/*.test.ts'],
+    // .mjs: pruebas de la lógica de los scripts (scripts/lib), que son JavaScript.
+    include: ['tests/**/*.test.ts', 'tests/**/*.test.mjs'],
     environment: 'node',
   },
 });

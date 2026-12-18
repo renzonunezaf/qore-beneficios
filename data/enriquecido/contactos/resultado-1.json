@@ -1,0 +1,374 @@
+{"restaurantes":[
+{
+  "clave":"352 gastrobar by innside","comercio":"352 Gastrobar by INNSiDE",
+  "sitioWeb":{"url":"https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes","fuente":"https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes"},
+  "carta":{"url":"https://cdn.mesa247.io/archivos/ficheros/1628/1782594391.pdf","tipo":"pdf","oficial":true,"fuente":"https://www.mesa247.pe/lima/restaurante/gastrobar-352","notas":"PDF 'La Carta' publicado en su ficha de mesa 24/7, que es el sistema de reservas enlazado desde la web de Meliá (botón Reserva)."},
+  "telefonos":[{"numero":"+5115718100","tipo":"fijo","whatsapp":false,"uso":"reservas","sede":"Miraflores (INNSiDE Lima Miraflores)","fuente":"https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes"}],
+  "correo":null,
+  "redes":{"instagram":null,"facebook":null,"tiktok":null},
+  "reservas":{"url":"https://www.mesa247.pe/lima/restaurante/gastrobar-352","fuente":"https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes"},
+  "sedesLima":[{"nombre":"INNSiDE Lima Miraflores","direccion":"Av. Ernesto Diez Canseco 352, Miraflores","fuente":"https://www.mesa247.pe/lima/restaurante/gastrobar-352"}],
+  "notas":"No tiene web propia: es el restaurante del hotel INNSiDE by Meliá (se usa la página de restaurantes del hotel en melia.com). No se halló cuenta propia de Instagram/Facebook del gastrobar. La dirección la toma su ficha de reservas mesa 24/7 (la prensa cita también el n.º 344)."
+},
+{
+  "clave":"500 grados","comercio":"500 grados",
+  "sitioWeb":{"url":"https://500grados.com.pe/","fuente":"https://500grados.com.pe/"},
+  "carta":{"url":"https://500grados.com.pe/wp-content/uploads/2026/10/500_carta_FONDOS_A4_2026_ConPrecio_ESP_V30-1.pdf","tipo":"pdf","oficial":true,"fuente":"https://500grados.com.pe/#carta","notas":"Carta de bebidas aparte: https://500grados.com.pe/wp-content/uploads/2026/02/500_carta_Bebidas_ESP_V30.pdf ; desayunos/brunch/almuerzos/postres: https://500grados.com.pe/wp-content/uploads/2023/11/500_carta_espanol.pdf"},
+  "telefonos":[{"numero":"+51954604536","tipo":"celular","whatsapp":false,"uso":"general","sede":"San Isidro","fuente":"https://500grados.com.pe/"}],
+  "correo":{"valor":"reservas@500grados.com.pe","fuente":"https://500grados.com.pe/"},
+  "redes":{"instagram":"https://www.instagram.com/500grados/","facebook":"https://www.facebook.com/500gradosperu/","tiktok":null},
+  "reservas":{"url":"https://500grados.mesa247.pe/reservas/500_grados?language=es","fuente":"https://500grados.com.pe/"},
+  "sedesLima":[{"nombre":"500 Grados","direccion":"Camino Real 1281 (estacionamiento: Enrique Bustamante y Ballivián 160, San Isidro, Lima)","fuente":"https://500grados.com.pe/"}],
+  "notas":"La web no indica si el celular tiene WhatsApp."
+},
+{
+  "clave":"ache","comercio":"Ache",
+  "sitioWeb":{"url":"https://ache.mesa247.pe/","fuente":"https://www.instagram.com/achesushiwoknikkei/"},
+  "carta":{"url":"https://ache.mesa247.pe/#lacarta","tipo":"pagina","oficial":true,"fuente":"https://ache.mesa247.pe/","notas":"Su Instagram enlaza además una carta en Google Drive: https://drive.google.com/file/d/1LWejUAZElyBD7bVec8C3grpNzLeGcHBM/view?usp=sharing"},
+  "telefonos":[
+    {"numero":"+51938240246","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://ache.mesa247.pe/"},
+    {"numero":"+5112219315","tipo":"fijo","whatsapp":false,"uso":"general","sede":"Miraflores","fuente":"https://ache.mesa247.pe/"},
+    {"numero":"+51988128511","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Miraflores","fuente":"https://www.viabcp.com/qore/beneficios/ache-3-4"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/achesushiwoknikkei/","facebook":"https://www.facebook.com/achesushiwoknikkei","tiktok":null},
+  "reservas":{"url":"https://ache.mesa247.pe/reservas/ache","fuente":"https://ache.mesa247.pe/"},
+  "sedesLima":[{"nombre":"Ache Miraflores","direccion":"Av. La Paz 1055, Miraflores (estacionamiento en Grimaldo del Solar 664, Miraflores)","fuente":"https://ache.mesa247.pe/"}],
+  "notas":"La web oficial ('Ache Página Web Oficial') está alojada en mesa247. El BCP indica pedidos de delivery por WhatsApp al 988128511 y 938240246."
+},
+{
+  "clave":"alma by casa andina","comercio":"Alma by Casa Andina",
+  "sitioWeb":{"url":"https://www.casa-andina.com/es/restaurantes/miraflores/alma-bar-restaurante-casa-andina-premium-miraflores","fuente":"https://www.casa-andina.com/es/restaurantes/miraflores/alma-bar-restaurante-casa-andina-premium-miraflores"},
+  "carta":{"url":"https://cdn.mesa247.io/archivos/cartaslocales/202/la-carta-1729110183.pdf","tipo":"pdf","oficial":false,"fuente":"https://www.mesa247.pe/lima/restaurante/alma-bar-by-casa-andina-miraflores","notas":"El botón 'Ver carta' de la web de Casa Andina no abre ningún archivo. Se usa el PDF de su ficha en mesa 24/7 (plataforma de reservas; fecha del archivo oct-2024)."},
+  "telefonos":[{"numero":"+51961202502","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"Miraflores (Casa Andina Premium Miraflores)","fuente":"https://www.casa-andina.com/es/restaurantes/miraflores/alma-bar-restaurante-casa-andina-premium-miraflores"}],
+  "correo":{"valor":"alma-lima@casa-andina.com","fuente":"https://www.casa-andina.com/es/restaurantes/miraflores/alma-bar-restaurante-casa-andina-premium-miraflores"},
+  "redes":{"instagram":"https://www.instagram.com/casaandina/","facebook":"https://www.facebook.com/casaandina/","tiktok":null},
+  "reservas":null,
+  "sedesLima":[{"nombre":"Alma Bar Restaurante Miraflores (Casa Andina Premium Miraflores)","direccion":"Av La Paz 463, Miraflores","fuente":"https://www.casa-andina.com/es/restaurantes/miraflores/alma-bar-restaurante-casa-andina-premium-miraflores"}],
+  "notas":"Redes son las de la cadena Casa Andina (no se halló cuenta propia del restaurante). La web tiene botón 'Reservar una mesa' sin URL visible. El WhatsApp general de la cadena (+51 1 3916500) no es del restaurante y no se incluyó."
+},
+{
+  "clave":"almacen de pizzas","comercio":"Almacén de Pizzas",
+  "sitioWeb":{"url":"https://almacendepizzas.com/almacenes/san-isidro-conquistadores-790","fuente":"https://almacendepizzas.com/almacenes/san-isidro-conquistadores-790"},
+  "carta":{"url":"https://drive.google.com/file/d/1LwfvvomM5ARuOpjRRFggW7XoGUl0wxh3/view?usp=sharing","tipo":"pdf","oficial":true,"fuente":"https://linktr.ee/almacendepizzaspe","notas":"Enlace 'NUESTRA CARTA' de su Linktree. E-commerce propio en Perú: https://pedir.almacendepizzas.pe/menu/almacendepizzasperu"},
+  "telefonos":[{"numero":"+51968919607","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"San Isidro (Conquistadores 790)","fuente":"https://almacendepizzas.com/almacenes/san-isidro-conquistadores-790"}],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/almacendepizzas_pe/","facebook":null,"tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Conquistadores (San Isidro)","direccion":"Avenida Los Conquistadores 790, San Isidro, Perú","fuente":"https://almacendepizzas.com/almacenes/san-isidro-conquistadores-790"},
+    {"nombre":"La Aurora (Miraflores)","direccion":"Ca. José Sabogal 293 La aurora, Miraflores","fuente":"https://www.instagram.com/almacendepizzas_pe/"}
+  ],
+  "notas":"La web oficial es de la cadena argentina; solo lista el local de San Isidro (reservas y pedidos +51968919607, que su Linktree enlaza como 'WHATSAPP SAN ISIDRO'). El WhatsApp de Miraflores en el Linktree es un enlace de mensaje (https://wa.me/message/N3DVYWSIACRZK1) que no muestra el número. Su e-commerce también lista un local en Boulevard de Asia (Panamericana Sur Km 97.5), fuera de Lima Metropolitana."
+},
+{
+  "clave":"amarena","comercio":"Amarena",
+  "sitioWeb":null,
+  "carta":{"url":"https://www.instagram.com/stories/highlights/18074086033729199/","tipo":"instagram","oficial":true,"fuente":"https://www.instagram.com/amarena.___/","notas":"Destacado 'carta' de su Instagram."},
+  "telefonos":[{"numero":"+51951859079","tipo":"celular","whatsapp":false,"uso":"general","sede":"La Mar (Miraflores)","fuente":"https://www.facebook.com/amarenacafeurbano/"}],
+  "correo":{"valor":"amarenacafeurbano@gmail.com","fuente":"https://www.facebook.com/amarenacafeurbano/"},
+  "redes":{"instagram":"https://www.instagram.com/amarena.___/","facebook":"https://www.facebook.com/amarenacafeurbano/","tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"La Mar","direccion":"La Mar 438, Miraflores","fuente":"https://www.instagram.com/amarena.___/"},
+    {"nombre":"Bolognesi","direccion":"Bolognesi 506, Miraflores","fuente":"https://www.instagram.com/amarena.___/"}
+  ],
+  "notas":"Sin sitio web. Teléfono y correo salen de su página de Facebook, cuya última publicación visible es de 2023 (podrían estar desactualizados)."
+},
+{
+  "clave":"amaura","comercio":"Amaura",
+  "sitioWeb":{"url":"https://amaura.pe/","fuente":"https://amaura.pe/"},
+  "carta":{"url":"https://storage.googleapis.com/msgsndr/B3d2uKVUfJlaSf6crRW5/media/6940602690c8fca804b3ce41.pdf","tipo":"pdf","oficial":true,"fuente":"https://amaura.pe/","notas":"Enlace 'CARTA' / 'VER CARTA' del sitio oficial."},
+  "telefonos":[
+    {"numero":"+51940225824","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"San Isidro","fuente":"https://amaura.pe/"},
+    {"numero":"+51963801773","tipo":"celular","whatsapp":true,"uso":"general","sede":"San Isidro","fuente":"https://amaura.pe/"}
+  ],
+  "correo":{"valor":"reservas@amaura.pe","fuente":"https://amaura.pe/"},
+  "redes":{"instagram":"https://www.instagram.com/amaura.pe/","facebook":"https://www.facebook.com/amaura.pe","tiktok":null},
+  "reservas":{"url":"https://amaura.meitre.com/","fuente":"https://amaura.pe/"},
+  "sedesLima":[{"nombre":"Amaura","direccion":"Calle Santa Luisa 231, San Isidro","fuente":"https://amaura.pe/"}],
+  "notas":"El +51963801773 aparece en los botones 'Cotice aquí' / 'CONTACTO' (cotizaciones de eventos). Las fichas BCP asociadas incluyen un slug 'bouchon' que no corresponde al comercio."
+},
+{
+  "clave":"amore","comercio":"Amore",
+  "sitioWeb":null,
+  "carta":{"url":"https://drive.google.com/file/d/1_y4k0AY0uSc5Xs4FEdLJAKIFB3rOysei/view?usp=sharing","tipo":"pdf","oficial":true,"fuente":"https://linktr.ee/amoremiraflores","notas":"Enlace 'Carta' (bit.ly/4oAC7z3) del Linktree de Amore Miraflores, que redirige a este archivo de Google Drive."},
+  "telefonos":[
+    {"numero":"+51963801913","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://linktr.ee/amorelimaperu"},
+    {"numero":"+51940210318","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"La Molina","fuente":"https://linktr.ee/amorelimaperu"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/amoremiraflores/","facebook":null,"tiktok":"https://www.tiktok.com/@restaurante_amore"},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Amore Miraflores","direccion":"C. Atahualpa 175, Miraflores","fuente":"https://linktr.ee/amorelimaperu"},
+    {"nombre":"Amore La Molina","direccion":"Av. la Fontana 1125","fuente":"https://linktr.ee/amorelimaperu"}
+  ],
+  "notas":"Sin sitio web; usa Linktree (https://linktr.ee/amorelimaperu y https://linktr.ee/amoremiraflores). Instagram de La Molina: https://www.instagram.com/amorelamolina/. Reservas por WhatsApp."
+},
+{
+  "clave":"applebee's","comercio":"Applebee's",
+  "sitioWeb":null,
+  "carta":{"url":"https://drive.google.com/drive/folders/13BBvaVey6RXXiIS8CzHrlPVHPMAp1ycN?usp=sharing","tipo":"pdf","oficial":true,"fuente":"https://www.instagram.com/applebeesperu/","notas":"Carpeta de Google Drive enlazada en la bio de Instagram, con varias cartas en PDF (Carta Regular Dual Brand IHOP & Applebee's, Carta Bar, Carta Kids, Carta Almuerzos, Applebee's Nights)."},
+  "telefonos":[{"numero":"+51960238046","tipo":"celular","whatsapp":false,"uso":"reservas","sede":null,"fuente":"https://www.instagram.com/applebeesperu/"}],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/applebeesperu/","facebook":null,"tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Primavera (Surco)","direccion":"Primavera 760, Surco","fuente":"https://www.instagram.com/applebeesperu/"},
+    {"nombre":"La Rambla San Borja","direccion":"Vittore Carpaccio 221, La Rambla - San Borja","fuente":"https://www.instagram.com/applebeesperu/reel/DWFmxbOjcZ-/"}
+  ],
+  "notas":"No se halló sitio web oficial de Applebee's Perú (applebees.com es de EE. UU.). OJO: el buscador muestra 'appiebees.com' (dominio parecido, sospechoso); no se usó. La bio indica que está disponible en Rappi y PedidosYa."
+},
+{
+  "clave":"blast smash burgers","comercio":"Blast Smash Burgers",
+  "sitioWeb":{"url":"https://www.blastsmashburgers.com/","fuente":"https://www.blastsmashburgers.com/"},
+  "carta":{"url":"https://www.blastsmashburgers.com/#menu","tipo":"pagina","oficial":true,"fuente":"https://www.blastsmashburgers.com/","notas":"La sección de menú del sitio no muestra precios; indica consultarlos en las apps de delivery (Rappi, Rappi Turbo, PedidosYa)."},
+  "telefonos":[],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/blastsmashburgers/","facebook":null,"tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Miraflores","direccion":"C. 2 de Mayo 646, Miraflores 15074, Lima","fuente":"https://www.blastsmashburgers.com/"},
+    {"nombre":"Barranco","direccion":"Jr. Colina 105, Barranco 15063, Lima","fuente":"https://www.blastsmashburgers.com/"}
+  ],
+  "notas":"El sitio no publica teléfonos ni correo; los pedidos son por Rappi/PedidosYa (enlaces en https://www.blastsmashburgers.com/donde/). Además de los dos salones, tiene cocinas solo delivery en La Molina, San Borja y Magdalena (sin dirección publicada). Atención walk-in, sin reservas."
+},
+{
+  "clave":"bon beef","comercio":"Bon Beef",
+  "sitioWeb":null,
+  "carta":null,
+  "telefonos":[{"numero":"+51952104071","tipo":"celular","whatsapp":false,"uso":"general","sede":"Patio Panorama (Surco)","fuente":"https://www.facebook.com/bonbeefpatiopanorama/"}],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/bonbeef/","facebook":"https://www.facebook.com/bonbeefpatiopanorama/","tiktok":null},
+  "reservas":null,
+  "sedesLima":[{"nombre":"Patio Panorama (Surco)","direccion":"Av. Circunvalación del Golf los Incas 134, Santiago de Surco","fuente":"https://www.instagram.com/reel/DVOetANDD2p/"}],
+  "notas":"NO se usó bonbeef.pe: la investigación previa reportó que el antivirus lo bloqueó como phishing (aunque su Instagram lo enlaza); tampoco se abrió el acortador goo.su de su bio. Por eso no hay sitio ni carta oficial. El Facebook de Patio Panorama (última publicación visible de 2020) muestra también el correo patiopanorama@bonbeef.pe, no incluido por pertenecer a ese dominio. La bio de Instagram hoy destaca su venta en supermercados (Plaza Vea, Wong, Metro). No se halló carta en Rappi/PedidosYa."
+},
+{
+  "clave":"bouchon","comercio":"Bouchon",
+  "sitioWeb":null,
+  "carta":null,
+  "telefonos":[{"numero":"+51987323418","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://www.instagram.com/bouchon.pe/"}],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/bouchon.pe/","facebook":null,"tiktok":null},
+  "reservas":{"url":"https://www.mesa247.pe/lima/restaurante/bouchon","fuente":"https://www.mesa247.pe/lima/restaurante/bouchon"},
+  "sedesLima":[{"nombre":"Bouchon Miraflores","direccion":"C. 2 de Mayo 715 Miraflores","fuente":"https://www.instagram.com/bouchon.pe/"}],
+  "notas":"Sin sitio web; 'Bouchon by Citron'. No se encontró carta pública (su Instagram no tiene destacado de carta y su ficha de mesa 24/7 no publica PDF). La ficha BCP asociada se llama 'melt-full-time'."
+},
+{
+  "clave":"burger king","comercio":"Burger King",
+  "sitioWeb":{"url":"https://www.burgerking.pe/","fuente":"https://www.burgerking.pe/"},
+  "carta":{"url":"https://www.burgerking.pe/carta/ver-todo","tipo":"pagina","oficial":true,"fuente":"https://www.burgerking.pe/"},
+  "telefonos":[
+    {"numero":"+5115050000","tipo":"fijo","whatsapp":false,"uso":"general","sede":null,"fuente":"https://www.burgerking.pe/"},
+    {"numero":"+51940155847","tipo":"celular","whatsapp":true,"uso":"general","sede":null,"fuente":"https://www.burgerking.pe/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/burgerking_peru","facebook":"https://www.facebook.com/BurgerKingPeru","tiktok":null},
+  "reservas":null,
+  "sedesLima":[],
+  "notas":"Cadena con muchos locales: el sitio los muestra en un localizador interactivo (https://www.burgerking.pe/encuentra-tu-tienda) que no devolvió la lista de direcciones sin interacción, por eso sedesLima queda vacío. Teléfono 'Lima (01)505 0000' y WhatsApp son de servicio al cliente; los pedidos se hacen en la propia web."
+},
+{
+  "clave":"cafe de lima","comercio":"Café de Lima",
+  "sitioWeb":{"url":"https://www.cafedelima.pe/","fuente":"https://www.cafedelima.pe/"},
+  "carta":{"url":"https://www.cafedelima.pe/carta","tipo":"pagina","oficial":true,"fuente":"https://www.cafedelima.pe/"},
+  "telefonos":[
+    {"numero":"+51960552328","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"28 de Julio (Miraflores)","fuente":"https://www.cafedelima.pe/contacto"},
+    {"numero":"+51942942852","tipo":"celular","whatsapp":false,"uso":"general","sede":"Angamos (Miraflores)","fuente":"https://www.cafedelima.pe/contacto"},
+    {"numero":"+51934304478","tipo":"celular","whatsapp":true,"uso":"general","sede":"Hotel Humano (Miraflores)","fuente":"https://www.cafedelima.pe/contacto"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://instagram.com/cafedelima","facebook":"https://www.facebook.com/cafedelimaperu","tiktok":null},
+  "reservas":{"url":"https://wa.me/51960552328?text=Hola%2C%20quisiera%20hacer%20una%20reserva","fuente":"https://www.cafedelima.pe/"},
+  "sedesLima":[
+    {"nombre":"Tienda Angamos","direccion":"Av. Angamos Oeste 1003, Miraflores, Lima","fuente":"https://www.cafedelima.pe/contacto"},
+    {"nombre":"Tienda 28 de Julio","direccion":"Av. 28 de Julio 888, Miraflores, Lima","fuente":"https://www.cafedelima.pe/contacto"},
+    {"nombre":"Tienda Hotel Humano","direccion":"Revett 129, Miraflores, Lima","fuente":"https://www.cafedelima.pe/contacto"}
+  ],
+  "notas":"Reservas solo en la tienda 28 de Julio (por WhatsApp); Angamos sin reserva. Delivery por Rappi y PedidosYa. Parte de Grupo ERSAC. Sin correo publicado (solo formulario)."
+},
+{
+  "clave":"caplina","comercio":"Caplina",
+  "sitioWeb":{"url":"https://caplina.com/","fuente":"https://www.instagram.com/restaurantecaplina/"},
+  "carta":null,
+  "telefonos":[
+    {"numero":"+51914290000","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"San Isidro","fuente":"https://www.instagram.com/restaurantecaplina/"},
+    {"numero":"+5114753404","tipo":"fijo","whatsapp":false,"uso":"delivery","sede":"San Isidro","fuente":"https://www.viabcp.com/qore/beneficios/caplina"},
+    {"numero":"+5112249224","tipo":"fijo","whatsapp":false,"uso":"delivery","sede":"San Isidro","fuente":"https://www.viabcp.com/qore/beneficios/caplina"}
+  ],
+  "correo":{"valor":"reservas@caplina.com","fuente":"https://www.facebook.com/RestauranteCaplina/"},
+  "redes":{"instagram":"https://www.instagram.com/restaurantecaplina/","facebook":"https://www.facebook.com/RestauranteCaplina/","tiktok":null},
+  "reservas":null,
+  "sedesLima":[{"nombre":"Caplina San Isidro","direccion":"Los Petirrojos 325, San Isidro","fuente":"https://www.instagram.com/restaurantecaplina/"}],
+  "notas":"caplina.com (enlazado desde su Facebook) está detrás de una verificación anti-bots de Cloudflare que no se superó, ni con WebFetch ni con navegador (no se resuelven CAPTCHAs); por eso la carta online (https://caplina.com/cartaonline.php, citada en la investigación previa) no se pudo verificar y carta queda null. Teléfonos fijos 4753404 y 2249224 tomados de la ficha BCP (pedidos); el 914290000 es 'Reservas y pedidos' según Instagram."
+},
+{
+  "clave":"casa lola","comercio":"Casa Lola",
+  "sitioWeb":null,
+  "carta":{"url":"https://drive.google.com/file/d/14hlxBOgaiHB9qf3mHburOfurG8NMYZ0k/view?usp=sharing","tipo":"pdf","oficial":true,"fuente":"https://linktr.ee/casalola.pe","notas":"Enlace 'Carta Casa Lola' de su Linktree; hay también 'Carta catering': https://drive.google.com/file/d/1oGReObawSyeFHUX5tjnaMj6h0HjVsk5c/view?usp=sharing"},
+  "telefonos":[
+    {"numero":"+51948584546","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Barranco","fuente":"https://linktr.ee/casalola.pe"},
+    {"numero":"+51997538434","tipo":"celular","whatsapp":false,"uso":"general","sede":"Barranco","fuente":"https://www.instagram.com/casalola.pe/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/casalola.pe/","facebook":null,"tiktok":null},
+  "reservas":null,
+  "sedesLima":[{"nombre":"Casa Lola Barranco","direccion":"Jirón Domeyer 219, Barranco.","fuente":"https://www.instagram.com/casalola.pe/"}],
+  "notas":"Sin sitio web; usa Linktree (https://linktr.ee/casalola.pe). El botón 'Whatsapp / Delivery' (wa.link/f6oeq1) redirige al 948584546. No se halló local en Arequipa."
+},
+{
+  "clave":"cataleya rooftop bar","comercio":"Cataleya Rooftop Bar",
+  "sitioWeb":{"url":"https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes","fuente":"https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes"},
+  "carta":{"url":"https://cdn.mesa247.io/archivos/cartaslocales/1628/la-carta-1689795051.pdf","tipo":"pdf","oficial":false,"fuente":"https://www.mesa247.pe/lima/restaurante/cataleya-rooftop-bar","notas":"PDF 'La Carta' de su ficha en mesa 24/7 (plataforma de reservas, no enlazada desde melia.com; archivo de 2023, puede estar desactualizado)."},
+  "telefonos":[
+    {"numero":"+5115718100","tipo":"fijo","whatsapp":false,"uso":"reservas","sede":"Miraflores (INNSiDE Lima Miraflores)","fuente":"https://www.melia.com/es/hoteles/peru/lima/innside-lima-miraflores/restaurantes"},
+    {"numero":"+51954697672","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"Miraflores (INNSiDE Lima Miraflores)","fuente":"https://www.mesa247.pe/lima/restaurante/cataleya-rooftop-bar"}
+  ],
+  "correo":null,
+  "redes":{"instagram":null,"facebook":null,"tiktok":null},
+  "reservas":{"url":"https://www.mesa247.pe/lima/restaurante/cataleya-rooftop-bar","fuente":"https://www.mesa247.pe/lima/restaurante/cataleya-rooftop-bar"},
+  "sedesLima":[{"nombre":"INNSiDE Lima Miraflores (rooftop)","direccion":"Av. Ernesto Diez Canseco 392, Miraflores","fuente":"https://www.mesa247.pe/lima/restaurante/cataleya-rooftop-bar"}],
+  "notas":"Bar del hotel INNSiDE by Meliá; sin web ni redes propias halladas. En melia.com el botón 'Reserva' de Cataleya es el teléfono del hotel. La dirección (n.º 392) es la que figura en su ficha de mesa 24/7; otras fuentes del mismo hotel citan 344/352."
+},
+{
+  "clave":"che cha tea bar","comercio":"Ché Chá Tea Bar",
+  "sitioWeb":{"url":"https://chechateabar.com/","fuente":"https://chechateabar.com/"},
+  "carta":{"url":"https://cdn.mesa247.io/archivos/ficheros/1086/1760834694.pdf","tipo":"pdf","oficial":true,"fuente":"https://chechateabar.com/","notas":"Carta 'Lunch & Dinner'. Otras cartas del sitio: Brunch https://cdn.mesa247.io/archivos/ficheros/1086/1760834767.pdf ; Bar https://cdn.mesa247.io/archivos/ficheros/1086/1760834758.pdf ; Vinos https://cdn.mesa247.io/archivos/ficheros/1086/1760834686.pdf"},
+  "telefonos":[
+    {"numero":"+51958044722","tipo":"celular","whatsapp":false,"uso":"general","sede":"Miraflores","fuente":"https://chechateabar.com/"},
+    {"numero":"+51956092060","tipo":"celular","whatsapp":false,"uso":"general","sede":"San Isidro","fuente":"https://chechateabar.com/"},
+    {"numero":"+51987103357","tipo":"celular","whatsapp":true,"uso":"general","sede":null,"fuente":"https://chechateabar.com/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/chechateabar/","facebook":"https://www.facebook.com/chechateabar/","tiktok":"https://www.tiktok.com/@chechateabar"},
+  "reservas":{"url":"https://chechateabar.com/reservas/che-cha-food-bar-miraflores","fuente":"https://chechateabar.com/"},
+  "sedesLima":[
+    {"nombre":"Sede Miraflores","direccion":"Av. 28 de Julio 572 Miraflores","fuente":"https://chechateabar.com/"},
+    {"nombre":"Sede San Isidro","direccion":"Av. Pardo y Aliaga 525 San Isidro","fuente":"https://chechateabar.com/"}
+  ],
+  "notas":"El +51987103357 es el botón flotante 'Chatea con nosotros' (WhatsApp). El sitio tiene un enlace 'Reservas' genérico a perudemo.mesa247.pe (demo, no se usó); se usa 'Reservas Miraflores'."
+},
+{
+  "clave":"chifa barrio dragon","comercio":"Chifa Barrio Dragon",
+  "sitioWeb":{"url":"https://barriodragon.pe/","fuente":"https://barriodragon.pe/"},
+  "carta":{"url":"https://barriodragon.pe/docs/CARTA-BD-2026.pdf","tipo":"pdf","oficial":true,"fuente":"https://barriodragon.pe/","notas":"Enlaces 'VISITA NUESTRA CARTA' / 'VER CARTA COMPLETA'. El botón 'VER CARTA' del encabezado apunta a una versión anterior: https://barriodragon.pe/docs/carta-barrio-dragon-v1.0.pdf"},
+  "telefonos":[{"numero":"+51993035641","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://barriodragon.pe/"}],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/chifabarriodragon/","facebook":"https://www.facebook.com/barriodragon.pe/","tiktok":"https://www.tiktok.com/@chifabarriodragon"},
+  "reservas":{"url":"https://wa.me/51993035641","fuente":"https://barriodragon.pe/"},
+  "sedesLima":[{"nombre":"Barrio Dragón Miraflores","direccion":"Av. 28 de julio 1420. Miraflores. Lima.","fuente":"https://barriodragon.pe/"}],
+  "notas":"Reservas por WhatsApp (botón RESERVAS del sitio)."
+},
+{
+  "clave":"chifa pong sem","comercio":"Chifa Pong Sem",
+  "sitioWeb":{"url":"https://chifapongsem.pe/","fuente":"https://chifapongsem.pe/"},
+  "carta":{"url":"https://chifapongsem.pe/#carta","tipo":"pagina","oficial":true,"fuente":"https://chifapongsem.pe/"},
+  "telefonos":[
+    {"numero":"+51995007480","tipo":"celular","whatsapp":true,"uso":"delivery","sede":null,"fuente":"https://chifapongsem.pe/"},
+    {"numero":"+5114577633","tipo":"fijo","whatsapp":false,"uso":"general","sede":null,"fuente":"https://chifapongsem.pe/"},
+    {"numero":"+5119007991","tipo":"fijo","whatsapp":false,"uso":"general","sede":null,"fuente":"https://chifapongsem.pe/"}
+  ],
+  "correo":{"valor":"chifapongsem@hotmail.com","fuente":"https://chifapongsem.pe/"},
+  "redes":{"instagram":null,"facebook":null,"tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Local principal","direccion":"Calle 21 N° 961, Urb. Corpac · San Isidro","fuente":"https://chifapongsem.pe/"},
+    {"nombre":"Chifa Pong Sem 2","direccion":"Calle 21 N° 793, Urb. Corpac · San Isidro","fuente":"https://chifapongsem.pe/"}
+  ],
+  "notas":"El sitio no enlaza redes sociales. El WhatsApp es para pedidos ('quiero hacer un pedido'). La sección 'Reservar' del sitio no tiene sistema de reservas en línea."
+},
+{
+  "clave":"chinawok","comercio":"Chinawok",
+  "sitioWeb":{"url":"https://www.chinawok.com.pe/","fuente":"https://www.chinawok.com.pe/"},
+  "carta":{"url":"https://www.chinawok.com.pe/menu","tipo":"pagina","oficial":true,"fuente":"https://www.chinawok.com.pe/","notas":"Menú de la propia web (también es su tienda de pedidos en línea); sección 'A la Carta': https://www.chinawok.com.pe/menu/carta"},
+  "telefonos":[{"numero":"+5116128000","tipo":"fijo","whatsapp":false,"uso":"delivery","sede":null,"fuente":"https://www.chinawok.com.pe/"}],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/chinawokpe/","facebook":"https://es-la.facebook.com/ChinaWokPeru/","tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"(3100) Jockey Plaza","direccion":"Av. Javier Prado Este Nro. 4200 Int. FC 10 C.C. Jockey Plaza , Santiago de surco, Lima","fuente":"https://www.chinawok.com.pe/locales"},
+    {"nombre":"(3102) Saga","direccion":"Av. Paseo de la Republica Nro. 3220 Int. 5, San isidro, Lima","fuente":"https://www.chinawok.com.pe/locales"},
+    {"nombre":"(3103) Real Plaza Primavera","direccion":"Av. Angamos Este Nro. 2681 Int. pc06, Surquillo, Lima","fuente":"https://www.chinawok.com.pe/locales"},
+    {"nombre":"(3105) Parque Canepa","direccion":"Jr. Antonio Bazo nro. 650 int. 2 , La victoria, Lima","fuente":"https://www.chinawok.com.pe/locales"},
+    {"nombre":"(3109) Open Plaza Atocongo","direccion":"Av. Circunvalacion Nro. 1803 , San juan de miraflores, Lima","fuente":"https://www.chinawok.com.pe/locales"},
+    {"nombre":"(3110) Plaza Vea Higuereta","direccion":"Av. Aviacion Nro. 5150 int. 2 C.C. Higuereta, Santiago de surco, Lima","fuente":"https://www.chinawok.com.pe/locales"},
+    {"nombre":"(3111) Patio Chinawok","direccion":"Av. Larco Nro. 439 , Miraflores, Lima","fuente":"https://www.chinawok.com.pe/locales"}
+  ],
+  "notas":"Cadena con muchos locales (Lima y provincias); se listan los primeros de Lima de su página de locales. Central 'Llámanos al 01 - 612 - 8000' (todos los locales publican ese número)."
+},
+{
+  "clave":"chung tong","comercio":"Chung Tong",
+  "sitioWeb":{"url":"https://chifachungtong.com/","fuente":"https://chifachungtong.com/"},
+  "carta":{"url":"https://www.instagram.com/stories/highlights/18156955780045056/","tipo":"instagram","oficial":true,"fuente":"https://www.instagram.com/chifachungtong/","notas":"Destacado 'Carta 🍜' de su Instagram; el sitio web no publica carta."},
+  "telefonos":[
+    {"numero":"+51999100606","tipo":"celular","whatsapp":true,"uso":"general","sede":"Surco (Av. Benavides)","fuente":"https://chifachungtong.com/"},
+    {"numero":"+51976739126","tipo":"celular","whatsapp":true,"uso":"general","sede":"Surco (Av. Benavides)","fuente":"https://chifachungtong.com/"},
+    {"numero":"+5114974326","tipo":"fijo","whatsapp":false,"uso":"general","sede":"Surco (Av. Benavides)","fuente":"https://chifachungtong.com/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/chifachungtong/","facebook":"https://www.facebook.com/chifachungtong/","tiktok":null},
+  "reservas":{"url":"https://chifachungtong.com/reservas/gran-chifa-chung-tong","fuente":"https://chifachungtong.com/"},
+  "sedesLima":[{"nombre":"Gran Chifa Chung Tong","direccion":"Avenida Benavides 3590","fuente":"https://chifachungtong.com/"}],
+  "notas":"La ficha BCP asociada se llama 'la-baguette' (slug que no corresponde al comercio)."
+},
+{
+  "clave":"citron","comercio":"Citron",
+  "sitioWeb":null,
+  "carta":{"url":"https://drive.google.com/drive/u/0/mobile/folders/1IKjmj03JspBvTyB0qGEjD_jAkq8pZlhd?usp=sharing","tipo":"pdf","oficial":true,"fuente":"https://www.instagram.com/citron.miraflores/","notas":"Carpeta de Google Drive enlazada en la bio de Instagram ('Reservas y carta'); no se revisó el contenido de la carpeta."},
+  "telefonos":[{"numero":"+51939800438","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://www.instagram.com/citron.miraflores/"}],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/citron.miraflores/","facebook":null,"tiktok":null},
+  "reservas":{"url":"https://www.mesa247.pe/lima/restaurante/citron","fuente":"https://www.mesa247.pe/lima/restaurante/citron"},
+  "sedesLima":[{"nombre":"Citron Miraflores","direccion":"Av. Mariscal La Mar 1300, Miraflores","fuente":"https://www.mesa247.pe/lima/restaurante/citron"}],
+  "notas":"Sin sitio web. La dirección sale de su ficha de reservas en mesa 24/7 (la bio de Instagram no la muestra). Marca madre de Bouchon; tiene línea de catering (@catering.citron)."
+},
+{
+  "clave":"d' tinto & bife","comercio":"D´ Tinto & Bife",
+  "sitioWeb":{"url":"https://dtintoybife.com/","fuente":"https://dtintoybife.com/"},
+  "carta":{"url":"https://dtintoybife.com/assets/doc/CARTA%202026-2027.pdf","tipo":"pdf","oficial":true,"fuente":"https://dtintoybife.com/","notas":"Carta de vinos: https://dtintoybife.com/assets/doc/CARTA_DE_VINOS.pdf . El pie de página aún enlaza una carta antigua (Carta_2023.pdf)."},
+  "telefonos":[
+    {"numero":"+51913543649","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"San Isidro","fuente":"https://dtintoybife.com/"},
+    {"numero":"+51982274123","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://dtintoybife.com/"},
+    {"numero":"+51965179215","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"San Borja","fuente":"https://dtintoybife.com/"},
+    {"numero":"+51948250458","tipo":"celular","whatsapp":true,"uso":"reservas","sede":null,"fuente":"https://dtintoybife.com/"}
+  ],
+  "correo":{"valor":"detintoybife@gmail.com","fuente":"https://dtintoybife.com/"},
+  "redes":{"instagram":"https://www.instagram.com/dtintoybife","facebook":"https://www.facebook.com/detintoybife","tiktok":null},
+  "reservas":{"url":"https://dtintoybife.mesa247.pe/","fuente":"https://dtintoybife.com/"},
+  "sedesLima":[
+    {"nombre":"Local San Isidro","direccion":"Av. Conquistadores 605, San isidro","fuente":"https://dtintoybife.com/"},
+    {"nombre":"Local Miraflores","direccion":"Av. Republica de Panamá 6472, Miraflores","fuente":"https://dtintoybife.com/"},
+    {"nombre":"Local San Borja","direccion":"Av. Aviación 3424, San Borja","fuente":"https://dtintoybife.com/"}
+  ],
+  "notas":"Correos por sede: San Isidro detintoybife@gmail.com, Miraflores miraflores@dtintoybife.com, San Borja sanborja@dtintoybife.com. El +51948250458 es el botón de ayuda para reservas del mismo día."
+},
+{
+  "clave":"delicass","comercio":"Delicass",
+  "sitioWeb":{"url":"https://www.delicass.com.pe/","fuente":"https://www.delicass.com.pe/"},
+  "carta":{"url":"https://www.delicass.com.pe/pedir","tipo":"pagina","oficial":true,"fuente":"https://www.delicass.com.pe/","notas":"Carta con precios en la tienda en línea del propio sitio. El enlace 'DESCARGA NUESTRA CARTA' (https://www.delicass.com.pe/carta-digital) abrió una página sin contenido."},
+  "telefonos":[
+    {"numero":"+51946050924","tipo":"celular","whatsapp":true,"uso":"delivery","sede":null,"fuente":"https://www.delicass.com.pe/"},
+    {"numero":"+5114405050","tipo":"fijo","whatsapp":false,"uso":"delivery","sede":null,"fuente":"https://www.delicass.com.pe/"},
+    {"numero":"+51945530448","tipo":"celular","whatsapp":false,"uso":"general","sede":"Dasso (San Isidro)","fuente":"https://www.delicass.com.pe/delivery"},
+    {"numero":"+51974128698","tipo":"celular","whatsapp":false,"uso":"general","sede":"Caminos del Inca (Surco)","fuente":"https://www.delicass.com.pe/delivery"},
+    {"numero":"+51945528894","tipo":"celular","whatsapp":false,"uso":"general","sede":"Balta (Miraflores)","fuente":"https://www.delicass.com.pe/delivery"},
+    {"numero":"+51949857981","tipo":"celular","whatsapp":false,"uso":"general","sede":"Canaval y Moreyra (San Isidro)","fuente":"https://www.delicass.com.pe/delivery"}
+  ],
+  "correo":{"valor":"delivery@delicass.com.pe","fuente":"https://www.delicass.com.pe/"},
+  "redes":{"instagram":"https://www.instagram.com/delicass_como_en_casa/","facebook":"https://www.facebook.com/Delicass/","tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Dasso","direccion":"Calle Miguel Dasso 165","fuente":"https://www.delicass.com.pe/delivery"},
+    {"nombre":"Caminos del inca","direccion":"Avenida Caminos del Inca 1291","fuente":"https://www.delicass.com.pe/delivery"},
+    {"nombre":"Balta","direccion":"Malecón Balta 624","fuente":"https://www.delicass.com.pe/delivery"},
+    {"nombre":"Canaval y Moreyra","direccion":"Avenida Canaval y Moreyra 370","fuente":"https://www.delicass.com.pe/delivery"},
+    {"nombre":"Jockey Plaza","direccion":"Avenida Javier Prado Este 4200 Int 10-E Piso 1, Frente a Cinemark","fuente":"https://www.delicass.com.pe/delivery"},
+    {"nombre":"El Polo","direccion":"Avenida La Encalada 1615 Int.103 z Block -D","fuente":"https://www.delicass.com.pe/delivery"},
+    {"nombre":"Salaverry","direccion":"Avenida General Felipe Salaverry 3100","fuente":"https://www.delicass.com.pe/delivery"},
+    {"nombre":"Strip Center Santa Catalina","direccion":"Carlos Villarán 500 TDA L-103, STRIP CENTER SANTA CATALINA","fuente":"https://www.delicass.com.pe/delivery"}
+  ],
+  "notas":"Tiene más locales en Lima (Plaza Norte, San Miguel – Plaza Mantaro, Open Plaza Angamos, Real Plaza Primavera, aeropuerto en Callao, etc.) y Asia; se listan 8. Cada local publica su propio teléfono en https://www.delicass.com.pe/delivery."
+}
+]}

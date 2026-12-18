@@ -11,6 +11,7 @@ import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorMod
 import { Insignia } from '@/components/Insignia/Insignia';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
 import { ciudadesCortas, textoDescuento, textoTope } from '@/lib/presentacion';
+import { AccesosRapidos } from './AccesosRapidos';
 import { Avisos } from './Avisos';
 import { EstadoDia } from './EstadoDia';
 import { EstiloCocina } from './EstiloCocina';
@@ -119,6 +120,8 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
         <IndicadorModalidad modalidad={b.modalidad} />
         <EstiloCocina estilo={estilo} />
       </div>
+
+      <AccesosRapidos beneficio={b} />
 
       <footer className={estilos.pie}>
         <Vencimiento item={item} />

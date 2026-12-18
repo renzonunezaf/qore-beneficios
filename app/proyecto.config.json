@@ -8,7 +8,26 @@
     "$comentario": "Datos agregados por la app al dataset del BCP (no los genera el procesador).",
     "directorio": "../data/enriquecido",
     "cocinas": "cocinas.json",
-    "trabajoCocinas": "cocinas"
+    "trabajoCocinas": "cocinas",
+    "contactos": "contactos.json",
+    "trabajoContactos": "contactos",
+    "$ciudadesContactos": "Ciudades cuyos restaurantes se investigan para carta y contactos.",
+    "ciudadesContactos": ["Lima"],
+    "cartas": {
+      "$comentario": "Copias locales de las cartas. Los archivos no se suben a git (pueden pesar mucho); el índice sí.",
+      "directorio": "cartas",
+      "archivos": "cartas/archivos",
+      "indice": "cartas/indice.json",
+      "rutaServidor": "/copias-cartas",
+      "tamanoMaximoMb": 25,
+      "$tiposDescargables": "Tipos de carta que se copian. Instagram y delivery no: requieren sesión o sus términos lo impiden; quedan como enlace.",
+      "tiposDescargables": ["pdf", "pagina", "imagen", "otro"],
+      "$navegador": "Canal del navegador ya instalado que usa Playwright (Python) para guardar páginas como PDF: msedge o chrome.",
+      "navegador": "msedge",
+      "python": "python",
+      "concurrencia": 3,
+      "tiempoMaximoSegundos": 60
+    }
   },
   "procesador": {
     "directorio": "../scraper",

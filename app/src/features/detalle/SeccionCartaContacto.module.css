@@ -1,0 +1,296 @@
+/* "Carta y contacto" en la ficha. */
+
+/* ---- Carta ---- */
+.carta {
+  display: grid;
+  gap: var(--e-3);
+}
+
+.botonesCarta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-2);
+}
+
+.botonCarta,
+.botonSecundario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--e-2);
+  min-height: 40px;
+  padding: 0 var(--e-4);
+  border-radius: var(--r-pill);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  text-decoration: none;
+  transition:
+    transform var(--t-rapida),
+    background-color var(--t-rapida),
+    box-shadow var(--t-rapida);
+}
+
+.botonCarta {
+  flex: 1 1 auto;
+  background: var(--c-boton);
+  color: #fff;
+}
+
+.botonCarta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px -6px var(--c-boton);
+  color: #fff;
+}
+
+.botonSecundario {
+  background: var(--c-superficie-2);
+  border: 1px solid var(--c-borde);
+  color: var(--c-texto);
+}
+
+.botonSecundario:hover {
+  background: var(--c-superficie-3);
+  color: var(--c-texto);
+}
+
+.botonSecundario svg {
+  color: var(--c-acento);
+}
+
+.cartaDatos {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.error {
+  color: var(--c-alerta);
+}
+
+.fuente {
+  font-size: 11px;
+  color: var(--c-texto-3);
+  text-decoration: underline;
+  text-decoration-color: var(--c-borde-fuerte);
+  text-underline-offset: 2px;
+}
+
+.fuente:hover {
+  color: var(--c-acento);
+}
+
+/* Revisar la copia (solo en desarrollo) */
+.actualizar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--e-2);
+  font-size: var(--texto-xs);
+}
+
+.actualizar button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-acento);
+  font-weight: var(--peso-medio);
+}
+
+.actualizar button[data-girando='true'] svg {
+  animation: girar 0.9s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.resultado {
+  color: var(--c-texto-2);
+}
+
+.resultado[data-tipo='error'] {
+  color: var(--c-alerta);
+}
+
+/* ---- Acciones rápidas ---- */
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-2);
+  margin-top: var(--e-4);
+  padding-top: var(--e-4);
+  border-top: 1px solid var(--c-borde);
+}
+
+.acciones a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 var(--e-3);
+  border-radius: var(--r-pill);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie-2);
+  color: var(--c-texto);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  transition:
+    background-color var(--t-rapida),
+    border-color var(--t-rapida);
+}
+
+.acciones a:hover {
+  background: var(--c-superficie-3);
+  border-color: var(--c-borde-fuerte);
+}
+
+.acciones a svg {
+  color: var(--c-acento);
+}
+
+.acciones .accionWhatsapp {
+  border-color: transparent;
+  background: var(--c-ahorro-suave);
+  color: var(--c-ahorro);
+}
+
+.acciones .accionWhatsapp svg {
+  color: currentColor;
+}
+
+/* ---- Bloques: teléfonos, sedes, BCP ---- */
+.bloque {
+  display: grid;
+  gap: var(--e-2);
+  margin-top: var(--e-4);
+  padding-top: var(--e-4);
+  border-top: 1px solid var(--c-borde);
+}
+
+.bloque h3 {
+  font-size: 10px;
+  font-weight: var(--peso-fuerte);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--c-texto-3);
+}
+
+.telefonos {
+  display: grid;
+  gap: 6px;
+}
+
+/* Cada teléfono: número (y WhatsApp) con la fuente a la derecha; uso y sede debajo. */
+.telefonos li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--e-2);
+  row-gap: 1px;
+  font-size: var(--texto-sm);
+}
+
+.lineaNumero {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.telefonos .etiquetas {
+  grid-column: 1 / -1;
+}
+
+.verTodos {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-acento);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+}
+
+.numero {
+  font-weight: var(--peso-fuerte);
+  color: var(--c-texto);
+  text-decoration: none;
+}
+
+.numero:hover {
+  color: var(--c-acento);
+}
+
+.etiquetas {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+}
+
+.sedes {
+  display: grid;
+  gap: var(--e-2);
+}
+
+.sedes li {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--e-2);
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+}
+
+.sedes li > svg {
+  margin-top: 2px;
+  color: var(--c-acento);
+}
+
+.sedes li div {
+  display: grid;
+  gap: 1px;
+}
+
+.sedes strong {
+  color: var(--c-texto);
+  font-weight: var(--peso-medio);
+}
+
+.sedes li > a {
+  font-weight: var(--peso-medio);
+  white-space: nowrap;
+}
+
+.notas {
+  margin-top: var(--e-3);
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+}
+
+.notas summary {
+  cursor: pointer;
+  color: var(--c-acento);
+  font-weight: var(--peso-medio);
+}
+
+.notas p {
+  margin-top: var(--e-2);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.origen {
+  margin-top: var(--e-3);
+  font-size: 11px;
+  color: var(--c-texto-3);
+}

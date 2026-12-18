@@ -1,0 +1,433 @@
+{"restaurantes":[
+{
+  "clave":"la bistecca pasta grill","comercio":"La Bistecca Pasta Grill",
+  "sitioWeb":{"url":"https://www.labisteccalima.com/","fuente":"https://www.labisteccalima.com/"},
+  "carta":{"url":"https://www.labisteccalima.com/nuestra-carta/","tipo":"pagina","oficial":true,"fuente":"https://www.labisteccalima.com/","notas":"Página con precios del buffet, postres, vinos, cócteles y bebidas. Las estaciones del buffet se describen en https://www.labisteccalima.com/estaciones/."},
+  "telefonos":[
+    {"numero":"+51981127605","tipo":"celular","whatsapp":true,"uso":"general","sede":null,"fuente":"https://www.labisteccalima.com/"},
+    {"numero":"+51908603396","tipo":"celular","whatsapp":true,"uso":"reservas","sede":null,"fuente":"https://www.labisteccalima.com/"},
+    {"numero":"+51933542509","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"San Isidro","fuente":"https://www.labisteccalima.com/reservas/"},
+    {"numero":"+5114217555","tipo":"fijo","whatsapp":false,"uso":"reservas","sede":"San Isidro","fuente":"https://www.labisteccalima.com/reservas/"},
+    {"numero":"+51977553874","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"Plaza San Miguel","fuente":"https://www.labisteccalima.com/reservas/"},
+    {"numero":"+51904467342","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"Jockey Plaza","fuente":"https://www.labisteccalima.com/reservas/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/labisteccaperu/","facebook":"https://www.facebook.com/labisteccalima","tiktok":"https://www.tiktok.com/@labisteccaperu"},
+  "reservas":{"url":"https://reservas.labisteccalima.com/","fuente":"https://www.labisteccalima.com/reservas/"},
+  "sedesLima":[
+    {"nombre":"San Isidro","direccion":"Av. Conquistadores 1048, San Isidro","fuente":"https://www.labisteccalima.com/"},
+    {"nombre":"San Borja","direccion":"Av. Primavera 545, San Borja","fuente":"https://www.labisteccalima.com/"},
+    {"nombre":"Salaverry","direccion":"C.C. Real Plaza Salaverry, 4to nivel","fuente":"https://www.labisteccalima.com/"},
+    {"nombre":"San Miguel","direccion":"C.C. Plaza San Miguel, 3er nivel","fuente":"https://www.labisteccalima.com/"},
+    {"nombre":"Jockey Plaza","direccion":"C.C. Jockey Plaza, 2do Nivel Food Court","fuente":"https://www.labisteccalima.com/"},
+    {"nombre":"Megaplaza","direccion":"C.C. Megaplaza, 2do nivel Plaza Gastronómica","fuente":"https://www.labisteccalima.com/"}
+  ],
+  "notas":"Reservas en línea para 1 a 14 personas (reservas.labisteccalima.com); grupos de 15+ por WhatsApp (https://wa.link/mfdv2e, que lleva al +51 908 603 396) y corporativas en /reservas-corporativas. La página de reservas lista teléfonos por sede pero no indica cuáles son WhatsApp; también menciona una sede Chacarilla (912 101 099 / (01) 372-2250) que no figura en la lista de sedes del sitio, y Salaverry (923 184 013 / 970 325 845). No se publica correo. Ficha BCP no accesible (403)."
+},
+{
+  "clave":"la bodega de la trattoria","comercio":"La Bodega de la Trattoria",
+  "sitioWeb":{"url":"https://mambrino.com.pe/bodega-de-la-trattoria","fuente":"https://www.labodegadelatrattoria.com/"},
+  "carta":{"url":"https://www.instagram.com/stories/highlights/18039924410464388/","tipo":"instagram","oficial":true,"fuente":"https://www.instagram.com/labodegadelatrattoria/","notas":"Destacado 'Nueva Carta' del Instagram oficial. El sitio web (grupo Mambrino) no publica carta."},
+  "telefonos":[
+    {"numero":"+51991787072","tipo":"celular","whatsapp":false,"uso":"reservas","sede":null,"fuente":"https://www.instagram.com/labodegadelatrattoria/"}
+  ],
+  "correo":{"valor":"bodegadelatrattoria@restaurante.com.pe","fuente":"https://www.instagram.com/labodegadelatrattoria/"},
+  "redes":{"instagram":"https://www.instagram.com/labodegadelatrattoria/","facebook":"https://www.facebook.com/LaBodegadelaTrattoria/","tiktok":null},
+  "reservas":{"url":"https://go.meitre.com/bodegadelatrattoria","fuente":"https://mambrino.com.pe/bodega-de-la-trattoria"},
+  "sedesLima":[
+    {"nombre":"General Borgoño (Miraflores)","direccion":"Av. General Borgoño 784","fuente":"https://mambrino.com.pe/bodega-de-la-trattoria"},
+    {"nombre":"Bodega Armendáriz (Miraflores)","direccion":"Av. Armendáriz 299","fuente":"https://mambrino.com.pe/bodega-de-la-trattoria"},
+    {"nombre":"Bodega Dos de Mayo (San Isidro)","direccion":"Av. Dos de Mayo 715","fuente":"https://mambrino.com.pe/bodega-de-la-trattoria"},
+    {"nombre":"Bodega La Rambla (San Borja)","direccion":"CC. La Rambla, Jr. Carpaccio 251 (cruce con Morelli)","fuente":"https://mambrino.com.pe/bodega-de-la-trattoria"},
+    {"nombre":"Bodega Real Plaza Primavera (San Borja)","direccion":"CC. Real Plaza Primavera, Av. Angamos Este 2681","fuente":"https://mambrino.com.pe/bodega-de-la-trattoria"},
+    {"nombre":"Bodega Primavera (Surco)","direccion":"Av. Primavera 712","fuente":"https://mambrino.com.pe/bodega-de-la-trattoria"},
+    {"nombre":"Bodega Jockey Plaza (Surco)","direccion":"CC. Jockey Plaza Boulevard","fuente":"https://mambrino.com.pe/bodega-de-la-trattoria"},
+    {"nombre":"San Miguel","direccion":"CC. Plaza San Miguel, Av. La Marina 2000","fuente":"https://mambrino.com.pe/bodega-de-la-trattoria"}
+  ],
+  "notas":"labodegadelatrattoria.com redirige al sitio del grupo Mambrino. Por el límite de 8 se omitió la sede Independencia (CC. Mega Plaza, Av. Alfredo Mendiola 3698); el sitio anuncia además 'muy pronto' Real Plaza Centro Cívico (Av. Garcilaso de la Vega 1337) y Cenco Malls La Molina (Av. Raúl Ferrero 1355). El teléfono de reservas sale de la bio de Instagram (📞, sin indicación de WhatsApp). La central del grupo Mambrino es (511) 412-0700 (no específica de la marca). Ficha BCP no accesible (403)."
+},
+{
+  "clave":"la bonbonniere","comercio":"La Bonbonniere",
+  "sitioWeb":{"url":"https://www.labonbonniere.pe/","fuente":"https://www.labonbonniere.pe/"},
+  "carta":{"url":"https://drive.google.com/drive/folders/1tkWzauo2rSeqktVeL4wu-Br-Pqj9o_5m","tipo":"pdf","oficial":true,"fuente":"https://www.labonbonniere.pe/carta/","notas":"Carpeta de Google Drive con el PDF 'LaBonbonniereSAN-ISIDRO.pdf'. Carta Larcomar (PDF): https://drive.google.com/file/d/1QTxcFYpErtONkcNp004qAsZURt09Uz5f/view y carta Centro de Lima: https://drive.google.com/file/d/1QPXbBA6K-TdpIv1I50DKRDtxDCEAzjq_/view (ambas desde linktr.ee/LaBonbonnierePeru)."},
+  "telefonos":[
+    {"numero":"+51952307009","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"San Isidro","fuente":"https://www.labonbonniere.pe/locales/"},
+    {"numero":"+5114212447","tipo":"fijo","whatsapp":false,"uso":"general","sede":"San Isidro","fuente":"https://www.labonbonniere.pe/locales/"},
+    {"numero":"+51946468553","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Larcomar (Miraflores)","fuente":"https://www.labonbonniere.pe/locales/"}
+  ],
+  "correo":{"valor":"sanisidro@labonbonniere.com.pe","fuente":"https://www.labonbonniere.pe/locales/"},
+  "redes":{"instagram":"https://www.instagram.com/labonbonniereperu/","facebook":"https://www.facebook.com/labonbonniereperu/","tiktok":null},
+  "reservas":{"url":"https://wa.me/51952307009","fuente":"https://www.labonbonniere.pe/locales/"},
+  "sedesLima":[
+    {"nombre":"San Isidro","direccion":"Calle Burgos 415 (primer piso)","fuente":"https://www.labonbonniere.pe/locales/"},
+    {"nombre":"C.C. Larcomar, Miraflores","direccion":"Malecón de la Reserva 610","fuente":"https://www.labonbonniere.pe/locales/"}
+  ],
+  "notas":"Reservas por WhatsApp por sede (San Isidro wa.me/51952307009; Larcomar wa.me/51946468553). Correo Larcomar: larcomar@bonperu.com. Local en el Aeropuerto Jorge Chávez (Callao, Salidas Internacionales; +51 981 133 346, aeropuerto@bonperu.com) omitido por no estar en Lima. El Linktree e Instagram mencionan una sede 'Centro de Lima' con carta propia, pero no se publica su dirección. Delivery por Rappi (San Isidro y Miraflores, enlaces en el Linktree)."
+},
+{
+  "clave":"la cabrera","comercio":"La Cabrera",
+  "sitioWeb":{"url":"https://lacabreraperu.com/","fuente":"https://lacabreraperu.com/"},
+  "carta":{"url":"https://lacabreraperu.com/menu/","tipo":"pagina","oficial":true,"fuente":"https://lacabreraperu.com/","notas":"Carta de platos sin precios; los cortes están en https://lacabreraperu.com/la-parrilla/."},
+  "telefonos":[
+    {"numero":"+51980527265","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://lacabreraperu.com/reservas"},
+    {"numero":"+51945524829","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Surco (El Polo)","fuente":"https://lacabreraperu.com/reservas"}
+  ],
+  "correo":{"valor":"reservasmiraflores@lacabreraperu.com","fuente":"https://lacabreraperu.com/reservas"},
+  "redes":{"instagram":"https://www.instagram.com/lacabreraperu/","facebook":"https://www.facebook.com/LaCabreraPeru","tiktok":null},
+  "reservas":{"url":"https://lacabreraperu.com/reservas/","fuente":"https://lacabreraperu.com/"},
+  "sedesLima":[
+    {"nombre":"Miraflores","direccion":"Calle Enrique Palacios 140","fuente":"https://lacabreraperu.com/"},
+    {"nombre":"Surco","direccion":"El Polo 284, Urb. Monterrico","fuente":"https://lacabreraperu.com/"}
+  ],
+  "notas":"Los correos publicados son para eventos corporativos y salones privados: reservasmiraflores@lacabreraperu.com (Miraflores) y reservaselpolo@lacabreraperu.com (Surco). El sitio tiene además un botón de WhatsApp a wa.me/940303871 (sin código de país ni sede indicada), no incluido."
+},
+{
+  "clave":"la crocante","comercio":"La Crocante",
+  "sitioWeb":{"url":"https://www.lacrocante.com/","fuente":"https://www.lacrocante.com/"},
+  "carta":{"url":"https://drive.google.com/file/d/1yNcWTqdIaaOgGKPhYvIV1aBc12dtx-rF/view","tipo":"pdf","oficial":true,"fuente":"https://linktr.ee/Lacrocante","notas":"'Carta Lima' enlazada desde el Linktree oficial. También hay catálogo Lima (https://drive.google.com/file/d/1qeWcrk7n9SYtiT0kJ6rzvqFVgwK7HUT7/view) y pedidos en línea en https://www.lacrocante.com/pedir."},
+  "telefonos":[
+    {"numero":"+5117519703","tipo":"fijo","whatsapp":true,"uso":"general","sede":"Miraflores","fuente":"https://linktr.ee/Lacrocante"},
+    {"numero":"+5116592012","tipo":"fijo","whatsapp":true,"uso":"general","sede":"San Isidro","fuente":"https://linktr.ee/Lacrocante"},
+    {"numero":"+5116480436","tipo":"fijo","whatsapp":true,"uso":"general","sede":"Chacarilla (Surco)","fuente":"https://linktr.ee/Lacrocante"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/la_crocante/","facebook":"https://www.facebook.com/LaCrocante","tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Tienda Miraflores","direccion":null,"fuente":"https://linktr.ee/Lacrocante"},
+    {"nombre":"Tienda San Isidro","direccion":null,"fuente":"https://linktr.ee/Lacrocante"},
+    {"nombre":"Tienda Chacarilla (Surco)","direccion":null,"fuente":"https://linktr.ee/Lacrocante"}
+  ],
+  "notas":"Ni el sitio (e-commerce Justo, la página /locales sale vacía) ni el Instagram publican direcciones exactas en Lima: la bio dice 'Lima: Surco | San Isidro | Miraflores'. Los números de tienda son enlaces wa.me a números fijos de Lima (así figuran en el Linktree). Hay además Tienda Asia (+51 944 534 421, Cañete, fuera de Lima Metropolitana) y Arequipa (Av. Bolognesi 341, Cayma; +51 973 614 970). Delivery por Rappi y PedidosYa (enlaces en el Linktree). No se publica correo; el sitio tiene solo formulario de contacto."
+},
+{
+  "clave":"la cuadra de salvador","comercio":"La Cuadra de Salvador",
+  "sitioWeb":{"url":"https://lacuadradesalvador.pe/","fuente":"https://lacuadradesalvador.pe/"},
+  "carta":{"url":"https://lacuadradesalvador.pe/online/carta-online/","tipo":"pagina","oficial":true,"fuente":"https://lacuadradesalvador.pe/","notas":"Carta completa con precios. PDFs adicionales: bar (https://lacuadradesalvador.pe/wp-content/uploads/2025/01/CARTA-BAR-MENU.pdf), cócteles (https://lacuadradesalvador.pe/wp-content/uploads/2026/06/CARTA-DIGITAL-COCTELES-LCDS_MAYO26.pdf) y vinos (https://lacuadradesalvador.pe/wp-content/uploads/2026/09/CARTA-VINOS-DIGITAL-2026.pdf)."},
+  "telefonos":[
+    {"numero":"+51989817299","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"Barranco","fuente":"https://lacuadradesalvador.pe/"},
+    {"numero":"+51920185181","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"San Isidro","fuente":"https://lacuadradesalvador.pe/"},
+    {"numero":"+51973755320","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"Chacarilla","fuente":"https://lacuadradesalvador.pe/"},
+    {"numero":"+51969702998","tipo":"celular","whatsapp":false,"uso":"reservas","sede":"La Molina","fuente":"https://lacuadradesalvador.pe/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/lacuadradesalvador/","facebook":"https://www.facebook.com/lacuadradesalvador/","tiktok":null},
+  "reservas":{"url":"https://lacuadradesalvador.pe/reserva/","fuente":"https://lacuadradesalvador.pe/"},
+  "sedesLima":[
+    {"nombre":"Barranco","direccion":"Jirón Centenario 105","fuente":"https://lacuadradesalvador.pe/"},
+    {"nombre":"San Isidro","direccion":"Santa Luisa 265","fuente":"https://lacuadradesalvador.pe/"},
+    {"nombre":"Chacarilla","direccion":"Av. Primavera 1053","fuente":"https://lacuadradesalvador.pe/"},
+    {"nombre":"La Molina","direccion":"Av. Javier Prado 5850","fuente":"https://lacuadradesalvador.pe/"}
+  ],
+  "notas":"lacuadradesalvador.com redirige a lacuadradesalvador.pe. Take away: https://lacuadradesalvador.pe/reserva/take-away/; tienda de carnes: https://salvadormarket.com/. No se publica correo ni WhatsApp explícito. La ficha BCP tiene slug 'chicken-bar' (según la investigación previa muestra La Cuadra de Salvador); ficha no accesible (403)."
+},
+{
+  "clave":"la nacional","comercio":"La Nacional",
+  "sitioWeb":{"url":"https://lanacional.pe/","fuente":"https://www.lanacional.pe/"},
+  "carta":{"url":"https://drive.google.com/file/d/1bAI1_3LxDWeU-VNtRGtSlIW_Hlq2Fmrx/view","tipo":"pdf","oficial":true,"fuente":"https://lanacional.pe/carta/","notas":"Carta de la sede La Mar (Miraflores) en Google Drive. La página https://lanacional.pe/carta/ enlaza una carta por sede (Chacarilla, Puruchuco, La Rambla, Santa Anita, MegaPlaza) y la carta de cócteles 'Barra y Sazón'."},
+  "telefonos":[
+    {"numero":"+51965459033","tipo":"celular","whatsapp":true,"uso":"reservas","sede":null,"fuente":"https://lanacional.pe/locales/"},
+    {"numero":"+51969155222","tipo":"celular","whatsapp":true,"uso":"general","sede":null,"fuente":"https://lanacional.pe/locales/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/lanacionalperu/","facebook":"https://www.facebook.com/lanacionalperu","tiktok":"https://www.tiktok.com/@lanacionalperu"},
+  "reservas":{"url":"https://reservas.lanacional.pe","fuente":"https://www.lanacional.pe/"},
+  "sedesLima":[
+    {"nombre":"La Mar – Miraflores","direccion":null,"fuente":"https://lanacional.pe/locales/"},
+    {"nombre":"Chacarilla","direccion":null,"fuente":"https://lanacional.pe/locales/"},
+    {"nombre":"Puruchuco","direccion":null,"fuente":"https://lanacional.pe/locales/"},
+    {"nombre":"La Rambla","direccion":null,"fuente":"https://lanacional.pe/locales/"},
+    {"nombre":"Santa Anita","direccion":null,"fuente":"https://lanacional.pe/locales/"},
+    {"nombre":"MegaPlaza","direccion":null,"fuente":"https://lanacional.pe/locales/"}
+  ],
+  "notas":"El sitio solo publica el nombre de cada local con enlace a Google Maps (sin dirección escrita), por lo que no se copiaron direcciones. El WhatsApp +51 969 155 222 es para reserva de eventos. Reservas en línea solo para La Mar y La Rambla. Delivery 'Alta Criolla' por Rappi (enlaces en linktr.ee/lanacional.pe). La carta de MegaPlaza figuraba como 'próxima apertura'. No se publica correo."
+},
+{
+  "clave":"la picada ceviche","comercio":"La Picada Ceviche",
+  "sitioWeb":{"url":"https://lapicadacebicheria.com/","fuente":"https://lapicadacebicheria.com/"},
+  "carta":{"url":"https://lapicadacebicheria.com/wp-content/uploads/2026/06/Surco-Principal.pdf","tipo":"pdf","oficial":true,"fuente":"https://lapicadacebicheria.com/carta/","notas":"Carta Surco. Carta Magdalena: https://lapicadacebicheria.com/wp-content/uploads/2026/11/Carta-Magdalena-2026.pdf; cartas de bar: https://lapicadacebicheria.com/wp-content/uploads/2026/11/Carta-Bar-Surco-2026.pdf y https://lapicadacebicheria.com/wp-content/uploads/2026/06/Magdalena-Bar.pdf. La página https://lapicadacebicheria.com/carta/ lista los platos sin precios."},
+  "telefonos":[
+    {"numero":"+51981531306","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Surco (Valle Hermoso)","fuente":"https://lapicadacebicheria.com/"},
+    {"numero":"+5113404577","tipo":"fijo","whatsapp":false,"uso":"general","sede":"Surco (Valle Hermoso)","fuente":"https://lapicadacebicheria.com/"},
+    {"numero":"+51934012638","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Magdalena","fuente":"https://lapicadacebicheria.com/"},
+    {"numero":"+5112965682","tipo":"fijo","whatsapp":false,"uso":"general","sede":"Magdalena","fuente":"https://lapicadacebicheria.com/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/lapicadacebicheria","facebook":"https://www.facebook.com/LaPicadaCebicheria/","tiktok":"https://www.tiktok.com/@lapicadacebicheria"},
+  "reservas":{"url":"https://lapicadacebicheria.com/reservas/","fuente":"https://lapicadacebicheria.com/"},
+  "sedesLima":[
+    {"nombre":"Surco · Valle Hermoso","direccion":"Calle Los Laureles 165, Urb. Valle Hermoso, Santiago de Surco","fuente":"https://lapicadacebicheria.com/"},
+    {"nombre":"Magdalena","direccion":"Calle Flora Tristán 574, Magdalena del Mar","fuente":"https://lapicadacebicheria.com/"}
+  ],
+  "notas":"Nombre oficial: La Picada Cebichería. Las reservas en línea son solo para Magdalena; delivery por WhatsApp en ambas sedes. No se publica correo. Ficha BCP no accesible (403)."
+},
+{
+  "clave":"la piccolina","comercio":"La Piccolina",
+  "sitioWeb":{"url":"https://www.trattorialapiccolina.pe/","fuente":"https://www.trattorialapiccolina.pe/"},
+  "carta":{"url":"https://www.trattorialapiccolina.pe/brand/r27/carta-principal-2026.pdf","tipo":"pdf","oficial":true,"fuente":"https://www.trattorialapiccolina.pe/","notas":"Enlace 'Abrir PDF completo' del visor 'Ver la carta' del sitio."},
+  "telefonos":[
+    {"numero":"+51990222804","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Simón Salguero (Surco)","fuente":"https://www.trattorialapiccolina.pe/"},
+    {"numero":"+51986996430","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"La Encalada (Surco)","fuente":"https://www.trattorialapiccolina.pe/"},
+    {"numero":"+51955400347","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Chacarilla (Surco)","fuente":"https://www.trattorialapiccolina.pe/"},
+    {"numero":"+51988783577","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"San Borja","fuente":"https://www.trattorialapiccolina.pe/"},
+    {"numero":"+51941651265","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"San Isidro","fuente":"https://www.trattorialapiccolina.pe/"},
+    {"numero":"+5112736005","tipo":"fijo","whatsapp":false,"uso":"general","sede":"Simón Salguero (Surco)","fuente":"https://www.trattorialapiccolina.pe/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/trattorialapiccolina/","facebook":"https://www.facebook.com/share/1ENPYUbs2u/","tiktok":"https://www.tiktok.com/@trattorialapiccolina"},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Simón Salguero","direccion":"Calle Simón Salguero 625 (Santiago de Surco)","fuente":"https://www.trattorialapiccolina.pe/"},
+    {"nombre":"La Encalada","direccion":"Av. La Encalada 895 (Santiago de Surco)","fuente":"https://www.trattorialapiccolina.pe/"},
+    {"nombre":"Chacarilla","direccion":"Jr. Monterrey 269 (Santiago de Surco)","fuente":"https://www.trattorialapiccolina.pe/"},
+    {"nombre":"San Borja","direccion":"Calle Morelli 235 · frente a La Rambla","fuente":"https://www.trattorialapiccolina.pe/"},
+    {"nombre":"San Isidro","direccion":"Av. Camino Real 141","fuente":"https://www.trattorialapiccolina.pe/"}
+  ],
+  "notas":"Los WhatsApp por sede están en la configuración del sitio (campo 'wa' de cada local) y coinciden con la ficha BCP; reservas y delivery se piden con formularios del sitio que continúan en WhatsApp con el local (no hay sistema de reservas propio). Teléfonos fijos de los demás locales según el sitio: La Encalada (01) 434-3450, Chacarilla (01) 213-7258, San Borja (01) 717-5151, San Isidro (01) 701-2333. La ficha BCP menciona además un local en Surquillo ((01) 510-1890 / 900 455 833) que ya no figura en el sitio, y para Chacarilla traía también el 980 434 956 (versión antigua). Tiene sede en Winter Garden, Florida (EE. UU.). No se publica correo."
+},
+{
+  "clave":"la plaza bar & grill by casa andina","comercio":"La Plaza Bar & Grill by Casa Andina",
+  "sitioWeb":{"url":"https://www.casa-andina.com/es/restaurantes/la-plaza-bar-and-grill","fuente":"https://www.casa-andina.com/es/restaurantes"},
+  "carta":null,
+  "telefonos":[
+    {"numero":"+5113916500","tipo":"fijo","whatsapp":true,"uso":"general","sede":null,"fuente":"https://www.casa-andina.com/es/restaurantes/la-plaza-bar-and-grill"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/casaandina/","facebook":"https://www.facebook.com/casaandina/","tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"San Isidro (Casa Andina Premium San Isidro)","direccion":"Amador Merino Reyna 320, San Isidro","fuente":"https://www.casa-andina.com/es/restaurantes/la-plaza-bar-and-grill"},
+    {"nombre":"Miraflores","direccion":"Calle Schell 452, Miraflores","fuente":"https://www.casa-andina.com/es/restaurantes/la-plaza-bar-and-grill"}
+  ],
+  "notas":"Restaurante de la cadena hotelera Casa Andina; la página de la marca lista locales en Arequipa, Chiclayo, Chincha, Moquegua, Paracas, Piura, Pucallpa, Tacna, Zorritos y Ayacucho además de Lima. No se encontró carta pública oficial (la página no la enlaza; sin carta en delivery). El único contacto publicado es el WhatsApp/central de Casa Andina (+51 1 391 6500, enlace api.whatsapp.com), no uno propio del restaurante; redes también son las de la cadena. Sin sistema de reservas de restaurante visible (OpenTable lo lista pero fuera de su red de reservas)."
+},
+{
+  "clave":"la plazita","comercio":"La Plazita",
+  "sitioWeb":{"url":"https://laplazita.pe/","fuente":"https://laplazita.pe/"},
+  "carta":{"url":"https://laplazita.pe/docs/carta.html","tipo":"imagen","oficial":true,"fuente":"https://laplazita.pe/","notas":"Página 'CARTA LA PLAZITA (14/03/2026)' compuesta por imágenes. También destacado 'Carta' en Instagram."},
+  "telefonos":[
+    {"numero":"+51971047971","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://laplazita.pe/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/la.plazita.lima/","facebook":"https://www.facebook.com/laplazitalima/","tiktok":null},
+  "reservas":{"url":"https://laplazita.meitre.com/","fuente":"https://laplazita.pe/"},
+  "sedesLima":[
+    {"nombre":"Miraflores","direccion":"San Fernando 380, Miraflores","fuente":"https://laplazita.pe/"},
+    {"nombre":"La Molina","direccion":null,"fuente":"https://www.instagram.com/la.plazita.lima/"}
+  ],
+  "notas":"Reservas Miraflores en Meitre (laplazita.meitre.com; también botón a https://la_plazita_lima.mesa247.pe) y La Molina en https://laplazitalamolina.meitre.com/. El sitio y el Instagram mencionan la sede La Molina pero no publican su dirección. El teléfono se asignó a Miraflores por ser la sede con dirección en el sitio; el sitio no lo especifica. No se publica correo."
+},
+{
+  "clave":"la principal","comercio":"La Principal",
+  "sitioWeb":null,
+  "carta":null,
+  "telefonos":[
+    {"numero":"+51926673319","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"San Isidro","fuente":"https://www.instagram.com/laprincipal_lima/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/laprincipal_lima/","facebook":"https://www.facebook.com/LaPrincipalLima/","tiktok":"https://www.tiktok.com/@laprincipal_lima"},
+  "reservas":{"url":"https://www.mesa247.pe/lima/restaurante/la-principal","fuente":"https://www.instagram.com/laprincipal_lima/"},
+  "sedesLima":[
+    {"nombre":"San Isidro","direccion":"Av. República de Colombia 305, San Isidro","fuente":"https://www.mesa247.pe/lima/restaurante/la-principal"}
+  ],
+  "notas":"Sin sitio web propio (laprincipal.pe es una ferretería en línea sin relación). El WhatsApp sale del enlace wa.link/i2vmj4 de la bio de Instagram (resuelve a 51926673319) y coincide con el teléfono de su ficha de reservas en mesa 24/7. No se encontró carta completa pública: Instagram solo tiene destacados parciales ('Pastas', 'Brunch', 'Coffee&Specials'). La bio menciona además un punto en 'Clínica Americana' sin dirección (no se pudo confirmar si es en Lima)."
+},
+{
+  "clave":"la vaca loca","comercio":"La Vaca Loca",
+  "sitioWeb":{"url":"https://lavacaloca.pe/","fuente":"https://lavacaloca.pe/"},
+  "carta":{"url":"https://lavacaloca.pe/carta/","tipo":"pagina","oficial":true,"fuente":"https://lavacaloca.pe/","notas":"Carta completa con precios."},
+  "telefonos":[
+    {"numero":"+51998168693","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores (Av. Santa Cruz)","fuente":"https://lavacaloca.pe/"},
+    {"numero":"+5113418413","tipo":"fijo","whatsapp":false,"uso":"general","sede":"Miraflores (Av. Santa Cruz)","fuente":"https://lavacaloca.pe/"}
+  ],
+  "correo":{"valor":"reservas@lavacaloca.pe","fuente":"https://lavacaloca.pe/"},
+  "redes":{"instagram":"https://www.instagram.com/lavacalocarestaurante/","facebook":"https://www.facebook.com/lavacalocarestaurante","tiktok":null},
+  "reservas":{"url":"https://wa.me/51998168693","fuente":"https://lavacaloca.pe/"},
+  "sedesLima":[
+    {"nombre":"Miraflores","direccion":"Av. Santa Cruz N° 900, Miraflores, Lima","fuente":"https://lavacaloca.pe/"}
+  ],
+  "notas":"Reservas por WhatsApp (botón 'RESERVAR' del sitio). El antiguo local de Larcomar no figura en el sitio."
+},
+{
+  "clave":"la73 de barranco","comercio":"LA73 de Barranco",
+  "sitioWeb":null,
+  "carta":{"url":"https://www.instagram.com/stories/highlights/18206407000291228/","tipo":"instagram","oficial":true,"fuente":"https://www.instagram.com/la73_barranco/","notas":"Destacado 'Carta' del Instagram oficial (también destacados 'Bar', 'Desayunos', 'Los Clásicos' y 'Rappi')."},
+  "telefonos":[],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/la73_barranco/","facebook":"https://www.facebook.com/la73debarranco/","tiktok":null},
+  "reservas":{"url":"https://la73.meitre.com/","fuente":"https://www.instagram.com/la73_barranco/"},
+  "sedesLima":[
+    {"nombre":"Barranco","direccion":null,"fuente":"https://www.instagram.com/la73_barranco/"}
+  ],
+  "notas":"Sin sitio web propio encontrado. Ni la bio de Instagram ni la ficha BCP publican teléfono o dirección (la página de Facebook no muestra datos sin sesión). Guías de terceros citan Av. El Sol Oeste 175, Barranco y el teléfono (01) 247-0780, no verificados en fuente permitida, por eso no se guardan. La cuenta @la73barranco es otra (vacía); la oficial es @la73_barranco."
+},
+{
+  "clave":"locos x el asado","comercio":"Locos x el Asado",
+  "sitioWeb":null,
+  "carta":{"url":"https://www.instagram.com/stories/highlights/18350875828090978/","tipo":"instagram","oficial":true,"fuente":"https://www.instagram.com/locosxelasado.pe/","notas":"Destacado 'Carta' del Instagram de la sede de Lima."},
+  "telefonos":[
+    {"numero":"+51920014020","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://www.instagram.com/locosxelasado.pe/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/locosxelasado.pe/","facebook":null,"tiktok":null},
+  "reservas":{"url":"https://locosporelasado.mesa247.pe/reservas/locos-por-el-asado","fuente":"https://www.instagram.com/locosxelasado.pe/"},
+  "sedesLima":[
+    {"nombre":"Miraflores","direccion":"Av. La Paz 1079, Miraflores","fuente":"https://www.instagram.com/locosxelasado.pe/"}
+  ],
+  "notas":"Marca argentina (Laucha Luchetti); la cuenta de Lima es @locosxelasado.pe. locosxelasado.com es la tienda online argentina (en mantenimiento), no un sitio del restaurante de Lima, por eso no se usa como sitio web. El WhatsApp de reservas sale del enlace wa.link/gr1srf de la bio (resuelve a 51920014020). Un resultado de búsqueda muestra un TikTok @locosxelasado.pe, no abierto ni verificado. No se encontró correo."
+},
+{
+  "clave":"longhorn grill & drinks","comercio":"LongHorn Grill & Drinks",
+  "sitioWeb":{"url":"https://www.longhorn.com.pe/","fuente":"https://www.longhorn.com.pe/"},
+  "carta":null,
+  "telefonos":[],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/longhornperuoficial/","facebook":"https://www.facebook.com/LongHorn.Peru","tiktok":null},
+  "reservas":null,
+  "sedesLima":[],
+  "notas":"El sitio longhorn.com.pe está desactualizado (© 2023): su tienda /Tienda no carga productos, 'Promociones' apunta a delivery.longhorn.com.pe (dominio que ya no resuelve) y 'Reservas'/'Direcciones' llevan a búsquedas de Google. El Instagram oficial enlaza a longhornperu.com, que devuelve error 500 de WordPress. No se encontró carta oficial pública, teléfonos, correo ni direcciones de locales en fuentes permitidas (solo destacados de Instagram 'Delivery' y 'Reservas'). Sin ficha en Rappi encontrada."
+},
+{
+  "clave":"lucio caffe","comercio":"Lucio Caffé",
+  "sitioWeb":{"url":"https://www.mambrino.com.pe/lucio-cafe","fuente":"https://mambrino.com.pe/"},
+  "carta":{"url":"https://restaurantemambrino-my.sharepoint.com/:b:/g/personal/lchavez_restaurante_com_pe/IQBTSJraJrX5RotiaNAjJxMuAV0FeDTqt_mtnVZlmoVcQ5Q?e=q4Jktc","tipo":"pdf","oficial":true,"fuente":"https://www.instagram.com/luciocaffeoficial/","notas":"Enlace '✨Carta' de la bio de Instagram (PDF en SharePoint del grupo Mambrino)."},
+  "telefonos":[
+    {"numero":"+51991785647","tipo":"celular","whatsapp":false,"uso":"reservas","sede":null,"fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+    {"numero":"+5114120730","tipo":"fijo","whatsapp":false,"uso":"reservas","sede":null,"fuente":"https://www.mambrino.com.pe/lucio-cafe"}
+  ],
+  "correo":{"valor":"luciocaffe@restaurante.com.pe","fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+  "redes":{"instagram":"https://www.instagram.com/luciocaffeoficial/","facebook":"https://www.facebook.com/LucioCaffe/","tiktok":null},
+  "reservas":{"url":"https://go.meitre.com/lucio","fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+  "sedesLima":[
+    {"nombre":"Lucio Armendáriz (Miraflores)","direccion":"Av. Armendáriz 215","fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+    {"nombre":"Lucio Angamos (Miraflores)","direccion":"Av. Angamos 1095, Cruce con Av. Santa Cruz","fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+    {"nombre":"Lucio 28 de Julio (Miraflores)","direccion":"Strip Mall El Paso 28 de Julio 2do nivel, Cruce Av. Paseo de la República con Av. 28 de Julio","fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+    {"nombre":"Lucio Larcomar (Miraflores)","direccion":"CC Larcomar, Malecón de la reserva 610","fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+    {"nombre":"Lucio Dos de Mayo (San Isidro)","direccion":"Av. Dos de Mayo 694","fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+    {"nombre":"Lucio Real Plaza Primavera (San Borja)","direccion":"CC. Real Plaza Primavera, Av. Angamos Este 2681","fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+    {"nombre":"Lucio Caminos del Inca (Surco)","direccion":"Av. Caminos del Inca 1320","fuente":"https://www.mambrino.com.pe/lucio-cafe"},
+    {"nombre":"Lucio Primavera (Surco)","direccion":"Av. Primavera 712","fuente":"https://www.mambrino.com.pe/lucio-cafe"}
+  ],
+  "notas":"Marca del grupo Mambrino (mismo operador que La Bodega de la Trattoria). Por el límite de 8 se omitieron: Lucio Jockey Plaza (CC. Jockey Plaza, Av. Javier Prado Este 4200; hay otro 'pendiente' en el Food Court), Lucio Plaza San Miguel (CC. Plaza San Miguel, 2do nivel - Plaza a la Carta) y Lucio Centro Cívico (CC. Real Plaza Centro Cívico, Av. Inca Garcilaso De La Vega 1337). Los teléfonos figuran como 'Reservas' en el sitio y en la bio de Instagram, sin indicación de WhatsApp. La bio menciona también 'Lucio Aviación'."
+},
+{
+  "clave":"macchia","comercio":"Macchia",
+  "sitioWeb":{"url":"https://macchia.pe/","fuente":"https://macchia.pe/page/contacto"},
+  "carta":{"url":"https://drive.google.com/file/d/1vV1hAzAWL2YdQHC6MK8zP56LUttNFaCT/view","tipo":"pdf","oficial":true,"fuente":"https://www.instagram.com/macchia.pe/","notas":"Carta de cafetería (enlace bit.ly/CartaCafeteria2026y27 de la bio de Instagram). Carta de pedidos/tortas: https://drive.google.com/file/d/1ZG0suhHdxMrsh7YpBvgMfA7DWzaxP9cs/view (bit.ly/CartaPedidos2026y27). El sitio macchia.pe es una tienda en línea (PerúEat)."},
+  "telefonos":[
+    {"numero":"+51993942344","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Miraflores","fuente":"https://macchia.pe/page/contacto"},
+    {"numero":"+5116355021","tipo":"fijo","whatsapp":false,"uso":"general","sede":"Miraflores","fuente":"https://macchia.pe/page/contacto"}
+  ],
+  "correo":{"valor":"pedidos@macchia.pe","fuente":"https://macchia.pe/page/contacto"},
+  "redes":{"instagram":"https://www.instagram.com/macchia.pe/","facebook":"https://facebook.com/dulces.macchia/","tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Miraflores","direccion":"Av. Benavides 2059, Miraflores, Lima - Perú","fuente":"https://macchia.pe/page/contacto"}
+  ],
+  "notas":"La bio de Instagram indica locales en 'Miraflores / San Isidro / Club Regatas' pero no publica las direcciones de San Isidro ni Club Regatas. Delivery propio y por PedidosYa y Rappi. No maneja reservas."
+},
+{
+  "clave":"mad burger","comercio":"Mad Burger",
+  "sitioWeb":null,
+  "carta":{"url":"https://www.instagram.com/stories/highlights/18139212238068648/","tipo":"instagram","oficial":true,"fuente":"https://www.instagram.com/mad_burger_lima/","notas":"Destacado 'Carta' del Instagram oficial. Pedidos por Rappi desde su Linktree: https://bit.ly/447Cd8G (redirige a rappi.onelink.me/2373836517/MADBURGERxRAPPI)."},
+  "telefonos":[],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/mad_burger_lima/","facebook":"https://www.facebook.com/madburgerlima","tiktok":"https://tiktok.com/@mad_burger_lima"},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"La Mar (Miraflores)","direccion":"Av. Mariscal La Mar 1244, Miraflores","fuente":"https://www.instagram.com/mad_burger_lima/"},
+    {"nombre":"Parque La Molina","direccion":"C.C Parque La Molina","fuente":"https://www.instagram.com/mad_burger_lima/"}
+  ],
+  "notas":"Hamburguesería del chef Jaime Pesaque; sin sitio web propio (solo Linktree linktr.ee/MadBurgerLima con redes y Rappi). No publica teléfono, WhatsApp ni correo; delivery solo vía Rappi. Una de sus fichas BCP tiene slug 'omatsu-nikkei-2-4', que parece de otro comercio."
+},
+{
+  "clave":"maki lovers","comercio":"Maki Lovers",
+  "sitioWeb":{"url":"https://www.makilovers.pe/","fuente":"https://www.instagram.com/makiloversperu/"},
+  "carta":{"url":"https://drive.google.com/file/d/18-e_6ZGU7Bc3sfwe1vn7piUl8woNnAxi/view","tipo":"pdf","oficial":true,"fuente":"https://www.makilovers.pe/","notas":"Botón 'Ver Carta - Menú completo' del sitio (archivo en Google Drive)."},
+  "telefonos":[
+    {"numero":"+51966876906","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Carabayllo","fuente":"https://www.makilovers.pe/"},
+    {"numero":"+51902442383","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Comas","fuente":"https://www.makilovers.pe/"},
+    {"numero":"+51979963724","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Pro (Los Olivos)","fuente":"https://www.makilovers.pe/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/makiloversperu/","facebook":null,"tiktok":"https://www.tiktok.com/@makilovers_peru"},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Carabayllo","direccion":null,"fuente":"https://www.makilovers.pe/"},
+    {"nombre":"Comas","direccion":null,"fuente":"https://www.makilovers.pe/"},
+    {"nombre":"Pro (Los Olivos)","direccion":null,"fuente":"https://www.makilovers.pe/"}
+  ],
+  "notas":"El sitio y el Instagram solo nombran los locales (Comas · Pro · Carabayllo) sin direcciones; los WhatsApp son para pedidos. Hay varias páginas de Facebook (MakiLoversPeru, MakiloversCarabayllo, MakiLoversComas) vistas solo en buscador, no verificadas. No se publica correo."
+},
+{
+  "clave":"mandarin restaurant buffet internacional","comercio":"Mandarin Restaurant Buffet Internacional",
+  "sitioWeb":null,
+  "carta":{"url":"https://www.instagram.com/stories/highlights/17985456512454648/","tipo":"instagram","oficial":true,"fuente":"https://www.instagram.com/rbuffetmandarin/","notas":"Es buffet: el destacado '🍴Buffet' del Instagram muestra la propuesta; no hay carta pública en PDF/página."},
+  "telefonos":[
+    {"numero":"+51981360888","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"San Borja","fuente":"https://www.instagram.com/rbuffetmandarin/"},
+    {"numero":"+51989221696","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"San Borja","fuente":"https://www.instagram.com/rbuffetmandarin/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/rbuffetmandarin/","facebook":null,"tiktok":null},
+  "reservas":{"url":"https://wa.link/6mf3je","fuente":"https://www.instagram.com/rbuffetmandarin/"},
+  "sedesLima":[
+    {"nombre":"San Borja","direccion":null,"fuente":"https://www.instagram.com/rbuffetmandarin/"}
+  ],
+  "notas":"Sin sitio web propio encontrado. Los dos números de la bio de Instagram tienen enlaces wa.link de 'Reservas' (resuelven a 51981360888 y 51989221696). La bio solo dice 'San Borja'; la dirección Av. Javier Prado Este 1860 y el correo reservas@buffetmandarin.com aparecen solo en directorios de terceros, no verificados en fuente permitida. Ficha BCP 'mandarin-restaurant' ya no existe (404)."
+},
+{
+  "clave":"mares arequipa","comercio":"Mares Arequipa",
+  "sitioWeb":null,
+  "carta":{"url":"https://drive.google.com/file/d/15jTwxloEoW5Gs6QI48VGp-dTFuloTWgy/view","tipo":"pdf","oficial":true,"fuente":"https://linktr.ee/maresrestaurante","notas":"'CARTA MARES' del Linktree oficial (enlazado desde @maresrestauranteaqp)."},
+  "telefonos":[
+    {"numero":"+51981441222","tipo":"celular","whatsapp":true,"uso":"delivery","sede":"Arequipa (Umacollo)","fuente":"https://linktr.ee/maresrestaurante"},
+    {"numero":"+5154257473","tipo":"fijo","whatsapp":false,"uso":"reservas","sede":"Arequipa (Umacollo)","fuente":"https://www.instagram.com/maresrestauranteaqp/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/maresrestauranteaqp/","facebook":null,"tiktok":null},
+  "reservas":null,
+  "sedesLima":[],
+  "notas":"Restaurante de Arequipa; no se encontró local en Lima pese a que la entrada indica Lima. Los teléfonos son de Arequipa (fijo con código 054). El dominio maresrestaurante.com que citan directorios solo muestra una página por defecto del hosting (sin contenido), no se usa. Delivery por PedidosYa Arequipa (enlace en el Linktree). Ficha BCP 'mares-arequipa-2-4' ya no existe (404)."
+},
+{
+  "clave":"masa sobre mesa","comercio":"Masa Sobre Mesa",
+  "sitioWeb":{"url":"https://masasobremesa.com/","fuente":"https://masasobremesa.com/"},
+  "carta":{"url":"https://heyzine.com/flip-book/cb89456ce3.html","tipo":"otro","oficial":true,"fuente":"https://www.instagram.com/masasobremesa/","notas":"Flipbook 'CARTA PIZZAS' enlazado desde la bio de Instagram; el sitio no enlaza carta."},
+  "telefonos":[
+    {"numero":"+51907478630","tipo":"celular","whatsapp":true,"uso":"reservas","sede":"Miraflores","fuente":"https://masasobremesa.com/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/masasobremesa/","facebook":null,"tiktok":"https://www.tiktok.com/@masasobremesa"},
+  "reservas":{"url":"https://www.covermanager.com/reservation/module_restaurant/restaurante-masasobremesa/spanish","fuente":"https://www.instagram.com/masasobremesa/"},
+  "sedesLima":[
+    {"nombre":"Miraflores","direccion":"Arica 399, Miraflores","fuente":"https://masasobremesa.com/"}
+  ],
+  "notas":"El WhatsApp sale del enlace api.whatsapp.com del sitio; la bio de Instagram lo indica para 'Reservas y walk-ins'. No se publica correo."
+},
+{
+  "clave":"master 10 coffee burger","comercio":"Master 10 Coffee Burger",
+  "sitioWeb":null,
+  "carta":{"url":"https://www.instagram.com/stories/highlights/17957972900995998/","tipo":"instagram","oficial":true,"fuente":"https://www.instagram.com/master_diez/","notas":"Destacado 'Carta' del Instagram oficial."},
+  "telefonos":[],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/master_diez/","facebook":null,"tiktok":null},
+  "reservas":null,
+  "sedesLima":[
+    {"nombre":"Los Olivos","direccion":"Av. Antúnez de Mayolo 1381, Los Olivos","fuente":"https://www.instagram.com/master_diez/"}
+  ],
+  "notas":"Sin sitio web propio. La bio enlaza 'Carta & WSP' a https://beacons.ai/masterdiez, que muestra un desafío de Cloudflare (detección de bots); no se intentó sortearlo, por eso no se obtuvo el WhatsApp. Directorios citan otra dirección (Av. Las Palmeras 4083) y una ficha de Rappi; el Instagram tiene destacado 'Nuevo local'. Fichas BCP ya no existen (404)."
+},
+{
+  "clave":"matsuei","comercio":"Matsuei",
+  "sitioWeb":null,
+  "carta":{"url":"https://drive.google.com/file/d/1Iwr59DTpG1B_A3IYZ4DM0o1R-0H00cry/view","tipo":"pdf","oficial":true,"fuente":"https://www.instagram.com/matsueiperu/","notas":"'Carta Comida' de la bio de Instagram. Carta de bebidas: https://drive.google.com/file/d/1Tz0JfCI_6y_TGWWpB2oUyybdFKnP60er/view."},
+  "telefonos":[
+    {"numero":"+51981310180","tipo":"celular","whatsapp":true,"uso":"reservas","sede":null,"fuente":"https://www.instagram.com/matsueiperu/"}
+  ],
+  "correo":null,
+  "redes":{"instagram":"https://www.instagram.com/matsueiperu/","facebook":null,"tiktok":null},
+  "reservas":{"url":"https://api.whatsapp.com/send?phone=51981310180","fuente":"https://www.instagram.com/matsueiperu/"},
+  "sedesLima":[],
+  "notas":"Sin sitio web propio encontrado. La bio de Instagram ('Reserva tu mesa en Matsuei') enlaza el WhatsApp y las cartas, y menciona pedidos por PedidosYa, pero no publica dirección; guías de terceros la sitúan en Calle Atahualpa 195/197, Miraflores (no verificado en fuente permitida). Ficha BCP 'matsuei' ya no existe (404)."
+}
+]}

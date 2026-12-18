@@ -14,3 +14,15 @@ declare module '@datos-cocinas' {
   const datos: unknown;
   export default datos;
 }
+
+/** Carta y contactos investigados; se valida en lib/contactosInvestigados.ts. */
+declare module '@datos-contactos' {
+  const datos: unknown;
+  export default datos;
+}
+
+/** Índice de copias locales de cartas; se valida en lib/contactosInvestigados.ts. */
+declare module '@datos-cartas' {
+  const datos: unknown;
+  export default datos;
+}

@@ -1,0 +1,6 @@
+{
+  "$comentario": "Respaldo cuando aún no existe data/enriquecido/contactos.json (ver npm run contactos:unir).",
+  "generadoEn": null,
+  "metodo": null,
+  "restaurantes": {}
+}
