@@ -120,6 +120,12 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
             )}
           </p>
         )}
+        {inv?.notas && (
+          <details className={estilos.notasInvestigacion}>
+            <summary>{T.cocina.notas}</summary>
+            <p>{inv.notas}</p>
+          </details>
+        )}
 
         <div className={estilos.marcas}>
           <BotonesMarca id={b.id} marcas={marcas} variante="completo" />

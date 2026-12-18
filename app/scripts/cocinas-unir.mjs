@@ -20,6 +20,17 @@ const dirTrabajo = path.join(dirEnriquecido, config.enriquecido.trabajoCocinas);
 
 const CONFIANZAS = new Set(['alta', 'media', 'baja']);
 
+/** Dominios que no se enlazan como fuente (p. ej. marcados como phishing por el navegador). */
+const DOMINIOS_BLOQUEADOS = ['bonbeef.pe'];
+const fuenteSegura = (url) => {
+  try {
+    const host = new URL(url).hostname.replace(/^www\./, '');
+    return !DOMINIOS_BLOQUEADOS.some((d) => host === d || host.endsWith(`.${d}`));
+  } catch {
+    return false;
+  }
+};
+
 /** Unifica apóstrofos como claveRestaurante (src/lib/cocina.ts); une variantes del mismo comercio. */
 const unificarClave = (clave) => clave.replace(/[´’‘`]/g, "'");
 
@@ -60,7 +71,9 @@ for (const f of readdirSync(dirTrabajo).filter((n) => /^resultado-\d+\.json$/.te
       continue;
     }
     if (!CONFIANZAS.has(r.confianza)) problemas.push(`${id}: confianza inválida "${r.confianza}" (se usa "baja")`);
-    const fuentes = (r.fuentes ?? []).filter((x) => typeof x?.url === 'string' && /^https?:\/\//.test(x.url));
+    const fuentes = (r.fuentes ?? []).filter(
+      (x) => typeof x?.url === 'string' && /^https?:\/\//.test(x.url) && fuenteSegura(x.url),
+    );
     if (!fuentes.length) problemas.push(`${id}: sin fuentes con URL`);
     restaurantes[unificarClave(r.clave)] = {
       comercio: pendientes.get(r.clave).comercio,

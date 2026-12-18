@@ -85,6 +85,7 @@ export const TEXTOS_DETALLE = {
     listo: 'Listo',
     restablecer: 'Volver a la sugerencia',
     restablecerInvestigado: 'Volver a la clasificación investigada',
+    notas: 'Notas de la investigación (locales, cierres, datos del BCP)',
     confianza: (c: 'alta' | 'media' | 'baja') => `Confianza ${c}`,
     asignado: 'Asignado por ti',
     sinEstilo: 'Sin estilo asignado',
