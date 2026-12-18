@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { cloudflare } from '@cloudflare/vite-plugin';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
-import { copiasCartas } from './scripts/vite-copias-cartas';
+import { copiasCartas } from './scripts/vite-copias-cartas.ts';
 
 const raizApp = path.dirname(fileURLToPath(import.meta.url));
 

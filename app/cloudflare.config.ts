@@ -18,6 +18,11 @@ export default defineConfig({
     observability: {
       enabled: true,
     },
+    // Variables que recibe el Worker. Los secretos solo se declaran aquí: su valor viene
+    // de .dev.vars (local) o de `wrangler secret put` (producción), nunca del código.
+    env: {
+      GOOGLE_PLACES_API_KEY: { type: 'secret' },
+    },
     assets: {
       // App de una sola página: cualquier ruta desconocida devuelve index.html.
       notFoundHandling: 'single-page-application',
