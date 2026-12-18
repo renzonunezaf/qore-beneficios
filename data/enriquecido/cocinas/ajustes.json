@@ -1,0 +1,15 @@
+{
+  "$comentario": "Ajustes revisados a mano; prevalecen sobre la investigación al ejecutar npm run cocinas:unir. Clave = nombre normalizado (sin tildes, minúsculas).",
+  "kuna": {
+    "esRestaurante": false,
+    "confianza": "alta",
+    "descripcionBreve": "Marca peruana de prendas de alpaca (Grupo Incalpaca); no es un restaurante.",
+    "motivo": "Aparece en la categoría Restaurantes del catálogo del BCP, pero su propia descripción habla de prendas."
+  },
+  "naf naf piura": {
+    "esRestaurante": false,
+    "confianza": "alta",
+    "descripcionBreve": "Marca francesa de ropa femenina; no es un restaurante.",
+    "motivo": "El propio BCP lo describe como marca de ropa, aunque figura en la categoría Restaurantes."
+  }
+}

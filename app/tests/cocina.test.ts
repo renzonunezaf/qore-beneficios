@@ -38,6 +38,7 @@ describe('resolverEstilos', () => {
     descripcionBreve: 'Bar con pizzas',
     fuentes: [{ titulo: 'Sitio', url: 'https://example.test' }],
     notas: null,
+    esRestaurante: true,
   };
   const investigadas = { [claveRestaurante(b)]: investigacion };
 
@@ -47,6 +48,11 @@ describe('resolverEstilos', () => {
 
   it('la investigación tiene prioridad sobre la sugerencia por palabras', () => {
     expect(resolverEstilos(b, {}, investigadas)).toEqual({ ids: ['bar', 'italiana'], origen: 'investigado', investigacion });
+  });
+
+  it('si la investigación dice que no es restaurante, no se asigna estilo (ni por palabras)', () => {
+    const ropa = { [claveRestaurante(b)]: { ...investigacion, estilos: [], esRestaurante: false } };
+    expect(resolverEstilos(b, {}, ropa)).toMatchObject({ ids: [], origen: 'investigado' });
   });
 
   it('ignora estilos investigados que no existen en la lista', () => {
@@ -74,10 +80,12 @@ describe('validarCocinas', () => {
       restaurantes: {
         buena: { comercio: 'Buena', estilos: ['marina'], confianza: 'alta', fuentes: [{ titulo: 'A', url: 'https://a.test' }, { url: 'javascript:x' }] },
         sinEstilos: { comercio: 'X', estilos: [] },
+        noRestaurante: { comercio: 'Ropa', estilos: [], esRestaurante: false },
         confianzaRara: { comercio: 'Y', estilos: ['chifa'], confianza: 'total' },
       },
     });
-    expect(Object.keys(datos.restaurantes)).toEqual(['buena', 'confianzaRara']);
+    expect(Object.keys(datos.restaurantes)).toEqual(['buena', 'noRestaurante', 'confianzaRara']);
+    expect(datos.restaurantes.noRestaurante?.esRestaurante).toBe(false);
     expect(datos.restaurantes.buena?.fuentes).toEqual([{ titulo: 'A', url: 'https://a.test' }]);
     expect(datos.restaurantes.confianzaRara?.confianza).toBe('baja');
   });

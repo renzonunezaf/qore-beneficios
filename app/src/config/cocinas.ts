@@ -126,4 +126,5 @@ export const TEXTOS_COCINA = {
   sugerido: 'Sugerido por nombre y descripción',
   investigado: 'Investigado en internet',
   fuentes: 'Fuentes',
+  noEsRestaurante: 'No es un restaurante',
 } as const;

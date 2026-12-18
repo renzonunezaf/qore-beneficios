@@ -13,7 +13,9 @@ const esObjeto = (v: unknown): v is Record<string, unknown> => typeof v === 'obj
 function validarEntrada(v: unknown): CocinaInvestigada | null {
   if (!esObjeto(v)) return null;
   const estilos = Array.isArray(v.estilos) ? v.estilos.filter((e): e is string => typeof e === 'string') : [];
-  if (!estilos.length || typeof v.comercio !== 'string') return null;
+  const esRestaurante = v.esRestaurante !== false;
+  // Sin estilos solo es válido cuando se determinó que no es un restaurante.
+  if ((esRestaurante && !estilos.length) || typeof v.comercio !== 'string') return null;
   const fuentes = Array.isArray(v.fuentes)
     ? v.fuentes.flatMap((f) =>
         esObjeto(f) && typeof f.url === 'string' && /^https?:\/\//.test(f.url)
@@ -28,6 +30,7 @@ function validarEntrada(v: unknown): CocinaInvestigada | null {
     descripcionBreve: typeof v.descripcionBreve === 'string' ? v.descripcionBreve : null,
     fuentes,
     notas: typeof v.notas === 'string' ? v.notas : null,
+    esRestaurante,
   };
 }
 

@@ -1,0 +1,1107 @@
+{
+  "estilos": [
+    {
+      "id": "criolla",
+      "etiqueta": "Criolla y peruana",
+      "descripcion": "Comida peruana tradicional y regional: criolla, andina, norteña, arequipeña, picanterías, cocina peruana contemporánea."
+    },
+    {
+      "id": "marina",
+      "etiqueta": "Marina y cevichería",
+      "descripcion": "Pescados y mariscos: cevicherías, comida marina, sanguchería marina, pescados a la parrilla."
+    },
+    {
+      "id": "parrilla",
+      "etiqueta": "Parrillas y carnes",
+      "descripcion": "Parrillas, carnes a la brasa o al carbón, steakhouses, asados, ahumados, anticuchos como especialidad."
+    },
+    {
+      "id": "polleria",
+      "etiqueta": "Pollerías",
+      "descripcion": "Pollo a la brasa y cadenas de pollo (broaster, pollo frito)."
+    },
+    {
+      "id": "chifa",
+      "etiqueta": "Chifa y asiática",
+      "descripcion": "Chifa (chino-peruano), cocina china, tailandesa, coreana, vietnamita u otra asiática no japonesa."
+    },
+    {
+      "id": "nikkei",
+      "etiqueta": "Nikkei y japonesa",
+      "descripcion": "Cocina japonesa y nikkei (japonesa-peruana): sushi, makis, ramen, izakaya."
+    },
+    {
+      "id": "italiana",
+      "etiqueta": "Italiana y pizzas",
+      "descripcion": "Pizzerías, pastas, trattorias y cocina italiana."
+    },
+    {
+      "id": "hamburguesas",
+      "etiqueta": "Hamburguesas y sánguches",
+      "descripcion": "Hamburgueserías, sangucherías, hot dogs, comida rápida centrada en sánguches."
+    },
+    {
+      "id": "americana",
+      "etiqueta": "Americana y casual",
+      "descripcion": "Cadenas y restaurantes de estilo estadounidense: costillas BBQ, alitas, diners, desayunos tipo pancakes, casual dining."
+    },
+    {
+      "id": "mexicana",
+      "etiqueta": "Mexicana y tex-mex",
+      "descripcion": "Cocina mexicana y tex-mex: tacos, burritos, nachos."
+    },
+    {
+      "id": "arabe",
+      "etiqueta": "Árabe y mediterránea",
+      "descripcion": "Cocina árabe, libanesa, turca, griega o de Medio Oriente: shawarma, falafel, hummus, kebab."
+    },
+    {
+      "id": "saludable",
+      "etiqueta": "Saludable y bowls",
+      "descripcion": "Comida saludable, bowls, poke, ensaladas, vegetariana o vegana como propuesta principal."
+    },
+    {
+      "id": "cafe",
+      "etiqueta": "Cafés y postres",
+      "descripcion": "Cafeterías, pastelerías, panaderías, heladerías, dulcerías, brunch."
+    },
+    {
+      "id": "internacional",
+      "etiqueta": "Internacional y de autor",
+      "descripcion": "Cocina de autor, fusión, bistró, francesa, española, alemana, argentina (no parrilla) u otra internacional no listada."
+    },
+    {
+      "id": "bar",
+      "etiqueta": "Bares y lounges",
+      "descripcion": "Bares, gastrobares, rooftops, lounges, cervecerías, donde la propuesta principal es la barra."
+    },
+    {
+      "id": "buffet",
+      "etiqueta": "Buffet",
+      "descripcion": "Restaurantes de buffet como formato principal."
+    }
+  ],
+  "restaurantes": [
+    {
+      "clave": "el cevichon",
+      "comercio": "El Cevichón",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "¡Sabor que conquista desde el primer bocado!",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-cevichon-3-4",
+        "https://www.viabcp.com/qore/beneficios/el-cevichon-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "El Cevichón",
+        "estilos": [
+          "marina"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena de cevicherías con ceviches norteños, arroz con mariscos, tiraditos y combos marinos; locales en Miraflores, La Molina y otros.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable - El Cevichón",
+            "url": "https://www.opentable.com/r/el-cevichon-lima"
+          },
+          {
+            "titulo": "Wanderlog - El Cevichón",
+            "url": "https://wanderlog.com/place/details/4082914"
+          },
+          {
+            "titulo": "Rappi - El Cevichón",
+            "url": "https://www.rappi.com.pe/restaurantes/25799-el-cevichon"
+          }
+        ],
+        "notas": "No confundir con El Cevichón de Chimbote (otro negocio)."
+      }
+    },
+    {
+      "clave": "el tambo restaurante by hotel melia",
+      "comercio": "El Tambo Restaurante by Hotel Meliá",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "El Tambo ofrece una experiencia gastronómica variada con sabores locales en un ambiente acogedor y elegante.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-tambo"
+      ],
+      "clasificacionActual": {
+        "comercio": "El Tambo Restaurante by Hotel Meliá",
+        "estilos": [
+          "internacional",
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante del hotel Meliá Lima (San Isidro) con carta de fusión mediterránea y sabores peruanos; ofrece buffet de desayuno.",
+        "fuentes": [
+          {
+            "titulo": "Meliá - Restaurante El Tambo",
+            "url": "https://www.melia.com/es/hoteles/peru/lima/melia-lima/restaurantes/restaurante-el-tambo"
+          },
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/melia-lima-renueva-la-carta-de-el-tambo-restaurante-con-fusion-mediterranea-y-alma-peruana-noticia/"
+          }
+        ],
+        "notas": "El sitio del hotel lo describe como cocina peruana con toques de vanguardia; la carta renovada es fusión mediterránea con alma peruana. Se priorizó 'internacional' por esa carta."
+      }
+    },
+    {
+      "clave": "focaccia",
+      "comercio": "Focaccia",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "15% en toda la carta.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/fuego"
+      ],
+      "clasificacionActual": {
+        "comercio": "Focaccia",
+        "estilos": [
+          "italiana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Local italiano informal del Grupo DLP en San Isidro: focaccias al taglio, paninis, pizzas y café.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/centro-empresarial-real-amplia-su-oferta-gastronomica-con-restaurante-de-comida-italiana/"
+          },
+          {
+            "titulo": "Rappi - Focaccia",
+            "url": "https://www.rappi.com.pe/restaurantes/50341-focaccia"
+          },
+          {
+            "titulo": "Perú21",
+            "url": "https://peru21.pe/gastronomia/focaccia-centro-empresarial-san-isidro-restaurante-focaccia-nueva-propuesta-se-anade-a-los-restaurantes-del-centro-empresarial-real-de-san-isidro-noticia/"
+          }
+        ],
+        "notas": "La ficha BCP apunta a la URL '/beneficios/fuego', que parece de otro comercio; conviene verificar que el beneficio sea de este Focaccia. Podría llevar 'cafe' como secundario."
+      }
+    },
+    {
+      "clave": "fridays",
+      "comercio": "Fridays",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Disfruta las mejores costillas y hamburguesas, acompañado de un ambiente divertido.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/fridays"
+      ],
+      "clasificacionActual": {
+        "comercio": "Fridays",
+        "estilos": [
+          "americana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena estadounidense de casual dining: costillas BBQ, hamburguesas, alitas, piqueos, opciones tex-mex y bar.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/fridays-inauguro-su-tan-esperado-nuevo-local-en-lima/"
+          },
+          {
+            "titulo": "OpenTable - Fridays Larcomar",
+            "url": "https://www.opentable.com/r/fridays-larcomar-lima"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "gour meat",
+      "comercio": "Gour Meat",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Gour Meat se fundó en el año 2014 como carnicería y en 2016 dimos un paso más y se convirtió en restaurante para disfrutar de una selección exclusiva de cortes premium.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/gour-met-3-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Gour Meat",
+        "estilos": [
+          "parrilla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Carnicería boutique convertida en restaurante de parrilla: cortes premium argentinos, uruguayos y americanos elegidos por peso.",
+        "fuentes": [
+          {
+            "titulo": "Perú21",
+            "url": "https://peru21.pe/gastronomia/gour-meat-una-fiesta-de-carnes-la-parrilla/"
+          },
+          {
+            "titulo": "Carta.menu - Gour Meat",
+            "url": "https://carta.menu/restaurants/lima-3/gour-meat"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "huascar combate peruano",
+      "comercio": "Huascar Combate Peruano",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/huascar-combate-peru"
+      ],
+      "clasificacionActual": {
+        "comercio": "Huascar Combate Peruano",
+        "estilos": [
+          "criolla",
+          "marina"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante de barrio de cocina criolla y marina: ceviches, combinados y platos criollos en porciones generosas.",
+        "fuentes": [
+          {
+            "titulo": "Huáscar Combate Peruano (sitio oficial)",
+            "url": "https://www.huascar.pe/"
+          },
+          {
+            "titulo": "TripAdvisor",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g294316-d9982621-Reviews-Huascar_Combate_Peruano-Lima_Lima_Region.html"
+          },
+          {
+            "titulo": "Rappi - Huáscar Surquillo",
+            "url": "https://www.rappi.com.pe/restaurantes/661-huascar-combate-peruano-surquillo"
+          }
+        ],
+        "notas": "Locales en Surquillo y Surco. Lo marino (ceviche) pesa casi tanto como lo criollo."
+      }
+    },
+    {
+      "clave": "ignacio taberna criolla",
+      "comercio": "Ignacio Taberna Criolla",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ignacio-taberna-criolla-3-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Ignacio Taberna Criolla",
+        "estilos": [
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Taberna criolla contemporánea en Barranco de la familia Bullard: arroz con pato, olluquito con picaña y clásicos limeños.",
+        "fuentes": [
+          {
+            "titulo": "Perú21",
+            "url": "https://peru21.pe/gastronomia/ignacio-un-jugoso-arroz-con-pato-o-un-provocador-olluquito-con-picana/"
+          },
+          {
+            "titulo": "El Comercio - Mejores tabernas de Lima",
+            "url": "https://elcomercio.pe/provecho/tendencias/tabernas-de-lima-estas-son-las-10-mejores-en-lima-segun-los-premios-somos-2023-noticia/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "ihop",
+      "comercio": "Ihop",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ihop-2-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Ihop",
+        "estilos": [
+          "americana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena estadounidense de desayunos y diner: pancakes, omelettes, waffles y café ilimitado.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/peru-ihop-primer-restaurante-surco/"
+          },
+          {
+            "titulo": "El Comercio",
+            "url": "https://elcomercio.pe/provecho/amas-los-pancakes-ihop-peru-trae-de-regreso-sus-all-you-can-eat-noticia/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "issei cocina nikkei",
+      "comercio": "ISSEI Cocina Nikkei",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Cocina-Nikkei-50"
+      ],
+      "clasificacionActual": {
+        "comercio": "ISSEI Cocina Nikkei",
+        "estilos": [
+          "nikkei"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Restaurante y bar nikkei: técnicas japonesas con ingredientes peruanos como ají, maíz y limón.",
+        "fuentes": [
+          {
+            "titulo": "Radisson Hotels - ISSEI",
+            "url": "https://www.radissonhotels.com/es-es/restaurantes/issei"
+          }
+        ],
+        "notas": "ISSEI es un concepto nikkei de restaurantes de Radisson; no se pudo confirmar la dirección del local de Lima. El estilo es inequívoco por el propio nombre."
+      }
+    },
+    {
+      "clave": "johnny rockets",
+      "comercio": "Johnny Rockets",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/johnny-rockets-3-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Johnny Rockets",
+        "estilos": [
+          "hamburguesas",
+          "americana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena estadounidense de hamburguesas estilo diner de los años 50: burgers, papas con chili y queso, malteadas.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/johnny-rockets-local-megaplaza/"
+          },
+          {
+            "titulo": "OpenTable - Johnny Rockets Benavides",
+            "url": "https://www.opentable.com/r/johnny-rockets-benavides-lima"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "jose antonio",
+      "comercio": "José Antonio",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Desde 1972, \"Embajadores de la mejor comida peruana\".",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/jose-antonio-50",
+        "https://www.viabcp.com/qore/beneficios/jose-antonio-25"
+      ],
+      "clasificacionActual": {
+        "comercio": "José Antonio",
+        "estilos": [
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Clásico restaurante de cocina criolla peruana desde 1972 (San Isidro y San Borja), con show de marinera y música criolla.",
+        "fuentes": [
+          {
+            "titulo": "TasteAtlas",
+            "url": "https://tasteatlas.com/JoseAntonio"
+          },
+          {
+            "titulo": "El Comercio - Día de la Canción Criolla",
+            "url": "https://elcomercio.pe/vamos/dia-cancion-criolla-siete-restaurantes-saborear-sazon-criolla-noticia-nndc-573148-noticia/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "juicy lucy",
+      "comercio": "Juicy Lucy",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/juicy-lucy-3-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Juicy Lucy",
+        "estilos": [
+          "hamburguesas"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena peruana de hamburguesas premium rellenas de queso fundido, con salsas de autor y varios locales en Lima.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/duenos-de-pardos-chicken-abren-hamburgueseria-juicy-lucy/"
+          },
+          {
+            "titulo": "Gestión",
+            "url": "https://gestion.pe/noticias/juicy-lucy/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "kaldis specialty coffee",
+      "comercio": "Kaldis Specialty Coffee",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kaldis-specialty"
+      ],
+      "clasificacionActual": {
+        "comercio": "Kaldis Specialty Coffee",
+        "estilos": [
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cafetería de café de especialidad peruano en Lima (Miraflores), con bebidas de café, infusiones y bocados.",
+        "fuentes": [
+          {
+            "titulo": "Perú21 - Cafeterías",
+            "url": "https://peru21.pe/noticias/cafeteria/"
+          },
+          {
+            "titulo": "Wanderlog - Kaldi Coffee",
+            "url": "https://wanderlog.com/place/details/2903765/kaldi-coffee"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "kauza restaurante",
+      "comercio": "Kauza Restaurante",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "¡Especialistas en causas y comida peruana para compartir!",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/sono"
+      ],
+      "clasificacionActual": {
+        "comercio": "Kauza Restaurante",
+        "estilos": [
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante peruano en Miraflores especializado en causas (limeña, de langostinos, nikkei) y platos para compartir.",
+        "fuentes": [
+          {
+            "titulo": "TripAdvisor - Kauza Restaurante",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g294316-d26834658-Reviews-Kauza_Restaurante-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": "La ficha BCP apunta a la URL '/beneficios/sono', que parece de otro comercio; conviene verificar."
+      }
+    },
+    {
+      "clave": "kfc",
+      "comercio": "KFC",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "¡Disfruta de este increíble combo que KFC tiene para ti! 4 Piezas de pollo + 2 Papas regulares a S/24.90.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/KFC",
+        "https://www.viabcp.com/qore/beneficios/KFC-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "KFC",
+        "estilos": [
+          "polleria"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena estadounidense de pollo frito, con combos de presas, papas, sánguches de pollo y más de 150 locales en Perú.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/kfc-alcanza-los-159-locales-en-peru-y-planea-abrir-10-nuevos-establecimientos-este-2025/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "kion",
+      "comercio": "Kion",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kion-3-4",
+        "https://www.viabcp.com/qore/beneficios/kion-1-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "Kion",
+        "estilos": [
+          "chifa"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Chifa contemporáneo (cocina cantonesa-peruana): chaufas, tallarines saltados, wantanes y dim sum; local en Miraflores.",
+        "fuentes": [
+          {
+            "titulo": "Wanderlog - KION Balboa (Lima)",
+            "url": "https://wanderlog.com/place/details/854209"
+          },
+          {
+            "titulo": "Fodor's - Kion",
+            "url": "https://fodors.fodors.com/world/south-america/peru/cusco-and-the-sacred-valley/restaurants/reviews/kion-292183680"
+          }
+        ],
+        "notas": "La marca también tiene local en Cusco."
+      }
+    },
+    {
+      "clave": "kouxin chifa bar",
+      "comercio": "kouXin Chifa Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante que combina la auténtica cocina china con un toque peruano.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kouxin-chifa-bar-3-4",
+        "https://www.viabcp.com/qore/beneficios/Kauxin-chifa-bar-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "kouXin Chifa Bar",
+        "estilos": [
+          "chifa",
+          "bar"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Chifa bar en Miraflores: platos chino-peruanos para compartir (chaufas, tallarines, pollo, sopas) y coctelería.",
+        "fuentes": [
+          {
+            "titulo": "Pearl - Kou Xin Chifa Bar",
+            "url": "https://joinpearl.co/restaurants/lima/kou-xin-chifa-bar"
+          }
+        ],
+        "notas": "Solo se halló una ficha de directorio; el componente de bar se infiere del nombre."
+      }
+    },
+    {
+      "clave": "kuna",
+      "comercio": "Kuna",
+      "ciudades": [
+        "Cajamarca",
+        "Lima"
+      ],
+      "descripcionBcp": "Kuna nace de la naturaleza y crea prendas donde la herencia y el diseño contemporáneo conviven con equilibrio.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Kuna"
+      ],
+      "clasificacionActual": null
+    },
+    {
+      "clave": "la bistecca pasta grill",
+      "comercio": "La Bistecca Pasta Grill",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "La Bistecca Pasta Grill: Con más de 20 años de trayectoria, somos el primer restaurante bufet con cocina show en vivo y más de 15 estaciones gastronómicas, ideal para disfrutar con familia, con amigos o en grupos.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-bistecca-pasta-grill-3-4",
+        "https://www.viabcp.com/qore/beneficios/la-bistecca-30"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Bistecca Pasta Grill",
+        "estilos": [
+          "buffet"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena de buffet con cocina show y más de 15 estaciones: pastas, parrilla, mariscos, comida peruana y postres.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable - La Bistecca San Isidro",
+            "url": "https://www.opentable.com/r/la-bistecca-san-isidro-lima"
+          },
+          {
+            "titulo": "El Comercio - Buffets en Lima",
+            "url": "https://elcomercio.pe/vamos/5-lugares-recomendados-disfrutar-buffet-lima-noticia-513064-noticia/"
+          },
+          {
+            "titulo": "Wanderlog",
+            "url": "https://wanderlog.com/place/details/5325021/la-bistecca-pasta-grill"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "la bodega de la trattoria",
+      "comercio": "La Bodega de la Trattoria",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante con una cocina que ofrece un acercamiento moderno al espíritu italiano. Su propuesta gastronómica va desde una clásica pasta hasta una deliciosa hamburguesa o ensalada.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-bodega-de-la-trattoria-30"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Bodega de la Trattoria",
+        "estilos": [
+          "italiana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena de cocina italiana moderna e informal: pastas, pizzas, carnes, hamburguesas y ensaladas, en varios malls de Lima.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable - La Bodega de la Trattoria Megaplaza",
+            "url": "https://www.opentable.com/r/la-bodega-de-la-trattoria-megaplaza-lima"
+          },
+          {
+            "titulo": "TripAdvisor",
+            "url": "https://www.tripadvisor.in/Restaurant_Review-g294316-d813488-Reviews-La_Bodega_de_La_Trattoria-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "la bonbonniere",
+      "comercio": "La Bonbonniere",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "La Bonbonniere es un café restaurante peruano con influencias y platos del mundo entero.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-bonbonniere"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Bonbonniere",
+        "estilos": [
+          "cafe",
+          "internacional"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Café restaurante limeño fundado en 1953: desayunos, postres y carta internacional con platos peruanos todo el día.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable - La Bonbonniere Larcomar",
+            "url": "https://opentable.com/r/la-bonbonniere-larcomar-lima"
+          },
+          {
+            "titulo": "Aeropuerto Jorge Chávez - La Bonbonniere",
+            "url": "https://www.lima-airport.com/en/pasajeros/establecimientos/ver/348"
+          }
+        ],
+        "notas": "Es a la vez café-pastelería y restaurante de carta internacional; se priorizó 'cafe' por su perfil de café restaurante con postres."
+      }
+    },
+    {
+      "clave": "la cabrera",
+      "comercio": "La Cabrera",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-cabrera-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Cabrera",
+        "estilos": [
+          "parrilla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Parrilla argentina de origen porteño con cortes Angus, guarniciones y cócteles; sedes en Miraflores y Barranco.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable - La Cabrera Miraflores",
+            "url": "https://www.opentable.com/r/la-cabrera-miraflores-lima"
+          },
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/la-cabrera-reafirma-su-legado-en-peru-tras-11-anos-como-embajadora-de-la-autentica-parrilla-argentina-noticia/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "la catalina arequipa",
+      "comercio": "La Catalina Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Dulce, salado, pequeño o grande. Todas las formas posibles que podemos compartir con la familia.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-catalina-arequipa-3-4",
+        "https://www.viabcp.com/qore/beneficios/la-catalina-arequipa-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Catalina Arequipa",
+        "estilos": [
+          "cafe"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Pastelería arequipeña de tortas, dulces y sándwiches para compartir.",
+        "fuentes": [
+          {
+            "titulo": "Wanderlog - La Catalina Trinidad Morán",
+            "url": "https://wanderlog.com/place/details/3370838/la-catalina-trinidad-morn"
+          }
+        ],
+        "notas": "Pocas fuentes; reseñas la describen como pastelería (tortas y sándwiches). Al parecer comparte empresa con el restaurante El Ekeko (piso superior)."
+      }
+    },
+    {
+      "clave": "la criolla picanteria arequipa",
+      "comercio": "La Criolla Picantería Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Con 7 años de experiencia brindando una buena atención con productos de calidad.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/La-Criolla-Picanteria-Arequipa"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Criolla Picantería Arequipa",
+        "estilos": [
+          "criolla"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Picantería en Cerro Colorado que prepara comida criolla y arequipeña tradicional.",
+        "fuentes": [
+          {
+            "titulo": "Facebook - La Criolla Picantería",
+            "url": "https://www.facebook.com/lacriollapicanteria/"
+          }
+        ],
+        "notas": "Solo se halló su página de Facebook (Calle Bolognesi 107, Cerro Colorado), que declara su misión de preservar la cocina criolla tradicional; sin carta detallada."
+      }
+    },
+    {
+      "clave": "la crocante",
+      "comercio": "La Crocante",
+      "ciudades": [
+        "Arequipa",
+        "Lima"
+      ],
+      "descripcionBcp": "Somos una pastelería y bodega gourmet.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-crocante"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Crocante",
+        "estilos": [
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Pastelería y bodega gourmet: galletas, brownies, cheesecakes, quiches, piqueos y pastelería salada.",
+        "fuentes": [
+          {
+            "titulo": "La Crocante (sitio oficial)",
+            "url": "https://www.lacrocante.com/"
+          },
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/la-crocante-invertira-us150-mil-para-su-nuevo-local-en-san-isidro/"
+          }
+        ],
+        "notas": "No se confirmó local en Arequipa; las fuentes solo muestran presencia en Lima."
+      }
+    },
+    {
+      "clave": "la cuadra de salvador",
+      "comercio": "La Cuadra de Salvador",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Se otorga un 30% de descuento a los clientes bcp de nivel 1 y 2 con tope 100 soles.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chicken-bar"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Cuadra de Salvador",
+        "estilos": [
+          "parrilla",
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Steakhouse peruano con carnes importadas y maduradas, anticuchos y platos criollos como lomo saltado y ossobuco.",
+        "fuentes": [
+          {
+            "titulo": "Gestión",
+            "url": "https://gestion.pe/tendencias/estilos/el-steakhouse-peruano-la-cuadra-de-salvador-aterriza-en-madrid-carnes-restaurante-peruano-gastronomia-g-de-gestion-noticia/"
+          },
+          {
+            "titulo": "Caretas",
+            "url": "https://caretas.pe/edicion_2716/la-cuadra-de-salvador/"
+          }
+        ],
+        "notas": "La ficha BCP tiene el slug 'chicken-bar', que no coincide con el comercio; se clasificó según La Cuadra de Salvador."
+      }
+    },
+    {
+      "clave": "la nacional",
+      "comercio": "La Nacional",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-nacional-3-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Nacional",
+        "estilos": [
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena limeña de cocina criolla contemporánea: clásicos peruanos con técnicas modernas, más coctelería peruana.",
+        "fuentes": [
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/la-nacional-chacarilla-renueva-su-carta-con-una-propuesta-moderna-de-cocina-criolla-noticia/"
+          },
+          {
+            "titulo": "Caretas",
+            "url": "https://caretas.pe/ellosellas/chef-rafael-piqueras-sobre-nueva-sede-de-la-nacional-la-tradicion-peruana-puede-dialogar-con-la-innovacion-sin-perder-su-esencia/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "la picada ceviche",
+      "comercio": "La Picada Ceviche",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Cevichería peruana.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-picada-cevicheria"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Picada Ceviche",
+        "estilos": [
+          "marina"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cebichería limeña de cocina marina: cebiches, tiraditos y platos de pescado y mariscos; sedes en Surco y Magdalena.",
+        "fuentes": [
+          {
+            "titulo": "La Picada Cebichería (sitio oficial)",
+            "url": "https://lapicadacebicheria.com/"
+          },
+          {
+            "titulo": "Perú21",
+            "url": "https://peru21.pe/gastronomia/la-picada-la-cebicheria-que-rinde-tributo-al-mar/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "la piccolina",
+      "comercio": "La Piccolina",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Disfruta de la auténtica fusión ítalo-peruana.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-piccolina-2",
+        "https://www.viabcp.com/qore/beneficios/la-piccolina"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Piccolina",
+        "estilos": [
+          "italiana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Trattoria ítalo-peruana con más de 40 pizzas artesanales, pastas y platos italianos con toques peruanos.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable - La Piccolina La Encalada",
+            "url": "https://www.opentable.com/r/la-piccolina-la-encalada-lima"
+          },
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/la-piccolina-preve-abrir-20-locales-marca-delivery-pizzas-peru/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "la plaza bar & grill by casa andina",
+      "comercio": "La Plaza Bar & Grill by Casa Andina",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "La Plaza es el lugar ideal para encontrarte con amigos y pasarla buenazo. Un restaurante para regresar siempre.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-plaza-bar-y-grill"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Plaza Bar & Grill by Casa Andina",
+        "estilos": [
+          "internacional",
+          "criolla",
+          "bar"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Restaurante-bar de los hoteles Casa Andina con carta de fusión peruana e internacional: ceviches, pastas, quesadillas y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable - La Plaza Bar & Grill San Isidro",
+            "url": "https://www.opentable.com/r/la-plaza-bar-and-grill-san-isidro-lima"
+          },
+          {
+            "titulo": "Mesa 24/7 - La Plaza Bar & Grill Pucallpa",
+            "url": "https://www.mesa247.pe/en/lima/restaurant/la_plaza_pucallpa"
+          },
+          {
+            "titulo": "América Retail",
+            "url": "https://americaretail-malls.com/paises/peru/casa-andina-impulsa-la-gastronomia-regional-con-la-apertura-de-la-plaza-bar-grill-en-ayacucho/"
+          }
+        ],
+        "notas": "La carta varía por sede (con platos regionales); mezcla cocina peruana fusión e internacional. No se pudo consultar la carta oficial en casa-andina.com."
+      }
+    },
+    {
+      "clave": "la plazita",
+      "comercio": "La Plazita",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-plazita-1-5",
+        "https://www.viabcp.com/qore/beneficios/la-plazita-3-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Plazita",
+        "estilos": [
+          "internacional",
+          "bar"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Restaurante con terraza en Miraflores de cocina mediterránea con toques de autor: ensaladas, burrata, pizzas, risotto y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/la-plazita-se-renueva-noticia/"
+          },
+          {
+            "titulo": "Trip.com - La Plazita",
+            "url": "https://au.trip.com/restaurant/peru/miraflores/detail/La%20Plazita-17386847"
+          }
+        ],
+        "notas": "Se asumió que es La Plazita de San Fernando 380, Miraflores (no hay ciudad/dirección en la entrada). Trip.com la mostraba como temporalmente cerrada."
+      }
+    },
+    {
+      "clave": "la principal",
+      "comercio": "La Principal",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-principal"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Principal",
+        "estilos": [
+          "cafe",
+          "internacional"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cafetería-bistró en San Isidro con brunch, sándwiches, ensaladas, platos de fondo, café de especialidad y postres.",
+        "fuentes": [
+          {
+            "titulo": "Tripadvisor - La Principal",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g294316-d12797635-Reviews-La_Principal-Lima_Lima_Region.html"
+          },
+          {
+            "titulo": "Mesa 24/7 - La Principal",
+            "url": "https://www.mesa247.pe/en/lima/restaurant/la-principal"
+          }
+        ],
+        "notas": "Se asumió La Principal de Av. República de Colombia 305, San Isidro."
+      }
+    },
+    {
+      "clave": "la tabasquena arequipa",
+      "comercio": "La Tabasqueña Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Comida tradicional mexicana.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-tabasquena"
+      ],
+      "clasificacionActual": {
+        "comercio": "La Tabasqueña Arequipa",
+        "estilos": [
+          "mexicana"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Emprendimiento arequipeño de comida mexicana tradicional.",
+        "fuentes": [
+          {
+            "titulo": "El Búho - Hora de Emprender",
+            "url": "https://elbuho.pe/?p=335171"
+          }
+        ],
+        "notas": "Solo se halló una nota de prensa local que la presenta como sabor mexicano en Arequipa; sin carta ni ficha en Maps/TripAdvisor."
+      }
+    }
+  ]
+}

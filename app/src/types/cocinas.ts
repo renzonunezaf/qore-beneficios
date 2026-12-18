@@ -19,6 +19,8 @@ export interface CocinaInvestigada {
   descripcionBreve: string | null;
   fuentes: FuenteCocina[];
   notas: string | null;
+  /** `false` si la investigación encontró que el comercio no es un restaurante (error del catálogo). */
+  esRestaurante: boolean;
 }
 
 export interface DatosCocinas {

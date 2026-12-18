@@ -1,0 +1,1220 @@
+{
+  "estilos": [
+    {
+      "id": "criolla",
+      "etiqueta": "Criolla y peruana",
+      "descripcion": "Comida peruana tradicional y regional: criolla, andina, norteña, arequipeña, picanterías, cocina peruana contemporánea."
+    },
+    {
+      "id": "marina",
+      "etiqueta": "Marina y cevichería",
+      "descripcion": "Pescados y mariscos: cevicherías, comida marina, sanguchería marina, pescados a la parrilla."
+    },
+    {
+      "id": "parrilla",
+      "etiqueta": "Parrillas y carnes",
+      "descripcion": "Parrillas, carnes a la brasa o al carbón, steakhouses, asados, ahumados, anticuchos como especialidad."
+    },
+    {
+      "id": "polleria",
+      "etiqueta": "Pollerías",
+      "descripcion": "Pollo a la brasa y cadenas de pollo (broaster, pollo frito)."
+    },
+    {
+      "id": "chifa",
+      "etiqueta": "Chifa y asiática",
+      "descripcion": "Chifa (chino-peruano), cocina china, tailandesa, coreana, vietnamita u otra asiática no japonesa."
+    },
+    {
+      "id": "nikkei",
+      "etiqueta": "Nikkei y japonesa",
+      "descripcion": "Cocina japonesa y nikkei (japonesa-peruana): sushi, makis, ramen, izakaya."
+    },
+    {
+      "id": "italiana",
+      "etiqueta": "Italiana y pizzas",
+      "descripcion": "Pizzerías, pastas, trattorias y cocina italiana."
+    },
+    {
+      "id": "hamburguesas",
+      "etiqueta": "Hamburguesas y sánguches",
+      "descripcion": "Hamburgueserías, sangucherías, hot dogs, comida rápida centrada en sánguches."
+    },
+    {
+      "id": "americana",
+      "etiqueta": "Americana y casual",
+      "descripcion": "Cadenas y restaurantes de estilo estadounidense: costillas BBQ, alitas, diners, desayunos tipo pancakes, casual dining."
+    },
+    {
+      "id": "mexicana",
+      "etiqueta": "Mexicana y tex-mex",
+      "descripcion": "Cocina mexicana y tex-mex: tacos, burritos, nachos."
+    },
+    {
+      "id": "arabe",
+      "etiqueta": "Árabe y mediterránea",
+      "descripcion": "Cocina árabe, libanesa, turca, griega o de Medio Oriente: shawarma, falafel, hummus, kebab."
+    },
+    {
+      "id": "saludable",
+      "etiqueta": "Saludable y bowls",
+      "descripcion": "Comida saludable, bowls, poke, ensaladas, vegetariana o vegana como propuesta principal."
+    },
+    {
+      "id": "cafe",
+      "etiqueta": "Cafés y postres",
+      "descripcion": "Cafeterías, pastelerías, panaderías, heladerías, dulcerías, brunch."
+    },
+    {
+      "id": "internacional",
+      "etiqueta": "Internacional y de autor",
+      "descripcion": "Cocina de autor, fusión, bistró, francesa, española, alemana, argentina (no parrilla) u otra internacional no listada."
+    },
+    {
+      "id": "bar",
+      "etiqueta": "Bares y lounges",
+      "descripcion": "Bares, gastrobares, rooftops, lounges, cervecerías, donde la propuesta principal es la barra."
+    },
+    {
+      "id": "buffet",
+      "etiqueta": "Buffet",
+      "descripcion": "Restaurantes de buffet como formato principal."
+    }
+  ],
+  "restaurantes": [
+    {
+      "clave": "352 gastrobar by innside",
+      "comercio": "352 Gastrobar by INNSiDE",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "352 Gastrobar ofrece una propuesta gastronómica moderna con platos a la carta inspirados en sabores locales e internacionales en un ambiente urbano y vibrante.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/352-gastrobar"
+      ],
+      "clasificacionActual": {
+        "comercio": "352 Gastrobar by INNSiDE",
+        "estilos": [
+          "criolla",
+          "bar"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Gastrobar del hotel INNSiDE Miraflores con carta de comfort food peruana contemporánea, tapas, cócteles de autor y vinos.",
+        "fuentes": [
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/352-gastrobar-presenta-carta-de-comfort-food-peruana-maridada-con-vinos-del-mundo-noticia/"
+          },
+          {
+            "titulo": "Meliá - INNSiDE Lima Miraflores",
+            "url": "https://www.melia.com/en/hotels/peru/lima/innside-lima-miraflores/restaurants"
+          },
+          {
+            "titulo": "OpenTable",
+            "url": "https://www.opentable.com/r/352-gastrobar-lima"
+          }
+        ],
+        "notas": "Meliá lo presenta como cocina internacional; la prensa reciente describe la carta como comfort food peruana con toques nikkei."
+      }
+    },
+    {
+      "clave": "500 grados",
+      "comercio": "500 grados",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante – Taller de cocina artesanal que gira alrededor de dos hornos a la leña, que utilizan madera certificada. Cuenta con un servicio rápido pero atento en un ambiente moderno y acogedor.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/500-grados-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "500 grados",
+        "estilos": [
+          "italiana",
+          "internacional"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cocina-taller de Jaime Pesaque con hornos a leña: pizzas, panes de casa, sánguches, ensaladas y piezas al horno, del desayuno a la cena.",
+        "fuentes": [
+          {
+            "titulo": "500 grados (sitio oficial)",
+            "url": "https://500grados.com.pe"
+          },
+          {
+            "titulo": "El Comercio - Somos",
+            "url": "https://elcomercio.pe/somos/receta-hornos-poderosos-500-grados-noticia-500213-noticia/"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d13498958-Reviews-500_Grados-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": "Las pizzas a la leña son el plato estrella, pero la carta incluye desayunos, sánguches y platos al horno; no es cocina peruana."
+      }
+    },
+    {
+      "clave": "ache",
+      "comercio": "Ache",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Déjate sorprender por los extraordinarios sabores japoneses/nikkei y una atención de primera.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ache-3-4",
+        "https://www.viabcp.com/qore/beneficios/ache-25",
+        "https://www.viabcp.com/qore/beneficios/ache-2-5-postre"
+      ],
+      "clasificacionActual": {
+        "comercio": "Ache",
+        "estilos": [
+          "nikkei"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante nikkei del chef Hajime Kasuga en Miraflores: makis de autor, tiraditos, fideos y arroces al wok.",
+        "fuentes": [
+          {
+            "titulo": "Gestión",
+            "url": "https://gestion.pe/tendencias/restaurante-ache-nueva-propuesta-cocina-nikkei-lima-16318-noticia/"
+          },
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/ache-mucho-mas-que-un-restaurante-nikkei-gastronomia-noticia/"
+          },
+          {
+            "titulo": "OpenTable",
+            "url": "https://www.opentable.com/r/ache-lima"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "alma by casa andina",
+      "comercio": "Alma by Casa Andina",
+      "ciudades": [
+        "Arequipa",
+        "Cusco",
+        "Lima"
+      ],
+      "descripcionBcp": "Alma by Casa Andina.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/alma-by-casa-andina"
+      ],
+      "clasificacionActual": {
+        "comercio": "Alma by Casa Andina",
+        "estilos": [
+          "criolla",
+          "internacional"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante de los hoteles Casa Andina: cocina peruana contemporánea e internacional, a la carta y con buffets.",
+        "fuentes": [
+          {
+            "titulo": "Casa Andina Hoteles - Alma Bar Restaurante",
+            "url": "https://www.casa-andina.com/es/restaurantes/alma-bar-restaurante"
+          },
+          {
+            "titulo": "Casa Andina Hoteles - Alma Miraflores",
+            "url": "https://www.casa-andina.com/es/restaurantes/miraflores/alma-bar-restaurante-casa-andina-premium-miraflores"
+          },
+          {
+            "titulo": "Facebook - Alma Bar Restaurante Miraflores",
+            "url": "https://www.facebook.com/AlmaCAPMiraflores/"
+          }
+        ],
+        "notas": "Tiene sedes en Lima (Miraflores, Golf Los Incas), Arequipa y Cusco; algunas ofrecen formatos buffet (desayuno, almuerzo, tea time)."
+      }
+    },
+    {
+      "clave": "almacen de pizzas",
+      "comercio": "Almacén de Pizzas",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Pizzería de estilo argentino enfocada en pizzas artesanales elaboradas con ingredientes de calidad y una propuesta casual y contemporánea.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/almacen-de-pizzas-1-5",
+        "https://www.viabcp.com/qore/beneficios/almacen-pizzas-3-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Almacén de Pizzas",
+        "estilos": [
+          "italiana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Pizzería de origen argentino: pizzas de masa al estilo porteño, empanadas, pastas, cócteles y postres.",
+        "fuentes": [
+          {
+            "titulo": "Almacén de Pizzas (sitio oficial)",
+            "url": "https://almacendepizzas.com"
+          },
+          {
+            "titulo": "Instagram @almacendepizzas_pe",
+            "url": "https://www.instagram.com/almacendepizzas_pe/"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d19822966-Reviews-Almacen_de_Pizzas-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": "Locales en La Aurora (Miraflores), San Isidro y Boulevard de Asia."
+      }
+    },
+    {
+      "clave": "amarena",
+      "comercio": "Amarena",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Cafetería de especialidad en Lima, con propuesta gastronómica tipo brunch all day.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/amarena"
+      ],
+      "clasificacionActual": {
+        "comercio": "Amarena",
+        "estilos": [
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cafetería de especialidad en Miraflores con brunch todo el día: arepas, tostadas con palta, bowls, sánguches y café.",
+        "fuentes": [
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/amarena-un-cafe-con-mucho-talento-femenino-noticia/"
+          },
+          {
+            "titulo": "Wanderlog",
+            "url": "https://extensionembed.wanderlog.com/place/details/3751777"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "amaura",
+      "comercio": "Amaura",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "En el corazón de San Isidro, Amaura cuenta con tres ambientes distintos y bien definidos. Su carta de comida internacional nace de los sabores de antaño con un toque de modernidad que la hace única.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/bouchon",
+        "https://www.viabcp.com/qore/beneficios/amaura-1-5",
+        "https://www.viabcp.com/qore/beneficios/amaura-3-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Amaura",
+        "estilos": [
+          "internacional",
+          "bar"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante en una casona de San Isidro con tres ambientes y rooftop: cocina internacional y peruana moderna con coctelería de autor y DJ.",
+        "fuentes": [
+          {
+            "titulo": "Amaura (sitio oficial)",
+            "url": "https://amaura.pe"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/amaura"
+          },
+          {
+            "titulo": "Amaura en mesa 24/7 (web)",
+            "url": "https://amaurarestaurante.mesa247.pe/"
+          }
+        ],
+        "notas": "Funciona como restaurante de día y bar/rooftop de noche (viernes y sábado hasta las 3 a.m.)."
+      }
+    },
+    {
+      "clave": "amore",
+      "comercio": "Amore",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Inspirado en la bistronomía, Amore ofrece un híbrido entre bistró y gastronomía a través de comidas sencillas con un toque de chef de autor, elaborados con productos frescos de excelente calidad.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/amore-50",
+        "https://www.viabcp.com/qore/beneficios/amore-20"
+      ],
+      "clasificacionActual": {
+        "comercio": "Amore",
+        "estilos": [
+          "criolla",
+          "internacional"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Bistró con toque de autor en Miraflores y La Molina: comida criolla y fusión mediterránea, con barra y postres.",
+        "fuentes": [
+          {
+            "titulo": "Instagram @amoremiraflores",
+            "url": "https://www.instagram.com/amoremiraflores/"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/amore-miraflores"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d15130569-Reviews-Restaurante_Amore_Miraflores-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": "Se define como 'Comida Criolla & Fusión Mediterránea' inspirada en la bistronomía; ambos estilos pesan casi igual."
+      }
+    },
+    {
+      "clave": "applebee's",
+      "comercio": "Applebee's",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Applebee’s es una cadena de restaurantes de origen estadounidense, fundada en 1980, que ofrece una experiencia de casual dining en un ambiente cálido y acogedor.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/applebees-2-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Applebee's",
+        "estilos": [
+          "americana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena estadounidense de casual dining: alitas, costillas, hamburguesas, wraps, enchiladas, desayunos y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "Instagram @applebeesperu",
+            "url": "https://www.instagram.com/applebeesperu/"
+          },
+          {
+            "titulo": "PedidosYa",
+            "url": "https://www.pedidosya.com.pe/cadenas/applebees"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "blast smash burgers",
+      "comercio": "Blast Smash Burgers",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Top 3 Burger Fest.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/blast-smash"
+      ],
+      "clasificacionActual": {
+        "comercio": "Blast Smash Burgers",
+        "estilos": [
+          "hamburguesas"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Hamburguesería de smash burgers en Miraflores y Barranco, Top 3 del Burger Fest 2025.",
+        "fuentes": [
+          {
+            "titulo": "Blast Smash Burgers (sitio oficial)",
+            "url": "https://www.blastsmashburgers.com"
+          },
+          {
+            "titulo": "Instagram @blastsmashburgers",
+            "url": "https://www.instagram.com/blastsmashburgers/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "bon beef",
+      "comercio": "Bon Beef",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Bon Beef, más que una hamburguesa.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/bon-beef"
+      ],
+      "clasificacionActual": {
+        "comercio": "Bon Beef",
+        "estilos": [
+          "hamburguesas",
+          "parrilla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Hamburguesas Angus a la parrilla, además de parrillas para compartir, costillas, platters y ensaladas.",
+        "fuentes": [
+          {
+            "titulo": "Bon Beef (sitio oficial)",
+            "url": "https://www.bonbeef.pe"
+          },
+          {
+            "titulo": "Instagram @bonbeef",
+            "url": "https://www.instagram.com/bonbeef/"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d13487496-Reviews-Bon_Beef-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "bouchon",
+      "comercio": "Bouchon",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Bouchon es el bistró del barrio: un lugar cálido, cercano y sin complicaciones donde siempre hay una mesa para volver, ya sea para desayunar, almorzar, brindar o quedarse un rato más. Un lugar para volver. Mil razones para quedarse.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/melt-full-time"
+      ],
+      "clasificacionActual": {
+        "comercio": "Bouchon",
+        "estilos": [
+          "internacional",
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Café bistró de barrio en Miraflores (by Citron) con cocina de fusión mediterránea: desayunos, menú de almuerzo, pastas, pizzas y vinos.",
+        "fuentes": [
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/bouchon"
+          },
+          {
+            "titulo": "Club El Comercio",
+            "url": "https://clubelcomercio.pe/bouchon-caf-bistro-20549"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d33988224-Reviews-Bouchon_Miraflores-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": "La ficha BCP asociada se llama 'melt-full-time'."
+      }
+    },
+    {
+      "clave": "burger king",
+      "comercio": "Burger King",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "¡Llévate 2 Whopper Cheese Jr, 1 Papa Familiar, 2 Super Cono, 2 Gaseosas de 12 oz a S/34.90!",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/burger-king-2",
+        "https://www.viabcp.com/qore/beneficios/burger-king-1"
+      ],
+      "clasificacionActual": {
+        "comercio": "Burger King",
+        "estilos": [
+          "hamburguesas"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena internacional de comida rápida de hamburguesas a la parrilla (Whopper), papas y helados.",
+        "fuentes": [
+          {
+            "titulo": "Burger King Perú",
+            "url": "https://www.burgerking.pe/"
+          },
+          {
+            "titulo": "Instagram @burgerking_peru",
+            "url": "https://www.instagram.com/burgerking_peru/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "cafe de lima",
+      "comercio": "Café de Lima",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Café Restaurante. Es un punto de encuentro, comida y felicidad. Es el Café de Lima.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/cafe-de-lima",
+        "https://www.viabcp.com/qore/beneficios/cafe-de-lima-4-5"
+      ],
+      "clasificacionActual": {
+        "comercio": "Café de Lima",
+        "estilos": [
+          "cafe",
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Café-restaurante en Miraflores: café orgánico, pan artesanal, desayunos, sánguches criollos y platos de la cocina limeña.",
+        "fuentes": [
+          {
+            "titulo": "Café de Lima (sitio oficial)",
+            "url": "https://www.cafedelima.pe"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d10461513-Reviews-Cafe_de_Lima-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "caplina",
+      "comercio": "Caplina",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Lo mejor de la comida nacional en base a pescados y mariscos.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/caplina"
+      ],
+      "clasificacionActual": {
+        "comercio": "Caplina",
+        "estilos": [
+          "marina",
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante peruano en San Isidro especializado en pescados y mariscos (cebiches, parihuela, chupes) con platos criollos.",
+        "fuentes": [
+          {
+            "titulo": "Caplina (sitio oficial)",
+            "url": "https://caplina.com/carta"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/caplina"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "casa lola",
+      "comercio": "Casa Lola",
+      "ciudades": [
+        "Arequipa",
+        "Lima"
+      ],
+      "descripcionBcp": "Casa Lola crea receta veganas naturales y sin gluten con productos de temporada.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/casa-lola"
+      ],
+      "clasificacionActual": {
+        "comercio": "Casa Lola",
+        "estilos": [
+          "saludable",
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cafetería de especialidad con brunch todo el día y recetas veganas, naturales y sin gluten hechas con productos de temporada.",
+        "fuentes": [
+          {
+            "titulo": "Instagram @casalola.pe",
+            "url": "https://www.instagram.com/casalola.pe/"
+          },
+          {
+            "titulo": "El Comercio - Provecho",
+            "url": "https://elcomercio.pe/provecho/restaurantes/cafeterias-en-barranco-casa-lola-la-cafeteria-que-nacio-por-un-antojo-de-granola-y-hoy-ofrece-una-variada-propuesta-jr-domeyer-barranco-cafe-gastronomia-noticia/"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/casa-lola"
+          }
+        ],
+        "notas": "No se confirmó un local en Arequipa; el local conocido está en el Jr. Domeyer, Barranco."
+      }
+    },
+    {
+      "clave": "cataleya rooftop bar",
+      "comercio": "Cataleya Rooftop Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Cataleya Rooftop Bar ofrece una experiencia rooftop única en Miraflores con coctelería clásica y de autor, piqueos y una vista ideal para disfrutar del atardecer y la vida nocturna limeña.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/cataleya-50",
+        "https://www.viabcp.com/qore/beneficios/cataleya-roof-bar"
+      ],
+      "clasificacionActual": {
+        "comercio": "Cataleya Rooftop Bar",
+        "estilos": [
+          "bar"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Rooftop del hotel INNSiDE Miraflores con coctelería clásica y de autor, tapas y piqueos.",
+        "fuentes": [
+          {
+            "titulo": "Instagram @cataleyarooftop",
+            "url": "https://www.instagram.com/cataleyarooftop/"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/cataleya-rooftop-bar"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "che cha tea bar",
+      "comercio": "Ché Chá Tea Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Ché Chá, concepto dinámico y flexible donde se puede disfrutar con la familia urbana y amigos de una nueva propuesta gastronómica inclusiva que utiliza insumos naturales de alta calidad, combinándolos en recetas creativas y estimulantes.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/che-cha-tea-bar"
+      ],
+      "clasificacionActual": {
+        "comercio": "Ché Chá Tea Bar",
+        "estilos": [
+          "internacional",
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante-bar que fusiona cocina peruana norteña con tendencias internacionales; brunch, tés y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "Ché Chá (sitio oficial)",
+            "url": "https://chechateabar.com/"
+          },
+          {
+            "titulo": "El Comercio - Provecho",
+            "url": "https://elcomercio.pe/provecho/restaurantes/che-cha-como-es-y-que-ofrece-este-paraiso-para-los-amantes-del-brunch-san-isidro-miraflores-restaurantes-noticia/"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d19893448-Reviews-CHE_CHA_Tea_Bar_Food_Station-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": "Nació como tea bar y punto de brunch; hoy se presenta como 'Restaurant & Bar' con propuesta de fusión peruano-española."
+      }
+    },
+    {
+      "clave": "chifa barrio dragon",
+      "comercio": "Chifa Barrio Dragon",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Chifa con un concepto diferente y amigable, con una técnica milenaria de cocina e identidad propia.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chifa-barrio"
+      ],
+      "clasificacionActual": {
+        "comercio": "Chifa Barrio Dragon",
+        "estilos": [
+          "chifa"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Chifa de Miraflores que reinventa el chifa clásico de barrio: chaufa, wantanes fritos y platos para compartir.",
+        "fuentes": [
+          {
+            "titulo": "Instagram @chifabarriodragon",
+            "url": "https://www.instagram.com/chifabarriodragon/"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d28101743-Reviews-Chifa_Barrio_Dragon-Lima_Lima_Region.html"
+          },
+          {
+            "titulo": "Club El Comercio",
+            "url": "https://clubelcomercio.pe/chifa-barrio-dragn-19758"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "chifa pong sem",
+      "comercio": "Chifa Pong Sem",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Más de 30 años acompañándote con la mejor comida oriental.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chifa-pong-sem"
+      ],
+      "clasificacionActual": {
+        "comercio": "Chifa Pong Sem",
+        "estilos": [
+          "chifa"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Chifa cantonés tradicional en San Isidro desde 1990, con carta clásica de chifa y opción de buffet.",
+        "fuentes": [
+          {
+            "titulo": "Chifa Pong Sem (sitio oficial)",
+            "url": "https://chifapongsem.pe/"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d8483564-Reviews-Chifa_Pong_Sem-Lima_Lima_Region.html"
+          },
+          {
+            "titulo": "Instagram @chifapongsem",
+            "url": "https://www.instagram.com/chifapongsem/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "chinawok",
+      "comercio": "Chinawok",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Encuentra las mejores opciones de chifa en Chinawok.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chinawok",
+        "https://www.viabcp.com/qore/beneficios/china-wok"
+      ],
+      "clasificacionActual": {
+        "comercio": "Chinawok",
+        "estilos": [
+          "chifa"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena nacional de comida chifa al wok: arroz chaufa, tallarines, combos y delivery.",
+        "fuentes": [
+          {
+            "titulo": "Chinawok Perú (sitio oficial)",
+            "url": "https://www.chinawok.com.pe/"
+          },
+          {
+            "titulo": "Instagram @chinawokpe",
+            "url": "https://www.instagram.com/chinawokpe/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "chung tong",
+      "comercio": "Chung Tong",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "20% en platos a la carta.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-baguette"
+      ],
+      "clasificacionActual": {
+        "comercio": "Chung Tong",
+        "estilos": [
+          "chifa"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Gran Chifa Chung Tong en Surco: cocina cantonesa tradicional de la tercera generación Tong, reconocido entre los mejores chifas de Lima.",
+        "fuentes": [
+          {
+            "titulo": "Gran Chifa Chung Tong (sitio oficial)",
+            "url": "https://chifachungtong.com/"
+          },
+          {
+            "titulo": "El Comercio - Provecho",
+            "url": "https://elcomercio.pe/provecho/restaurantes/chifa-chung-tong-la-historia-familiar-detras-de-este-restaurante-chifas-de-surco-noticia/"
+          },
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/gran-chifa-chung-tong"
+          }
+        ],
+        "notas": "La ficha BCP asociada se llama 'la-baguette', posible error de slug en el sitio del BCP."
+      }
+    },
+    {
+      "clave": "citron",
+      "comercio": "Citron",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/citron-1-5"
+      ],
+      "clasificacionActual": {
+        "comercio": "Citron",
+        "estilos": [
+          "internacional",
+          "arabe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante de cocina fusión mediterránea en Miraflores: hummus, hojas de parra, ñoquis, langostinos al ajillo y algunos platos peruanos.",
+        "fuentes": [
+          {
+            "titulo": "mesa 24/7",
+            "url": "https://www.mesa247.pe/lima/restaurante/citron"
+          },
+          {
+            "titulo": "Instagram @citron.miraflores",
+            "url": "https://www.instagram.com/citron.miraflores/"
+          },
+          {
+            "titulo": "Rappi Perú",
+            "url": "https://www.rappi.com.pe/restaurantes/72602-citron-miraflores"
+          }
+        ],
+        "notas": "Es la marca madre de Bouchon. El estilo secundario 'arabe' se debe a los platos mediterráneos de Medio Oriente de la carta."
+      }
+    },
+    {
+      "clave": "d´ tinto & bife",
+      "comercio": "D´ Tinto & Bife",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante de carnes con más de 18 años en rubro, especialistas en carnes Angus americanas y argentinas.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/d-tinto-&-bife-50"
+      ],
+      "clasificacionActual": {
+        "comercio": "D´ Tinto & Bife",
+        "estilos": [
+          "parrilla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante de carnes y vinos especializado en cortes Angus americanos y argentinos a la parrilla, famoso por su tomahawk.",
+        "fuentes": [
+          {
+            "titulo": "D'Tinto & Bife (sitio oficial)",
+            "url": "https://dtintoybife.com/"
+          },
+          {
+            "titulo": "Instagram @dtintoybife",
+            "url": "https://www.instagram.com/dtintoybife/"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d3265642-Reviews-D_Tinto_Bife-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": "Mismo comercio que 'd' tinto & bife' (clave duplicada con otro apóstrofo)."
+      }
+    },
+    {
+      "clave": "delicass",
+      "comercio": "Delicass",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Delicass es un restaurante cafetería que cuenta con una gran variedad de desayunos, bebidas, ensaladas, bowls, sándwiches, platos de fondo, postres y helados.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/delicass"
+      ],
+      "clasificacionActual": {
+        "comercio": "Delicass",
+        "estilos": [
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante-cafetería 'como en casa': desayunos, sánguches, ensaladas, bowls, platos de fondo caseros, postres y helados.",
+        "fuentes": [
+          {
+            "titulo": "Delicass (sitio oficial)",
+            "url": "https://www.delicass.com.pe/"
+          },
+          {
+            "titulo": "Instagram @delicass_como_en_casa",
+            "url": "https://www.instagram.com/delicass_como_en_casa/"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d10084187-Reviews-Delicass-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": "Carta muy variada (lasaña, apanados, bowls); se eligió 'cafe' por su formato de cafetería de todo el día."
+      }
+    },
+    {
+      "clave": "dolce capriccio",
+      "comercio": "Dolce Capriccio",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Desde hace 25 años, en Dolce Capriccio elaboramos tortas, postres y dulces artesanales para acompañar celebraciones y momentos especiales. Nos caracterizamos por nuestro sabor, dedicación y atención a los detalles en cada creación.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/dolce-capriccio"
+      ],
+      "clasificacionActual": {
+        "comercio": "Dolce Capriccio",
+        "estilos": [
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Pastelería limeña con más de 25 años: tortas, cheesecakes y postres artesanales, con tiendas-café en Miraflores, San Isidro y Chacarilla.",
+        "fuentes": [
+          {
+            "titulo": "Dolce Capriccio (sitio oficial)",
+            "url": "https://dolcecapriccio.pe/"
+          },
+          {
+            "titulo": "Instagram @dolcecapricciooficial",
+            "url": "https://www.instagram.com/dolcecapricciooficial/"
+          },
+          {
+            "titulo": "Tripadvisor",
+            "url": "https://www.tripadvisor.com.pe/Restaurant_Review-g294316-d3183987-Reviews-Dolce_Capriccio_Miraflores-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "don belisario",
+      "comercio": "Don Belisario",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Auténtico pollo a la brasa.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/don-belisario-1-5"
+      ],
+      "clasificacionActual": {
+        "comercio": "Don Belisario",
+        "estilos": [
+          "polleria"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena limeña de pollo a la brasa en formato de restaurante casual, con parrillas y platos criollos de acompañamiento.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/don-belisario-celebra-dos-anos-en-el-mercado-peruano-2/"
+          },
+          {
+            "titulo": "Mercado Negro",
+            "url": "https://mercadonegro.pe/marketing/marketing-digital/guerra-de-marcas/guerra-marcas-don-belisario-vs-norkys-vs-pardos-chicken-vs-las-canastas"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "dona paulina",
+      "comercio": "Doña Paulina",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "El sabor tradicional de mala, de toda la vida, que se volvió tu favorito y el de tu familia.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/doña-paulina-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "Doña Paulina",
+        "estilos": [
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Chicharronería de origen malecino: pan con chicharrón, tamales y desayunos criollos tradicionales, con locales en Lima y Mala.",
+        "fuentes": [
+          {
+            "titulo": "Traveller (guía de Paola Zevallos)",
+            "url": "https://www.traveller.com.au/what-and-where-to-eat-breakfast-lunch-and-dinner-in-lima-peru-paola-zevallos-h1axk4"
+          },
+          {
+            "titulo": "Foursquare - Mejores chicharrones en Lima",
+            "url": "https://redirect.foursquare.com/user/51286286/list/lugares-con-los-mejores-chicharrones-en-lima"
+          }
+        ],
+        "notas": "La 'mala' de la descripción BCP es el distrito de Mala (Cañete), origen de la chicharronería."
+      }
+    },
+    {
+      "clave": "donde walter",
+      "comercio": "Donde Walter",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Somos una empresa, con más de 10 años en el mercado, enfocada en ofrecer soluciones inmobiliarias de calidad y alto valor para nuestros clientes.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/donde-walter"
+      ],
+      "clasificacionActual": {
+        "comercio": "Donde Walter",
+        "estilos": [
+          "polleria",
+          "parrilla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Pollería familiar famosa por su pollo a la leña, que suma parrillas, anticuchos, chancho, caja china y platos criollos.",
+        "fuentes": [
+          {
+            "titulo": "El Peruano",
+            "url": "https://elperuano.pe/notas-suplemento/articulo/97-constancia-y-receta-familiar-aseguraron-el-exito-de-su-negocio-gastronomico"
+          },
+          {
+            "titulo": "Wanderlog",
+            "url": "https://wanderlog.com/place/details/4064592/donde-walter"
+          }
+        ],
+        "notas": "La descripcionBcp (empresa inmobiliaria) es errónea; no corresponde al restaurante. Locales en Santa Clara (Ate), Surco y Chaclacayo."
+      }
+    },
+    {
+      "clave": "dunkin donuts",
+      "comercio": "Dunkin Donuts",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Las mejores donuts y café.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/dunkin-donuts-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "Dunkin Donuts",
+        "estilos": [
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena estadounidense de donas, café y bebidas, con más de 70 tiendas en Perú.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/dunkin-donuts-inaugura-nueva-tienda-en-lima-y-ya-suma-70-locales-a-nivel-nacional/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "edo sushi bar",
+      "comercio": "Edo Sushi Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Más de 15 años compartiendo tradición japonesa que engrandece el sabor del Perú.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/edo-sushi-bar-50",
+        "https://www.viabcp.com/qore/beneficios/edo-sushi-bar-20"
+      ],
+      "clasificacionActual": {
+        "comercio": "Edo Sushi Bar",
+        "estilos": [
+          "nikkei"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena de sushi nikkei pionera en Lima: makis acevichados, rolls con leche de tigre y cocina japonesa-peruana.",
+        "fuentes": [
+          {
+            "titulo": "Culture Trip",
+            "url": "https://theculturetrip.com/south-america/peru/lima/articles/the-5-best-japanese-restaurants-in-lima"
+          },
+          {
+            "titulo": "Discover Nikkei",
+            "url": "https://discovernikkei.org/en/journal/2015/4/17/cocina-nikkei-peruana"
+          },
+          {
+            "titulo": "Wanderlog",
+            "url": "https://wanderlog.com/place/details/3495625/edo-sushi-bar"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "ekeko grill peruano",
+      "comercio": "Ekeko Grill Peruano",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Deliciosos sabores, experiencias únicas. Comparte, celebra y disfruta en familia.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ekeko-grill-peruano-3-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Ekeko Grill Peruano",
+        "estilos": [
+          "parrilla",
+          "criolla"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Restaurante casual especializado en parrilla peruana (carnes a la brasa) y platos criollos como lomo saltado.",
+        "fuentes": [
+          {
+            "titulo": "Mall Aventura - Ekeko Grill Peruano",
+            "url": "https://mallaventura.pe/arequipa/marca/ekeko-grill-peruano"
+          },
+          {
+            "titulo": "TripAdvisor - Ekeko Grill Peruano",
+            "url": "https://www.tripadvisor.co.nz/Restaurant_Review-g294313-d1815685-Reviews-Ekeko_Grill_Peruano-Arequipa_Arequipa_Region.html"
+          },
+          {
+            "titulo": "Facebook - Ekeko Grill Peruano",
+            "url": "https://www.facebook.com/EkekoGrillPeruano/"
+          }
+        ],
+        "notas": "El estilo está bien confirmado (se presentan como 'especialistas en parrilla peruana'), pero todas las fichas ubican el local en Arequipa (Mall Aventura); no se halló el local de Lima que indica el BCP."
+      }
+    },
+    {
+      "clave": "el bolivariano restaurant - bar",
+      "comercio": "El Bolivariano restaurant - bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "¡De lo nuestro lo mejor! El verdadero sabor de la Antigua Cocina Peruana.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-bolivariano-restaurant-bar"
+      ],
+      "clasificacionActual": {
+        "comercio": "El Bolivariano restaurant - bar",
+        "estilos": [
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Institución criolla de Pueblo Libre en casona colonial: lomo saltado, ají de gallina, anticuchos, picarones y buffet dominical.",
+        "fuentes": [
+          {
+            "titulo": "Fodor's - Pueblo Libre",
+            "url": "https://www.fodors.com/world/south-america/peru/lima/neighborhoods/pueblo-libre/restaurants"
+          },
+          {
+            "titulo": "Perú21",
+            "url": "https://peru21.pe/vida/aniversario-pueblo-libre-siete-restaurantes-imperdibles-distrito-aniversario-pueblo-libre-restaurantes-gastronomia-nndc-496305-noticia/"
+          },
+          {
+            "titulo": "Diario Correo",
+            "url": "https://diariocorreo.pe/gastronomia/la-buena-mesa-desde-hace-26-anos-718078/"
+          }
+        ],
+        "notas": "Ofrece buffet criollo los fines de semana, pero la propuesta principal es la carta criolla."
+      }
+    }
+  ]
+}

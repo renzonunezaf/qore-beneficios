@@ -1,0 +1,1079 @@
+{
+  "estilos": [
+    {
+      "id": "criolla",
+      "etiqueta": "Criolla y peruana",
+      "descripcion": "Comida peruana tradicional y regional: criolla, andina, norteña, arequipeña, picanterías, cocina peruana contemporánea."
+    },
+    {
+      "id": "marina",
+      "etiqueta": "Marina y cevichería",
+      "descripcion": "Pescados y mariscos: cevicherías, comida marina, sanguchería marina, pescados a la parrilla."
+    },
+    {
+      "id": "parrilla",
+      "etiqueta": "Parrillas y carnes",
+      "descripcion": "Parrillas, carnes a la brasa o al carbón, steakhouses, asados, ahumados, anticuchos como especialidad."
+    },
+    {
+      "id": "polleria",
+      "etiqueta": "Pollerías",
+      "descripcion": "Pollo a la brasa y cadenas de pollo (broaster, pollo frito)."
+    },
+    {
+      "id": "chifa",
+      "etiqueta": "Chifa y asiática",
+      "descripcion": "Chifa (chino-peruano), cocina china, tailandesa, coreana, vietnamita u otra asiática no japonesa."
+    },
+    {
+      "id": "nikkei",
+      "etiqueta": "Nikkei y japonesa",
+      "descripcion": "Cocina japonesa y nikkei (japonesa-peruana): sushi, makis, ramen, izakaya."
+    },
+    {
+      "id": "italiana",
+      "etiqueta": "Italiana y pizzas",
+      "descripcion": "Pizzerías, pastas, trattorias y cocina italiana."
+    },
+    {
+      "id": "hamburguesas",
+      "etiqueta": "Hamburguesas y sánguches",
+      "descripcion": "Hamburgueserías, sangucherías, hot dogs, comida rápida centrada en sánguches."
+    },
+    {
+      "id": "americana",
+      "etiqueta": "Americana y casual",
+      "descripcion": "Cadenas y restaurantes de estilo estadounidense: costillas BBQ, alitas, diners, desayunos tipo pancakes, casual dining."
+    },
+    {
+      "id": "mexicana",
+      "etiqueta": "Mexicana y tex-mex",
+      "descripcion": "Cocina mexicana y tex-mex: tacos, burritos, nachos."
+    },
+    {
+      "id": "arabe",
+      "etiqueta": "Árabe y mediterránea",
+      "descripcion": "Cocina árabe, libanesa, turca, griega o de Medio Oriente: shawarma, falafel, hummus, kebab."
+    },
+    {
+      "id": "saludable",
+      "etiqueta": "Saludable y bowls",
+      "descripcion": "Comida saludable, bowls, poke, ensaladas, vegetariana o vegana como propuesta principal."
+    },
+    {
+      "id": "cafe",
+      "etiqueta": "Cafés y postres",
+      "descripcion": "Cafeterías, pastelerías, panaderías, heladerías, dulcerías, brunch."
+    },
+    {
+      "id": "internacional",
+      "etiqueta": "Internacional y de autor",
+      "descripcion": "Cocina de autor, fusión, bistró, francesa, española, alemana, argentina (no parrilla) u otra internacional no listada."
+    },
+    {
+      "id": "bar",
+      "etiqueta": "Bares y lounges",
+      "descripcion": "Bares, gastrobares, rooftops, lounges, cervecerías, donde la propuesta principal es la barra."
+    },
+    {
+      "id": "buffet",
+      "etiqueta": "Buffet",
+      "descripcion": "Restaurantes de buffet como formato principal."
+    }
+  ],
+  "restaurantes": [
+    {
+      "clave": "pasion ceviche",
+      "comercio": "Pasión Ceviche",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pasion-ceviche"
+      ],
+      "clasificacionActual": {
+        "comercio": "Pasión Ceviche",
+        "estilos": [
+          "marina",
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cevichería centrada en ceviches, con platos emblemáticos de la cocina peruana.",
+        "fuentes": [
+          {
+            "titulo": "Mesa 24/7",
+            "url": "https://www.mesa247.pe/en/lima/restaurant/pasion-ceviche"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "pescados capitales",
+      "comercio": "Pescados Capitales",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pescados-capitales"
+      ],
+      "clasificacionActual": {
+        "comercio": "Pescados Capitales",
+        "estilos": [
+          "marina"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cevichería clásica de Miraflores y San Borja: ceviches, tiraditos, pulpo a la parrilla y pescados.",
+        "fuentes": [
+          {
+            "titulo": "Frommer's",
+            "url": "https://www.frommers.com/destinations/lima/restaurants/pescados-capitales"
+          },
+          {
+            "titulo": "OpenTable",
+            "url": "https://www.opentable.com/r/pescados-capitales-miraflores-lima"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "piadineria",
+      "comercio": "Piadineria",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "15% en toda la carta.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-cedro"
+      ],
+      "clasificacionActual": {
+        "comercio": "Piadineria",
+        "estilos": [
+          "italiana"
+        ],
+        "confianza": "baja",
+        "descripcionBreve": "Por el nombre, local de piadinas (pan plano italiano relleno); no se halló información del local en Lima.",
+        "fuentes": [
+          {
+            "titulo": "Wanderlog - La Piadineria (cadena italiana, referencia del concepto)",
+            "url": "https://wanderlog.com/place/details/6684660/la-piadineria"
+          }
+        ],
+        "notas": "No se encontró ningún local 'Piadineria' en Lima en la web; la descripción BCP solo dice '15% en toda la carta' y la ficha apunta a 'el-cedro' (posible error de enlace). Clasificado por el nombre."
+      }
+    },
+    {
+      "clave": "picnic",
+      "comercio": "Picnic",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/picnic"
+      ],
+      "clasificacionActual": {
+        "comercio": "Picnic",
+        "estilos": [
+          "internacional"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante de fusión retro-moderno en San Isidro: Korean fried chicken, spaghetti con albóndigas, schnitzel, ceviche y postres.",
+        "fuentes": [
+          {
+            "titulo": "Pearl",
+            "url": "https://joinpearl.co/restaurants/lima/picnic"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "pizza hut",
+      "comercio": "Pizza Hut",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Pizza Hut Perú.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pizza-hut-1",
+        "https://www.viabcp.com/qore/beneficios/pizza-hut-2",
+        "https://www.viabcp.com/qore/beneficios/pizza-hut-3"
+      ],
+      "clasificacionActual": {
+        "comercio": "Pizza Hut",
+        "estilos": [
+          "italiana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena estadounidense de pizzas (pan pizza, delivery y salón) con más de 100 locales en Perú, operada por Delosi.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/pizza-hut-opera-89-restaurantes-peru/"
+          },
+          {
+            "titulo": "Perú Retail",
+            "url": "https://www.peru-retail.com/pizza-hut-se-expande-e-inaugura-nuevo-local-en-el-peru/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "pizzarte",
+      "comercio": "Pizzarte",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pizzarte"
+      ],
+      "clasificacionActual": {
+        "comercio": "Pizzarte",
+        "estilos": [
+          "italiana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Pizzería artesanal con locales en Miraflores y Surco y delivery; amplia variedad de pizzas.",
+        "fuentes": [
+          {
+            "titulo": "El Comercio",
+            "url": "https://elcomercio.pe/desde-la-redaccion/antojo-de-pizza-ahorra-hasta-50-gracias-a-pizzarte-noticia/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "poke 51",
+      "comercio": "Poke 51",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/poke-51-1-5",
+        "https://www.viabcp.com/qore/beneficios/poke-51-2-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "Poke 51",
+        "estilos": [
+          "nikkei",
+          "saludable"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Sushi bar nikkei y poke bar en Miraflores (Av. Mariscal La Mar): poke bowls, sushi, makis y ceviches.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable",
+            "url": "https://www.opentable.com/r/poke-51-lima"
+          },
+          {
+            "titulo": "Pearl",
+            "url": "https://joinpearl.co/restaurants/lima/poke-51"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "poke boss",
+      "comercio": "Poke Boss",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Hemos fusionado la tradición del mar hawaiano con toques peruanos para traerte una propuesta de Poke Bowls, comida rápida, rica y sana que combina proteínas, carbohidratos, vegetales y frutas con las más ricas salsas y toppings.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-jora restaurante"
+      ],
+      "clasificacionActual": {
+        "comercio": "Poke Boss",
+        "estilos": [
+          "saludable"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Poke bowls hawaianos con toques peruanos: proteínas, bases, vegetales, frutas, salsas y toppings; comida rápida y sana.",
+        "fuentes": [
+          {
+            "titulo": "BCP beneficios tarjetas",
+            "url": "https://www.viabcp.com/beneficios/tarjetas/poke-boss-restaurante"
+          }
+        ],
+        "notas": "Solo se halló información en páginas del BCP; no se encontraron web, redes ni reseñas independientes. La ficha Qore apunta a 'la-jora restaurante' (posible error de enlace)."
+      }
+    },
+    {
+      "clave": "pollizos",
+      "comercio": "Pollizos",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Nacido del sueño compartido de dos mellizos apasionados por la cocina, aquí cada plato es una combinación perfecta de tradición y creatividad.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pollizos"
+      ],
+      "clasificacionActual": {
+        "comercio": "Pollizos",
+        "estilos": [
+          "polleria"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Pollería moderna de pollo a la brasa (receta familiar) con piqueos, pollo frito, ensaladas y cócteles.",
+        "fuentes": [
+          {
+            "titulo": "Pollizos – Carta oficial",
+            "url": "https://pollizos.com/carta/"
+          },
+          {
+            "titulo": "Tripadvisor – Pollizos",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g294316-d33325987-Reviews-Pollizos-Lima_Region_Lima.html"
+          },
+          {
+            "titulo": "Rappi – Pollizos Santa Cruz",
+            "url": "https://www.rappi.com.pe/restaurantes/80904-pollizos"
+          }
+        ],
+        "notas": "Fundada por dos mellizos (hermanos Braedt); local en Miraflores."
+      }
+    },
+    {
+      "clave": "popeyes",
+      "comercio": "Popeyes",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "En Popeyes preparamos el mejor pollo broaster al estilo cajún, con opción tradicional o picantico, crujiente y lleno de sabor.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/popeyes"
+      ],
+      "clasificacionActual": {
+        "comercio": "Popeyes",
+        "estilos": [
+          "polleria",
+          "americana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena estadounidense de pollo frito/broaster estilo cajún de Luisiana, con combos, sánguches y acompañamientos.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail – Popeyes en Lima",
+            "url": "https://www.peru-retail.com/popeyes-regalara-piezas-de-pollo-a-clientes-por-apertura-de-su-nueva-tienda-en-lima/"
+          },
+          {
+            "titulo": "Infomercado – Popeyes abre nuevo local",
+            "url": "https://infomercado.pe/cadena-estadounidense-de-pollo-frito-popeyes-abre-nuevo-local-en-concurrido-centro-comercial-120523-ru/"
+          }
+        ],
+        "notas": "La descripción de pollerías incluye explícitamente broaster/pollo frito; 'americana' como secundario por ser fast food estadounidense."
+      }
+    },
+    {
+      "clave": "r18 restaurante & bar",
+      "comercio": "R18 Restaurante & Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/r18-restaurant-2-4"
+      ],
+      "clasificacionActual": {
+        "comercio": "R18 Restaurante & Bar",
+        "estilos": [
+          "criolla",
+          "bar"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante-bar del Centro de Lima con cocina criolla contemporánea (lomo saltado, causas, jalea) y coctelería de pisco.",
+        "fuentes": [
+          {
+            "titulo": "Tripadvisor – R18 Restaurante & Bar",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g294316-d15201299-Reviews-or15-R18_Restaurante_Bar-Lima_Lima_Region.html"
+          },
+          {
+            "titulo": "Vive Lima (PromPerú) – R18 Restaurante",
+            "url": "https://www.peru.travel/vivelima/es/oferta/r18-restaurante"
+          },
+          {
+            "titulo": "Rappi – R18 Restaurante y Bar",
+            "url": "https://www.rappi.com.pe/restaurantes/5534-r18-restaurante-y-bar"
+          }
+        ],
+        "notas": "Ubicado en Jr. Ica 143, Cercado de Lima; tiene carta de bar propia."
+      }
+    },
+    {
+      "clave": "rasson",
+      "comercio": "Rasson",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/rasson"
+      ],
+      "clasificacionActual": {
+        "comercio": "Rasson",
+        "estilos": [
+          "polleria"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Pollería gourmet de pollo a la brasa (Rasson Brasas), premiada en el ranking Summum de pollerías.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail – Premios Summum 2026 pollerías",
+            "url": "https://www.peru-retail.com/premios-summum-2026-conoce-cual-es-la-mejor-polleria-del-peru-y-que-otras-destacaron/"
+          },
+          {
+            "titulo": "Carta.menu – Rasson Lima",
+            "url": "https://carta.menu/restaurants/lima-3/rasson"
+          }
+        ],
+        "notas": "También aparece como 'Rasson Brasas Gourmet' / 'Rasson Brasas Peruanas', Av. Mendiburu, Miraflores."
+      }
+    },
+    {
+      "clave": "resserva carnes y vinos",
+      "comercio": "Resserva Carnes y Vinos",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Descubre Resserva Carnes y Vinos, la mejor carne a la parrilla y vinos en un solo lugar, con la mejor atención y comodidad.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/resserva-2",
+        "https://www.viabcp.com/qore/beneficios/resserva-3"
+      ],
+      "clasificacionActual": {
+        "comercio": "Resserva Carnes y Vinos",
+        "estilos": [
+          "parrilla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Steakhouse de carnes a la parrilla (cortes americanos y uruguayos) acompañadas de una carta de vinos.",
+        "fuentes": [
+          {
+            "titulo": "Tripadvisor – Resserva Carnes y Vinos",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g294316-d32842512-Reviews-Resserva_Carnes_Y_Vinos-Lima_Lima_Region.html"
+          },
+          {
+            "titulo": "OpenTable – Resserva 675",
+            "url": "https://www.opentable.com/r/resserva-675-lima"
+          },
+          {
+            "titulo": "Diners Club – Resserva Carnes y Vinos",
+            "url": "https://www.dinersclub.pe/misprivilegios/store/10362/resserva-carnes-y-vinos"
+          }
+        ],
+        "notas": "La marca tiene sedes en Surco (Pedro Venturo) y San Isidro (Resserva 675 Prime Steakhouse)."
+      }
+    },
+    {
+      "clave": "restaurant chifa lung fung",
+      "comercio": "Restaurant Chifa Lung Fung",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Con más de 59 años de historia, el Restaurante Oriental Lung Fung representa la tradición viva de la cultura china en el Perú, fusionando herencia, técnica y sabor en una experiencia que se refleja en cada uno de sus platos.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/restaurant-chifa-lung-fung"
+      ],
+      "clasificacionActual": {
+        "comercio": "Restaurant Chifa Lung Fung",
+        "estilos": [
+          "chifa"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Chifa tradicional de San Isidro con casi 60 años, cocina chino-peruana clásica.",
+        "fuentes": [
+          {
+            "titulo": "Rio Times – Lima chifas 2026",
+            "url": "https://www.riotimesonline.com/lima-chifas-2026-where-to-eat-perus-best-chinese-peruvian-food/"
+          },
+          {
+            "titulo": "Wanderlog – Lung Fung",
+            "url": "https://extensionembed.wanderlog.com/place/details/3631749"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "restaurante zonico by hotel nhow lima",
+      "comercio": "Restaurante Zönico by Hotel nhow Lima",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Propuesta gastronómica contemporánea inspirada en los sabores de la Amazonía peruana.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/capriccio"
+      ],
+      "clasificacionActual": {
+        "comercio": "Restaurante Zönico by Hotel nhow Lima",
+        "estilos": [
+          "internacional",
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante de autor del hotel nhow Lima: cocina contemporánea inspirada en la Amazonía y los países que cruza el río.",
+        "fuentes": [
+          {
+            "titulo": "Forbes Perú – El chef detrás de Zönico",
+            "url": "https://forbes.pe/forbes-life/2025-10-18/conoce-al-chef-malayo-detras-de-este-restaurante-limeno-que-busca-rendir-homenaje-a-la-amazonia/"
+          },
+          {
+            "titulo": "nhow Hotels – Eat & drink nhow Lima",
+            "url": "https://www.nhow-hotels.com/en/nhow-lima?p=112"
+          },
+          {
+            "titulo": "Restaurant Guru – Zonico Amazonian Kitchen",
+            "url": "https://restaurantguru.com/Zonico-Lima"
+          }
+        ],
+        "notas": "Cocina de autor amazónica-latinoamericana (chef Wildfred Dass); se puso criolla como secundario por su base en insumos peruanos amazónicos."
+      }
+    },
+    {
+      "clave": "salchicheria alemana haus",
+      "comercio": "Salchichería Alemana Haus",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Bienvenido al hogar gastronómico de Salchichería Alemana: platos que reconfortan, sorprenden y celebran los buenos momentos al mejor estilo Alemán. Cada receta está elaborada con los embutidos y productos que han distinguido a Salchichería Alemana durante más de 100 años,.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/salchicheria-alemana"
+      ],
+      "clasificacionActual": {
+        "comercio": "Salchichería Alemana Haus",
+        "estilos": [
+          "internacional"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Restaurante alemán de la marca de embutidos: salchichas, currywurst, schnitzel, spätzle y fondue, con cerveza.",
+        "fuentes": [
+          {
+            "titulo": "Revista Signature – Salchichería Alemana Haus",
+            "url": "https://revistasignature.pe/salchicheria-alemana-haus-cuando-una-tradicion-encuentra-una-nueva-mesa/"
+          },
+          {
+            "titulo": "Cocktail.pe – Inauguración en San Isidro",
+            "url": "https://cocktail.pe/salchicheria-alemana-inaugura-haus-su-primer-restaurante-en-san-isidro/"
+          },
+          {
+            "titulo": "Salchichería Alemana Haus – web oficial (mesa247)",
+            "url": "https://salchicheriahaus.mesa247.pe/"
+          }
+        ],
+        "notas": "Local en Pardo y Aliaga 525-535, San Isidro."
+      }
+    },
+    {
+      "clave": "sapiens",
+      "comercio": "Sapiens",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/sapiens",
+        "https://www.viabcp.com/qore/beneficios/sapiens-3-5"
+      ],
+      "clasificacionActual": {
+        "comercio": "Sapiens",
+        "estilos": [
+          "parrilla",
+          "internacional"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cocina a fuego de Jaime Pesaque en San Isidro: carnes, mariscos, verduras y pescados a la parrilla y ahumados.",
+        "fuentes": [
+          {
+            "titulo": "50 Best Discovery – Sapiens",
+            "url": "https://www.the50.com/discovery/Establishments/Peru/Lima/Sapiens.html"
+          },
+          {
+            "titulo": "OpenTable – Sapiens Lima",
+            "url": "https://www.opentable.com/r/sapiens-lima?lang=es"
+          },
+          {
+            "titulo": "Perú21 – Sapiens, la cocina de fuegos",
+            "url": "https://peru21.pe/gastronomia/sapiens-la-cocina-de-fuegos-20220730194206/"
+          }
+        ],
+        "notas": "Es cocina de autor centrada en el fuego; parrilla como principal e internacional/autor como secundario."
+      }
+    },
+    {
+      "clave": "senor limon",
+      "comercio": "Señor Limón",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Date un gustazo, que el clima no sea una excusa para disfrutar de un sabroso cebiche o un tiradito de ají amarillo, estos platos vienen bien en cualquier temporada del año y aún más si es preparado por los expertos del Señor Limón.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/señor-limon-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "Señor Limón",
+        "estilos": [
+          "marina"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cevichería de San Isidro: ceviches, tiraditos, causa de cangrejo y arroz con mariscos.",
+        "fuentes": [
+          {
+            "titulo": "Novacircle – Señor Limón, San Isidro",
+            "url": "https://www.novacircle.com/spots/south-america/peru/lima-region/lima-province/lima/senor-limon-23214d"
+          },
+          {
+            "titulo": "Authentic Food Quest – Ceviche in Peru",
+            "url": "https://authenticfoodquest.com/discovering-ceviche-in-peru/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "tanta",
+      "comercio": "Tanta",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "En tu casa o la nuestra, no importa dónde estés, vamos a engreírte y celebrar juntos con la generosidad de siempre.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/tanta-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "Tanta",
+        "estilos": [
+          "criolla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena de Gastón Acurio con cocina peruana casera en versión gourmet: piqueos, criollos, sánguches, pastas y postres.",
+        "fuentes": [
+          {
+            "titulo": "Infomercado – Cómo es comer en Tanta",
+            "url": "https://infomercado.pe/como-es-comer-en-tanta-el-restaurante-del-chef-gaston-acurio-311022-mc/"
+          },
+          {
+            "titulo": "Perú Retail – Tanta nuevo local en Lima",
+            "url": "https://www.peru-retail.com/tanta-retoma-expansion-con-la-apertura-de-un-nuevo-local-en-lima/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "teresita el legado",
+      "comercio": "Teresita el Legado",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/teresita-el-legado"
+      ],
+      "clasificacionActual": {
+        "comercio": "Teresita el Legado",
+        "estilos": [
+          "parrilla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Parrillería familiar que nació vendiendo anticuchos: anticuchos, churrasco, chuleta, pollo y cortes como tomahawk.",
+        "fuentes": [
+          {
+            "titulo": "Infomercado – Teresita el Legado",
+            "url": "https://infomercado.pe/teresita-el-legado-de-vender-anticuchos-en-su-casa-a-tener-tres-restaurantes-parrilleros-que-buscan-ser-franquicia/"
+          }
+        ],
+        "notas": "Locales en Comas, Miraflores/Surquillo y Surquillo; sazón de raíz norteña."
+      }
+    },
+    {
+      "clave": "the market",
+      "comercio": "The Market",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurantes de especialidades.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/the-market"
+      ],
+      "clasificacionActual": {
+        "comercio": "The Market",
+        "estilos": [
+          "internacional"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Restaurante del InterContinental Miraflores con cocina internacional y peruana, concepto 'arma tu plato' y desayuno buffet.",
+        "fuentes": [
+          {
+            "titulo": "mesa 24/7 – The Market",
+            "url": "https://www.mesa247.pe/en/lima/restaurant/the-market"
+          },
+          {
+            "titulo": "OpenTable – The Market InterContinental Lima Miraflores",
+            "url": "https://www.opentable.com/r/the-market-intercontinental-lima-miraflores"
+          },
+          {
+            "titulo": "The Place To Be – The Market",
+            "url": "https://theplacetobe.pe/restaurantes/the-market-lima/"
+          }
+        ],
+        "notas": "La ficha BCP solo dice 'Restaurantes de especialidades'; se asume que es The Market del hotel InterContinental Miraflores (no confirmado en la ficha). Ofrece buffet en desayunos."
+      }
+    },
+    {
+      "clave": "tony roma's",
+      "comercio": "Tony Roma's",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Con más de 25 años en el mercado local, Tony Roma's ha sabido posicionarse a nivel mundial por sus ya reconocidas y famosas costillas de cerdo Baby Backs. Además, se podrán encontrar platos a base de carne, mariscos, hamburguesas o Romaritas en su variada carta.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/tony-romas-2",
+        "https://www.viabcp.com/qore/beneficios/tony-roma-1"
+      ],
+      "clasificacionActual": {
+        "comercio": "Tony Roma's",
+        "estilos": [
+          "americana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena estadounidense famosa por sus costillas BBQ baby back; también carnes, mariscos y hamburguesas.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable – Tony Roma's Lima",
+            "url": "https://www.opentable.com/r/tony-romas-lima"
+          },
+          {
+            "titulo": "The Only Peru Guide – Best Ribs in Lima",
+            "url": "https://www.theonlyperuguide.com/peru-guide/lima/restaurants/tony-romas/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "trattoria mambrino",
+      "comercio": "Trattoria Mambrino",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante de alma italiana, cocina atemporal, pero con propuestas novedosas.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/trattoria-mambrino-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "Trattoria Mambrino",
+        "estilos": [
+          "italiana"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Trattoria italiana clásica con pastas caseras y platos italianos, con locales en Larcomar y Jockey Plaza.",
+        "fuentes": [
+          {
+            "titulo": "OpenTable – La Trattoria di Mambrino Larcomar",
+            "url": "https://www.opentable.com/r/la-trattoria-di-mambrino-larcomar-lima"
+          },
+          {
+            "titulo": "TripExpert – La Trattoria di Mambrino",
+            "url": "https://www.tripexpert.com/lima/restaurants/la-trattoria-di-mambrino"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "tunupa cusco 3 al 4",
+      "comercio": "Tunupa Cusco 3 al 4",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/tunupa-cuzco-3"
+      ],
+      "clasificacionActual": {
+        "comercio": "Tunupa Cusco 3 al 4",
+        "estilos": [
+          "buffet",
+          "criolla"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Restaurante cusqueño frente a la Plaza de Armas con buffet de cocina novoandina y show folclórico.",
+        "fuentes": [
+          {
+            "titulo": "Tripadvisor – Tunupa Restaurant Cusco",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g294314-d2012071-Reviews-or60-Tunupa_Restaurant-Cusco_Cusco_Region.html"
+          },
+          {
+            "titulo": "Amazing Peru – Tunupa Restaurant",
+            "url": "https://www.amazingperu.com/cusco/cusco_restaurants/restaurant-tunupa.asp"
+          },
+          {
+            "titulo": "Civitatis – Comida en restaurante Tunupa",
+            "url": "https://www.civitatis.com/es/cusco/comida-restaurante-tunupa/"
+          }
+        ],
+        "notas": "La entrada indica ciudad Lima, pero no hallé local de Tunupa en Lima: el restaurante está en Cusco (Portal de Confituría). Probable error de ciudad en el dato BCP. Ofrece buffet y también carta."
+      }
+    },
+    {
+      "clave": "udon asian food",
+      "comercio": "Udon Asian Food",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Udon asian food encargados de dar la mejor experiencia en lo que es comida asiática",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/nina-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "Udon Asian Food",
+        "estilos": [
+          "nikkei",
+          "chifa"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena española de noodles: udon, ramen, yakisoba, gyozas y currys tailandeses, en Jockey Plaza.",
+        "fuentes": [
+          {
+            "titulo": "UDON – sitio oficial",
+            "url": "https://www.udon.com/en/"
+          },
+          {
+            "titulo": "Perú Retail – UDON abre su primer restaurante en Perú",
+            "url": "https://www.peru-retail.com/cadena-espanola-udon-asian-food-apertura-en-peru-su-primer-restaurante-donde-se-ubica/"
+          }
+        ],
+        "notas": "Base japonesa (udon, ramen, izakaya) con platos tailandeses y coreanos; chifa/asiática como secundario."
+      }
+    },
+    {
+      "clave": "up burger",
+      "comercio": "Up Burger",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Up Burger es una hamburguesería especializada en burgers estilo smash, elaboradas con carne de res artesanal.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-huaca-pucllana"
+      ],
+      "clasificacionActual": {
+        "comercio": "Up Burger",
+        "estilos": [
+          "hamburguesas"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Hamburguesería limeña de smash burgers de res artesanal, con locales en Surco y Plaza San Miguel.",
+        "fuentes": [
+          {
+            "titulo": "Up Burger – sitio oficial",
+            "url": "https://www.upburger.pe/pedir/categoria/burgers/ayRj2QvCrHjgEnY4Z"
+          },
+          {
+            "titulo": "Instagram – Up Burger (@upburger.pe)",
+            "url": "https://www.instagram.com/upburger.pe/"
+          },
+          {
+            "titulo": "Rappi – Up Burger",
+            "url": "https://www.rappi.com.pe/restaurantes/79815-up-burger"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "valentini cafe pizza",
+      "comercio": "Valentini Café Pizza",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "¡Bienvenido a Valentini, tu rincón italiano en Lima! Descubre una carta 100% artesanal desde el desayuno hasta la cena, con sabores auténticos que te transportan directo a Italia. Ambiente cálido y acogedor, ideal para cada momento especial. ¡Vive la verdadera experiencia italiana!",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-grieta",
+        "https://www.viabcp.com/qore/beneficios/13-monjas"
+      ],
+      "clasificacionActual": {
+        "comercio": "Valentini Café Pizza",
+        "estilos": [
+          "italiana",
+          "cafe"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Café-pizzería italiana en Miraflores: pizzas, pastas, café y postres, abierta desde el desayuno.",
+        "fuentes": [
+          {
+            "titulo": "Wanderlog – Valentini Caffé",
+            "url": "https://wanderlog.com/place/details/9682863"
+          }
+        ],
+        "notas": "Av. José Pardo 545, Miraflores."
+      }
+    },
+    {
+      "clave": "villa chicken",
+      "comercio": "Villa Chicken",
+      "ciudades": [
+        "Ica",
+        "Lima",
+        "Tarapoto"
+      ],
+      "descripcionBcp": "Cadena de restaurantes especializada en pollo a la leña, parrillas y acompañamientos.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/villa_chicken"
+      ],
+      "clasificacionActual": {
+        "comercio": "Villa Chicken",
+        "estilos": [
+          "polleria",
+          "parrilla"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cadena de pollo a la leña con parrillas, anticuchos, rolls y ensaladas.",
+        "fuentes": [
+          {
+            "titulo": "Perú Retail – Villa Chicken",
+            "url": "https://www.peru-retail.com/peru-villa-chicken-dia-del-pollo-a-la-brasa/"
+          },
+          {
+            "titulo": "Perú21 – Villa Chicken aplicativo",
+            "url": "https://peru21.pe/gastronomia/villa-chicken-un-novedoso-aplicativo-para-pedir-el-querido-pollo-a-la-lena-noticia/"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "yamakawa",
+      "comercio": "Yamakawa",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Desde 1969 ofrecemos lo mejor en pescados y mariscos.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/yamakawa",
+        "https://www.viabcp.com/qore/beneficios/issei-cocina-nikkei"
+      ],
+      "clasificacionActual": {
+        "comercio": "Yamakawa",
+        "estilos": [
+          "marina",
+          "nikkei"
+        ],
+        "confianza": "alta",
+        "descripcionBreve": "Cevichería nikkei desde 1969: ceviches, tiraditos y pescados y mariscos con sazón japonesa-peruana.",
+        "fuentes": [
+          {
+            "titulo": "Tripadvisor – Yamakawa Cevichería Nikkei",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g294316-d26453417-Reviews-Yamakawa_Cevicheria_Nikkei-Lima_Lima_Region.html"
+          },
+          {
+            "titulo": "Facebook – Yamakawa Cevichería Nikkei",
+            "url": "https://www.facebook.com/yamakawarestaurantenikkei/"
+          },
+          {
+            "titulo": "Rappi – Yamakawa Cevichería Nikkei",
+            "url": "https://www.rappi.com.pe/restaurantes/60555-yamakawa-cevicheria-nikkei"
+          }
+        ],
+        "notas": null
+      }
+    },
+    {
+      "clave": "yunta",
+      "comercio": "Yunta",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "30% en toda la carta.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-paca"
+      ],
+      "clasificacionActual": {
+        "comercio": "Yunta",
+        "estilos": [
+          "parrilla"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Parrilla de Surquillo con cortes premium a la brasa (tomahawk, entraña, picanha), pastas y coctelería.",
+        "fuentes": [
+          {
+            "titulo": "Limeo – Yunta Restaurante",
+            "url": "https://limeo.pe/en/restaurante/yunta-restaurante"
+          },
+          {
+            "titulo": "El Comercio – Promoción Yunta brasas",
+            "url": "https://elcomercio.pe/desde-la-redaccion/promociones/disfruta-de-una-experiencia-de-brasas-y-sabores-peruanos-con-un-imperdible-60-de-descuento-en-yunta-noticia/"
+          },
+          {
+            "titulo": "Tripadvisor – Yunta Lima",
+            "url": "https://www.tripadvisor.ca/Restaurant_Review-g294316-d33294280-Reviews-Yunta-Lima_Lima_Region.html"
+          }
+        ],
+        "notas": "La ficha BCP no da detalles ('30% en toda la carta'). Existe un homónimo 'Yunta Cocina Peruana' (La Victoria, criolla); se asume el Yunta parrillero de Surquillo, activo en 2026."
+      }
+    },
+    {
+      "clave": "yuuki",
+      "comercio": "Yuuki",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Una cafetería con alma panadera.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios-cuenta-sueldo/lucio-caffe-2",
+        "https://www.viabcp.com/qore/beneficios/lucio-caffe-2"
+      ],
+      "clasificacionActual": {
+        "comercio": "Yuuki",
+        "estilos": [
+          "nikkei",
+          "chifa"
+        ],
+        "confianza": "media",
+        "descripcionBreve": "Restaurante asiático con platos japoneses, coreanos, tailandeses y vietnamitas: bentos, makis, ramen y sopas.",
+        "fuentes": [
+          {
+            "titulo": "Yuuki – sitio oficial",
+            "url": "https://yuuki.pe/"
+          },
+          {
+            "titulo": "Facebook – Yuuki Perú",
+            "url": "https://www.facebook.com/yuukiperu/"
+          }
+        ],
+        "notas": "La descripción BCP ('cafetería con alma panadera') y la ficha (lucio-caffe-2) parecen copiadas de Lucio Caffè; no hallé ninguna cafetería Yuuki en Lima. Se clasifica como el restaurante asiático Yuuki (Surco/San Isidro)."
+      }
+    }
+  ]
+}

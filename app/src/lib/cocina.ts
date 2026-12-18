@@ -64,6 +64,8 @@ export function resolverEstilos(
   const investigacion = investigadas[clave] ?? null;
   const propia = correcciones[clave];
   if (propia) return { ids: [...propia], origen: 'usuario', investigacion };
+  // No es un restaurante: no se le asigna estilo (ni siquiera por palabras clave).
+  if (investigacion?.esRestaurante === false) return { ids: [], origen: 'investigado', investigacion };
   const validos = investigacion?.estilos.filter((id) => VALIDOS.has(id)) ?? [];
   if (validos.length) return { ids: validos, origen: 'investigado', investigacion };
   return { ids: sugerirEstilos(b), origen: 'sugerido', investigacion };

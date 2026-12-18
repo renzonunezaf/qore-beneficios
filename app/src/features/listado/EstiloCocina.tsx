@@ -4,7 +4,8 @@
  * - sugerido por palabras clave: ✨ discreto,
  * - corregido por el usuario: ✎ discreto.
  */
-import { PenLine, Sparkles } from 'lucide-react';
+import { PenLine, Sparkles, Store } from 'lucide-react';
+import { Insignia } from '@/components/Insignia/Insignia';
 import { ESTILOS_COCINA, TEXTOS_COCINA } from '@/config/cocinas';
 import { TEXTOS_DETALLE } from '@/config/detalle';
 import type { EstiloResuelto } from '@/lib/cocina';
@@ -13,6 +14,14 @@ import estilos from './EstiloCocina.module.css';
 const ETIQUETAS = new Map(ESTILOS_COCINA.map((e) => [e.id, e.etiqueta]));
 
 export function EstiloCocina({ estilo }: { estilo: EstiloResuelto }) {
+  // Error del catálogo detectado por la investigación: se avisa en vez de mostrar un estilo.
+  if (estilo.origen !== 'usuario' && estilo.investigacion?.esRestaurante === false) {
+    return (
+      <Insignia tono="peligro" icono={<Store size={12} aria-hidden />} titulo={estilo.investigacion.descripcionBreve ?? undefined}>
+        {TEXTOS_COCINA.noEsRestaurante}
+      </Insignia>
+    );
+  }
   if (!estilo.ids.length) return null;
   const titulo =
     estilo.origen === 'sugerido'

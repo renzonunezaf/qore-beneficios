@@ -51,10 +51,11 @@ for (const f of readdirSync(dirTrabajo).filter((n) => /^resultado-\d+\.json$/.te
       problemas.push(`${id}: clave desconocida "${r.clave}"`);
       continue;
     }
+    const esRestaurante = r.esRestaurante !== false;
     const estilos = (r.estilos ?? []).filter((e) => estilosValidos.has(e));
     const invalidos = (r.estilos ?? []).filter((e) => !estilosValidos.has(e));
     if (invalidos.length) problemas.push(`${id}: estilos inválidos descartados ${JSON.stringify(invalidos)}`);
-    if (!estilos.length) {
+    if (esRestaurante && !estilos.length) {
       problemas.push(`${id}: sin estilos válidos, no se incluye`);
       continue;
     }
@@ -68,8 +69,36 @@ for (const f of readdirSync(dirTrabajo).filter((n) => /^resultado-\d+\.json$/.te
       descripcionBreve: typeof r.descripcionBreve === 'string' ? r.descripcionBreve.slice(0, 200) : null,
       fuentes: fuentes.slice(0, 3).map((x) => ({ titulo: String(x.titulo ?? new URL(x.url).hostname), url: x.url })),
       notas: typeof r.notas === 'string' && r.notas.trim() ? r.notas.trim() : null,
+      esRestaurante,
     };
+    if (!esRestaurante) restaurantes[unificarClave(r.clave)].estilos = [];
     agregados++;
+  }
+}
+
+/*
+ * Ajustes revisados a mano (data/enriquecido/cocinas/ajustes.json): se aplican al final y
+ * prevalecen sobre la investigación. Forma: { "<clave>": { campos a reemplazar, "motivo": "..." } }.
+ */
+const archivoAjustes = path.join(dirTrabajo, 'ajustes.json');
+if (existsSync(archivoAjustes)) {
+  const ajustes = JSON.parse(readFileSync(archivoAjustes, 'utf8'));
+  for (const [claveCruda, cambios] of Object.entries(ajustes)) {
+    if (claveCruda.startsWith('$')) continue;
+    const clave = unificarClave(claveCruda);
+    const base = restaurantes[clave] ?? {
+      comercio: pendientes.get(claveCruda)?.comercio ?? clave,
+      estilos: [],
+      confianza: 'alta',
+      descripcionBreve: null,
+      fuentes: [],
+      notas: null,
+      esRestaurante: true,
+    };
+    const { motivo, ...resto } = cambios;
+    restaurantes[clave] = { ...base, ...resto, notas: [base.notas, motivo].filter(Boolean).join(' ') || null };
+    if (restaurantes[clave].esRestaurante === false) restaurantes[clave].estilos = [];
+    console.log(`Ajuste aplicado: ${restaurantes[clave].comercio}`);
   }
 }
 

@@ -84,9 +84,13 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
             <Sparkles size={14} aria-label={TEXTOS_COCINA.sugerido} className={estilos.iconoCocina} />
           )}
           {estilo.origen === 'usuario' && <span className={estilos.asignado}>{T.cocina.asignado}:</span>}
-          <span>
-            {estilo.ids.length ? estilo.ids.map((id) => ETIQUETAS.get(id) ?? id).join(' · ') : T.cocina.sinEstilo}
-          </span>
+          {inv?.esRestaurante === false && estilo.origen !== 'usuario' ? (
+            <Insignia tono="peligro">{TEXTOS_COCINA.noEsRestaurante}</Insignia>
+          ) : (
+            <span>
+              {estilo.ids.length ? estilo.ids.map((id) => ETIQUETAS.get(id) ?? id).join(' · ') : T.cocina.sinEstilo}
+            </span>
+          )}
           {inv && inv.confianza !== 'alta' && estilo.origen === 'investigado' && (
             <Insignia tono="sutil">{T.cocina.confianza(inv.confianza)}</Insignia>
           )}
