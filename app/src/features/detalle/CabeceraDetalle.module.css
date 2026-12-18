@@ -1,0 +1,131 @@
+.cabecera {
+  display: grid;
+  gap: var(--e-4);
+}
+
+.barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-3);
+}
+
+.volver,
+.bcp {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+.volver {
+  color: var(--c-texto-2);
+}
+
+.volver:hover {
+  color: var(--c-texto);
+  text-decoration: none;
+}
+
+.portada {
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: var(--sombra-2);
+}
+
+.portada > div[data-variante] {
+  aspect-ratio: 3 / 1;
+  max-height: 300px;
+}
+
+.identidad {
+  display: grid;
+  gap: var(--e-2);
+}
+
+.nombre {
+  font-size: var(--texto-3xl);
+  letter-spacing: -0.025em;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--e-3);
+}
+
+.ciudades {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--c-texto-2);
+  font-size: var(--texto-sm);
+}
+
+.cocina {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+.iconoCocina {
+  color: var(--c-texto-3);
+}
+
+.asignado {
+  color: var(--c-texto-3);
+  font-weight: var(--peso-normal);
+}
+
+.editar {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  color: var(--c-acento);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+}
+
+.editor {
+  display: grid;
+  gap: var(--e-3);
+  padding: var(--e-4);
+  border-radius: var(--r-md);
+  background: var(--c-superficie-2);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.restablecer {
+  justify-self: start;
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--c-acento);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+@media (max-width: 640px) {
+  .portada > div[data-variante] {
+    aspect-ratio: 16 / 8;
+  }
+
+  .nombre {
+    font-size: var(--texto-2xl);
+  }
+}

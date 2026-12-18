@@ -1,0 +1,22 @@
+.valor {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  white-space: nowrap;
+}
+
+.valor[data-estado='true'] {
+  color: var(--c-ahorro);
+}
+
+.valor[data-estado='false'] {
+  color: var(--c-texto-2);
+}
+
+.valor[data-estado='nulo'] {
+  color: var(--c-texto-3);
+  font-style: italic;
+  font-weight: var(--peso-normal);
+}

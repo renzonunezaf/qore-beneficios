@@ -41,7 +41,8 @@ const RE_DIA = new RegExp(NOMBRE, 'g');
 const RE_NEGACION = /\bno (?:es )?valid[oa]\b|\bno aplica\b/;
 const RE_AFIRMA = /valid|dcto|descuento|promocion|aplica/;
 const RE_HORA = /\d{1,2}(?::\d{2})?\s*(?:am|pm|hrs?|horas)\b|a partir de las?\s*\d/;
-const RE_NO_FERIADOS = /no (?:es )?valid[oa][^.]*feriad|feriados? no (?:es |son )?valid/;
+const RE_FECHA_EN_TEXTO = /\d{1,2}[./-]\d{1,2}[./-]\d{2,4}/;
+const RE_NO_FERIADOS =/no (?:es )?valid[oa][^.]*feriad|feriados? no (?:es |son )?valid/;
 
 const indiceDia = (nombre: string) => DIAS_SEMANA.indexOf(nombre as (typeof DIAS_SEMANA)[number]);
 
@@ -130,7 +131,9 @@ export function evaluarDia(b: Beneficio, fecha: FechaISO): EvaluacionDia {
     return { estado: 'excluida', motivos: [TEXTOS_DIA.motivos.diaNoValido(nombreDia)], textos: textosDias };
   }
 
-  const feriados = b.condiciones.filter((c) => RE_NO_FERIADOS.test(normalizar(c)));
+  // Avisos de feriados sin fechas concretas: no se sabe qué días son, hay que revisar.
+  // Si la oración trae fechas, ya están en `fechasExcluidas` y se evaluaron arriba.
+  const feriados = b.condiciones.filter((c) => RE_NO_FERIADOS.test(normalizar(c)) && !RE_FECHA_EN_TEXTO.test(c));
   const motivos = feriados.length ? [TEXTOS_DIA.motivos.feriados] : [];
   const textos = [...textosDias, ...feriados];
 

@@ -1,0 +1,47 @@
+.pagina {
+  display: grid;
+  gap: var(--e-6);
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.columnas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: var(--e-6);
+  align-items: start;
+}
+
+.principal,
+.lateral {
+  display: grid;
+  gap: var(--e-4);
+  min-width: 0;
+}
+
+.sinFicha {
+  display: grid;
+  justify-items: center;
+  gap: var(--e-2);
+  padding: var(--e-8);
+  border-radius: var(--r-lg);
+  border: 1px dashed var(--c-borde-fuerte);
+  color: var(--c-texto-3);
+  font-style: italic;
+  text-align: center;
+}
+
+/* Celular y tablet: una sola columna con las secciones intercaladas por `order`. */
+@media (max-width: 960px) {
+  .columnas {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--e-4);
+  }
+
+  .principal,
+  .lateral {
+    display: contents;
+  }
+}

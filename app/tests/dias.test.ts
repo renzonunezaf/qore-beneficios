@@ -90,6 +90,15 @@ describe('evaluarDia', () => {
     expect(r.textos).toEqual(['Promoción no válida en feriados.']);
   });
 
+  it('aviso de feriados con fechas concretas: se usan las fechas, no se pide revisar', () => {
+    const b = crearBeneficio({
+      condiciones: ['No válido para feriados ni días festivos (08.12.2026 y 25.12.2026).'],
+      restricciones: { fechasExcluidas: ['2026-12-08', '2026-12-25'] },
+    });
+    expect(evaluarDia(b, '2026-12-20').estado).toBe('aplica');
+    expect(evaluarDia(b, '2026-12-25').estado).toBe('excluida');
+  });
+
   it('"incluido feriados" no es una restricción', () => {
     expect(evaluarDia(conDias(['Promoción válida de lunes a domingo incluido feriados.']), DOMINGO).estado).toBe('aplica');
   });

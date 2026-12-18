@@ -1,0 +1,301 @@
+/* Estilos compartidos por el contenido de las secciones de la ficha. */
+
+/* ---- Descuento ---- */
+.cifras {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--e-4);
+}
+
+.cifraPrincipal {
+  font-size: 3rem;
+  font-weight: var(--peso-titulo);
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--c-acento);
+}
+
+.cifraPrincipal:not([data-tipo='porcentaje']) {
+  font-size: var(--texto-2xl);
+  letter-spacing: -0.02em;
+}
+
+.cifraEtiqueta {
+  margin-top: 4px;
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+.cifraTope {
+  text-align: right;
+}
+
+.cifraTope .cifraEtiqueta:first-child {
+  margin-top: 0;
+  font-size: 10px;
+  font-weight: var(--peso-fuerte);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--c-texto-3);
+}
+
+.cifraSecundaria {
+  font-size: var(--texto-2xl);
+  font-weight: var(--peso-titulo);
+  letter-spacing: -0.02em;
+}
+
+.notas {
+  display: grid;
+  gap: var(--e-2);
+  margin-top: var(--e-4);
+  padding-top: var(--e-4);
+  border-top: 1px solid var(--c-borde);
+  font-size: var(--texto-sm);
+}
+
+.notas dt {
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+}
+
+.notas dd {
+  margin: 0;
+  color: var(--c-texto-2);
+}
+
+/* ---- Listas ---- */
+.listaMarcada {
+  display: grid;
+  gap: var(--e-3);
+}
+
+.listaMarcada li {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: var(--e-2);
+  font-size: var(--texto-md);
+  line-height: 1.5;
+}
+
+.listaMarcada svg {
+  margin-top: 3px;
+  color: var(--c-acento);
+}
+
+.oraciones {
+  display: grid;
+  gap: var(--e-2);
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+  line-height: 1.5;
+}
+
+.oraciones a {
+  font-weight: var(--peso-medio);
+}
+
+.cita {
+  font-style: italic;
+}
+
+.numeradas {
+  margin-top: var(--e-3);
+  padding-left: var(--e-5);
+  display: grid;
+  gap: var(--e-2);
+  list-style: decimal;
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+.numeradas li::marker {
+  color: var(--c-texto-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.plegable summary {
+  cursor: pointer;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  color: var(--c-acento);
+}
+
+.plegable[open] summary {
+  margin-bottom: var(--e-2);
+}
+
+/* ---- Restricciones ---- */
+.grupos {
+  display: grid;
+  gap: var(--e-4);
+}
+
+.grupo {
+  display: grid;
+  gap: var(--e-2);
+}
+
+.grupoTitulo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+}
+
+.grupoTitulo svg {
+  color: var(--c-texto-3);
+}
+
+.fechas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.fechas li {
+  padding: 3px 9px;
+  border-radius: var(--r-pill);
+  background: var(--c-peligro-suave);
+  color: var(--c-peligro);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+}
+
+.ausentes {
+  margin-top: var(--e-4);
+  font-size: var(--texto-xs);
+}
+
+/* ---- Filas etiqueta / valor ---- */
+.filas {
+  display: grid;
+  gap: var(--e-3);
+}
+
+.filas > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--e-3);
+  font-size: var(--texto-sm);
+}
+
+.filas dt {
+  color: var(--c-texto-2);
+}
+
+.filas dd {
+  margin: 0;
+  text-align: right;
+  font-weight: var(--peso-medio);
+}
+
+.estadoVigencia {
+  display: block;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  color: var(--c-texto-3);
+}
+
+.estadoVigencia[data-estado='vencido'] {
+  color: var(--c-peligro);
+}
+
+.textoAlerta {
+  color: var(--c-alerta);
+}
+
+/* ---- Día de la salida ---- */
+.dia {
+  display: grid;
+  gap: var(--e-2);
+  margin-top: var(--e-4);
+  padding-top: var(--e-4);
+  border-top: 1px solid var(--c-borde);
+}
+
+.diaEtiqueta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-2);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+.diaEtiqueta input {
+  height: 32px;
+  padding: 0 var(--e-2);
+  border-radius: var(--r-md);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  font-size: var(--texto-sm);
+}
+
+.diaResultado {
+  padding: var(--e-2) var(--e-3);
+  border-radius: var(--r-md);
+  font-size: var(--texto-sm);
+  background: var(--c-superficie-2);
+}
+
+.diaResultado[data-estado='aplica'] {
+  background: var(--c-ahorro-suave);
+  color: var(--c-ahorro);
+}
+
+.diaResultado[data-estado='horario'] {
+  background: var(--c-info-suave);
+  color: var(--c-info);
+}
+
+.diaResultado[data-estado='revisar'] {
+  background: var(--c-alerta-suave);
+  color: var(--c-alerta);
+}
+
+.diaResultado[data-estado='excluida'] {
+  background: var(--c-peligro-suave);
+  color: var(--c-peligro);
+}
+
+.diaResultado[data-estado='noIndica'] {
+  color: var(--c-texto-2);
+}
+
+/* ---- Contacto ---- */
+.telefono {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+}
+
+.whatsapp {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--c-ahorro-suave);
+  color: var(--c-ahorro);
+}
+
+/* ---- Alertas ---- */
+.alertas {
+  display: grid;
+  gap: var(--e-2);
+}
+
+.alertas li {
+  padding: var(--e-2) var(--e-3);
+  border-radius: var(--r-md);
+  border: 1px solid var(--c-alerta-borde);
+  background: var(--c-alerta-suave);
+  font-size: var(--texto-sm);
+}

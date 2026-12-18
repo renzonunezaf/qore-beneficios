@@ -15,7 +15,39 @@
 
 /* La portada ocupa todo el ancho, sin el relleno de la tarjeta. */
 .tarjeta {
+  position: relative;
   overflow: hidden;
+}
+
+/* Enlace estirado: el área del enlace cubre toda la tarjeta. */
+.enlace {
+  color: inherit;
+  text-decoration: none;
+}
+
+.enlace::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.enlace:focus-visible {
+  box-shadow: none;
+}
+
+.tarjeta:has(.enlace:focus-visible) {
+  box-shadow: var(--anillo-foco);
+}
+
+.tarjeta:hover .enlace {
+  color: var(--c-acento);
+}
+
+/* Los títulos emergentes de las insignias siguen accesibles sobre el enlace. */
+.insignias {
+  position: relative;
+  z-index: 2;
 }
 
 .tarjeta > :first-child {

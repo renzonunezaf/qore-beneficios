@@ -105,6 +105,11 @@
 
 .nombre {
   font-weight: var(--peso-fuerte);
+  color: var(--c-texto);
+}
+
+.nombre:hover {
+  color: var(--c-acento);
 }
 
 .ciudades {

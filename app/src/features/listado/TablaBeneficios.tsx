@@ -3,6 +3,8 @@
  * Los encabezados de las columnas ordenables cambian el orden del listado.
  */
 import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
+import { Link } from 'react-router';
+import { rutaDetalle } from '@/config/rutas';
 import { OPCIONES_ORDEN } from '@/config/filtros';
 import { SIN_DATO } from '@/config/textos';
 import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
@@ -67,7 +69,9 @@ export function TablaBeneficios({ items, orden, ordenar, conDia }: Props) {
                   <div className={estilos.comercio}>
                     <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="miniatura" />
                     <div className={estilos.identidad}>
-                      <span className={estilos.nombre}>{b.comercio}</span>
+                      <Link to={rutaDetalle(b.id)} className={estilos.nombre}>
+                        {b.comercio}
+                      </Link>
                       <span className={estilos.ciudades}>{b.ciudades.join(', ')}</span>
                       <EstiloCocina estilo={item.estilo} />
                     </div>

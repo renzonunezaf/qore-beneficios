@@ -7,6 +7,10 @@ export const RUTAS = {
   resumen: '/resumen',
 } as const;
 
+/** Patrón de la ruta de detalle y función para armarla. */
+export const RUTA_DETALLE = '/beneficio/:id';
+export const rutaDetalle = (id: string): string => `/beneficio/${encodeURIComponent(id)}`;
+
 export type ClaveNavegacion = keyof typeof RUTAS;
 
 /** Pestañas de la navegación, en orden. */

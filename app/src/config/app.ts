@@ -14,6 +14,8 @@ export const REGION = {
   moneda: 'PEN',
   /** Zona horaria con la que se calcula "hoy" para la vigencia. */
   zonaHoraria: 'America/Lima',
+  /** Ciudad que se usa por defecto para buscar locales en Google Maps (si el beneficio aplica en ella). */
+  ciudadPreferida: 'Lima',
 } as const;
 
 /** Niveles Qore que el usuario puede elegir en el selector. */

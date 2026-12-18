@@ -1,0 +1,98 @@
+/**
+ * Cabecera de la ficha: volver, imagen, nombre, ciudades, estilo de cocina (editable)
+ * y enlace a la ficha original del BCP.
+ */
+import { useState } from 'react';
+import { ArrowLeft, BadgeCheck, ExternalLink, MapPin, Pencil, Sparkles } from 'lucide-react';
+import { Link } from 'react-router';
+import { ESTILOS_COCINA, TEXTOS_COCINA } from '@/config/cocinas';
+import { TEXTOS_DETALLE as T } from '@/config/detalle';
+import { RUTAS } from '@/config/rutas';
+import { Chip } from '@/components/Chip/Chip';
+import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
+import { Insignia } from '@/components/Insignia/Insignia';
+import { busquedaRecordada } from '@/hooks/useFiltros';
+import type { EstiloResuelto } from '@/lib/cocina';
+import type { Beneficio } from '@/types/beneficio';
+import estilos from './CabeceraDetalle.module.css';
+
+interface Props {
+  beneficio: Beneficio;
+  estilo: EstiloResuelto;
+  corregirEstilo: (ids: string[] | null) => void;
+}
+
+const ETIQUETAS = new Map(ESTILOS_COCINA.map((e) => [e.id, e.etiqueta]));
+
+export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props) {
+  const [editando, setEditando] = useState(false);
+
+  const alternar = (id: string) =>
+    corregirEstilo(estilo.ids.includes(id) ? estilo.ids.filter((x) => x !== id) : [...estilo.ids, id]);
+
+  return (
+    <header className={estilos.cabecera}>
+      <nav className={estilos.barra}>
+        <Link to={{ pathname: RUTAS.beneficios, search: busquedaRecordada() }} className={estilos.volver}>
+          <ArrowLeft size={16} aria-hidden />
+          {T.volver}
+        </Link>
+        <a href={b.urlFicha} target="_blank" rel="noreferrer" className={estilos.bcp}>
+          {T.verEnBcp}
+          <ExternalLink size={14} aria-hidden />
+        </a>
+      </nav>
+
+      <div className={estilos.portada}>
+        <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" />
+      </div>
+
+      <div className={estilos.identidad}>
+        <h1 className={estilos.nombre}>{b.comercio}</h1>
+        <p className={estilos.meta}>
+          <span className={estilos.ciudades}>
+            <MapPin size={14} aria-hidden />
+            {b.ciudades.join(' · ')}
+          </span>
+          {b.exclusividad.cuentaSueldo && (
+            <Insignia tono="info" icono={<BadgeCheck size={12} aria-hidden />}>
+              Exclusivo Cuenta Sueldo
+            </Insignia>
+          )}
+        </p>
+
+        <div className={estilos.cocina}>
+          {estilo.sugerido ? (
+            <Sparkles size={14} aria-label={TEXTOS_COCINA.sugerido} className={estilos.iconoCocina} />
+          ) : (
+            <span className={estilos.asignado}>{T.cocina.asignado}:</span>
+          )}
+          <span>
+            {estilo.ids.length ? estilo.ids.map((id) => ETIQUETAS.get(id) ?? id).join(' · ') : T.cocina.sinEstilo}
+          </span>
+          <button type="button" className={estilos.editar} onClick={() => setEditando(!editando)} aria-expanded={editando}>
+            <Pencil size={12} aria-hidden />
+            {editando ? T.cocina.listo : T.cocina.editar}
+          </button>
+        </div>
+
+        {editando && (
+          <div className={estilos.editor}>
+            <div className={estilos.chips}>
+              {ESTILOS_COCINA.map((e) => (
+                <Chip key={e.id} activo={estilo.ids.includes(e.id)} alCambiar={() => alternar(e.id)}>
+                  {e.etiqueta}
+                </Chip>
+              ))}
+            </div>
+            {!estilo.sugerido && (
+              <button type="button" className={estilos.restablecer} onClick={() => corregirEstilo(null)}>
+                {T.cocina.restablecer}
+              </button>
+            )}
+          </div>
+        )}
+      </div>
+    </header>
+  );
+}

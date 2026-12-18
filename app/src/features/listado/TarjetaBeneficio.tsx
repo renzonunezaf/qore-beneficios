@@ -3,6 +3,8 @@
  * Jerarquía: comercio → descuento y tope → modalidad y estilo → vencimiento y avisos.
  */
 import { BadgeCheck, MapPin } from 'lucide-react';
+import { Link } from 'react-router';
+import { rutaDetalle } from '@/config/rutas';
 import { SIN_DATO } from '@/config/textos';
 import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
 import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorModalidad';
@@ -30,7 +32,12 @@ export function TarjetaBeneficio({ item }: { item: ItemListado }) {
       <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" />
       <header className={estilos.cabecera}>
         <div className={estilos.identidad}>
-          <h3 className={estilos.comercio}>{b.comercio}</h3>
+          <h3 className={estilos.comercio}>
+            {/* Enlace "estirado": toda la tarjeta lleva al detalle (ver CSS). */}
+            <Link to={rutaDetalle(b.id)} className={estilos.enlace}>
+              {b.comercio}
+            </Link>
+          </h3>
           <p className={estilos.ciudades}>
             <MapPin size={12} aria-hidden />
             <span>

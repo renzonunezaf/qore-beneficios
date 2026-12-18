@@ -5,7 +5,8 @@
 import { createBrowserRouter, Navigate, RouterProvider } from 'react-router';
 import { ErrorDatos } from '@/components/ErrorDatos/ErrorDatos';
 import { Layout } from '@/components/Layout/Layout';
-import { RUTAS } from '@/config/rutas';
+import { RUTA_DETALLE, RUTAS } from '@/config/rutas';
+import { PaginaDetalle } from '@/features/detalle/PaginaDetalle';
 import { PanelEstadoDatos } from '@/features/estado-datos/PanelEstadoDatos';
 import { PaginaBeneficios } from '@/features/listado/PaginaBeneficios';
 import { useTema } from '@/hooks/useTema';
@@ -24,6 +25,7 @@ const enrutador = CARGA.ok
               />
             ),
           },
+          { path: RUTA_DETALLE, element: <PaginaDetalle /> },
           { path: RUTAS.resumen, element: <PanelEstadoDatos dataset={CARGA.dataset} /> },
           { path: '*', element: <Navigate to={RUTAS.beneficios} replace /> },
         ],
