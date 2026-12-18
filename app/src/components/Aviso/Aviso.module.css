@@ -8,13 +8,14 @@
   font-size: var(--texto-sm);
 }
 
+/* Tinte del tono sobre la base de vidrio (oscura en el tema oscuro), para no aclarar el fondo. */
 .aviso[data-tono='info'] {
-  background: var(--c-info-suave);
+  background: linear-gradient(var(--c-info-suave), var(--c-info-suave)), var(--c-superficie);
   border-color: color-mix(in srgb, var(--c-info) 25%, transparent);
 }
 
 .aviso[data-tono='alerta'] {
-  background: var(--c-alerta-suave);
+  background: linear-gradient(var(--c-alerta-suave), var(--c-alerta-suave)), var(--c-superficie);
   border-color: var(--c-alerta-borde);
 }
 

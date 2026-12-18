@@ -22,8 +22,15 @@ const archivoDatos = path.join(dirDatos, config.datos.archivo);
 const archivoCocinas = path.resolve(raizApp, config.enriquecido.directorio, config.enriquecido.cocinas);
 const dirTrabajo = path.resolve(raizApp, config.enriquecido.directorio, config.enriquecido.trabajoCocinas);
 
+/** Igual que claveRestaurante en src/lib/cocina.ts (sin tildes, minúsculas, apóstrofos unificados). */
 const normalizar = (t) =>
-  t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  t
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/[´’‘`]/g, "'");
 
 /** Estilos válidos leídos de la configuración de la app (id, etiqueta y descripción). */
 function leerEstilos() {

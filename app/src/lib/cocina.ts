@@ -27,8 +27,11 @@ export interface EstiloResuelto {
   investigacion: CocinaInvestigada | null;
 }
 
-/** Clave estable de un restaurante para guardar correcciones e investigación. */
-export const claveRestaurante = (b: Beneficio): string => normalizar(b.comercio);
+/**
+ * Clave estable de un restaurante para guardar correcciones e investigación.
+ * Unifica las variantes de apóstrofo (d' / d´ / d’), que el BCP escribe de distintas formas.
+ */
+export const claveRestaurante = (b: Beneficio): string => normalizar(b.comercio).replace(/[´’‘`]/g, "'");
 
 const escapar = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const VALIDOS = new Set(ESTILOS_COCINA.map((e) => e.id));

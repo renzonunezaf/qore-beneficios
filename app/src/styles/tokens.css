@@ -131,13 +131,16 @@
 /* ---- Tema oscuro (Qore) ---- */
 :root[data-tema='oscuro'] {
   --c-fondo: #18191b;
-  /* Vidrio de las tarjetas de Qore: blanco al 10 %; chips al 20 %. */
-  --c-superficie: rgb(255 255 255 / 0.1);
-  --c-superficie-2: rgb(255 255 255 / 0.12);
-  --c-superficie-3: rgb(255 255 255 / 0.2);
-  --c-superficie-solida: #232428;
-  --c-borde: rgb(255 255 255 / 0.1);
-  --c-borde-fuerte: rgb(255 255 255 / 0.22);
+  /*
+   * Vidrio OSCURO para contenedores y tarjetas: en superficies grandes el blanco al 10 %
+   * de Qore aclara toda la pantalla. El blanco tenue queda para bloques internos y chips.
+   */
+  --c-superficie: rgb(14 15 18 / 0.66);
+  --c-superficie-2: rgb(255 255 255 / 0.06);
+  --c-superficie-3: rgb(255 255 255 / 0.13);
+  --c-superficie-solida: #1c1d21;
+  --c-borde: rgb(255 255 255 / 0.09);
+  --c-borde-fuerte: rgb(255 255 255 / 0.2);
   --c-texto: #ffffff;
   --c-texto-2: #c1c2c8;
   --c-texto-3: #8e9099;

@@ -20,6 +20,9 @@ const dirTrabajo = path.join(dirEnriquecido, config.enriquecido.trabajoCocinas);
 
 const CONFIANZAS = new Set(['alta', 'media', 'baja']);
 
+/** Unifica apóstrofos como claveRestaurante (src/lib/cocina.ts); une variantes del mismo comercio. */
+const unificarClave = (clave) => clave.replace(/[´’‘`]/g, "'");
+
 const fuenteConfig = readFileSync(path.join(raizApp, 'src/config/cocinas.ts'), 'utf8');
 const estilosValidos = new Set([...fuenteConfig.matchAll(/id: '([^']+)',\s*etiqueta:/g)].map((m) => m[1]));
 
@@ -58,7 +61,7 @@ for (const f of readdirSync(dirTrabajo).filter((n) => /^resultado-\d+\.json$/.te
     if (!CONFIANZAS.has(r.confianza)) problemas.push(`${id}: confianza inválida "${r.confianza}" (se usa "baja")`);
     const fuentes = (r.fuentes ?? []).filter((x) => typeof x?.url === 'string' && /^https?:\/\//.test(x.url));
     if (!fuentes.length) problemas.push(`${id}: sin fuentes con URL`);
-    restaurantes[r.clave] = {
+    restaurantes[unificarClave(r.clave)] = {
       comercio: pendientes.get(r.clave).comercio,
       estilos: [...new Set(estilos)].slice(0, 3),
       confianza: CONFIANZAS.has(r.confianza) ? r.confianza : 'baja',
@@ -70,7 +73,7 @@ for (const f of readdirSync(dirTrabajo).filter((n) => /^resultado-\d+\.json$/.te
   }
 }
 
-const faltantes = [...pendientes.keys()].filter((k) => !restaurantes[k]);
+const faltantes = [...pendientes.keys()].filter((k) => !restaurantes[unificarClave(k)]);
 const salida = {
   generadoEn: new Date().toISOString(),
   metodo: 'Investigación en internet (sitio oficial, redes, Google Maps, TripAdvisor, delivery, prensa) por agentes de IA; revisable por el usuario.',
