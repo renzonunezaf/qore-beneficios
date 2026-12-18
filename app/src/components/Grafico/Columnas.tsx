@@ -23,7 +23,7 @@ export function Columnas({ datos, textoValor, titulo }: Props) {
 
   return (
     <ul className={estilos.columnas} aria-label={titulo} style={{ ['--cantidad' as string]: datos.length }}>
-      {datos.map((d) => {
+      {datos.map((d, i) => {
         // Proporcional a la altura del área de trazado (--alto-trazado en el CSS).
         const alto = `calc(var(--alto-trazado) * ${d.valor / maximo})`;
         const contenido = (
@@ -51,9 +51,9 @@ export function Columnas({ datos, textoValor, titulo }: Props) {
           className: estilos.celdaColumna,
         };
         return (
-          <li key={d.clave}>
+          <li key={d.clave} style={{ ['--i' as string]: i }}>
             {d.enlace && d.valor > 0 ? (
-              <Link to={d.enlace} {...eventos}>
+              <Link to={d.enlace} viewTransition {...eventos}>
                 {contenido}
               </Link>
             ) : (

@@ -91,7 +91,7 @@ export function TablaBeneficios({ items, orden, ordenar, conDia, conAhorro, comp
                   <div className={estilos.comercio}>
                     <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="miniatura" />
                     <div className={estilos.identidad}>
-                      <Link to={rutaDetalle(b.id)} className={estilos.nombre}>
+                      <Link to={rutaDetalle(b.id)} className={estilos.nombre} viewTransition>
                         {b.comercio}
                       </Link>
                       <span className={estilos.ciudades}>{b.ciudades.join(', ')}</span>

@@ -5,8 +5,9 @@
   height: 32px;
   padding: 0 var(--e-3);
   border-radius: var(--r-pill);
-  border: 1px solid var(--c-borde);
-  background: var(--c-superficie);
+  /* Chip de vidrio, como los de Qore. */
+  border: 1px solid transparent;
+  background: var(--c-superficie-2);
   color: var(--c-texto-2);
   font-size: var(--texto-sm);
   font-weight: var(--peso-medio);
@@ -14,12 +15,17 @@
   transition:
     background-color var(--t-rapida),
     border-color var(--t-rapida),
-    color var(--t-rapida);
+    color var(--t-rapida),
+    transform var(--t-resorte);
 }
 
 .chip:hover:not(:disabled) {
-  border-color: var(--c-borde-fuerte);
+  background: var(--c-superficie-3);
   color: var(--c-texto);
+}
+
+.chip:active:not(:disabled) {
+  transform: scale(0.96);
 }
 
 .chip[aria-pressed='true'] {

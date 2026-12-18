@@ -3,7 +3,7 @@
  * Jerarquía: comercio → descuento y tope → modalidad y estilo → vencimiento y avisos.
  */
 import { BadgeCheck, MapPin } from 'lucide-react';
-import { Link } from 'react-router';
+import { Link, useViewTransitionState } from 'react-router';
 import { rutaDetalle } from '@/config/rutas';
 import { SIN_DATO } from '@/config/textos';
 import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
@@ -40,11 +40,31 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
   const { visibles, resto } = ciudadesCortas(b, MAX_CIUDADES);
   // Uso único ya usado: la tarjeta se atenúa (sigue visible y se puede desmarcar).
   const agotado = marcas.estado(b) === 'agotado';
+  const destino = rutaDetalle(b.id);
+  // Solo durante la transición hacia su ficha, la foto toma el nombre compartido "portada".
+  const transicionando = useViewTransitionState(destino);
+
+  /** Brillo que sigue al puntero sobre la tarjeta (variables CSS --x / --y). */
+  const seguirPuntero = (e: React.PointerEvent<HTMLElement>) => {
+    const r = e.currentTarget.getBoundingClientRect();
+    e.currentTarget.style.setProperty('--x', `${e.clientX - r.left}px`);
+    e.currentTarget.style.setProperty('--y', `${e.clientY - r.top}px`);
+  };
 
   return (
-    <article className={estilos.tarjeta} data-comparando={comparar.seleccionado(b.id)} data-agotado={agotado}>
+    <article
+      className={estilos.tarjeta}
+      data-comparando={comparar.seleccionado(b.id)}
+      data-agotado={agotado}
+      onPointerMove={seguirPuntero}
+    >
       <div className={estilos.portada}>
-        <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" />
+        <ImagenComercio
+          url={b.urlImagen}
+          nombre={b.comercio}
+          variante="portada"
+          nombreTransicion={transicionando ? 'portada' : undefined}
+        />
         {agotado && <span className={estilos.sello}>{TEXTOS_MARCAS.yaUsado}</span>}
       </div>
       <div className={estilos.marcas}>
@@ -57,7 +77,7 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
         <div className={estilos.identidad}>
           <h3 className={estilos.comercio}>
             {/* Enlace "estirado": toda la tarjeta lleva al detalle (ver CSS). */}
-            <Link to={rutaDetalle(b.id)} className={estilos.enlace}>
+            <Link to={destino} className={estilos.enlace} viewTransition>
               {b.comercio}
             </Link>
           </h3>

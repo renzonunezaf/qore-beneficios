@@ -35,7 +35,7 @@
 }
 
 .opcion[aria-checked='true'] {
-  background: var(--c-superficie);
+  background: var(--c-superficie-3);
   color: var(--c-texto);
   box-shadow: var(--sombra-1);
 }

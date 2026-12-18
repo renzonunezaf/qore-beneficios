@@ -43,7 +43,7 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
   return (
     <header className={estilos.cabecera}>
       <nav className={estilos.barra}>
-        <Link to={{ pathname: RUTAS.beneficios, search: busquedaRecordada() }} className={estilos.volver}>
+        <Link to={{ pathname: RUTAS.beneficios, search: busquedaRecordada() }} className={estilos.volver} viewTransition>
           <ArrowLeft size={16} aria-hidden />
           {T.volver}
         </Link>
@@ -60,7 +60,8 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
       </nav>
 
       <div className={estilos.portada}>
-        <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" />
+        {/* Nombre compartido con la foto de la tarjeta: la imagen "vuela" al abrir la ficha. */}
+        <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" nombreTransicion="portada" />
       </div>
 
       <div className={estilos.identidad}>

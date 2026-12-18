@@ -34,7 +34,7 @@ export function BandejaComparar() {
         {T.limpiar}
       </button>
       {listo ? (
-        <Link to={RUTAS.comparar} className={estilos.ir}>
+        <Link to={RUTAS.comparar} className={estilos.ir} viewTransition>
           {T.irAComparar} <span className="num">({elegidos.length})</span>
           <ArrowRight size={15} aria-hidden />
         </Link>

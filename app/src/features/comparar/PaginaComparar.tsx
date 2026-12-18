@@ -206,7 +206,7 @@ export function PaginaComparar() {
                     <button type="button" className={estilos.quitar} onClick={() => quitar(b.id)} aria-label={`${T.quitar}: ${b.comercio}`}>
                       <X size={14} aria-hidden />
                     </button>
-                    <Link to={rutaDetalle(b.id)} className={estilos.nombre}>
+                    <Link to={rutaDetalle(b.id)} className={estilos.nombre} viewTransition>
                       {b.comercio}
                     </Link>
                   </div>

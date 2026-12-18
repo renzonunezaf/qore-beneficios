@@ -31,6 +31,7 @@ export function Navegacion({ variante }: Props) {
           <li key={clave}>
             <NavLink
               to={destino}
+              viewTransition
               end
               className={({ isActive }) => `${estilos.enlace} ${isActive ? estilos.activo : ''}`}
             >

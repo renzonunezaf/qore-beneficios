@@ -26,7 +26,7 @@ export function BarrasHorizontales({ datos, textoValor, titulo }: Props) {
 
   return (
     <ul className={estilos.barras} aria-label={titulo}>
-      {datos.map((d) => {
+      {datos.map((d, i) => {
         const ancho = `${(d.valor / maximo) * 100}%`;
         const contenido = (
           <>
@@ -53,9 +53,9 @@ export function BarrasHorizontales({ datos, textoValor, titulo }: Props) {
           className: estilos.filaBarra,
         };
         return (
-          <li key={d.clave}>
+          <li key={d.clave} style={{ ['--i' as string]: i }}>
             {d.enlace ? (
-              <Link to={d.enlace} {...eventos}>
+              <Link to={d.enlace} viewTransition {...eventos}>
                 {contenido}
               </Link>
             ) : (

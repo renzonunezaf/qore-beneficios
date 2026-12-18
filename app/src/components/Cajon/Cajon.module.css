@@ -7,7 +7,7 @@
   height: 100dvh;
   max-height: 100dvh;
   border: 0;
-  background: var(--c-superficie);
+  background: var(--c-superficie-solida);
   color: var(--c-texto);
   box-shadow: var(--sombra-3);
 }
@@ -64,7 +64,7 @@
 .pie {
   padding: var(--e-3) var(--e-5) calc(var(--e-3) + env(safe-area-inset-bottom));
   border-top: 1px solid var(--c-borde);
-  background: var(--c-superficie);
+  background: var(--c-superficie-solida);
 }
 
 /* Celular: hoja inferior */

@@ -20,7 +20,7 @@ interface Props {
 
 export function Seccion({ titulo, Icono, orden, ayuda, destacada, accion, children }: Props) {
   return (
-    <section className={estilos.seccion} data-destacada={destacada} style={{ order: orden }}>
+    <section className={`${estilos.seccion} aparece`} data-destacada={destacada} style={{ order: orden }}>
       <header className={estilos.cabecera}>
         <h2 className={estilos.titulo}>
           <Icono size={18} aria-hidden />

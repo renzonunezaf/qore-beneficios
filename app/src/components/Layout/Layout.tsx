@@ -4,6 +4,7 @@
 import { Outlet } from 'react-router';
 import { AvisoRenovacion } from '@/components/AvisoRenovacion/AvisoRenovacion';
 import { Encabezado } from '@/components/Encabezado/Encabezado';
+import { FondoAnimado } from '@/components/FondoAnimado/FondoAnimado';
 import { CARGA } from '@/lib/datos';
 import { Navegacion } from '@/components/Navegacion/Navegacion';
 import { SelectorNivel } from '@/components/SelectorNivel/SelectorNivel';
@@ -18,6 +19,7 @@ export function Layout() {
 
   return (
     <>
+      <FondoAnimado />
       <Encabezado
         navegacion={<Navegacion variante="superior" />}
         acciones={

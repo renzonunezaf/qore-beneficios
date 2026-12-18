@@ -10,7 +10,7 @@
   padding: var(--e-2) var(--e-2) var(--e-2) var(--e-3);
   border-radius: var(--r-pill);
   border: 1px solid var(--c-borde);
-  background: color-mix(in srgb, var(--c-superficie) 94%, transparent);
+  background: color-mix(in srgb, var(--c-superficie-solida) 88%, transparent);
   backdrop-filter: saturate(160%) blur(12px);
   box-shadow: var(--sombra-3);
   animation: subir var(--t-media);
@@ -33,7 +33,7 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: 2px solid var(--c-superficie);
+  border: 2px solid var(--c-superficie-solida);
 }
 
 .quitar {
@@ -48,7 +48,7 @@
   border: 0;
   border-radius: 50%;
   background: var(--c-texto);
-  color: var(--c-superficie);
+  color: var(--c-superficie-solida);
   opacity: 0;
   transition: opacity var(--t-rapida);
 }
@@ -84,7 +84,7 @@
   height: 36px;
   padding: 0 var(--e-4);
   border-radius: var(--r-pill);
-  background: var(--c-acento);
+  background: var(--c-boton);
   color: var(--c-acento-texto);
   font-size: var(--texto-sm);
   font-weight: var(--peso-fuerte);
@@ -93,7 +93,7 @@
 
 .ir:hover {
   text-decoration: none;
-  background: var(--c-acento-hover);
+  background: var(--c-boton-hover);
 }
 
 .ir[aria-disabled] {

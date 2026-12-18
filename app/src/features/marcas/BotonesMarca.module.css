@@ -38,6 +38,25 @@
   border-color: color-mix(in srgb, var(--c-favorito) 40%, var(--c-borde));
 }
 
+/* "Latido" del corazón y del check al marcarlos. */
+@media (prefers-reduced-motion: no-preference) {
+  .boton[aria-pressed='true'] svg {
+    animation: latido 480ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+}
+
+@keyframes latido {
+  0% {
+    transform: scale(0.6);
+  }
+  45% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
 .boton[data-tipo='usado'][aria-pressed='true'] {
   color: var(--c-ahorro);
   border-color: color-mix(in srgb, var(--c-ahorro) 40%, var(--c-borde));
@@ -45,7 +64,7 @@
 
 /* Sobre la foto de la tarjeta: fondo translúcido. */
 .grupo[data-variante='flotante'] .boton {
-  background: color-mix(in srgb, var(--c-superficie) 88%, transparent);
+  background: color-mix(in srgb, var(--c-superficie-solida) 80%, transparent);
   backdrop-filter: blur(6px);
   box-shadow: var(--sombra-1);
 }

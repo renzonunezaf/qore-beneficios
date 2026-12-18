@@ -13,6 +13,7 @@ import { RUTAS, rutaDetalle } from '@/config/rutas';
 import { TIPOS_DESCUENTO } from '@/config/textos';
 import { BarrasHorizontales } from '@/components/Grafico/BarrasHorizontales';
 import { Columnas } from '@/components/Grafico/Columnas';
+import { NumeroAnimado } from '@/components/NumeroAnimado/NumeroAnimado';
 import { TablaDatos } from '@/components/Grafico/TablaDatos';
 import type { Dato } from '@/components/Grafico/tipos';
 import { Segmentado } from '@/components/Segmentado/Segmentado';
@@ -45,7 +46,7 @@ const ETIQUETA_COCINA = new Map<string, string>([
 
 function Tarjeta({ titulo, ayuda, children, ancha }: { titulo: string; ayuda?: string; children: React.ReactNode; ancha?: boolean }) {
   return (
-    <section className={estilos.tarjeta} data-ancha={ancha}>
+    <section className={`${estilos.tarjeta} aparece`} data-ancha={ancha}>
       <header className={estilos.cabeceraTarjeta}>
         <h2>{titulo}</h2>
         {ayuda && <p>{ayuda}</p>}
@@ -107,12 +108,12 @@ export function PaginaResumen({ dataset }: { dataset: DatasetBeneficios }) {
   const totalProximos = vencimientos.reduce((s, g) => s + g.beneficios.length, 0);
   const conAlertas = lista.filter((b) => b.alertas.length > 0).length;
 
-  const kpis = [
-    { etiqueta: T.kpis.beneficios, valor: formatearNumero(lista.length) },
-    { etiqueta: T.kpis.maximo, valor: maximo === null ? '—' : formatearPorcentaje(maximo) },
-    { etiqueta: T.kpis.mediana, valor: tipico === null ? '—' : formatearPorcentaje(tipico) },
-    { etiqueta: T.kpis.proximos(UMBRALES.diasProximoAVencer), valor: formatearNumero(totalProximos) },
-    { etiqueta: T.kpis.conAlertas, valor: formatearNumero(conAlertas) },
+  const kpis: Array<{ etiqueta: string; valor: number | null; formato: (n: number) => string }> = [
+    { etiqueta: T.kpis.beneficios, valor: lista.length, formato: formatearNumero },
+    { etiqueta: T.kpis.maximo, valor: maximo, formato: formatearPorcentaje },
+    { etiqueta: T.kpis.mediana, valor: tipico, formato: formatearPorcentaje },
+    { etiqueta: T.kpis.proximos(UMBRALES.diasProximoAVencer), valor: totalProximos, formato: formatearNumero },
+    { etiqueta: T.kpis.conAlertas, valor: conAlertas, formato: formatearNumero },
   ];
 
   const nombreNivel = nivel === null ? T.todosLosNiveles : T.nivel(nivel);
@@ -132,9 +133,11 @@ export function PaginaResumen({ dataset }: { dataset: DatasetBeneficios }) {
       </header>
 
       <ul className={estilos.kpis}>
-        {kpis.map((k) => (
-          <li key={k.etiqueta} className={estilos.kpi}>
-            <span className={estilos.kpiValor}>{k.valor}</span>
+        {kpis.map((k, i) => (
+          <li key={k.etiqueta} className={`${estilos.kpi} aparece`} style={{ ['--i' as string]: i }}>
+            <span className={estilos.kpiValor}>
+              {k.valor === null ? '—' : <NumeroAnimado valor={k.valor} formato={k.formato} />}
+            </span>
             <span className={estilos.kpiEtiqueta}>{k.etiqueta}</span>
           </li>
         ))}
@@ -184,7 +187,9 @@ export function PaginaResumen({ dataset }: { dataset: DatasetBeneficios }) {
                       {g.comercios.slice(0, MAX_NOMBRES_POR_FECHA).map((c, i) => (
                         <span key={c.primero.id}>
                           {i > 0 && ', '}
-                          <Link to={rutaDetalle(c.primero.id)}>{c.nombre}</Link>
+                          <Link to={rutaDetalle(c.primero.id)} viewTransition>
+                            {c.nombre}
+                          </Link>
                           {c.cantidad > 1 && <span className="num"> ({c.cantidad})</span>}
                         </span>
                       ))}

@@ -1,14 +1,19 @@
 /*
- * Tokens de diseño: colores, tipografía, espacios, radios y sombras.
+ * Tokens de diseño: colores, tipografía, espacios, radios, sombras y movimiento.
  * Todos los componentes usan estas variables; no hay colores fijos en otros archivos.
  *
- * Tema: <html data-tema="claro|oscuro">. El hook useTema resuelve la opción "Sistema"
- * y siempre deja uno de los dos valores.
+ * Estética basada en el sitio de Qore del BCP (valores medidos en su hoja de estilos):
+ * fondo #18191B con manchas difuminadas azul #002A8D, morado #684795, coral #FF623F y
+ * lavanda #B59CE2; tipografía Montserrat; tarjetas de vidrio (blanco al 10 %, radio 16 px);
+ * chips de vidrio (blanco al 20 %, radio 25 px); botones coral en píldora.
+ *
+ * Tema: <html data-tema="claro|oscuro">. El oscuro es el principal (como Qore);
+ * el claro deriva de los mismos tonos.
  */
 
 :root {
   /* Tipografía */
-  --fuente: 'Inter Variable', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --fuente: 'Montserrat Variable', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
   --texto-xs: 0.75rem;
   --texto-sm: 0.8125rem;
   --texto-md: 0.9375rem;
@@ -16,10 +21,10 @@
   --texto-xl: 1.25rem;
   --texto-2xl: 1.625rem;
   --texto-3xl: 2.125rem;
-  --peso-normal: 420;
-  --peso-medio: 520;
-  --peso-fuerte: 640;
-  --peso-titulo: 700;
+  --peso-normal: 400;
+  --peso-medio: 500;
+  --peso-fuerte: 600;
+  --peso-titulo: 600;
 
   /* Espacios (escala de 4 px) */
   --e-1: 0.25rem;
@@ -32,133 +37,155 @@
   --e-10: 2.5rem;
   --e-12: 3rem;
 
-  /* Radios */
-  --r-sm: 6px;
-  --r-md: 10px;
-  --r-lg: 14px;
-  --r-xl: 20px;
+  /* Radios (tarjeta 16 y chip 25 como en Qore) */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
   --r-pill: 999px;
 
   /* Medidas de layout */
   --ancho-max: 1320px;
-  --alto-encabezado: 64px;
+  --alto-encabezado: 68px;
   --ancho-filtros: 288px;
 
   /* Movimiento */
-  --t-rapida: 120ms ease;
-  --t-media: 200ms ease;
+  --t-rapida: 140ms cubic-bezier(0.2, 0, 0, 1);
+  --t-media: 260ms cubic-bezier(0.2, 0, 0, 1);
+  --t-lenta: 520ms cubic-bezier(0.2, 0, 0, 1);
+  /* Curva con leve rebote para micro‑interacciones. */
+  --t-resorte: 420ms cubic-bezier(0.34, 1.56, 0.64, 1);
 
-  /* ---- Tema claro (por defecto) ---- */
-  --c-fondo: #f5f6f8;
-  --c-superficie: #ffffff;
-  --c-superficie-2: #f0f2f5;
-  --c-superficie-3: #e8ebf0;
-  --c-borde: #e3e6eb;
-  --c-borde-fuerte: #cdd2da;
-  --c-texto: #131924;
-  --c-texto-2: #4a5464;
-  --c-texto-3: #7c8595;
+  /* Desenfoque de los paneles de vidrio */
+  --desenfoque: saturate(160%) blur(18px);
 
-  --c-acento: #4547d9;
-  --c-acento-hover: #3739c4;
-  --c-acento-suave: #eeeefe;
+  /* ---- Tema claro ---- */
+  --c-fondo: #f4f2f1;
+  --c-superficie: rgb(255 255 255 / 0.72);
+  --c-superficie-2: rgb(24 25 27 / 0.05);
+  --c-superficie-3: rgb(24 25 27 / 0.09);
+  --c-superficie-solida: #ffffff;
+  --c-borde: rgb(24 25 27 / 0.08);
+  --c-borde-fuerte: rgb(24 25 27 / 0.18);
+  --c-texto: #18191b;
+  --c-texto-2: #4a4c55;
+  --c-texto-3: #6b6d76;
+
+  --c-acento: #c93f22;
+  --c-acento-hover: #b23519;
+  --c-acento-suave: rgb(255 98 63 / 0.12);
   --c-acento-texto: #ffffff;
+  /* Relleno de botones: coral apenas más oscuro para que el texto blanco se lea. */
+  --c-boton: #d9472a;
+  --c-boton-hover: #c43d22;
 
-  --c-ahorro: #0b8a5c;
-  --c-ahorro-suave: #e6f6ef;
+  --c-ahorro: #0d8a5f;
+  --c-ahorro-suave: rgb(13 138 95 / 0.1);
 
   --c-alerta: #9a5b00;
-  --c-alerta-suave: #fdf4e3;
-  --c-alerta-borde: #f2d7a4;
+  --c-alerta-suave: rgb(242 170 60 / 0.14);
+  --c-alerta-borde: rgb(214 140 30 / 0.35);
 
-  --c-peligro: #c9372c;
-  --c-peligro-suave: #fdecea;
+  --c-peligro: #c0362c;
+  --c-peligro-suave: rgb(220 60 50 / 0.1);
 
-  --c-info: #2563b8;
-  --c-info-suave: #e8f0fb;
+  --c-info: #1f4fb8;
+  --c-info-suave: rgb(0 42 141 / 0.08);
 
   --c-favorito: #e0336e;
   --c-usado: #5b6577;
 
-  /* Manijas de interruptores y deslizadores */
   --c-perilla: #ffffff;
-  /* Fondo del velo detrás de los paneles modales */
-  --c-velo: rgb(10 14 22 / 0.45);
+  --c-velo: rgb(24 25 27 / 0.45);
 
-  /* Avatares de comercio (monogramas) */
-  --c-avatar-1: #4547d9;
-  --c-avatar-2: #0b8a5c;
-  --c-avatar-3: #c2410c;
+  /* Gráficos: una serie en coral (validado contra la superficie clara). */
+  --c-grafico-1: #e0532f;
+  --c-grafico-2: #684795;
+  --c-grafico-3: #f2a58f;
+  --c-grafico-fondo: rgb(24 25 27 / 0.07);
+
+  /* Manchas del fondo (mismos tonos de Qore, más suaves en claro) */
+  --c-mancha-azul: rgb(0 42 141 / 0.16);
+  --c-mancha-morado: rgb(104 71 149 / 0.18);
+  --c-mancha-coral: rgb(255 98 63 / 0.16);
+  --c-mancha-lavanda: rgb(181 156 226 / 0.28);
+
+  --c-avatar-1: #c93f22;
+  --c-avatar-2: #0d8a5f;
+  --c-avatar-3: #684795;
   --c-avatar-4: #be185d;
-  --c-avatar-5: #0e7490;
-  --c-avatar-6: #7c3aed;
+  --c-avatar-5: #1f4fb8;
+  --c-avatar-6: #a16207;
 
-  /* Escala para gráficos (descuentos, ciudades) */
-  --c-grafico-1: #4547d9;
-  --c-grafico-2: #7a7cf0;
-  --c-grafico-3: #b3b4f7;
-  --c-grafico-fondo: #eceef3;
-
-  --sombra-1: 0 1px 2px rgb(16 24 40 / 0.05);
-  --sombra-2: 0 1px 3px rgb(16 24 40 / 0.06), 0 4px 12px rgb(16 24 40 / 0.05);
-  --sombra-3: 0 8px 28px rgb(16 24 40 / 0.14);
-  --anillo-foco: 0 0 0 3px rgb(69 71 217 / 0.32);
+  --sombra-1: 0 1px 2px rgb(24 25 27 / 0.05);
+  --sombra-2: 0 2px 6px rgb(24 25 27 / 0.06), 0 10px 30px rgb(24 25 27 / 0.08);
+  --sombra-3: 0 18px 50px rgb(24 25 27 / 0.2);
+  --anillo-foco: 0 0 0 3px rgb(255 98 63 / 0.35);
 
   color-scheme: light;
 }
 
-/* ---- Tema oscuro ---- */
+/* ---- Tema oscuro (Qore) ---- */
 :root[data-tema='oscuro'] {
-  --c-fondo: #0c0f14;
-  --c-superficie: #151920;
-  --c-superficie-2: #1b2029;
-  --c-superficie-3: #232a35;
-  --c-borde: #262d38;
-  --c-borde-fuerte: #364050;
-  --c-texto: #e8ebf1;
-  --c-texto-2: #a7afbd;
-  --c-texto-3: #737d8d;
+  --c-fondo: #18191b;
+  --c-superficie: rgb(255 255 255 / 0.07);
+  --c-superficie-2: rgb(255 255 255 / 0.09);
+  --c-superficie-3: rgb(255 255 255 / 0.16);
+  --c-superficie-solida: #232428;
+  --c-borde: rgb(255 255 255 / 0.1);
+  --c-borde-fuerte: rgb(255 255 255 / 0.22);
+  --c-texto: #ffffff;
+  --c-texto-2: #c1c2c8;
+  --c-texto-3: #8e9099;
 
-  --c-acento: #8c8ef8;
-  --c-acento-hover: #a3a5fa;
-  --c-acento-suave: #23244a;
-  --c-acento-texto: #0c0f14;
+  --c-acento: #ff623f;
+  --c-acento-hover: #ff7d60;
+  --c-acento-suave: rgb(255 98 63 / 0.16);
+  --c-acento-texto: #ffffff;
+  --c-boton: #d9472a;
+  --c-boton-hover: #ea5634;
 
-  --c-ahorro: #3fcf8e;
-  --c-ahorro-suave: #11291f;
+  --c-ahorro: #5fd6a4;
+  --c-ahorro-suave: rgb(95 214 164 / 0.13);
 
-  --c-alerta: #f0c06a;
-  --c-alerta-suave: #2a2214;
-  --c-alerta-borde: #4b3b1d;
+  --c-alerta: #f5c26b;
+  --c-alerta-suave: rgb(245 194 107 / 0.12);
+  --c-alerta-borde: rgb(245 194 107 / 0.3);
 
-  --c-peligro: #f27d73;
-  --c-peligro-suave: #2e1716;
+  --c-peligro: #ff8a80;
+  --c-peligro-suave: rgb(255 120 110 / 0.13);
 
-  --c-info: #7fb1f5;
-  --c-info-suave: #14223a;
+  --c-info: #a9bdff;
+  --c-info-suave: rgb(0 42 141 / 0.38);
 
   --c-favorito: #ff6b9a;
   --c-usado: #8d97a8;
 
-  --c-perilla: #f3f4f8;
+  --c-perilla: #ffffff;
   --c-velo: rgb(0 0 0 / 0.6);
 
-  --c-avatar-1: #8c8ef8;
-  --c-avatar-2: #3fcf8e;
-  --c-avatar-3: #fb923c;
-  --c-avatar-4: #f472b6;
-  --c-avatar-5: #22d3ee;
-  --c-avatar-6: #a78bfa;
+  --c-grafico-1: #ff623f;
+  --c-grafico-2: #b59ce2;
+  --c-grafico-3: #7a3a2b;
+  --c-grafico-fondo: rgb(255 255 255 / 0.09);
 
-  --c-grafico-1: #8c8ef8;
-  --c-grafico-2: #5f61c9;
-  --c-grafico-3: #3d3f8a;
-  --c-grafico-fondo: #1f2530;
+  --c-mancha-azul: rgb(0 42 141 / 0.5);
+  --c-mancha-morado: rgb(104 71 149 / 0.5);
+  --c-mancha-coral: rgb(255 98 63 / 0.3);
+  --c-mancha-lavanda: rgb(181 156 226 / 0.55);
 
-  --sombra-1: 0 1px 2px rgb(0 0 0 / 0.4);
-  --sombra-2: 0 1px 3px rgb(0 0 0 / 0.4), 0 4px 12px rgb(0 0 0 / 0.25);
-  --sombra-3: 0 10px 32px rgb(0 0 0 / 0.5);
-  --anillo-foco: 0 0 0 3px rgb(140 142 248 / 0.4);
+  --c-avatar-1: #ff8a6e;
+  --c-avatar-2: #5fd6a4;
+  --c-avatar-3: #b59ce2;
+  --c-avatar-4: #ff6b9a;
+  --c-avatar-5: #8fb0ff;
+  --c-avatar-6: #f5c26b;
+
+  /* Como en Qore: las tarjetas no llevan sombra, el vidrio las separa. */
+  --sombra-1: none;
+  --sombra-2: 0 12px 40px rgb(0 0 0 / 0.35);
+  --sombra-3: 0 24px 60px rgb(0 0 0 / 0.55);
+  --anillo-foco: 0 0 0 3px rgb(255 98 63 / 0.45);
 
   color-scheme: dark;
 }

@@ -1,8 +1,9 @@
 /*
  * Estilos globales: reset mínimo, tipografía y utilidades compartidas.
  */
-@import '@fontsource-variable/inter';
+@import '@fontsource-variable/montserrat';
 @import './tokens.css';
+@import './animaciones.css';
 
 *,
 *::before,
@@ -23,9 +24,9 @@ body {
   font-weight: var(--peso-normal);
   line-height: 1.5;
   color: var(--c-texto);
+  /* El color de fondo real lo pinta FondoAnimado; este es el respaldo. */
   background: var(--c-fondo);
   -webkit-font-smoothing: antialiased;
-  font-feature-settings: 'cv11', 'ss01';
   transition: background-color var(--t-media), color var(--t-media);
 }
 

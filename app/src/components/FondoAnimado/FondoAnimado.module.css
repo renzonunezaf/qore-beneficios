@@ -1,0 +1,146 @@
+/*
+ * Fondo fijo detrás de todo el contenido. Las manchas son gradientes radiales difuminados
+ * que se mueven con transform (barato para la GPU). Posiciones inspiradas en el fondo de Qore:
+ * azul arriba a la izquierda, morado a la derecha, coral al centro y abajo.
+ */
+.fondo {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: var(--c-fondo);
+  pointer-events: none;
+}
+
+.mancha {
+  position: absolute;
+  width: 46vmax;
+  height: 40vmax;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 1;
+  will-change: transform;
+}
+
+.azul {
+  top: -14vmax;
+  left: -10vmax;
+  background: radial-gradient(closest-side, var(--c-mancha-azul), transparent);
+  animation: derivaA 38s ease-in-out infinite alternate;
+}
+
+.morado {
+  top: 10vmax;
+  right: -14vmax;
+  background: radial-gradient(closest-side, var(--c-mancha-morado), transparent);
+  animation: derivaB 44s ease-in-out infinite alternate;
+}
+
+.coral {
+  top: 22vmax;
+  left: 18vw;
+  width: 40vmax;
+  height: 30vmax;
+  background: radial-gradient(closest-side, var(--c-mancha-coral), transparent);
+  animation: derivaC 34s ease-in-out infinite alternate;
+}
+
+.azul2 {
+  bottom: -18vmax;
+  right: 8vw;
+  background: radial-gradient(closest-side, var(--c-mancha-azul), transparent);
+  animation: derivaB 50s ease-in-out infinite alternate-reverse;
+}
+
+.coral2 {
+  top: -10vmax;
+  right: 10vw;
+  width: 28vmax;
+  height: 24vmax;
+  background: radial-gradient(closest-side, var(--c-mancha-coral), transparent);
+  animation: derivaA 30s ease-in-out infinite alternate-reverse;
+}
+
+/* Destellos: lavanda y coral, arriba a la derecha, con un brillo suave intermitente. */
+.destello {
+  position: absolute;
+  filter: blur(1px) drop-shadow(0 0 18px currentColor);
+  animation: brillar 6s ease-in-out infinite;
+}
+
+.destello path {
+  fill: currentColor;
+}
+
+.destello1 {
+  top: 84px;
+  right: 7vw;
+  width: 34px;
+  height: 34px;
+  color: var(--c-mancha-lavanda);
+}
+
+.destello2 {
+  top: 40px;
+  right: 3vw;
+  width: 20px;
+  height: 20px;
+  color: var(--c-mancha-coral);
+  animation-delay: -3s;
+}
+
+/* Grano muy sutil para que el degradado no se vea "plástico". */
+.grano {
+  position: absolute;
+  inset: 0;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
+@keyframes derivaA {
+  to {
+    transform: translate3d(12vw, 8vh, 0) scale(1.15) rotate(8deg);
+  }
+}
+
+@keyframes derivaB {
+  to {
+    transform: translate3d(-14vw, 10vh, 0) scale(0.9) rotate(-10deg);
+  }
+}
+
+@keyframes derivaC {
+  to {
+    transform: translate3d(10vw, -12vh, 0) scale(1.2);
+  }
+}
+
+@keyframes brillar {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.9) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08) rotate(12deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mancha,
+  .destello {
+    animation: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .mancha {
+    filter: blur(60px);
+  }
+
+  .destello1 {
+    top: 76px;
+  }
+}

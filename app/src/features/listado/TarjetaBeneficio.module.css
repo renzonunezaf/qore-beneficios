@@ -3,6 +3,7 @@
   flex-direction: column;
   gap: var(--e-4);
   padding: var(--e-5);
+  /* Tarjeta de vidrio, como las de Qore. */
   border-radius: var(--r-lg);
   background: var(--c-superficie);
   border: 1px solid var(--c-borde);
@@ -10,7 +11,62 @@
   transition:
     box-shadow var(--t-media),
     border-color var(--t-media),
-    transform var(--t-media);
+    transform var(--t-resorte);
+}
+
+/* Brillo coral que sigue al puntero (posición en --x / --y desde el componente). */
+.tarjeta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: radial-gradient(360px circle at var(--x, 50%) var(--y, 0%), rgb(255 98 63 / 0.14), transparent 60%);
+  opacity: 0;
+  transition: opacity var(--t-media);
+  pointer-events: none;
+}
+
+.tarjeta:hover::before {
+  opacity: 1;
+}
+
+.tarjeta > * {
+  position: relative;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tarjeta:hover {
+    transform: translateY(-4px);
+  }
+
+  /* La foto se acerca levemente al pasar el puntero. */
+  .tarjeta .portada img {
+    transition:
+      transform 700ms cubic-bezier(0.2, 0, 0, 1),
+      opacity var(--t-lenta),
+      filter var(--t-lenta);
+  }
+
+  .tarjeta:hover .portada img[data-cargada='true'] {
+    transform: scale(1.06);
+  }
+
+  /* Aparición al entrar en pantalla, ligada al desplazamiento (scroll-driven). */
+  @supports (animation-timeline: view()) {
+    .tarjeta {
+      animation: aparecer linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.97);
+  }
 }
 
 /* La portada ocupa todo el ancho, sin el relleno de la tarjeta. */
@@ -84,7 +140,7 @@
   padding: 4px 14px;
   border-radius: var(--r-pill);
   border: 2px solid var(--c-texto);
-  background: var(--c-superficie);
+  background: var(--c-superficie-solida);
   color: var(--c-texto);
   font-size: var(--texto-sm);
   font-weight: var(--peso-titulo);

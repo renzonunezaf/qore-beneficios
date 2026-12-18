@@ -1,10 +1,12 @@
 .encabezado {
+  view-transition-name: encabezado;
   position: sticky;
   top: 0;
   z-index: 20;
   height: var(--alto-encabezado);
-  background: color-mix(in srgb, var(--c-fondo) 82%, transparent);
-  backdrop-filter: saturate(160%) blur(12px);
+  /* Barra translúcida sobre el fondo animado, como la de Qore. */
+  background: color-mix(in srgb, var(--c-fondo) 55%, transparent);
+  backdrop-filter: var(--desenfoque);
   border-bottom: 1px solid var(--c-borde);
 }
 
@@ -31,7 +33,7 @@
   width: 34px;
   height: 34px;
   border-radius: var(--r-md);
-  background: linear-gradient(135deg, var(--c-acento), var(--c-grafico-2));
+  background: linear-gradient(135deg, var(--c-boton), var(--c-grafico-2));
   color: var(--c-acento-texto);
   font-weight: var(--peso-titulo);
   font-size: var(--texto-lg);

@@ -143,6 +143,45 @@ a.celdaColumna:hover {
   line-height: 1.2;
 }
 
+/* ---------- Animación de entrada: las marcas crecen desde la línea base ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .barra {
+    transform-origin: left center;
+    animation: crecerX 800ms cubic-bezier(0.2, 0, 0, 1) both;
+    animation-delay: calc(min(var(--i, 0), 14) * 45ms);
+  }
+
+  .columna {
+    transform-origin: center bottom;
+    animation: crecerY 800ms cubic-bezier(0.2, 0, 0, 1) both;
+    animation-delay: calc(var(--i, 0) * 70ms);
+  }
+
+  .barraValor,
+  .columnaValor {
+    animation: aparecerValor 500ms ease-out both;
+    animation-delay: calc(min(var(--i, 0), 14) * 45ms + 450ms);
+  }
+}
+
+@keyframes crecerX {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes crecerY {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes aparecerValor {
+  from {
+    opacity: 0;
+  }
+}
+
 /* ---------- Tooltip ---------- */
 .tooltip {
   position: absolute;

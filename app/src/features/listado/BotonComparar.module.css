@@ -6,7 +6,7 @@
   padding: 0 10px;
   border-radius: var(--r-pill);
   border: 1px solid var(--c-borde);
-  background: color-mix(in srgb, var(--c-superficie) 92%, transparent);
+  background: color-mix(in srgb, var(--c-superficie-solida) 80%, transparent);
   backdrop-filter: blur(6px);
   color: var(--c-texto-2);
   font-size: var(--texto-xs);
@@ -24,8 +24,8 @@
 }
 
 .boton[aria-pressed='true'] {
-  background: var(--c-acento);
-  border-color: var(--c-acento);
+  background: var(--c-boton);
+  border-color: var(--c-boton);
   color: var(--c-acento-texto);
 }
 

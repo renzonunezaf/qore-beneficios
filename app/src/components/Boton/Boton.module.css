@@ -3,9 +3,10 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  height: 38px;
-  padding: 0 var(--e-4);
-  border-radius: var(--r-md);
+  height: 40px;
+  padding: 0 var(--e-5);
+  /* Píldora, como los botones de Qore. */
+  border-radius: var(--r-pill);
   border: 1px solid transparent;
   font-size: var(--texto-sm);
   font-weight: var(--peso-fuerte);
@@ -13,7 +14,9 @@
   transition:
     background-color var(--t-rapida),
     border-color var(--t-rapida),
-    color var(--t-rapida);
+    color var(--t-rapida),
+    box-shadow var(--t-media),
+    transform var(--t-resorte);
 }
 
 .boton[data-tamano='sm'] {
@@ -27,12 +30,17 @@
 }
 
 .boton[data-variante='primario'] {
-  background: var(--c-acento);
+  background: var(--c-boton);
   color: var(--c-acento-texto);
 }
 
 .boton[data-variante='primario']:hover {
-  background: var(--c-acento-hover);
+  background: var(--c-boton-hover);
+  box-shadow: 0 8px 24px rgb(255 98 63 / 0.3);
+}
+
+.boton:active:not(:disabled) {
+  transform: scale(0.97);
 }
 
 .boton[data-variante='secundario'] {

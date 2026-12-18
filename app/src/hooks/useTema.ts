@@ -23,7 +23,8 @@ function suscribirSistema(aviso: () => void) {
 const sistemaEsOscuro = () => window.matchMedia(CONSULTA_OSCURO).matches;
 
 export function useTema() {
-  const [opcion, setOpcion] = useLocalStorage<OpcionTema>(ALMACENAMIENTO.tema, 'sistema', esOpcionTema);
+  // Oscuro por defecto: es la estética de Qore. El usuario puede elegir claro o sistema.
+  const [opcion, setOpcion] = useLocalStorage<OpcionTema>(ALMACENAMIENTO.tema, 'oscuro', esOpcionTema);
   const oscuroSistema = useSyncExternalStore(suscribirSistema, sistemaEsOscuro);
   const resuelto: TemaResuelto = opcion === 'sistema' ? (oscuroSistema ? 'oscuro' : 'claro') : opcion;
 

@@ -112,7 +112,7 @@
   height: 20px;
   padding: 0 5px;
   border-radius: var(--r-pill);
-  background: var(--c-acento);
+  background: var(--c-boton);
   color: var(--c-acento-texto);
   font-size: 11px;
 }
@@ -188,7 +188,7 @@
 }
 
 .vista button[aria-checked='true'] {
-  background: var(--c-superficie);
+  background: var(--c-superficie-3);
   color: var(--c-texto);
   box-shadow: var(--sombra-1);
 }

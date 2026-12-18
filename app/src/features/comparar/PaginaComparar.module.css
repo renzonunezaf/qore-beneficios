@@ -43,7 +43,8 @@
   left: 0;
   z-index: 1;
   padding: var(--e-3) var(--e-4);
-  background: var(--c-superficie-2);
+  /* Opaca: el contenido se desplaza por debajo. */
+  background: var(--c-superficie-solida);
   text-align: left;
   vertical-align: top;
   font-size: var(--texto-xs);
@@ -58,7 +59,7 @@
   position: sticky;
   left: 0;
   z-index: 1;
-  background: var(--c-superficie-2);
+  background: var(--c-superficie-solida);
   border-bottom: 1px solid var(--c-borde);
 }
 
@@ -91,7 +92,7 @@
   height: 26px;
   border: 0;
   border-radius: 50%;
-  background: color-mix(in srgb, var(--c-superficie) 90%, transparent);
+  background: color-mix(in srgb, var(--c-superficie-solida) 88%, transparent);
   color: var(--c-texto);
   box-shadow: var(--sombra-1);
 }
@@ -126,9 +127,13 @@
 }
 
 /* La fila de ahorro se destaca. */
-.tabla tr[data-fila='ahorro'] td,
+.tabla tr[data-fila='ahorro'] td {
+  background: var(--c-ahorro-suave);
+}
+
+/* La etiqueta fija debe seguir opaca: tinte verde sobre fondo sólido. */
 .tabla tr[data-fila='ahorro'] th {
-  background: color-mix(in srgb, var(--c-ahorro-suave) 55%, var(--c-superficie));
+  background: linear-gradient(var(--c-ahorro-suave), var(--c-ahorro-suave)), var(--c-superficie-solida);
 }
 
 .descuento {
