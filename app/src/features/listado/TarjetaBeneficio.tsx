@@ -18,7 +18,6 @@ import { Avisos } from './Avisos';
 import { EstadoDia } from './EstadoDia';
 import { EstiloCocina } from './EstiloCocina';
 import { TEXTOS_MARCAS } from '@/config/marcas';
-import { ResumenAhorro } from '@/features/calculadora/ResumenAhorro';
 import { BotonesMarca } from '@/features/marcas/BotonesMarca';
 import { InsigniaUso } from '@/features/marcas/InsigniaUso';
 import type { AccionMarcas } from '@/hooks/useMarcas';
@@ -109,9 +108,6 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
           </div>
         )}
       </div>
-
-      {/* Los no calculables van en un grupo aparte con su propia explicación. */}
-      {item.ahorro.tipo === 'calculado' && <ResumenAhorro resultado={item.ahorro} />}
 
       <div className={estilos.detalles}>
         <IndicadorModalidad modalidad={b.modalidad} />

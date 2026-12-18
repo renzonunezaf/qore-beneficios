@@ -94,7 +94,7 @@ export function BarraCalculadora({ monto, personas, setMonto, setPersonas, limpi
           ayuda={T.montoAyuda}
           prefijo="S/"
           ancho="amplio"
-          decimales
+          decimales={false}
         />
         <CampoNumero
           valor={personas}

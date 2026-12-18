@@ -5,33 +5,21 @@ import { REGION } from '@/config/app';
 import { SIN_DATO } from '@/config/textos';
 import type { FechaISO } from '@/types/beneficio';
 
+/** Todo lo referente a las ofertas (soles y porcentajes) se muestra sin decimales. */
 const soles = new Intl.NumberFormat(REGION.idioma, {
-  style: 'currency',
-  currency: REGION.moneda,
-  minimumFractionDigits: 2,
-  maximumFractionDigits: 2,
-});
-
-const numero = new Intl.NumberFormat(REGION.idioma, { maximumFractionDigits: 2 });
-
-/** "S/ 120.00" (montos calculados: ahorro, cuánto pagas). */
-export const formatearSoles = (monto: number): string => soles.format(monto);
-
-const solesEnteros = new Intl.NumberFormat(REGION.idioma, {
   style: 'currency',
   currency: REGION.moneda,
   maximumFractionDigits: 0,
 });
 
-/**
- * Montos del catálogo (topes, descuentos en soles): "S/ 120". Son enteros; si alguno
- * trajera céntimos se muestran con 2 decimales para no ocultar el dato.
- */
-export const formatearSolesCatalogo = (monto: number): string =>
-  Number.isInteger(monto) ? solesEnteros.format(monto) : soles.format(monto);
+const entero = new Intl.NumberFormat(REGION.idioma, { maximumFractionDigits: 0 });
+const numero = new Intl.NumberFormat(REGION.idioma, { maximumFractionDigits: 2 });
 
-/** "50%". */
-export const formatearPorcentaje = (valor: number): string => `${numero.format(valor)}%`;
+/** "S/ 120" (topes, descuentos, ahorro y montos de la calculadora; se redondea). */
+export const formatearSoles = (monto: number): string => soles.format(monto);
+
+/** "50%" (se redondea). */
+export const formatearPorcentaje = (valor: number): string => `${entero.format(valor)}%`;
 
 const lista = new Intl.ListFormat(REGION.idioma, { type: 'conjunction' });
 

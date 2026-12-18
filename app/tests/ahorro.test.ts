@@ -20,7 +20,7 @@ describe('porcentaje con tope', () => {
   });
 
   it('sobre el tope: el ahorro se limita al tope', () => {
-    expect(calcularAhorro(b, 300)).toMatchObject({ ahorro: 100, pagas: 200, topeAlcanzado: true, porcentajeEfectivo: 33.33 });
+    expect(calcularAhorro(b, 300)).toMatchObject({ ahorro: 100, pagas: 200, topeAlcanzado: true, porcentajeEfectivo: 33 });
   });
 
   it('justo en el tope: no se considera "alcanzado"', () => {
@@ -37,9 +37,10 @@ describe('porcentaje sin tope', () => {
     expect(calcularAhorro(pct(30), 1000)).toMatchObject({ ahorro: 300, pagas: 700, tope: null, topeAlcanzado: false });
   });
 
-  it('redondea a céntimos', () => {
-    expect(calcularAhorro(pct(15), 99.99)).toMatchObject({ ahorro: 15, pagas: 84.99 });
-    expect(calcularAhorro(pct(33), 10)).toMatchObject({ ahorro: 3.3, pagas: 6.7 });
+  it('redondea a soles enteros y lo que pagas completa la cuenta', () => {
+    expect(calcularAhorro(pct(15), 100)).toMatchObject({ ahorro: 15, pagas: 85 });
+    expect(calcularAhorro(pct(30), 125)).toMatchObject({ ahorro: 38, pagas: 87 });
+    expect(calcularAhorro(pct(33), 10)).toMatchObject({ ahorro: 3, pagas: 7 });
   });
 });
 
@@ -76,7 +77,7 @@ describe('campos en null y montos inválidos', () => {
 
 describe('personas', () => {
   it('divide ahorro y pago por persona', () => {
-    expect(calcularAhorro(pct(50, 100), 300, 3)).toMatchObject({ porPersona: { ahorro: 33.33, pagas: 66.67 } });
+    expect(calcularAhorro(pct(50, 100), 300, 3)).toMatchObject({ porPersona: { ahorro: 33, pagas: 67 } });
   });
 
   it('ignora cantidades inválidas', () => {

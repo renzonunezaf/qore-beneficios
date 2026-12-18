@@ -5,8 +5,8 @@
 export const LIMITES_CALCULADORA = {
   montoMaximo: 100_000,
   personasMaximo: 50,
-  /** Decimales de los montos en soles. */
-  decimales: 2,
+  /** Decimales de los montos en soles: las ofertas se muestran siempre en soles enteros. */
+  decimales: 0,
 } as const;
 
 export const TEXTOS_CALCULADORA = {
