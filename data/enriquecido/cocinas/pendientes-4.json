@@ -1,0 +1,463 @@
+{
+  "estilos": [
+    {
+      "id": "criolla",
+      "etiqueta": "Criolla y peruana",
+      "descripcion": "Comida peruana tradicional y regional: criolla, andina, norteña, arequipeña, picanterías, cocina peruana contemporánea."
+    },
+    {
+      "id": "marina",
+      "etiqueta": "Marina y cevichería",
+      "descripcion": "Pescados y mariscos: cevicherías, comida marina, sanguchería marina, pescados a la parrilla."
+    },
+    {
+      "id": "parrilla",
+      "etiqueta": "Parrillas y carnes",
+      "descripcion": "Parrillas, carnes a la brasa o al carbón, steakhouses, asados, ahumados, anticuchos como especialidad."
+    },
+    {
+      "id": "polleria",
+      "etiqueta": "Pollerías",
+      "descripcion": "Pollo a la brasa y cadenas de pollo (broaster, pollo frito)."
+    },
+    {
+      "id": "chifa",
+      "etiqueta": "Chifa y asiática",
+      "descripcion": "Chifa (chino-peruano), cocina china, tailandesa, coreana, vietnamita u otra asiática no japonesa."
+    },
+    {
+      "id": "nikkei",
+      "etiqueta": "Nikkei y japonesa",
+      "descripcion": "Cocina japonesa y nikkei (japonesa-peruana): sushi, makis, ramen, izakaya."
+    },
+    {
+      "id": "italiana",
+      "etiqueta": "Italiana y pizzas",
+      "descripcion": "Pizzerías, pastas, trattorias y cocina italiana."
+    },
+    {
+      "id": "hamburguesas",
+      "etiqueta": "Hamburguesas y sánguches",
+      "descripcion": "Hamburgueserías, sangucherías, hot dogs, comida rápida centrada en sánguches."
+    },
+    {
+      "id": "americana",
+      "etiqueta": "Americana y casual",
+      "descripcion": "Cadenas y restaurantes de estilo estadounidense: costillas BBQ, alitas, diners, desayunos tipo pancakes, casual dining."
+    },
+    {
+      "id": "mexicana",
+      "etiqueta": "Mexicana y tex-mex",
+      "descripcion": "Cocina mexicana y tex-mex: tacos, burritos, nachos."
+    },
+    {
+      "id": "arabe",
+      "etiqueta": "Árabe y mediterránea",
+      "descripcion": "Cocina árabe, libanesa, turca, griega o de Medio Oriente: shawarma, falafel, hummus, kebab."
+    },
+    {
+      "id": "saludable",
+      "etiqueta": "Saludable y bowls",
+      "descripcion": "Comida saludable, bowls, poke, ensaladas, vegetariana o vegana como propuesta principal."
+    },
+    {
+      "id": "cafe",
+      "etiqueta": "Cafés y postres",
+      "descripcion": "Cafeterías, pastelerías, panaderías, heladerías, dulcerías, brunch."
+    },
+    {
+      "id": "internacional",
+      "etiqueta": "Internacional y de autor",
+      "descripcion": "Cocina de autor, fusión, bistró, francesa, española, alemana, argentina (no parrilla) u otra internacional no listada."
+    },
+    {
+      "id": "bar",
+      "etiqueta": "Bares y lounges",
+      "descripcion": "Bares, gastrobares, rooftops, lounges, cervecerías, donde la propuesta principal es la barra."
+    },
+    {
+      "id": "buffet",
+      "etiqueta": "Buffet",
+      "descripcion": "Restaurantes de buffet como formato principal."
+    }
+  ],
+  "restaurantes": [
+    {
+      "clave": "mercado 28",
+      "comercio": "Mercado 28",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Somos el primer mercado gastronómico del Perú. Ganadores del Premios Somos a mejor patio gastronómico de Lima.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mercado-28"
+      ]
+    },
+    {
+      "clave": "mesa de piedra restaurante cultural",
+      "comercio": "Mesa de Piedra Restaurante Cultural",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Con más de 40 años de historia, Mesa de Piedra fusiona la arquitectura andina con la riqueza cultural del Perú en un entorno rodeado de naturaleza y tradición.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Mesa-de-Piedra-Restaurante-Cultural"
+      ]
+    },
+    {
+      "clave": "mis costillitas arequipa",
+      "comercio": "Mis Costillitas Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Mis Costillitas. Restaurante especializado en carnes a la parrilla, costilas y alitas.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mis-costillitas-arequipa-2"
+      ]
+    },
+    {
+      "clave": "mumis arequipa",
+      "comercio": "Mumis Arequipa",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Mumis es uno de los restaurantes más destacados del sur del Perú, reconocido por su pasta artesanal y cocina de inspiración italiana con identidad arequipeña.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mumis-arequipa"
+      ]
+    },
+    {
+      "clave": "naf naf piura",
+      "comercio": "NAF NAF Piura",
+      "ciudades": [
+        "Lima",
+        "Piura"
+      ],
+      "descripcionBcp": "Naf Naf es una marca francesa de moda femenina, reconocida por sus diseños contemporáneos, presente en Piura.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/alado",
+        "https://www.viabcp.com/qore/beneficios/naf-naf-piura"
+      ]
+    },
+    {
+      "clave": "nanka",
+      "comercio": "Nanka",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/nanka",
+        "https://www.viabcp.com/qore/beneficios/nanka-postre"
+      ]
+    },
+    {
+      "clave": "nau",
+      "comercio": "Nau",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurantes de especialidades.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Nau"
+      ]
+    },
+    {
+      "clave": "nina",
+      "comercio": "NINA",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante de especialidades.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/nina-1"
+      ]
+    },
+    {
+      "clave": "norkys",
+      "comercio": "Norkys",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Norkys popular cadena de pollerías en Perú, conocida por su pollo a la brasa y comida criolla. Con más de 120 locales, ofrece un ambiente familiar y productos de alta calidad.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/norkys-s"
+      ]
+    },
+    {
+      "clave": "nt taco",
+      "comercio": "NT Taco",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "En NT Taco revolucionamos la cocina nikkei al combinar la frescura y rapidez de la comida callejera con preparaciones inspiradas en platos icónicos de Osaka. Aquí la estrella son los nori tacos, nigiris y hand rolls, hechos para disfrutar con las manos. Vive una experiencia gastronómica casual, auténtica y saludable.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/nt-taco"
+      ]
+    },
+    {
+      "clave": "olivar bistro by sonesta hotel miraflores",
+      "comercio": "Olivar Bistro by Sonesta Hotel Miraflores",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/oliver-bistro"
+      ]
+    },
+    {
+      "clave": "oliver",
+      "comercio": "Oliver",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/oliver-2"
+      ]
+    },
+    {
+      "clave": "ose lounge chiclayo",
+      "comercio": "Osé Lounge Chiclayo",
+      "ciudades": [
+        "Chiclayo"
+      ],
+      "descripcionBcp": "Osé Lounge, restaurante que ofrece una amplía variedad de platillos como cortes americanos certificados y pastas artesanales, además contamos con coctelería de autor y vinos de alta gama que complementará tu experiencia al máximo.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ose-lounge"
+      ]
+    },
+    {
+      "clave": "osso burger",
+      "comercio": "Osso Burger",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/osso-burger-2-4"
+      ]
+    },
+    {
+      "clave": "osso restaurante",
+      "comercio": "Osso Restaurante",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante y carnicería.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/origenes-sabor-y-tradicion-chiclayo"
+      ]
+    },
+    {
+      "clave": "ozu asian & peruvian cuisine",
+      "comercio": "Ozu Asian & Peruvian Cuisine",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ozu-2",
+        "https://www.viabcp.com/qore/beneficios/ozu-asian"
+      ]
+    },
+    {
+      "clave": "panchita",
+      "comercio": "Panchita",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Panchita rinde homenaje a la comida tradicional limeña. Un espacio familiar que celebra la cocina y su capacidad de adaptarse a los tiempos con alegría.",
+      "fichasBcp": [
+        "https://www.viabcp.comhttps://www.viabcp.com/qore/beneficios/panchita-3"
+      ]
+    },
+    {
+      "clave": "pankos sangucheria peruana",
+      "comercio": "Pankos Sanguchería Peruana",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "¡Sabores que vuelven! Pankos, la sanguchería tradicional peruana con un toque moderno. Chicharrón, butifarra, pavo, hamburguesas y más, preparados con amor y frescura.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pankos-sangucheria-peruana-1",
+        "https://www.viabcp.com/qore/beneficios/pankos-sangucheria-peruana-2"
+      ]
+    },
+    {
+      "clave": "papa johns",
+      "comercio": "Papa Johns",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Mejores ingredientes, mejores pizzas.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/papa-johns-2",
+        "https://www.viabcp.com/qore/beneficios/papa-johns-1",
+        "https://www.viabcp.com/qore/beneficios/papa-johns-3"
+      ]
+    },
+    {
+      "clave": "papacho's",
+      "comercio": "Papacho's",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Papachos deja bien clarito que la sazón peruana puede hacerse un espacio en las cocinas más bravas del mundo.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/papachos-3-4",
+        "https://www.viabcp.comhttps://www.viabcp.com/qore/beneficios/papachos-2"
+      ]
+    },
+    {
+      "clave": "parrillas don eduardo trujillo",
+      "comercio": "Parrillas Don Eduardo Trujillo",
+      "ciudades": [
+        "Trujillo"
+      ],
+      "descripcionBcp": "Parrilla Don Eduardo es tradición, fuego y respeto por la carne. Cada corte nace del conocimiento transmitido por generaciones, seleccionado desde el origen y trabajado con maestría para lograr sabor, jugosidad y carácter.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/parrillas-don-eduardo-trujillo"
+      ]
+    },
+    {
+      "clave": "pasion ceviche",
+      "comercio": "Pasión Ceviche",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pasion-ceviche"
+      ]
+    },
+    {
+      "clave": "pescados capitales",
+      "comercio": "Pescados Capitales",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pescados-capitales"
+      ]
+    },
+    {
+      "clave": "pezcadores arequipa",
+      "comercio": "Pezcadores Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Restaurante – Cevichería con 13 años en el marcado arequipeño, ofreciendo lo mejor en comida marina.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Pezcadores-Arequipa"
+      ]
+    },
+    {
+      "clave": "piadineria",
+      "comercio": "Piadineria",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "15% en toda la carta.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-cedro"
+      ]
+    },
+    {
+      "clave": "picnic",
+      "comercio": "Picnic",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/picnic"
+      ]
+    },
+    {
+      "clave": "pizza hut",
+      "comercio": "Pizza Hut",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Pizza Hut Perú.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pizza-hut-1",
+        "https://www.viabcp.com/qore/beneficios/pizza-hut-2",
+        "https://www.viabcp.com/qore/beneficios/pizza-hut-3"
+      ]
+    },
+    {
+      "clave": "pizzarte",
+      "comercio": "Pizzarte",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/pizzarte"
+      ]
+    },
+    {
+      "clave": "poke 51",
+      "comercio": "Poke 51",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/poke-51-1-5",
+        "https://www.viabcp.com/qore/beneficios/poke-51-2-4"
+      ]
+    },
+    {
+      "clave": "poke boss",
+      "comercio": "Poke Boss",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Hemos fusionado la tradición del mar hawaiano con toques peruanos para traerte una propuesta de Poke Bowls, comida rápida, rica y sana que combina proteínas, carbohidratos, vegetales y frutas con las más ricas salsas y toppings.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-jora restaurante"
+      ]
+    }
+  ]
+}

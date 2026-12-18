@@ -1,0 +1,453 @@
+{
+  "estilos": [
+    {
+      "id": "criolla",
+      "etiqueta": "Criolla y peruana",
+      "descripcion": "Comida peruana tradicional y regional: criolla, andina, norteña, arequipeña, picanterías, cocina peruana contemporánea."
+    },
+    {
+      "id": "marina",
+      "etiqueta": "Marina y cevichería",
+      "descripcion": "Pescados y mariscos: cevicherías, comida marina, sanguchería marina, pescados a la parrilla."
+    },
+    {
+      "id": "parrilla",
+      "etiqueta": "Parrillas y carnes",
+      "descripcion": "Parrillas, carnes a la brasa o al carbón, steakhouses, asados, ahumados, anticuchos como especialidad."
+    },
+    {
+      "id": "polleria",
+      "etiqueta": "Pollerías",
+      "descripcion": "Pollo a la brasa y cadenas de pollo (broaster, pollo frito)."
+    },
+    {
+      "id": "chifa",
+      "etiqueta": "Chifa y asiática",
+      "descripcion": "Chifa (chino-peruano), cocina china, tailandesa, coreana, vietnamita u otra asiática no japonesa."
+    },
+    {
+      "id": "nikkei",
+      "etiqueta": "Nikkei y japonesa",
+      "descripcion": "Cocina japonesa y nikkei (japonesa-peruana): sushi, makis, ramen, izakaya."
+    },
+    {
+      "id": "italiana",
+      "etiqueta": "Italiana y pizzas",
+      "descripcion": "Pizzerías, pastas, trattorias y cocina italiana."
+    },
+    {
+      "id": "hamburguesas",
+      "etiqueta": "Hamburguesas y sánguches",
+      "descripcion": "Hamburgueserías, sangucherías, hot dogs, comida rápida centrada en sánguches."
+    },
+    {
+      "id": "americana",
+      "etiqueta": "Americana y casual",
+      "descripcion": "Cadenas y restaurantes de estilo estadounidense: costillas BBQ, alitas, diners, desayunos tipo pancakes, casual dining."
+    },
+    {
+      "id": "mexicana",
+      "etiqueta": "Mexicana y tex-mex",
+      "descripcion": "Cocina mexicana y tex-mex: tacos, burritos, nachos."
+    },
+    {
+      "id": "arabe",
+      "etiqueta": "Árabe y mediterránea",
+      "descripcion": "Cocina árabe, libanesa, turca, griega o de Medio Oriente: shawarma, falafel, hummus, kebab."
+    },
+    {
+      "id": "saludable",
+      "etiqueta": "Saludable y bowls",
+      "descripcion": "Comida saludable, bowls, poke, ensaladas, vegetariana o vegana como propuesta principal."
+    },
+    {
+      "id": "cafe",
+      "etiqueta": "Cafés y postres",
+      "descripcion": "Cafeterías, pastelerías, panaderías, heladerías, dulcerías, brunch."
+    },
+    {
+      "id": "internacional",
+      "etiqueta": "Internacional y de autor",
+      "descripcion": "Cocina de autor, fusión, bistró, francesa, española, alemana, argentina (no parrilla) u otra internacional no listada."
+    },
+    {
+      "id": "bar",
+      "etiqueta": "Bares y lounges",
+      "descripcion": "Bares, gastrobares, rooftops, lounges, cervecerías, donde la propuesta principal es la barra."
+    },
+    {
+      "id": "buffet",
+      "etiqueta": "Buffet",
+      "descripcion": "Restaurantes de buffet como formato principal."
+    }
+  ],
+  "restaurantes": [
+    {
+      "clave": "352 gastrobar by innside",
+      "comercio": "352 Gastrobar by INNSiDE",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "352 Gastrobar ofrece una propuesta gastronómica moderna con platos a la carta inspirados en sabores locales e internacionales en un ambiente urbano y vibrante.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/352-gastrobar"
+      ]
+    },
+    {
+      "clave": "500 grados",
+      "comercio": "500 grados",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante – Taller de cocina artesanal que gira alrededor de dos hornos a la leña, que utilizan madera certificada. Cuenta con un servicio rápido pero atento en un ambiente moderno y acogedor.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/500-grados-2"
+      ]
+    },
+    {
+      "clave": "ache",
+      "comercio": "Ache",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Déjate sorprender por los extraordinarios sabores japoneses/nikkei y una atención de primera.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ache-3-4",
+        "https://www.viabcp.com/qore/beneficios/ache-25",
+        "https://www.viabcp.com/qore/beneficios/ache-2-5-postre"
+      ]
+    },
+    {
+      "clave": "alma by casa andina",
+      "comercio": "Alma by Casa Andina",
+      "ciudades": [
+        "Arequipa",
+        "Cusco",
+        "Lima"
+      ],
+      "descripcionBcp": "Alma by Casa Andina.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/alma-by-casa-andina"
+      ]
+    },
+    {
+      "clave": "almacen de pizzas",
+      "comercio": "Almacén de Pizzas",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Pizzería de estilo argentino enfocada en pizzas artesanales elaboradas con ingredientes de calidad y una propuesta casual y contemporánea.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/almacen-de-pizzas-1-5",
+        "https://www.viabcp.com/qore/beneficios/almacen-pizzas-3-4"
+      ]
+    },
+    {
+      "clave": "amarena",
+      "comercio": "Amarena",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Cafetería de especialidad en Lima, con propuesta gastronómica tipo brunch all day.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/amarena"
+      ]
+    },
+    {
+      "clave": "amaura",
+      "comercio": "Amaura",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "En el corazón de San Isidro, Amaura cuenta con tres ambientes distintos y bien definidos. Su carta de comida internacional nace de los sabores de antaño con un toque de modernidad que la hace única.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/bouchon",
+        "https://www.viabcp.com/qore/beneficios/amaura-1-5",
+        "https://www.viabcp.com/qore/beneficios/amaura-3-4"
+      ]
+    },
+    {
+      "clave": "amore",
+      "comercio": "Amore",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Inspirado en la bistronomía, Amore ofrece un híbrido entre bistró y gastronomía a través de comidas sencillas con un toque de chef de autor, elaborados con productos frescos de excelente calidad.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/amore-50",
+        "https://www.viabcp.com/qore/beneficios/amore-20"
+      ]
+    },
+    {
+      "clave": "applebee's",
+      "comercio": "Applebee's",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Applebee’s es una cadena de restaurantes de origen estadounidense, fundada en 1980, que ofrece una experiencia de casual dining en un ambiente cálido y acogedor.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/applebees-2-4"
+      ]
+    },
+    {
+      "clave": "blast smash burgers",
+      "comercio": "Blast Smash Burgers",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Top 3 Burger Fest.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/blast-smash"
+      ]
+    },
+    {
+      "clave": "bon beef",
+      "comercio": "Bon Beef",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Bon Beef, más que una hamburguesa.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/bon-beef"
+      ]
+    },
+    {
+      "clave": "bouchon",
+      "comercio": "Bouchon",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Bouchon es el bistró del barrio: un lugar cálido, cercano y sin complicaciones donde siempre hay una mesa para volver, ya sea para desayunar, almorzar, brindar o quedarse un rato más. Un lugar para volver. Mil razones para quedarse.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/melt-full-time"
+      ]
+    },
+    {
+      "clave": "burger king",
+      "comercio": "Burger King",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "¡Llévate 2 Whopper Cheese Jr, 1 Papa Familiar, 2 Super Cono, 2 Gaseosas de 12 oz a S/34.90!",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/burger-king-2",
+        "https://www.viabcp.com/qore/beneficios/burger-king-1"
+      ]
+    },
+    {
+      "clave": "cafe de lima",
+      "comercio": "Café de Lima",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Café Restaurante. Es un punto de encuentro, comida y felicidad. Es el Café de Lima.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/cafe-de-lima",
+        "https://www.viabcp.com/qore/beneficios/cafe-de-lima-4-5"
+      ]
+    },
+    {
+      "clave": "callejon ugarte arequipa",
+      "comercio": "Callejón Ugarte Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "¡Somos un restaurante peruano en el país de Arequipa! traemos la mejor comida criolla a la ciudad blanca.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/callejon-ugarte-arequipa"
+      ]
+    },
+    {
+      "clave": "canas terraza marina chiclayo",
+      "comercio": "Cañas Terraza Marina Chiclayo",
+      "ciudades": [
+        "Chiclayo"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/caña-terraza-marina"
+      ]
+    },
+    {
+      "clave": "caplina",
+      "comercio": "Caplina",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Lo mejor de la comida nacional en base a pescados y mariscos.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/caplina"
+      ]
+    },
+    {
+      "clave": "carameliza trujillo",
+      "comercio": "Carameliza Trujillo",
+      "ciudades": [
+        "Trujillo"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/carameliza-trujillo"
+      ]
+    },
+    {
+      "clave": "casa lola",
+      "comercio": "Casa Lola",
+      "ciudades": [
+        "Arequipa",
+        "Lima"
+      ],
+      "descripcionBcp": "Casa Lola crea receta veganas naturales y sin gluten con productos de temporada.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/casa-lola"
+      ]
+    },
+    {
+      "clave": "cataleya rooftop bar",
+      "comercio": "Cataleya Rooftop Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Cataleya Rooftop Bar ofrece una experiencia rooftop única en Miraflores con coctelería clásica y de autor, piqueos y una vista ideal para disfrutar del atardecer y la vida nocturna limeña.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/cataleya-50",
+        "https://www.viabcp.com/qore/beneficios/cataleya-roof-bar"
+      ]
+    },
+    {
+      "clave": "che cha tea bar",
+      "comercio": "Ché Chá Tea Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Ché Chá, concepto dinámico y flexible donde se puede disfrutar con la familia urbana y amigos de una nueva propuesta gastronómica inclusiva que utiliza insumos naturales de alta calidad, combinándolos en recetas creativas y estimulantes.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/che-cha-tea-bar"
+      ]
+    },
+    {
+      "clave": "chifa barrio dragon",
+      "comercio": "Chifa Barrio Dragon",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Chifa con un concepto diferente y amigable, con una técnica milenaria de cocina e identidad propia.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chifa-barrio"
+      ]
+    },
+    {
+      "clave": "chifa pong sem",
+      "comercio": "Chifa Pong Sem",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Más de 30 años acompañándote con la mejor comida oriental.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chifa-pong-sem"
+      ]
+    },
+    {
+      "clave": "chinawok",
+      "comercio": "Chinawok",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Encuentra las mejores opciones de chifa en Chinawok.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chinawok",
+        "https://www.viabcp.com/qore/beneficios/china-wok"
+      ]
+    },
+    {
+      "clave": "chung tong",
+      "comercio": "Chung Tong",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "20% en platos a la carta.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-baguette"
+      ]
+    },
+    {
+      "clave": "citron",
+      "comercio": "Citron",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/citron-1-5"
+      ]
+    },
+    {
+      "clave": "d' tinto & bife",
+      "comercio": "D' Tinto & Bife",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante de carnes con más de 18 años en rubro, especialistas en carnes Angus americanas y argentinas.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/d-tinto-&-bife-20"
+      ]
+    },
+    {
+      "clave": "d´ tinto & bife",
+      "comercio": "D´ Tinto & Bife",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante de carnes con más de 18 años en rubro, especialistas en carnes Angus americanas y argentinas.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/d-tinto-&-bife-50"
+      ]
+    },
+    {
+      "clave": "delicass",
+      "comercio": "Delicass",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Delicass es un restaurante cafetería que cuenta con una gran variedad de desayunos, bebidas, ensaladas, bowls, sándwiches, platos de fondo, postres y helados.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/delicass"
+      ]
+    },
+    {
+      "clave": "dolce capriccio",
+      "comercio": "Dolce Capriccio",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Desde hace 25 años, en Dolce Capriccio elaboramos tortas, postres y dulces artesanales para acompañar celebraciones y momentos especiales. Nos caracterizamos por nuestro sabor, dedicación y atención a los detalles en cada creación.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/dolce-capriccio"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   z-index: 20;
   height: var(--alto-encabezado);
   /* Barra translúcida sobre el fondo animado, como la de Qore. */
-  background: color-mix(in srgb, var(--c-fondo) 55%, transparent);
+  background: var(--c-encabezado);
   backdrop-filter: var(--desenfoque);
   border-bottom: 1px solid var(--c-borde);
 }

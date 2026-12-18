@@ -1,7 +1,9 @@
 /*
- * Fondo fijo detrás de todo el contenido. Las manchas son gradientes radiales difuminados
- * que se mueven con transform (barato para la GPU). Posiciones inspiradas en el fondo de Qore:
- * azul arriba a la izquierda, morado a la derecha, coral al centro y abajo.
+ * Fondo fijo detrás del contenido. Cada mancha es un óvalo de color sólido (con la opacidad
+ * de Qore, definida en los tokens --c-mancha-*) difuminado 90 px, igual que en su SVG
+ * (feGaussianBlur stdDeviation=90). Posiciones tomadas de ese SVG, llevadas a la ventana:
+ * azul arriba a la izquierda y a media altura a la derecha, morado a la derecha y abajo,
+ * coral arriba al centro y abajo, resplandor lavanda arriba a la derecha.
  */
 .fondo {
   position: fixed;
@@ -14,57 +16,90 @@
 
 .mancha {
   position: absolute;
-  width: 46vmax;
-  height: 40vmax;
   border-radius: 50%;
-  filter: blur(80px);
-  opacity: 1;
+  filter: blur(90px);
   will-change: transform;
 }
 
-.azul {
-  top: -14vmax;
-  left: -10vmax;
-  background: radial-gradient(closest-side, var(--c-mancha-azul), transparent);
-  animation: derivaA 38s ease-in-out infinite alternate;
-}
-
-.morado {
-  top: 10vmax;
-  right: -14vmax;
-  background: radial-gradient(closest-side, var(--c-mancha-morado), transparent);
-  animation: derivaB 44s ease-in-out infinite alternate;
-}
-
-.coral {
-  top: 22vmax;
-  left: 18vw;
-  width: 40vmax;
-  height: 30vmax;
-  background: radial-gradient(closest-side, var(--c-mancha-coral), transparent);
-  animation: derivaC 34s ease-in-out infinite alternate;
+.azul1 {
+  left: -12vw;
+  top: -12vh;
+  width: 58vw;
+  height: 72vh;
+  background: var(--c-mancha-azul);
+  animation: derivaA 42s ease-in-out infinite alternate;
 }
 
 .azul2 {
-  bottom: -18vmax;
-  right: 8vw;
-  background: radial-gradient(closest-side, var(--c-mancha-azul), transparent);
-  animation: derivaB 50s ease-in-out infinite alternate-reverse;
+  right: -6vw;
+  top: 40vh;
+  width: 46vw;
+  height: 62vh;
+  background: var(--c-mancha-azul);
+  animation: derivaB 48s ease-in-out infinite alternate;
+}
+
+.morado1 {
+  right: -14vw;
+  top: 4vh;
+  width: 34vw;
+  height: 58vh;
+  background: var(--c-mancha-morado);
+  animation: derivaC 38s ease-in-out infinite alternate;
+}
+
+.morado2 {
+  left: 30vw;
+  top: 72vh;
+  width: 48vw;
+  height: 52vh;
+  background: var(--c-mancha-morado);
+  animation: derivaA 52s ease-in-out infinite alternate-reverse;
+}
+
+.coral1 {
+  left: 40vw;
+  top: -24vh;
+  width: 40vw;
+  height: 44vh;
+  background: var(--c-mancha-coral);
+  animation: derivaB 36s ease-in-out infinite alternate-reverse;
 }
 
 .coral2 {
-  top: -10vmax;
-  right: 10vw;
-  width: 28vmax;
-  height: 24vmax;
-  background: radial-gradient(closest-side, var(--c-mancha-coral), transparent);
-  animation: derivaA 30s ease-in-out infinite alternate-reverse;
+  left: -8vw;
+  top: 104vh;
+  width: 34vw;
+  height: 40vh;
+  opacity: 0.7;
+  background: var(--c-mancha-coral);
+  animation: derivaC 44s ease-in-out infinite alternate;
 }
 
-/* Destellos: lavanda y coral, arriba a la derecha, con un brillo suave intermitente. */
+.coral3 {
+  right: 4vw;
+  top: 82vh;
+  width: 30vw;
+  height: 34vh;
+  background: var(--c-mancha-coral);
+  animation: derivaA 40s ease-in-out infinite alternate;
+}
+
+/* Resplandor lavanda/coral arriba a la derecha (los destellos de Qore difuminados). */
+.lavanda {
+  right: -4vw;
+  top: 6vh;
+  width: 16vw;
+  height: 34vh;
+  background: var(--c-mancha-lavanda);
+  filter: blur(70px);
+  animation: latir 9s ease-in-out infinite;
+}
+
+/* Destellos nítidos de cuatro puntas, con brillo intermitente. */
 .destello {
   position: absolute;
-  filter: blur(1px) drop-shadow(0 0 18px currentColor);
+  filter: drop-shadow(0 0 14px currentColor);
   animation: brillar 6s ease-in-out infinite;
 }
 
@@ -73,58 +108,57 @@
 }
 
 .destello1 {
-  top: 84px;
-  right: 7vw;
-  width: 34px;
-  height: 34px;
-  color: var(--c-mancha-lavanda);
+  top: 92px;
+  right: 6vw;
+  width: 30px;
+  height: 30px;
+  color: var(--c-destello-lavanda);
 }
 
 .destello2 {
-  top: 40px;
-  right: 3vw;
-  width: 20px;
-  height: 20px;
-  color: var(--c-mancha-coral);
+  top: 46px;
+  right: 2.5vw;
+  width: 18px;
+  height: 18px;
+  color: var(--c-destello-coral);
   animation-delay: -3s;
 }
 
-/* Grano muy sutil para que el degradado no se vea "plástico". */
-.grano {
-  position: absolute;
-  inset: 0;
-  opacity: 0.05;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  mix-blend-mode: overlay;
-}
-
+/* Derivas cortas: el fondo "respira" sin perder la composición. */
 @keyframes derivaA {
   to {
-    transform: translate3d(12vw, 8vh, 0) scale(1.15) rotate(8deg);
+    transform: translate3d(5vw, 4vh, 0) scale(1.08);
   }
 }
 
 @keyframes derivaB {
   to {
-    transform: translate3d(-14vw, 10vh, 0) scale(0.9) rotate(-10deg);
+    transform: translate3d(-6vw, 5vh, 0) scale(0.94);
   }
 }
 
 @keyframes derivaC {
   to {
-    transform: translate3d(10vw, -12vh, 0) scale(1.2);
+    transform: translate3d(-4vw, -5vh, 0) scale(1.1);
+  }
+}
+
+@keyframes latir {
+  50% {
+    opacity: 0.7;
+    transform: scale(1.12);
   }
 }
 
 @keyframes brillar {
   0%,
   100% {
-    opacity: 0.55;
-    transform: scale(0.9) rotate(0deg);
+    opacity: 0.6;
+    transform: scale(0.88) rotate(0deg);
   }
   50% {
     opacity: 1;
-    transform: scale(1.08) rotate(12deg);
+    transform: scale(1.06) rotate(10deg);
   }
 }
 
@@ -140,7 +174,12 @@
     filter: blur(60px);
   }
 
+  .lavanda {
+    width: 34vw;
+    height: 24vh;
+  }
+
   .destello1 {
-    top: 76px;
+    top: 80px;
   }
 }

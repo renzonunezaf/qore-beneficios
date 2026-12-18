@@ -4,6 +4,12 @@
     "directorio": "../data",
     "archivo": "beneficios-restaurantes.json"
   },
+  "enriquecido": {
+    "$comentario": "Datos agregados por la app al dataset del BCP (no los genera el procesador).",
+    "directorio": "../data/enriquecido",
+    "cocinas": "cocinas.json",
+    "trabajoCocinas": "cocinas"
+  },
   "procesador": {
     "directorio": "../scraper",
     "script": "todo"

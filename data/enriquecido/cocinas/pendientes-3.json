@@ -1,0 +1,441 @@
+{
+  "estilos": [
+    {
+      "id": "criolla",
+      "etiqueta": "Criolla y peruana",
+      "descripcion": "Comida peruana tradicional y regional: criolla, andina, norteña, arequipeña, picanterías, cocina peruana contemporánea."
+    },
+    {
+      "id": "marina",
+      "etiqueta": "Marina y cevichería",
+      "descripcion": "Pescados y mariscos: cevicherías, comida marina, sanguchería marina, pescados a la parrilla."
+    },
+    {
+      "id": "parrilla",
+      "etiqueta": "Parrillas y carnes",
+      "descripcion": "Parrillas, carnes a la brasa o al carbón, steakhouses, asados, ahumados, anticuchos como especialidad."
+    },
+    {
+      "id": "polleria",
+      "etiqueta": "Pollerías",
+      "descripcion": "Pollo a la brasa y cadenas de pollo (broaster, pollo frito)."
+    },
+    {
+      "id": "chifa",
+      "etiqueta": "Chifa y asiática",
+      "descripcion": "Chifa (chino-peruano), cocina china, tailandesa, coreana, vietnamita u otra asiática no japonesa."
+    },
+    {
+      "id": "nikkei",
+      "etiqueta": "Nikkei y japonesa",
+      "descripcion": "Cocina japonesa y nikkei (japonesa-peruana): sushi, makis, ramen, izakaya."
+    },
+    {
+      "id": "italiana",
+      "etiqueta": "Italiana y pizzas",
+      "descripcion": "Pizzerías, pastas, trattorias y cocina italiana."
+    },
+    {
+      "id": "hamburguesas",
+      "etiqueta": "Hamburguesas y sánguches",
+      "descripcion": "Hamburgueserías, sangucherías, hot dogs, comida rápida centrada en sánguches."
+    },
+    {
+      "id": "americana",
+      "etiqueta": "Americana y casual",
+      "descripcion": "Cadenas y restaurantes de estilo estadounidense: costillas BBQ, alitas, diners, desayunos tipo pancakes, casual dining."
+    },
+    {
+      "id": "mexicana",
+      "etiqueta": "Mexicana y tex-mex",
+      "descripcion": "Cocina mexicana y tex-mex: tacos, burritos, nachos."
+    },
+    {
+      "id": "arabe",
+      "etiqueta": "Árabe y mediterránea",
+      "descripcion": "Cocina árabe, libanesa, turca, griega o de Medio Oriente: shawarma, falafel, hummus, kebab."
+    },
+    {
+      "id": "saludable",
+      "etiqueta": "Saludable y bowls",
+      "descripcion": "Comida saludable, bowls, poke, ensaladas, vegetariana o vegana como propuesta principal."
+    },
+    {
+      "id": "cafe",
+      "etiqueta": "Cafés y postres",
+      "descripcion": "Cafeterías, pastelerías, panaderías, heladerías, dulcerías, brunch."
+    },
+    {
+      "id": "internacional",
+      "etiqueta": "Internacional y de autor",
+      "descripcion": "Cocina de autor, fusión, bistró, francesa, española, alemana, argentina (no parrilla) u otra internacional no listada."
+    },
+    {
+      "id": "bar",
+      "etiqueta": "Bares y lounges",
+      "descripcion": "Bares, gastrobares, rooftops, lounges, cervecerías, donde la propuesta principal es la barra."
+    },
+    {
+      "id": "buffet",
+      "etiqueta": "Buffet",
+      "descripcion": "Restaurantes de buffet como formato principal."
+    }
+  ],
+  "restaurantes": [
+    {
+      "clave": "la bonbonniere",
+      "comercio": "La Bonbonniere",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "La Bonbonniere es un café restaurante peruano con influencias y platos del mundo entero.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-bonbonniere"
+      ]
+    },
+    {
+      "clave": "la cabrera",
+      "comercio": "La Cabrera",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-cabrera-2"
+      ]
+    },
+    {
+      "clave": "la catalina arequipa",
+      "comercio": "La Catalina Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Dulce, salado, pequeño o grande. Todas las formas posibles que podemos compartir con la familia.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-catalina-arequipa-3-4",
+        "https://www.viabcp.com/qore/beneficios/la-catalina-arequipa-2"
+      ]
+    },
+    {
+      "clave": "la cava del asador arequipa",
+      "comercio": "La Cava del Asador Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-cava-del-asador-3-4"
+      ]
+    },
+    {
+      "clave": "la criolla picanteria arequipa",
+      "comercio": "La Criolla Picantería Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Con 7 años de experiencia brindando una buena atención con productos de calidad.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/La-Criolla-Picanteria-Arequipa"
+      ]
+    },
+    {
+      "clave": "la crocante",
+      "comercio": "La Crocante",
+      "ciudades": [
+        "Arequipa",
+        "Lima"
+      ],
+      "descripcionBcp": "Somos una pastelería y bodega gourmet.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-crocante"
+      ]
+    },
+    {
+      "clave": "la cuadra de salvador",
+      "comercio": "La Cuadra de Salvador",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Se otorga un 30% de descuento a los clientes bcp de nivel 1 y 2 con tope 100 soles.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/chicken-bar"
+      ]
+    },
+    {
+      "clave": "la nacional",
+      "comercio": "La Nacional",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-nacional-3-4"
+      ]
+    },
+    {
+      "clave": "la picada ceviche",
+      "comercio": "La Picada Ceviche",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Cevichería peruana.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-picada-cevicheria"
+      ]
+    },
+    {
+      "clave": "la piccolina",
+      "comercio": "La Piccolina",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Disfruta de la auténtica fusión ítalo-peruana.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-piccolina-2",
+        "https://www.viabcp.com/qore/beneficios/la-piccolina"
+      ]
+    },
+    {
+      "clave": "la plaza bar & grill by casa andina",
+      "comercio": "La Plaza Bar & Grill by Casa Andina",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "La Plaza es el lugar ideal para encontrarte con amigos y pasarla buenazo. Un restaurante para regresar siempre.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-plaza-bar-y-grill"
+      ]
+    },
+    {
+      "clave": "la plazita",
+      "comercio": "La Plazita",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-plazita-1-5",
+        "https://www.viabcp.com/qore/beneficios/la-plazita-3-4"
+      ]
+    },
+    {
+      "clave": "la principal",
+      "comercio": "La Principal",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-principal"
+      ]
+    },
+    {
+      "clave": "la tabasquena arequipa",
+      "comercio": "La Tabasqueña Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Comida tradicional mexicana.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-tabasquena"
+      ]
+    },
+    {
+      "clave": "la vaca loca",
+      "comercio": "La Vaca Loca",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Nueva propuesta con una exquisita selección de cortes de carne argentina y americana, vinos de alta gama, novedosas guarniciones y sabrosos postres. ¡Compartamos la pasión por la buena parrilla en un ambiente único y acogedor!",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-vaca-loca"
+      ]
+    },
+    {
+      "clave": "la73 de barranco",
+      "comercio": "LA73 de Barranco",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Desde el 2005, más de 20 años en el mercado gastronómico. Cocina de mercado contemporánea.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la73-de-barranco",
+        "https://www.viabcp.com/qore/beneficios/La73-de-Barranco-30"
+      ]
+    },
+    {
+      "clave": "locos x el asado",
+      "comercio": "Locos x el Asado",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/locos-asado"
+      ]
+    },
+    {
+      "clave": "longhorn grill & drinks",
+      "comercio": "LongHorn Grill & Drinks",
+      "ciudades": [
+        "Lima",
+        "Cajamarca",
+        "Chiclayo",
+        "Huancayo"
+      ],
+      "descripcionBcp": "Con 25 años de experiencia, el restaurante se especializa en parrillas, carnes, pastas y cócteles, ofreciendo sabor, calidad y tradición en cada plato y bebida.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/LongHorn-Grill-Drinks-25",
+        "https://www.viabcp.com/qore/beneficios/LongHorn-Grill-Drinks-24"
+      ]
+    },
+    {
+      "clave": "lucio caffe",
+      "comercio": "Lucio Caffé",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Una cafetería con alma panadera.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/lucio-caffe"
+      ]
+    },
+    {
+      "clave": "macchia",
+      "comercio": "Macchia",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Dulcería Café con más de 15 años ofreciendo una amplia variedad de postres, opciones saladas y café de especialidad.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/macchia"
+      ]
+    },
+    {
+      "clave": "mad burger",
+      "comercio": "Mad Burger",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Mad Burger es un burger joint creado por Jaime Pesaque que destaca por la calidez de sus insumos y sus saldas inigualables.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/omatsu-nikkei-2-4",
+        "https://www.viabcp.com/qore/beneficios/mad-burger-1",
+        "https://www.viabcp.com/qore/beneficios/mad burguer-1-5"
+      ]
+    },
+    {
+      "clave": "maki lovers",
+      "comercio": "Maki Lovers",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/maki-lovers"
+      ]
+    },
+    {
+      "clave": "mandarin restaurant buffet internacional",
+      "comercio": "Mandarin Restaurant Buffet Internacional",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mandarin-restaurant"
+      ]
+    },
+    {
+      "clave": "manta arequipa",
+      "comercio": "Manta Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Una gran familia, una familia que día a día crece gracias a ti y que trabaja muy duro por lograr que sus sueños se hagan realidad, una familia muy apasionada por difundir y cuidar lo nuestro y con los brazos abiertos para recibir nuevos integrantes de cualquier rincón del planeta.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/manta-arequipa"
+      ]
+    },
+    {
+      "clave": "marella cevicheria arequipa",
+      "comercio": "Marella Cevichería Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/maralla-cevicheria-arequipa"
+      ]
+    },
+    {
+      "clave": "mares arequipa",
+      "comercio": "Mares Arequipa",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mares-arequipa-2-4"
+      ]
+    },
+    {
+      "clave": "masa sobre mesa",
+      "comercio": "Masa Sobre Mesa",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "La masa al centro de la mesa como una excusa para una linda sobremesa. Pizzas divertidas para salir de la rutina.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/masa-sobre-mesa"
+      ]
+    },
+    {
+      "clave": "master 10 coffee burger",
+      "comercio": "Master 10 Coffee Burger",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/master-10-coffee-30",
+        "https://www.viabcp.com/qore/beneficios/master-10-coffee",
+        "https://www.viabcp.com/qore/beneficios/master-10-coffee-gratis"
+      ]
+    },
+    {
+      "clave": "matsuei",
+      "comercio": "Matsuei",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/matsuei"
+      ]
+    },
+    {
+      "clave": "mattoni",
+      "comercio": "Mattoni",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Disfruta de las pastas más frescas, salsas artesanales, panes de masa madre recién horneados, carnes, postres, helados artesanales y mucho más.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/mattoni"
+      ]
+    }
+  ]
+}

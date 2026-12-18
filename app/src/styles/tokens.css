@@ -109,6 +109,9 @@
   --c-mancha-morado: rgb(104 71 149 / 0.18);
   --c-mancha-coral: rgb(255 98 63 / 0.16);
   --c-mancha-lavanda: rgb(181 156 226 / 0.28);
+  --c-destello-lavanda: rgb(181 156 226 / 0.6);
+  --c-destello-coral: rgb(255 98 63 / 0.4);
+  --c-encabezado: rgb(244 242 241 / 0.6);
 
   --c-avatar-1: #c93f22;
   --c-avatar-2: #0d8a5f;
@@ -128,9 +131,10 @@
 /* ---- Tema oscuro (Qore) ---- */
 :root[data-tema='oscuro'] {
   --c-fondo: #18191b;
-  --c-superficie: rgb(255 255 255 / 0.07);
-  --c-superficie-2: rgb(255 255 255 / 0.09);
-  --c-superficie-3: rgb(255 255 255 / 0.16);
+  /* Vidrio de las tarjetas de Qore: blanco al 10 %; chips al 20 %. */
+  --c-superficie: rgb(255 255 255 / 0.1);
+  --c-superficie-2: rgb(255 255 255 / 0.12);
+  --c-superficie-3: rgb(255 255 255 / 0.2);
   --c-superficie-solida: #232428;
   --c-borde: rgb(255 255 255 / 0.1);
   --c-borde-fuerte: rgb(255 255 255 / 0.22);
@@ -169,10 +173,15 @@
   --c-grafico-3: #7a3a2b;
   --c-grafico-fondo: rgb(255 255 255 / 0.09);
 
+  /* Exactamente los colores y opacidades del fondo de Qore. */
   --c-mancha-azul: rgb(0 42 141 / 0.5);
   --c-mancha-morado: rgb(104 71 149 / 0.5);
   --c-mancha-coral: rgb(255 98 63 / 0.3);
-  --c-mancha-lavanda: rgb(181 156 226 / 0.55);
+  --c-mancha-lavanda: rgb(181 156 226 / 0.7);
+  --c-destello-lavanda: #b59ce2;
+  --c-destello-coral: rgb(255 98 63 / 0.65);
+  /* Encabezado de Qore: rgba(25, 26, 28, 0.2) con desenfoque. */
+  --c-encabezado: rgb(25 26 28 / 0.2);
 
   --c-avatar-1: #ff8a6e;
   --c-avatar-2: #5fd6a4;

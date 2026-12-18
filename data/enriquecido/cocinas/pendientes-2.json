@@ -1,0 +1,461 @@
+{
+  "estilos": [
+    {
+      "id": "criolla",
+      "etiqueta": "Criolla y peruana",
+      "descripcion": "Comida peruana tradicional y regional: criolla, andina, norteña, arequipeña, picanterías, cocina peruana contemporánea."
+    },
+    {
+      "id": "marina",
+      "etiqueta": "Marina y cevichería",
+      "descripcion": "Pescados y mariscos: cevicherías, comida marina, sanguchería marina, pescados a la parrilla."
+    },
+    {
+      "id": "parrilla",
+      "etiqueta": "Parrillas y carnes",
+      "descripcion": "Parrillas, carnes a la brasa o al carbón, steakhouses, asados, ahumados, anticuchos como especialidad."
+    },
+    {
+      "id": "polleria",
+      "etiqueta": "Pollerías",
+      "descripcion": "Pollo a la brasa y cadenas de pollo (broaster, pollo frito)."
+    },
+    {
+      "id": "chifa",
+      "etiqueta": "Chifa y asiática",
+      "descripcion": "Chifa (chino-peruano), cocina china, tailandesa, coreana, vietnamita u otra asiática no japonesa."
+    },
+    {
+      "id": "nikkei",
+      "etiqueta": "Nikkei y japonesa",
+      "descripcion": "Cocina japonesa y nikkei (japonesa-peruana): sushi, makis, ramen, izakaya."
+    },
+    {
+      "id": "italiana",
+      "etiqueta": "Italiana y pizzas",
+      "descripcion": "Pizzerías, pastas, trattorias y cocina italiana."
+    },
+    {
+      "id": "hamburguesas",
+      "etiqueta": "Hamburguesas y sánguches",
+      "descripcion": "Hamburgueserías, sangucherías, hot dogs, comida rápida centrada en sánguches."
+    },
+    {
+      "id": "americana",
+      "etiqueta": "Americana y casual",
+      "descripcion": "Cadenas y restaurantes de estilo estadounidense: costillas BBQ, alitas, diners, desayunos tipo pancakes, casual dining."
+    },
+    {
+      "id": "mexicana",
+      "etiqueta": "Mexicana y tex-mex",
+      "descripcion": "Cocina mexicana y tex-mex: tacos, burritos, nachos."
+    },
+    {
+      "id": "arabe",
+      "etiqueta": "Árabe y mediterránea",
+      "descripcion": "Cocina árabe, libanesa, turca, griega o de Medio Oriente: shawarma, falafel, hummus, kebab."
+    },
+    {
+      "id": "saludable",
+      "etiqueta": "Saludable y bowls",
+      "descripcion": "Comida saludable, bowls, poke, ensaladas, vegetariana o vegana como propuesta principal."
+    },
+    {
+      "id": "cafe",
+      "etiqueta": "Cafés y postres",
+      "descripcion": "Cafeterías, pastelerías, panaderías, heladerías, dulcerías, brunch."
+    },
+    {
+      "id": "internacional",
+      "etiqueta": "Internacional y de autor",
+      "descripcion": "Cocina de autor, fusión, bistró, francesa, española, alemana, argentina (no parrilla) u otra internacional no listada."
+    },
+    {
+      "id": "bar",
+      "etiqueta": "Bares y lounges",
+      "descripcion": "Bares, gastrobares, rooftops, lounges, cervecerías, donde la propuesta principal es la barra."
+    },
+    {
+      "id": "buffet",
+      "etiqueta": "Buffet",
+      "descripcion": "Restaurantes de buffet como formato principal."
+    }
+  ],
+  "restaurantes": [
+    {
+      "clave": "don belisario",
+      "comercio": "Don Belisario",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Auténtico pollo a la brasa.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/don-belisario-1-5"
+      ]
+    },
+    {
+      "clave": "dona paulina",
+      "comercio": "Doña Paulina",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "El sabor tradicional de mala, de toda la vida, que se volvió tu favorito y el de tu familia.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/doña-paulina-2"
+      ]
+    },
+    {
+      "clave": "donde walter",
+      "comercio": "Donde Walter",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Somos una empresa, con más de 10 años en el mercado, enfocada en ofrecer soluciones inmobiliarias de calidad y alto valor para nuestros clientes.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/donde-walter"
+      ]
+    },
+    {
+      "clave": "dunkin donuts",
+      "comercio": "Dunkin Donuts",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Las mejores donuts y café.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/dunkin-donuts-2"
+      ]
+    },
+    {
+      "clave": "edo sushi bar",
+      "comercio": "Edo Sushi Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Más de 15 años compartiendo tradición japonesa que engrandece el sabor del Perú.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/edo-sushi-bar-50",
+        "https://www.viabcp.com/qore/beneficios/edo-sushi-bar-20"
+      ]
+    },
+    {
+      "clave": "ekeko grill peruano",
+      "comercio": "Ekeko Grill Peruano",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Deliciosos sabores, experiencias únicas. Comparte, celebra y disfruta en familia.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ekeko-grill-peruano-3-4"
+      ]
+    },
+    {
+      "clave": "el bolivariano restaurant - bar",
+      "comercio": "El Bolivariano restaurant - bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "¡De lo nuestro lo mejor! El verdadero sabor de la Antigua Cocina Peruana.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-bolivariano-restaurant-bar"
+      ]
+    },
+    {
+      "clave": "el cevichon",
+      "comercio": "El Cevichón",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "¡Sabor que conquista desde el primer bocado!",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-cevichon-3-4",
+        "https://www.viabcp.com/qore/beneficios/el-cevichon-2"
+      ]
+    },
+    {
+      "clave": "el tablon",
+      "comercio": "El Tablón",
+      "ciudades": [
+        "Arequipa",
+        "Cusco"
+      ],
+      "descripcionBcp": "¡Más de 38 años en el mercado reconocidos por nuestro delicioso pollo a la leña, broaster y metro pizzas!",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-tablon-40"
+      ]
+    },
+    {
+      "clave": "el tambo restaurante by hotel melia",
+      "comercio": "El Tambo Restaurante by Hotel Meliá",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "El Tambo ofrece una experiencia gastronómica variada con sabores locales en un ambiente acogedor y elegante.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/el-tambo"
+      ]
+    },
+    {
+      "clave": "focaccia",
+      "comercio": "Focaccia",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "15% en toda la carta.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/fuego"
+      ]
+    },
+    {
+      "clave": "fridays",
+      "comercio": "Fridays",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "Disfruta las mejores costillas y hamburguesas, acompañado de un ambiente divertido.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/fridays"
+      ]
+    },
+    {
+      "clave": "gour meat",
+      "comercio": "Gour Meat",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Gour Meat se fundó en el año 2014 como carnicería y en 2016 dimos un paso más y se convirtió en restaurante para disfrutar de una selección exclusiva de cortes premium.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/gour-met-3-4"
+      ]
+    },
+    {
+      "clave": "huascar combate peruano",
+      "comercio": "Huascar Combate Peruano",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/huascar-combate-peru"
+      ]
+    },
+    {
+      "clave": "ignacio taberna criolla",
+      "comercio": "Ignacio Taberna Criolla",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ignacio-taberna-criolla-3-4"
+      ]
+    },
+    {
+      "clave": "ihop",
+      "comercio": "Ihop",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/ihop-2-4"
+      ]
+    },
+    {
+      "clave": "issei cocina nikkei",
+      "comercio": "ISSEI Cocina Nikkei",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Cocina-Nikkei-50"
+      ]
+    },
+    {
+      "clave": "johnny rockets",
+      "comercio": "Johnny Rockets",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/johnny-rockets-3-4"
+      ]
+    },
+    {
+      "clave": "jose antonio",
+      "comercio": "José Antonio",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Desde 1972, \"Embajadores de la mejor comida peruana\".",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/jose-antonio-50",
+        "https://www.viabcp.com/qore/beneficios/jose-antonio-25"
+      ]
+    },
+    {
+      "clave": "juicy lucy",
+      "comercio": "Juicy Lucy",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/juicy-lucy-3-4"
+      ]
+    },
+    {
+      "clave": "kafi wasi arequipa",
+      "comercio": "Kafi Wasi Arequipa",
+      "ciudades": [
+        "Arequipa"
+      ],
+      "descripcionBcp": "Disfruta la experiencia de visitar la mejor cafetería del Perú, la número 2 en Latinoamérica y 17 a nivel mundial por The World Best Coffee Shop.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Kafi-Wasi-Arequipa"
+      ]
+    },
+    {
+      "clave": "kaldis specialty coffee",
+      "comercio": "Kaldis Specialty Coffee",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kaldis-specialty"
+      ]
+    },
+    {
+      "clave": "kanagawa trujillo",
+      "comercio": "Kanagawa Trujillo",
+      "ciudades": [
+        "Trujillo"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kanagawa-trujillo"
+      ]
+    },
+    {
+      "clave": "kauza restaurante",
+      "comercio": "Kauza Restaurante",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "¡Especialistas en causas y comida peruana para compartir!",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/sono"
+      ]
+    },
+    {
+      "clave": "kfc",
+      "comercio": "KFC",
+      "ciudades": [
+        "Arequipa",
+        "Cajamarca",
+        "Chiclayo",
+        "Cusco",
+        "Huancayo",
+        "Ica",
+        "Lima",
+        "Oxapampa",
+        "Piura",
+        "Puno",
+        "Tarapoto",
+        "Trujillo",
+        "Tumbes"
+      ],
+      "descripcionBcp": "¡Disfruta de este increíble combo que KFC tiene para ti! 4 Piezas de pollo + 2 Papas regulares a S/24.90.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/KFC",
+        "https://www.viabcp.com/qore/beneficios/KFC-2"
+      ]
+    },
+    {
+      "clave": "kion",
+      "comercio": "Kion",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": null,
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kion-3-4",
+        "https://www.viabcp.com/qore/beneficios/kion-1-2"
+      ]
+    },
+    {
+      "clave": "kouxin chifa bar",
+      "comercio": "kouXin Chifa Bar",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante que combina la auténtica cocina china con un toque peruano.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/kouxin-chifa-bar-3-4",
+        "https://www.viabcp.com/qore/beneficios/Kauxin-chifa-bar-2"
+      ]
+    },
+    {
+      "clave": "kuna",
+      "comercio": "Kuna",
+      "ciudades": [
+        "Cajamarca",
+        "Lima"
+      ],
+      "descripcionBcp": "Kuna nace de la naturaleza y crea prendas donde la herencia y el diseño contemporáneo conviven con equilibrio.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/Kuna"
+      ]
+    },
+    {
+      "clave": "la bistecca pasta grill",
+      "comercio": "La Bistecca Pasta Grill",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "La Bistecca Pasta Grill: Con más de 20 años de trayectoria, somos el primer restaurante bufet con cocina show en vivo y más de 15 estaciones gastronómicas, ideal para disfrutar con familia, con amigos o en grupos.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-bistecca-pasta-grill-3-4",
+        "https://www.viabcp.com/qore/beneficios/la-bistecca-30"
+      ]
+    },
+    {
+      "clave": "la bodega de la trattoria",
+      "comercio": "La Bodega de la Trattoria",
+      "ciudades": [
+        "Lima"
+      ],
+      "descripcionBcp": "Restaurante con una cocina que ofrece un acercamiento moderno al espíritu italiano. Su propuesta gastronómica va desde una clásica pasta hasta una deliciosa hamburguesa o ensalada.",
+      "fichasBcp": [
+        "https://www.viabcp.com/qore/beneficios/la-bodega-de-la-trattoria-30"
+      ]
+    }
+  ]
+}
