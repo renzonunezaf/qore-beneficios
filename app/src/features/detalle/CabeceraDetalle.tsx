@@ -35,6 +35,7 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
   const [editando, setEditando] = useState(false);
   const { accion: comparar } = useComparar();
   const { accion: marcas } = useMarcas();
+  const inv = estilo.investigacion;
   const fechaUso = marcas.fechaUso(b.id);
 
   const alternar = (id: string) =>
@@ -79,19 +80,42 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
         </p>
 
         <div className={estilos.cocina}>
-          {estilo.sugerido ? (
+          {estilo.origen === 'sugerido' && (
             <Sparkles size={14} aria-label={TEXTOS_COCINA.sugerido} className={estilos.iconoCocina} />
-          ) : (
-            <span className={estilos.asignado}>{T.cocina.asignado}:</span>
           )}
+          {estilo.origen === 'usuario' && <span className={estilos.asignado}>{T.cocina.asignado}:</span>}
           <span>
             {estilo.ids.length ? estilo.ids.map((id) => ETIQUETAS.get(id) ?? id).join(' · ') : T.cocina.sinEstilo}
           </span>
+          {inv && inv.confianza !== 'alta' && estilo.origen === 'investigado' && (
+            <Insignia tono="sutil">{T.cocina.confianza(inv.confianza)}</Insignia>
+          )}
           <button type="button" className={estilos.editar} onClick={() => setEditando(!editando)} aria-expanded={editando}>
             <Pencil size={12} aria-hidden />
             {editando ? T.cocina.listo : T.cocina.editar}
           </button>
         </div>
+
+        {/* Lo que dice la investigación sobre el tipo de comida, con sus fuentes. */}
+        {inv?.descripcionBreve && (
+          <p className={estilos.investigacion}>
+            {inv.descripcionBreve}
+            {inv.fuentes.length > 0 && (
+              <span className={estilos.fuentes}>
+                {' '}
+                · {TEXTOS_COCINA.fuentes}:{' '}
+                {inv.fuentes.map((f, i) => (
+                  <span key={f.url}>
+                    {i > 0 && ', '}
+                    <a href={f.url} target="_blank" rel="noreferrer">
+                      {f.titulo}
+                    </a>
+                  </span>
+                ))}
+              </span>
+            )}
+          </p>
+        )}
 
         <div className={estilos.marcas}>
           <BotonesMarca id={b.id} marcas={marcas} variante="completo" />
@@ -118,9 +142,9 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
                 </Chip>
               ))}
             </div>
-            {!estilo.sugerido && (
+            {estilo.origen === 'usuario' && (
               <button type="button" className={estilos.restablecer} onClick={() => corregirEstilo(null)}>
-                {T.cocina.restablecer}
+                {inv ? T.cocina.restablecerInvestigado : T.cocina.restablecer}
               </button>
             )}
           </div>

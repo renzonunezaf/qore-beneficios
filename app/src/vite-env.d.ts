@@ -8,3 +8,9 @@ declare module '@datos-beneficios' {
   const datos: unknown;
   export default datos;
 }
+
+/** Estilos de cocina investigados (ver vite.config.ts); se valida en lib/datos.ts. */
+declare module '@datos-cocinas' {
+  const datos: unknown;
+  export default datos;
+}

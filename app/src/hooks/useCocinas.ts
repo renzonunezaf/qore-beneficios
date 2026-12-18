@@ -4,6 +4,7 @@
 import { useCallback } from 'react';
 import { ALMACENAMIENTO } from '@/config/app';
 import { claveRestaurante, resolverEstilos, type CorreccionesCocina } from '@/lib/cocina';
+import { COCINAS_INVESTIGADAS } from '@/lib/cocinasInvestigadas';
 import type { Beneficio } from '@/types/beneficio';
 import { useLocalStorage } from './useLocalStorage';
 
@@ -18,7 +19,10 @@ const esCorrecciones = (v: unknown): v is CorreccionesCocina =>
 export function useCocinas() {
   const [correcciones, setCorrecciones] = useLocalStorage(ALMACENAMIENTO.cocinas, VACIO, esCorrecciones);
 
-  const resolver = useCallback((b: Beneficio) => resolverEstilos(b, correcciones), [correcciones]);
+  const resolver = useCallback(
+    (b: Beneficio) => resolverEstilos(b, correcciones, COCINAS_INVESTIGADAS.restaurantes),
+    [correcciones],
+  );
   const estilosDe = useCallback((b: Beneficio) => resolver(b).ids, [resolver]);
 
   /** Guarda la corrección (lista vacía = "sin estilo"); `null` vuelve a la sugerencia. */

@@ -88,6 +88,17 @@
   font-weight: var(--peso-normal);
 }
 
+.investigacion {
+  max-width: 760px;
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+.fuentes {
+  color: var(--c-texto-3);
+  font-size: var(--texto-xs);
+}
+
 .editar {
   display: inline-flex;
   align-items: center;
