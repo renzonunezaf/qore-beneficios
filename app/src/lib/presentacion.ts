@@ -4,7 +4,7 @@
  */
 import { TIPOS_DESCUENTO } from '@/config/textos';
 import type { Beneficio } from '@/types/beneficio';
-import { formatearPorcentaje, formatearSoles } from './formato';
+import { formatearPorcentaje, formatearSolesCatalogo } from './formato';
 
 export interface TextoDescuento {
   /** Valor destacado: "50%", "S/ 54.90", "Postre Gratis". */
@@ -23,7 +23,7 @@ export function textoDescuento(b: Beneficio): TextoDescuento {
     case 'soles_de_descuento':
       return valor === null
         ? { principal: texto, secundario: 'de descuento' }
-        : { principal: formatearSoles(valor), secundario: 'de descuento' };
+        : { principal: formatearSolesCatalogo(valor), secundario: 'de descuento' };
     case 'precio_fijo_soles':
       // El texto original conserva matices como "2 x S/48".
       return { principal: texto, secundario: TIPOS_DESCUENTO.precio_fijo_soles.toLowerCase() };
@@ -34,9 +34,9 @@ export function textoDescuento(b: Beneficio): TextoDescuento {
   }
 }
 
-/** "S/ 120.00" o `null` si no hay tope publicado. */
+/** "S/ 120" o `null` si no hay tope publicado. */
 export function textoTope(b: Beneficio): string | null {
-  return b.tope.monto === null ? null : formatearSoles(b.tope.monto);
+  return b.tope.monto === null ? null : formatearSolesCatalogo(b.tope.monto);
 }
 
 /** Ciudades abreviadas: "Lima, Cusco +3". */

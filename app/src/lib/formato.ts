@@ -14,8 +14,21 @@ const soles = new Intl.NumberFormat(REGION.idioma, {
 
 const numero = new Intl.NumberFormat(REGION.idioma, { maximumFractionDigits: 2 });
 
-/** "S/ 120.00". */
+/** "S/ 120.00" (montos calculados: ahorro, cuánto pagas). */
 export const formatearSoles = (monto: number): string => soles.format(monto);
+
+const solesEnteros = new Intl.NumberFormat(REGION.idioma, {
+  style: 'currency',
+  currency: REGION.moneda,
+  maximumFractionDigits: 0,
+});
+
+/**
+ * Montos del catálogo (topes, descuentos en soles): "S/ 120". Son enteros; si alguno
+ * trajera céntimos se muestran con 2 decimales para no ocultar el dato.
+ */
+export const formatearSolesCatalogo = (monto: number): string =>
+  Number.isInteger(monto) ? solesEnteros.format(monto) : soles.format(monto);
 
 /** "50%". */
 export const formatearPorcentaje = (valor: number): string => `${numero.format(valor)}%`;
