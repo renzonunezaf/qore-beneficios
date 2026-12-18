@@ -1,0 +1,38 @@
+.caja {
+  max-width: 640px;
+  margin: var(--e-12) auto;
+  padding: var(--e-8);
+  border-radius: var(--r-lg);
+  background: var(--c-superficie);
+  border: 1px solid var(--c-borde);
+  box-shadow: var(--sombra-2);
+}
+
+.icono {
+  color: var(--c-peligro);
+}
+
+.titulo {
+  margin-top: var(--e-3);
+  font-size: var(--texto-xl);
+}
+
+.texto {
+  margin-top: var(--e-2);
+  color: var(--c-texto-2);
+}
+
+.texto code {
+  padding: 1px 6px;
+  border-radius: var(--r-sm);
+  background: var(--c-superficie-2);
+  font-size: var(--texto-sm);
+}
+
+.lista {
+  margin-top: var(--e-4);
+  display: grid;
+  gap: var(--e-1);
+  font-size: var(--texto-sm);
+  color: var(--c-peligro);
+}

@@ -1,0 +1,16 @@
+/**
+ * Punto de entrada: monta la app y carga los estilos globales.
+ */
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { App } from './App';
+import './styles/base.css';
+
+const raiz = document.getElementById('raiz');
+if (!raiz) throw new Error('No se encontró el elemento #raiz en index.html');
+
+createRoot(raiz).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+);

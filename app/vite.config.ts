@@ -1,0 +1,47 @@
+/**
+ * Configuración de Vite y Vitest.
+ *
+ * El dataset NO se copia dentro de la app: el alias `@datos-beneficios` apunta
+ * directamente al JSON que genera el procesador (ruta definida en proyecto.config.json).
+ * En modo desarrollo Vite vigila ese archivo y recarga la app cuando cambia.
+ */
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import react from '@vitejs/plugin-react';
+import { defineConfig } from 'vitest/config';
+
+const raizApp = path.dirname(fileURLToPath(import.meta.url));
+
+interface ConfigProyecto {
+  datos: { directorio: string; archivo: string };
+  servidor: { puerto: number; abrirNavegador: boolean };
+}
+
+const proyecto = JSON.parse(
+  readFileSync(path.join(raizApp, 'proyecto.config.json'), 'utf8'),
+) as ConfigProyecto;
+
+const directorioDatos = path.resolve(raizApp, proyecto.datos.directorio);
+const archivoDatos = path.join(directorioDatos, proyecto.datos.archivo);
+
+export default defineConfig({
+  plugins: [react()],
+  resolve: {
+    alias: [
+      // Alias exacto: `import datos from '@datos-beneficios'` → JSON del procesador.
+      { find: /^@datos-beneficios$/, replacement: archivoDatos },
+      { find: /^@\//, replacement: `${path.join(raizApp, 'src')}/` },
+    ],
+  },
+  server: {
+    port: proyecto.servidor.puerto,
+    open: proyecto.servidor.abrirNavegador,
+    // Permite servir el JSON que vive fuera de app/.
+    fs: { allow: [raizApp, directorioDatos] },
+  },
+  test: {
+    include: ['tests/**/*.test.ts'],
+    environment: 'node',
+  },
+});

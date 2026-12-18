@@ -1,0 +1,30 @@
+.grupo {
+  display: inline-flex;
+  padding: 3px;
+  gap: 2px;
+  border-radius: var(--r-pill);
+  background: var(--c-superficie-2);
+  border: 1px solid var(--c-borde);
+}
+
+.opcion {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 28px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--c-texto-3);
+  transition: background-color var(--t-rapida), color var(--t-rapida);
+}
+
+.opcion:hover {
+  color: var(--c-texto);
+}
+
+.opcion[data-activo='true'] {
+  background: var(--c-superficie);
+  color: var(--c-texto);
+  box-shadow: var(--sombra-1);
+}

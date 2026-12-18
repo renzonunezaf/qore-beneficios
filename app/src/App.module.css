@@ -1,0 +1,11 @@
+.principal {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: var(--e-8) var(--e-6) var(--e-12);
+}
+
+@media (max-width: 640px) {
+  .principal {
+    padding: var(--e-5) var(--e-4) var(--e-10);
+  }
+}

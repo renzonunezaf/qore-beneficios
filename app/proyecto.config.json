@@ -1,0 +1,15 @@
+{
+  "$comentario": "Rutas y ajustes del proyecto que usan vite.config.ts y scripts/. Las rutas son relativas a app/.",
+  "datos": {
+    "directorio": "../data",
+    "archivo": "beneficios-restaurantes.json"
+  },
+  "procesador": {
+    "directorio": "../scraper",
+    "script": "todo"
+  },
+  "servidor": {
+    "puerto": 5173,
+    "abrirNavegador": false
+  }
+}

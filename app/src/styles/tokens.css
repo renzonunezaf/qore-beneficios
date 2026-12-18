@@ -1,0 +1,141 @@
+/*
+ * Tokens de diseño: colores, tipografía, espacios, radios y sombras.
+ * Todos los componentes usan estas variables; no hay colores fijos en otros archivos.
+ *
+ * Tema: <html data-tema="claro|oscuro">. El hook useTema resuelve la opción "Sistema"
+ * y siempre deja uno de los dos valores.
+ */
+
+:root {
+  /* Tipografía */
+  --fuente: 'Inter Variable', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --texto-xs: 0.75rem;
+  --texto-sm: 0.8125rem;
+  --texto-md: 0.9375rem;
+  --texto-lg: 1.0625rem;
+  --texto-xl: 1.25rem;
+  --texto-2xl: 1.625rem;
+  --texto-3xl: 2.125rem;
+  --peso-normal: 420;
+  --peso-medio: 520;
+  --peso-fuerte: 640;
+  --peso-titulo: 700;
+
+  /* Espacios (escala de 4 px) */
+  --e-1: 0.25rem;
+  --e-2: 0.5rem;
+  --e-3: 0.75rem;
+  --e-4: 1rem;
+  --e-5: 1.25rem;
+  --e-6: 1.5rem;
+  --e-8: 2rem;
+  --e-10: 2.5rem;
+  --e-12: 3rem;
+
+  /* Radios */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 20px;
+  --r-pill: 999px;
+
+  /* Medidas de layout */
+  --ancho-max: 1320px;
+  --alto-encabezado: 64px;
+  --ancho-filtros: 288px;
+
+  /* Movimiento */
+  --t-rapida: 120ms ease;
+  --t-media: 200ms ease;
+
+  /* ---- Tema claro (por defecto) ---- */
+  --c-fondo: #f5f6f8;
+  --c-superficie: #ffffff;
+  --c-superficie-2: #f0f2f5;
+  --c-superficie-3: #e8ebf0;
+  --c-borde: #e3e6eb;
+  --c-borde-fuerte: #cdd2da;
+  --c-texto: #131924;
+  --c-texto-2: #4a5464;
+  --c-texto-3: #7c8595;
+
+  --c-acento: #4547d9;
+  --c-acento-hover: #3739c4;
+  --c-acento-suave: #eeeefe;
+  --c-acento-texto: #ffffff;
+
+  --c-ahorro: #0b8a5c;
+  --c-ahorro-suave: #e6f6ef;
+
+  --c-alerta: #9a5b00;
+  --c-alerta-suave: #fdf4e3;
+  --c-alerta-borde: #f2d7a4;
+
+  --c-peligro: #c9372c;
+  --c-peligro-suave: #fdecea;
+
+  --c-info: #2563b8;
+  --c-info-suave: #e8f0fb;
+
+  --c-favorito: #e0336e;
+  --c-usado: #5b6577;
+
+  /* Escala para gráficos (descuentos, ciudades) */
+  --c-grafico-1: #4547d9;
+  --c-grafico-2: #7a7cf0;
+  --c-grafico-3: #b3b4f7;
+  --c-grafico-fondo: #eceef3;
+
+  --sombra-1: 0 1px 2px rgb(16 24 40 / 0.05);
+  --sombra-2: 0 1px 3px rgb(16 24 40 / 0.06), 0 4px 12px rgb(16 24 40 / 0.05);
+  --sombra-3: 0 8px 28px rgb(16 24 40 / 0.14);
+  --anillo-foco: 0 0 0 3px rgb(69 71 217 / 0.32);
+
+  color-scheme: light;
+}
+
+/* ---- Tema oscuro ---- */
+:root[data-tema='oscuro'] {
+  --c-fondo: #0c0f14;
+  --c-superficie: #151920;
+  --c-superficie-2: #1b2029;
+  --c-superficie-3: #232a35;
+  --c-borde: #262d38;
+  --c-borde-fuerte: #364050;
+  --c-texto: #e8ebf1;
+  --c-texto-2: #a7afbd;
+  --c-texto-3: #737d8d;
+
+  --c-acento: #8c8ef8;
+  --c-acento-hover: #a3a5fa;
+  --c-acento-suave: #23244a;
+  --c-acento-texto: #0c0f14;
+
+  --c-ahorro: #3fcf8e;
+  --c-ahorro-suave: #11291f;
+
+  --c-alerta: #f0c06a;
+  --c-alerta-suave: #2a2214;
+  --c-alerta-borde: #4b3b1d;
+
+  --c-peligro: #f27d73;
+  --c-peligro-suave: #2e1716;
+
+  --c-info: #7fb1f5;
+  --c-info-suave: #14223a;
+
+  --c-favorito: #ff6b9a;
+  --c-usado: #8d97a8;
+
+  --c-grafico-1: #8c8ef8;
+  --c-grafico-2: #5f61c9;
+  --c-grafico-3: #3d3f8a;
+  --c-grafico-fondo: #1f2530;
+
+  --sombra-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --sombra-2: 0 1px 3px rgb(0 0 0 / 0.4), 0 4px 12px rgb(0 0 0 / 0.25);
+  --sombra-3: 0 10px 32px rgb(0 0 0 / 0.5);
+  --anillo-foco: 0 0 0 3px rgb(140 142 248 / 0.4);
+
+  color-scheme: dark;
+}
