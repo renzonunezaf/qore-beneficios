@@ -1,0 +1,149 @@
+.contenedor {
+  overflow-x: auto;
+  /*
+   * Contiene los elementos con posición absoluta de la tabla (p. ej. textos .sr-only):
+   * sin esto se ubican respecto de la página, escapan del desplazamiento horizontal
+   * y agrandan la página en el celular.
+   */
+  position: relative;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  box-shadow: var(--sombra-1);
+}
+
+.tabla {
+  width: 100%;
+  min-width: 980px;
+  border-collapse: collapse;
+  font-size: var(--texto-sm);
+}
+
+.tabla thead th {
+  padding: var(--e-3) var(--e-4);
+  background: var(--c-superficie-2);
+  border-bottom: 1px solid var(--c-borde);
+  text-align: left;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--c-texto-2);
+  white-space: nowrap;
+}
+
+.ordenable {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: inherit;
+}
+
+.ordenable svg {
+  opacity: 0.5;
+}
+
+.ordenable[data-activo='true'] {
+  color: var(--c-acento);
+}
+
+.ordenable[data-activo='true'] svg {
+  opacity: 1;
+}
+
+.tabla tbody td {
+  padding: var(--e-3) var(--e-4);
+  border-bottom: 1px solid var(--c-borde);
+  vertical-align: middle;
+}
+
+.tabla tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.tabla tbody tr:hover td {
+  background: var(--c-superficie-2);
+}
+
+.comercio {
+  display: flex;
+  align-items: center;
+  gap: var(--e-3);
+  min-width: 250px;
+}
+
+/* En la tabla el estilo de cocina va en una sola línea. */
+.identidad > p {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: block;
+}
+
+.identidad > p svg {
+  display: inline;
+  vertical-align: -2px;
+  margin-right: 4px;
+}
+
+.tabla ul {
+  flex-wrap: nowrap;
+}
+
+.identidad {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+
+.nombre {
+  font-weight: var(--peso-fuerte);
+}
+
+.ciudades {
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.descuento {
+  display: block;
+  font-size: var(--texto-lg);
+  font-weight: var(--peso-titulo);
+  color: var(--c-acento);
+  white-space: nowrap;
+}
+
+.descuento:not([data-tipo='porcentaje']) {
+  font-size: var(--texto-sm);
+}
+
+.tope {
+  display: block;
+  font-weight: var(--peso-fuerte);
+}
+
+.sub {
+  display: block;
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+  min-width: 120px;
+  max-width: 170px;
+  line-height: 1.35;
+}
+
+.avisos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}

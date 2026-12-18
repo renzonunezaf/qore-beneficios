@@ -1,0 +1,93 @@
+.panel {
+  display: grid;
+}
+
+.grupo {
+  margin: 0;
+  padding: var(--e-4) 0;
+  border: 0;
+  border-bottom: 1px solid var(--c-borde);
+  min-width: 0;
+}
+
+.grupo:first-child {
+  padding-top: 0;
+}
+
+.grupo:last-child {
+  border-bottom: 0;
+}
+
+.titulo {
+  float: left;
+  width: 100%;
+  margin-bottom: var(--e-3);
+  padding: 0;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--c-texto-2);
+}
+
+.titulo + * {
+  clear: both;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ayuda {
+  margin-top: var(--e-2);
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+  line-height: 1.4;
+}
+
+.casilla {
+  display: flex;
+  align-items: center;
+  gap: var(--e-2);
+  margin-top: var(--e-3);
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+  cursor: pointer;
+}
+
+.casilla input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--c-acento);
+}
+
+.fecha {
+  display: flex;
+  align-items: center;
+  gap: var(--e-2);
+  margin-top: var(--e-3);
+  color: var(--c-texto-3);
+}
+
+.fecha input {
+  height: 34px;
+  padding: 0 var(--e-2);
+  border-radius: var(--r-md);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  font-size: var(--texto-sm);
+  color: var(--c-texto);
+}
+
+.quitar {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 0;
+  background: none;
+  color: var(--c-acento);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}

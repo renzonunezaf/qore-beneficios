@@ -1,0 +1,59 @@
+.lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: var(--r-sm);
+  border: 1px solid transparent;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  white-space: nowrap;
+}
+
+.lista[data-compacto='true'] .item {
+  width: 24px;
+  padding: 0;
+  justify-content: center;
+}
+
+/* Permitido */
+.item[data-estado='true'] {
+  background: var(--c-ahorro-suave);
+  color: var(--c-ahorro);
+}
+
+/* Excluido */
+.item[data-estado='false'] {
+  color: var(--c-texto-3);
+  background: var(--c-superficie-2);
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* En modo compacto (solo ícono) el tachado se dibuja como una diagonal. */
+.lista[data-compacto='true'] .item[data-estado='false'] {
+  position: relative;
+}
+
+.lista[data-compacto='true'] .item[data-estado='false']::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 1.5px;
+  background: currentColor;
+  transform: rotate(-45deg);
+}
+
+/* No indica */
+.item[data-estado='nulo'] {
+  color: var(--c-texto-3);
+  border-color: var(--c-borde-fuerte);
+  border-style: dashed;
+}

@@ -1,0 +1,152 @@
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--e-4);
+  padding: var(--e-5);
+  border-radius: var(--r-lg);
+  background: var(--c-superficie);
+  border: 1px solid var(--c-borde);
+  box-shadow: var(--sombra-1);
+  transition:
+    box-shadow var(--t-media),
+    border-color var(--t-media),
+    transform var(--t-media);
+}
+
+/* La portada ocupa todo el ancho, sin el relleno de la tarjeta. */
+.tarjeta {
+  overflow: hidden;
+}
+
+.tarjeta > :first-child {
+  width: calc(100% + 2 * var(--e-5));
+  margin: calc(-1 * var(--e-5)) calc(-1 * var(--e-5)) calc(-1 * var(--e-1));
+}
+
+.tarjeta:hover {
+  border-color: var(--c-borde-fuerte);
+  box-shadow: var(--sombra-2);
+}
+
+/* ---- Cabecera ---- */
+.cabecera {
+  display: flex;
+  align-items: center;
+  gap: var(--e-3);
+  min-width: 0;
+}
+
+.identidad {
+  min-width: 0;
+}
+
+.comercio {
+  font-size: var(--texto-md);
+  font-weight: var(--peso-fuerte);
+  letter-spacing: -0.01em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ciudades {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+}
+
+.resto {
+  font-weight: var(--peso-medio);
+  color: var(--c-texto-2);
+}
+
+/* ---- Cifras ---- */
+.cifras {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: var(--e-4);
+  padding: var(--e-3) var(--e-4);
+  border-radius: var(--r-md);
+  background: var(--c-superficie-2);
+}
+
+.descuento {
+  display: grid;
+  min-width: 0;
+}
+
+.principal {
+  font-size: var(--texto-3xl);
+  font-weight: var(--peso-titulo);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--c-acento);
+}
+
+/* Los textos de precio fijo o cortesía son más largos: tamaño menor. */
+.descuento:not([data-tipo='porcentaje']) .principal {
+  font-size: var(--texto-xl);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.secundario {
+  white-space: nowrap;
+  margin-top: 4px;
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+}
+
+.tope {
+  display: grid;
+  justify-items: end;
+  text-align: right;
+  font-size: var(--texto-xs);
+}
+
+.etiquetaTope {
+  color: var(--c-texto-3);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 10px;
+  font-weight: var(--peso-fuerte);
+}
+
+.montoTope {
+  font-size: var(--texto-lg);
+  font-weight: var(--peso-fuerte);
+  color: var(--c-texto);
+}
+
+.alcance {
+  max-width: 160px;
+  color: var(--c-texto-2);
+  line-height: 1.35;
+}
+
+/* ---- Detalles ---- */
+.detalles {
+  display: grid;
+  gap: var(--e-2);
+}
+
+/* ---- Pie ---- */
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-2);
+  margin-top: auto;
+  padding-top: var(--e-3);
+  border-top: 1px solid var(--c-borde);
+}
+
+.insignias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}

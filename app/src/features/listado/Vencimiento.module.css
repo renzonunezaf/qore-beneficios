@@ -1,0 +1,23 @@
+.vencimiento {
+  font-size: var(--texto-xs);
+  color: var(--c-texto-2);
+  white-space: nowrap;
+}
+
+.vencimiento[data-estado='pronto'] {
+  color: var(--c-alerta);
+  font-weight: var(--peso-medio);
+}
+
+.vencimiento[data-estado='vencido'] {
+  color: var(--c-peligro);
+}
+
+.dias {
+  font-weight: var(--peso-normal);
+}
+
+.separador {
+  margin: 0 6px;
+  color: var(--c-texto-3);
+}

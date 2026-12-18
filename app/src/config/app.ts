@@ -33,6 +33,15 @@ export const UMBRALES = {
   minComparar: 2,
 } as const;
 
+/**
+ * Renovación de beneficios: el BCP los renueva cada trimestre.
+ * Actualizar `proxima` después de cada renovación.
+ */
+export const RENOVACION = {
+  proxima: '2027-01-03',
+  urlFuente: 'https://www.viabcp.com/qore/beneficios',
+} as const;
+
 /** Claves de localStorage (con prefijo y versión para poder migrar en el futuro). */
 export const ALMACENAMIENTO = {
   tema: 'qore.v1.tema',
@@ -41,4 +50,8 @@ export const ALMACENAMIENTO = {
   usados: 'qore.v1.usados',
   vista: 'qore.v1.vista',
   calculadora: 'qore.v1.calculadora',
+  /** Correcciones del usuario al estilo de cocina, por restaurante. */
+  cocinas: 'qore.v1.cocinas',
+  /** Última búsqueda del listado (sessionStorage), para volver con los mismos filtros. */
+  busquedaListado: 'qore.v1.busquedaListado',
 } as const;

@@ -1,0 +1,13 @@
+.estilo {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  color: var(--c-texto-2);
+}
+
+.estilo svg {
+  color: var(--c-texto-3);
+  flex-shrink: 0;
+}

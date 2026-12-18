@@ -1,0 +1,82 @@
+.rango {
+  display: grid;
+  gap: var(--e-2);
+}
+
+.valores {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+.pista {
+  position: relative;
+  height: 24px;
+}
+
+.pista::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: 4px;
+  margin-top: -2px;
+  border-radius: var(--r-pill);
+  background: var(--c-grafico-fondo);
+}
+
+.relleno {
+  position: absolute;
+  top: 50%;
+  height: 4px;
+  margin-top: -2px;
+  border-radius: var(--r-pill);
+  background: var(--c-acento);
+}
+
+/* Los dos inputs ocupan la misma pista; solo las manijas reciben el puntero. */
+.pista input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  margin: 0;
+  background: transparent;
+  pointer-events: none;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.pista input:focus-visible {
+  box-shadow: none;
+}
+
+.pista input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--c-acento);
+  background: var(--c-perilla);
+  box-shadow: var(--sombra-1);
+  cursor: grab;
+}
+
+.pista input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--c-acento);
+  background: var(--c-perilla);
+  cursor: grab;
+}
+
+.pista input:focus-visible::-webkit-slider-thumb {
+  box-shadow: var(--anillo-foco);
+}
+
+.pista input:focus-visible::-moz-range-thumb {
+  box-shadow: var(--anillo-foco);
+}

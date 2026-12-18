@@ -1,0 +1,12 @@
+.principal {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: var(--e-6) var(--e-6) var(--e-12);
+}
+
+@media (max-width: 640px) {
+  .principal {
+    /* Deja espacio para la barra de navegación inferior. */
+    padding: var(--e-4) var(--e-4) calc(88px + env(safe-area-inset-bottom));
+  }
+}

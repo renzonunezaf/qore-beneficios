@@ -1,0 +1,84 @@
+/**
+ * Tarjeta de un beneficio en el listado.
+ * Jerarquía: comercio → descuento y tope → modalidad y estilo → vencimiento y avisos.
+ */
+import { BadgeCheck, MapPin } from 'lucide-react';
+import { SIN_DATO } from '@/config/textos';
+import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
+import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorModalidad';
+import { Insignia } from '@/components/Insignia/Insignia';
+import { NoIndica } from '@/components/NoIndica/NoIndica';
+import { ciudadesCortas, textoDescuento, textoTope } from '@/lib/presentacion';
+import { Avisos } from './Avisos';
+import { EstadoDia } from './EstadoDia';
+import { EstiloCocina } from './EstiloCocina';
+import type { ItemListado } from './tipos';
+import { Vencimiento } from './Vencimiento';
+import estilos from './TarjetaBeneficio.module.css';
+
+/** Ciudades visibles antes de resumir con "+N". */
+const MAX_CIUDADES = 2;
+
+export function TarjetaBeneficio({ item }: { item: ItemListado }) {
+  const { beneficio: b, estilo, dia } = item;
+  const descuento = textoDescuento(b);
+  const tope = textoTope(b);
+  const { visibles, resto } = ciudadesCortas(b, MAX_CIUDADES);
+
+  return (
+    <article className={estilos.tarjeta}>
+      <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" />
+      <header className={estilos.cabecera}>
+        <div className={estilos.identidad}>
+          <h3 className={estilos.comercio}>{b.comercio}</h3>
+          <p className={estilos.ciudades}>
+            <MapPin size={12} aria-hidden />
+            <span>
+              {visibles.join(', ')}
+              {resto > 0 && <span className={estilos.resto} title={b.ciudades.join(', ')}> +{resto}</span>}
+            </span>
+          </p>
+        </div>
+      </header>
+
+      <div className={estilos.cifras}>
+        <div className={estilos.descuento} data-tipo={b.descuento.tipo}>
+          <span className={`${estilos.principal} num`}>{descuento.principal}</span>
+          <span className={estilos.secundario}>{descuento.secundario}</span>
+        </div>
+        {/* El tope solo es relevante en descuentos porcentuales (o si el dataset trae uno). */}
+        {(tope || b.descuento.tipo === 'porcentaje') && (
+          <div className={estilos.tope}>
+            <span className={estilos.etiquetaTope}>Tope</span>
+            {tope ? (
+              <>
+                <span className={`${estilos.montoTope} num`}>{tope}</span>
+                {b.tope.alcance && <span className={estilos.alcance}>{b.tope.alcance}</span>}
+              </>
+            ) : (
+              <NoIndica texto={b.fichaPublicada ? SIN_DATO.sinTope : SIN_DATO.noIndica} />
+            )}
+          </div>
+        )}
+      </div>
+
+      <div className={estilos.detalles}>
+        <IndicadorModalidad modalidad={b.modalidad} />
+        <EstiloCocina estilo={estilo} />
+      </div>
+
+      <footer className={estilos.pie}>
+        <Vencimiento item={item} />
+        <div className={estilos.insignias}>
+          {b.exclusividad.cuentaSueldo && (
+            <Insignia tono="info" icono={<BadgeCheck size={12} aria-hidden />}>
+              Cuenta Sueldo
+            </Insignia>
+          )}
+          {dia && <EstadoDia evaluacion={dia} />}
+          <Avisos beneficio={b} />
+        </div>
+      </footer>
+    </article>
+  );
+}

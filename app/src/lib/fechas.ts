@@ -31,6 +31,17 @@ export function diasEntre(desde: FechaISO, hasta: FechaISO): number {
   return Math.round((aUTC(hasta) - aUTC(desde)) / MS_POR_DIA);
 }
 
+/** Suma (o resta) días a una fecha ISO. */
+export function sumarDias(iso: FechaISO, dias: number): FechaISO {
+  return new Date(aUTC(iso) + dias * MS_POR_DIA).toISOString().slice(0, 10);
+}
+
+/** Próxima fecha (desde `hoy`, incluido) que cae en el día de semana indicado (0 = domingo). */
+export function proximoDiaDeSemana(hoy: FechaISO, dia: number): FechaISO {
+  const actual = new Date(aUTC(hoy)).getUTCDay();
+  return sumarDias(hoy, (dia - actual + 7) % 7);
+}
+
 export type EstadoVigencia = 'vigente' | 'porIniciar' | 'vencido' | 'sinFecha';
 
 /** Estado de vigencia de un beneficio respecto de `hoy`. */

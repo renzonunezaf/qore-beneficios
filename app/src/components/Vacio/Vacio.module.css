@@ -1,0 +1,30 @@
+.vacio {
+  display: grid;
+  justify-items: center;
+  gap: var(--e-2);
+  padding: var(--e-12) var(--e-6);
+  border-radius: var(--r-lg);
+  border: 1px dashed var(--c-borde-fuerte);
+  text-align: center;
+}
+
+.icono {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: var(--e-2);
+  border-radius: 50%;
+  background: var(--c-superficie-2);
+  color: var(--c-texto-3);
+}
+
+.titulo {
+  font-size: var(--texto-lg);
+}
+
+.texto {
+  color: var(--c-texto-2);
+  font-size: var(--texto-sm);
+  margin-bottom: var(--e-3);
+}

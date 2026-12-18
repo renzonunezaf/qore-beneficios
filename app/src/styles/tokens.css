@@ -80,6 +80,19 @@
   --c-favorito: #e0336e;
   --c-usado: #5b6577;
 
+  /* Manijas de interruptores y deslizadores */
+  --c-perilla: #ffffff;
+  /* Fondo del velo detrás de los paneles modales */
+  --c-velo: rgb(10 14 22 / 0.45);
+
+  /* Avatares de comercio (monogramas) */
+  --c-avatar-1: #4547d9;
+  --c-avatar-2: #0b8a5c;
+  --c-avatar-3: #c2410c;
+  --c-avatar-4: #be185d;
+  --c-avatar-5: #0e7490;
+  --c-avatar-6: #7c3aed;
+
   /* Escala para gráficos (descuentos, ciudades) */
   --c-grafico-1: #4547d9;
   --c-grafico-2: #7a7cf0;
@@ -126,6 +139,16 @@
 
   --c-favorito: #ff6b9a;
   --c-usado: #8d97a8;
+
+  --c-perilla: #f3f4f8;
+  --c-velo: rgb(0 0 0 / 0.6);
+
+  --c-avatar-1: #8c8ef8;
+  --c-avatar-2: #3fcf8e;
+  --c-avatar-3: #fb923c;
+  --c-avatar-4: #f472b6;
+  --c-avatar-5: #22d3ee;
+  --c-avatar-6: #a78bfa;
 
   --c-grafico-1: #8c8ef8;
   --c-grafico-2: #5f61c9;

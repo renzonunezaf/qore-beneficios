@@ -1,0 +1,76 @@
+/* ---- Pestañas del encabezado (escritorio) ---- */
+.superior {
+  display: flex;
+  gap: var(--e-1);
+}
+
+.superior .enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 var(--e-3);
+  border-radius: var(--r-md);
+  color: var(--c-texto-2);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  transition:
+    background-color var(--t-rapida),
+    color var(--t-rapida);
+}
+
+.superior .enlace:hover {
+  color: var(--c-texto);
+  background: var(--c-superficie-2);
+}
+
+.superior .activo,
+.superior .activo:hover {
+  color: var(--c-texto);
+  background: var(--c-superficie-3);
+}
+
+/* ---- Barra inferior (celular) ---- */
+.inferior {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .superior {
+    display: none;
+  }
+
+  .inferior {
+    position: fixed;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: space-around;
+    padding: var(--e-1) var(--e-2) calc(var(--e-1) + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--c-superficie) 92%, transparent);
+    backdrop-filter: saturate(160%) blur(12px);
+    border-top: 1px solid var(--c-borde);
+  }
+
+  .inferior li {
+    flex: 1;
+  }
+
+  .inferior .enlace {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: var(--e-2) 0;
+    color: var(--c-texto-3);
+    font-size: 11px;
+    font-weight: var(--peso-medio);
+    text-decoration: none;
+  }
+
+  .inferior .activo {
+    color: var(--c-acento);
+  }
+}

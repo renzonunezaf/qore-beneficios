@@ -72,7 +72,8 @@
     gap: var(--e-3);
   }
 
-  .subtitulo {
+  /* En el celular solo queda el logo: el espacio es para nivel y tema. */
+  .textos {
     display: none;
   }
 }

@@ -1,0 +1,27 @@
+.avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--avatar) 14%, transparent);
+  color: var(--avatar);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-titulo);
+  letter-spacing: 0.02em;
+}
+
+.avatar[data-tamano='sm'] {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--r-sm);
+  font-size: var(--texto-xs);
+}
+
+.avatar[data-tamano='lg'] {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--r-lg);
+  font-size: var(--texto-lg);
+}

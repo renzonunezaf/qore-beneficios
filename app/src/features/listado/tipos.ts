@@ -1,0 +1,16 @@
+/**
+ * Datos ya calculados de cada fila del listado (se calculan una vez en la página).
+ */
+import type { EstiloResuelto } from '@/lib/cocina';
+import type { EvaluacionDia } from '@/lib/dias';
+import type { EstadoVigencia } from '@/lib/fechas';
+import type { Beneficio } from '@/types/beneficio';
+
+export interface ItemListado {
+  beneficio: Beneficio;
+  estilo: EstiloResuelto;
+  /** Evaluación del día elegido (`null` si no hay día elegido). */
+  dia: EvaluacionDia | null;
+  vigencia: EstadoVigencia;
+  diasParaVencer: number | null;
+}

@@ -1,0 +1,40 @@
+.fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 8px 0 10px;
+  border-radius: var(--r-pill);
+  border: 0;
+  background: var(--c-acento-suave);
+  color: var(--c-acento);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+}
+
+.chip:hover {
+  filter: brightness(0.97);
+}
+
+.limpiar {
+  height: 28px;
+  padding: 0 var(--e-2);
+  border: 0;
+  background: none;
+  color: var(--c-texto-2);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.limpiar:hover {
+  color: var(--c-texto);
+}

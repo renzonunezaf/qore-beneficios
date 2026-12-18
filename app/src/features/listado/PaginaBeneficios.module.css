@@ -1,0 +1,245 @@
+.pagina {
+  display: grid;
+  grid-template-columns: var(--ancho-filtros) minmax(0, 1fr);
+  gap: var(--e-8);
+  align-items: start;
+}
+
+/* ---- Barra lateral de filtros (escritorio) ---- */
+.lateral {
+  position: sticky;
+  top: calc(var(--alto-encabezado) + var(--e-6));
+  max-height: calc(100dvh - var(--alto-encabezado) - var(--e-8));
+  overflow-y: auto;
+  padding-right: var(--e-2);
+  scrollbar-width: thin;
+}
+
+.lateralCabecera {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--e-4);
+}
+
+.lateralCabecera h2 {
+  font-size: var(--texto-lg);
+}
+
+.enlace {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--c-acento);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+}
+
+/* ---- Contenido ---- */
+.contenido {
+  display: grid;
+  gap: var(--e-4);
+  min-width: 0;
+}
+
+.contenido code {
+  padding: 1px 5px;
+  border-radius: var(--r-sm);
+  background: var(--c-superficie);
+  font-size: var(--texto-xs);
+}
+
+.barra {
+  display: flex;
+  gap: var(--e-2);
+}
+
+.busqueda {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--e-2);
+  height: 46px;
+  padding: 0 var(--e-4);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  box-shadow: var(--sombra-1);
+  color: var(--c-texto-3);
+  transition: border-color var(--t-rapida), box-shadow var(--t-rapida);
+}
+
+.busqueda:focus-within {
+  border-color: var(--c-acento);
+  box-shadow: var(--anillo-foco);
+}
+
+.busqueda input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  background: none;
+  outline: none;
+  font-size: var(--texto-md);
+  color: var(--c-texto);
+}
+
+.busqueda input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.busqueda button {
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: var(--c-superficie-2);
+  color: var(--c-texto-2);
+}
+
+.botonFiltros {
+  display: none;
+  height: 46px;
+  border-radius: var(--r-lg);
+}
+
+.contador {
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: var(--r-pill);
+  background: var(--c-acento);
+  color: var(--c-acento-texto);
+  font-size: 11px;
+}
+
+.resumen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-3);
+}
+
+.conteo {
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+.conteo strong {
+  color: var(--c-texto);
+}
+
+.controles {
+  display: flex;
+  align-items: center;
+  gap: var(--e-2);
+}
+
+.orden select {
+  height: 34px;
+  padding: 0 var(--e-3);
+  border-radius: var(--r-md);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  cursor: pointer;
+}
+
+.direccion {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  color: var(--c-texto-2);
+}
+
+.direccion:hover {
+  color: var(--c-texto);
+  border-color: var(--c-borde-fuerte);
+}
+
+.vista {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie-2);
+}
+
+.vista button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 28px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--c-texto-3);
+}
+
+.vista button[aria-checked='true'] {
+  background: var(--c-superficie);
+  color: var(--c-texto);
+  box-shadow: var(--sombra-1);
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--e-4);
+}
+
+.rejilla > li {
+  display: grid;
+}
+
+.pieCajon {
+  display: flex;
+  gap: var(--e-2);
+}
+
+/* ---- Pantallas medianas y celular: filtros en cajón ---- */
+@media (max-width: 1023px) {
+  .pagina {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lateral {
+    display: none;
+  }
+
+  .botonFiltros {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .rejilla {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--e-3);
+  }
+
+  /* Oculto a la vista pero legible para lectores de pantalla. */
+  .textoBoton {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .botonFiltros {
+    padding: 0 var(--e-3);
+  }
+}

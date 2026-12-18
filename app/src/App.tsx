@@ -1,24 +1,45 @@
 /**
- * Raíz de la app: encabezado, tema y contenido principal.
- * Si el dataset no pasa la validación se muestra el error en lugar de datos incorrectos.
+ * Raíz de la app: rutas. Si el dataset no pasa la validación se muestra el error
+ * en lugar de datos incorrectos.
  */
-import { Encabezado } from '@/components/Encabezado/Encabezado';
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router';
 import { ErrorDatos } from '@/components/ErrorDatos/ErrorDatos';
-import { SelectorTema } from '@/components/SelectorTema/SelectorTema';
+import { Layout } from '@/components/Layout/Layout';
+import { RUTAS } from '@/config/rutas';
 import { PanelEstadoDatos } from '@/features/estado-datos/PanelEstadoDatos';
+import { PaginaBeneficios } from '@/features/listado/PaginaBeneficios';
 import { useTema } from '@/hooks/useTema';
 import { CARGA } from '@/lib/datos';
 import estilos from './App.module.css';
 
-export function App() {
-  const { opcion, setOpcion } = useTema();
+const enrutador = CARGA.ok
+  ? createBrowserRouter([
+      {
+        element: <Layout />,
+        children: [
+          { path: RUTAS.beneficios, element: (
+              <PaginaBeneficios
+                beneficios={CARGA.dataset.beneficios}
+                nivelesCompletos={CARGA.dataset.meta.filtros.niveles}
+              />
+            ),
+          },
+          { path: RUTAS.resumen, element: <PanelEstadoDatos dataset={CARGA.dataset} /> },
+          { path: '*', element: <Navigate to={RUTAS.beneficios} replace /> },
+        ],
+      },
+    ])
+  : null;
 
-  return (
-    <>
-      <Encabezado acciones={<SelectorTema valor={opcion} alCambiar={setOpcion} />} />
+export function App() {
+  // Aplica el tema también en la pantalla de error.
+  useTema();
+  if (!CARGA.ok || !enrutador) {
+    return (
       <main className={estilos.principal}>
-        {CARGA.ok ? <PanelEstadoDatos dataset={CARGA.dataset} /> : <ErrorDatos errores={CARGA.errores} />}
+        <ErrorDatos errores={CARGA.ok ? [] : CARGA.errores} />
       </main>
-    </>
-  );
+    );
+  }
+  return <RouterProvider router={enrutador} />;
 }

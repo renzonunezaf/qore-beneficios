@@ -1,0 +1,51 @@
+.selector {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.etiqueta {
+  position: absolute;
+  left: 12px;
+  top: 5px;
+  font-size: 10px;
+  font-weight: var(--peso-medio);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--c-texto-3);
+  pointer-events: none;
+}
+
+.select {
+  height: 40px;
+  min-width: 128px;
+  padding: 15px 30px 0 12px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--c-borde);
+  background: var(--c-superficie);
+  color: var(--c-texto);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+  appearance: none;
+  cursor: pointer;
+}
+
+.select:hover {
+  border-color: var(--c-borde-fuerte);
+}
+
+/* Alineada con el valor (línea inferior), no con la etiqueta. */
+.flecha {
+  position: absolute;
+  right: 10px;
+  bottom: 9px;
+  color: var(--c-texto-3);
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .select {
+    min-width: 0;
+    width: 112px;
+  }
+}
