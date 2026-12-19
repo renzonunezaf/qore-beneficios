@@ -47,6 +47,9 @@ export function reservarConsumo(
   ahora = Date.now(),
   almacen: Storage | null = almacenLocal(),
 ): boolean {
+  // En desarrollo (npm run dev) no se consulta a Google: cada recarga del código volvería a
+  // pedir rutas y búsquedas. Para una prueba puntual: VITE_GOOGLE_EN_DESARROLLO=1 en .env.local.
+  if (import.meta.env.MODE === 'development' && import.meta.env.VITE_GOOGLE_EN_DESARROLLO !== '1') return false;
   const tope = PRESUPUESTO_GOOGLE.topes[tipo];
   const marcas = (recientes[tipo] ?? []).filter((t) => ahora - t < MINUTO_MS);
   if (marcas.length + 1 > tope.porMinuto) return false;

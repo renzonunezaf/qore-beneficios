@@ -3,6 +3,8 @@
 interface ImportMetaEnv {
   /** Clave de Google Places API (New): app/.env.local en tu PC, secreto del repositorio al publicar. */
   readonly VITE_GOOGLE_PLACES_API_KEY?: string;
+  /** "1" para permitir consultas a Google en npm run dev (por defecto, no). */
+  readonly VITE_GOOGLE_EN_DESARROLLO?: string;
 }
 
 /**
