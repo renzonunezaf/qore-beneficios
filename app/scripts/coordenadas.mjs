@@ -27,7 +27,7 @@ import { fileURLToPath } from 'node:url';
 import { normalizar, nombresDe, verificarLugar } from './lib/verificarLugares.mjs';
 
 /** Sube al cambiar las reglas de verificación: obliga a pedir y verificar todo de nuevo. */
-const VERSION = 2;
+const VERSION = 3;
 
 const raizApp = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const leerJson = (ruta) => JSON.parse(readFileSync(ruta, 'utf8'));
@@ -70,10 +70,13 @@ function restaurantesPorLocal() {
       clave,
       nombres: nombresDe(comercios.get(clave) ?? clave, ciudades, revisado.alias[clave] ?? []),
       sedes,
-      sedesCompletas: sedes.length > 0 && sedes.length < C.topeSedes,
+      // La investigación guardó hasta topeSedes sedes; algunas cadenas tienen más (revisado a mano).
+      sedesCompletas: sedes.length > 0 && sedes.length < C.topeSedes && !(revisado.sedesIncompletas ?? []).includes(clave),
       regla: revisado.reglas[clave],
     };
-    for (const id of r?.placeIds ?? []) if (esPlaceId(id) && !porId.has(id)) porId.set(id, info);
+    for (const id of r?.placeIds ?? []) {
+      if (esPlaceId(id) && !porId.has(id)) porId.set(id, { ...info, descartadoRevisado: Boolean(revisado.descartadosRevisados?.[id]) });
+    }
   }
   return porId;
 }
@@ -124,6 +127,11 @@ async function pedir(ids, porId, k) {
   const trabajador = async () => {
     while (siguiente < ids.length && !detenido) {
       const id = ids[siguiente++];
+      // Revisado a mano: no hace falta preguntar a Google.
+      if (porId.get(id).descartadoRevisado) {
+        descartados[id] = 'revisado a mano';
+        continue;
+      }
       try {
         const r = await fetch(`https://places.googleapis.com/v1/places/${encodeURIComponent(id)}`, {
           // La clave está restringida por sitio: se identifica como el sitio publicado.

@@ -14,9 +14,16 @@
  *    no coincide con ninguna, se descarta (salvo que alguna sede no tenga número para
  *    compararla, como "Larcomar"; entonces decide el nombre).
  * 3. Si no, decide el nombre: el de Google debe contener el nombre completo del comercio (o
- *    uno de sus alias), sin otras palabras antes ni un número que el comercio no tiene; o ser
- *    el comienzo del nombre del comercio (p. ej. "Issei" para "ISSEI Cocina Nikkei").
+ *    uno de sus alias), sin otras palabras antes ni solo un número corto después ("Cafe de
+ *    Lima 2"; los códigos de tienda como "Pizza Hut 019 - Larco" sí pasan); o ser el comienzo
+ *    del nombre del comercio (p. ej. "Issei" para "ISSEI Cocina Nikkei").
+ *
+ * Google y la investigación a veces escriben otro número de la misma cuadra (1065 y 1067):
+ * se aceptan números de la misma calle con hasta MISMA_CUADRA de diferencia.
  */
+
+/** Diferencia máxima entre dos números de la misma calle para considerarlos el mismo local. */
+export const MISMA_CUADRA = 60;
 
 /** "Café  ÁGIL" → "cafe agil". */
 export function normalizar(texto) {
@@ -38,6 +45,9 @@ const GENERICAS_CALLE = new Set([
   'ovalo', 'malecon', 'alameda', 'via', 'de', 'del', 'la', 'el', 'los', 'las', 'nro', 'num', 'no',
   'cc', 'centro', 'comercial', 'tienda', 'local', 'piso', 'int', 'interior', 'stand', 'urb', 'esq',
   'esquina', 'con', 'cdra', 'cuadra', 'lima', 'peru', 'mz', 'lt', 'lote', 'block', 'sn',
+  // Demasiado comunes para identificar una calle o un centro comercial.
+  'plaza', 'mall', 'real', 'open', 'nivel', 'este', 'oeste', 'norte', 'sur', 'general', 'gral',
+  'mariscal', 'san', 'santa', 'santo', 'strip', 'cruce', 'frente', 'entre',
 ]);
 
 /** Palabras de un nombre: sin tildes, sin apóstrofos ni signos y sin conectores. */
@@ -50,6 +60,11 @@ export function palabras(texto) {
 }
 
 const esNumero = (p) => /^\d+$/.test(p);
+
+/** Abreviaturas de calles que Google y los restaurantes escriben distinto. */
+const ABREVIATURAS = { cdad: 'ciudad', sta: 'santa', sto: 'santo', gral: 'general', mcal: 'mariscal' };
+/** Palabras de una dirección, con las abreviaturas escritas completas. */
+const palabrasDireccion = (texto) => palabras(texto).map((p) => ABREVIATURAS[p] ?? p);
 
 /**
  * Posición donde `aguja` aparece en `pajar` como palabras seguidas (comparando el texto sin
@@ -80,8 +95,9 @@ export function nombreCoincide(nombreGoogle, nombres) {
     if (v) {
       const antes = g.slice(0, v.desde);
       const despues = g.slice(v.hasta);
-      const numerosExtra = despues.filter((p) => esNumero(p) && !w.includes(p));
-      if (antes.every((p) => PREFIJOS.has(p)) && !numerosExtra.length) return true;
+      // "Cafe de Lima 2" es otro negocio; "Pizza Hut 019 Larco" es un código de tienda.
+      const otroNegocio = despues.length === 1 && esNumero(despues[0]) && despues[0].length <= 2 && !w.includes(despues[0]);
+      if (antes.every((p) => PREFIJOS.has(p)) && !otroNegocio) return true;
     }
     // Google usa solo el comienzo del nombre ("Issei" para "ISSEI Cocina Nikkei").
     const r = buscarVentana(w, g);
@@ -90,13 +106,27 @@ export function nombreCoincide(nombreGoogle, nombres) {
   return false;
 }
 
+/**
+ * Palabras desde la primera de la calle (todas si no aparece), sin los números que son parte
+ * del nombre de la calle ("28 de Julio", "2 de Mayo").
+ */
+function despuesDeCalle(p, calle) {
+  const i = p.findIndex((x) => calle.includes(x));
+  const desde = i < 0 ? p : p.slice(i);
+  return desde.filter((x, j) => !(esNumero(x) && desde[j + 1] === 'de'));
+}
+
 /** Calle y número de una dirección investigada ("Av. Angamos Oeste 1003, Miraflores"). */
 export function calleYNumero(direccion) {
   for (const tramo of normalizar(direccion).split(/[,;]/)) {
-    const p = palabras(tramo);
-    const numeros = p.filter((x) => esNumero(x) && x.length <= 5);
+    const p = palabrasDireccion(tramo);
     const calle = p.filter((x) => !esNumero(x) && x.length >= 3 && !GENERICAS_CALLE.has(x));
+    // El número del local va después del nombre de la calle ("Av. 28 de Julio 888" → 888).
+    const numeros = despuesDeCalle(p, calle).filter((x) => esNumero(x) && x.length <= 5);
     if (numeros.length && calle.length) return { numeros, calle };
+    // Calles con número por nombre ("Calle 21 N° 961"): la calle es el primer número.
+    const todos = p.filter((x, j) => esNumero(x) && x.length <= 5 && p[j + 1] !== 'de');
+    if (!calle.length && todos.length >= 2) return { numeros: todos.slice(1), calle: [todos[0]] };
   }
   return null;
 }
@@ -105,8 +135,16 @@ export function calleYNumero(direccion) {
 export function coincideSede(direccionGoogle, direccionSede) {
   const s = calleYNumero(direccionSede);
   if (!s) return false;
-  const g = new Set(palabras(direccionGoogle));
-  return s.numeros.some((n) => g.has(n)) && s.calle.some((c) => g.has(c));
+  // Solo el tramo de la calle: el código postal (15074) no es el número del local.
+  const tramo = normalizar(direccionGoogle).split(',').find((t) => s.calle.some((c) => palabrasDireccion(t).includes(c)));
+  if (!tramo) return false;
+  const g = palabrasDireccion(tramo);
+  const numerosG = despuesDeCalle(g, s.calle)
+    .filter((x) => esNumero(x) && !s.calle.includes(x))
+    .map(Number);
+  // Google sin número ("Av. Gral. Mendiburu, Miraflores"): basta la calle.
+  if (!numerosG.length) return true;
+  return s.numeros.some((n) => numerosG.some((m) => Math.abs(m - Number(n)) <= MISMA_CUADRA));
 }
 
 const cumple = (patron, texto) => Boolean(patron && texto && new RegExp(patron, 'i').test(normalizar(texto)));

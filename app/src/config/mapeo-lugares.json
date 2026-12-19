@@ -1,30 +1,115 @@
 {
-  "$comentario": "Revisado a mano. alias: nombres con que Google conoce a algunos restaurantes (clave → nombres). reglas: para nombres que se confunden con otros negocios (excluir/requerir/direccion/aceptarDireccion son expresiones regulares; exacto exige el mismo nombre). Las direcciones vienen de los locales investigados (data/enriquecido/contactos.json). Lo usan el mapeo (src/dev/mapearLugares.ts) y la verificación al publicar (scripts/coordenadas.mjs).",
+  "$comentario": "Revisado a mano. alias: nombres con que Google conoce a algunos restaurantes (clave → nombres). reglas: para nombres que se confunden con otros negocios (excluir/requerir/direccion/aceptarDireccion son expresiones regulares; exacto exige el mismo nombre). Las direcciones vienen de los locales investigados (data/enriquecido/contactos.json). Lo usan el mapeo (src/dev/mapearLugares.ts) y la verificación al publicar (scripts/coordenadas.mjs). sedesIncompletas: cadenas cuya lista de sedes investigadas no está completa (sus locales se verifican por nombre). descartadosRevisados: place_id revisados a mano que no son el restaurante (place_id → motivo).",
   "alias": {
-    "la bistecca pasta grill": ["La Bistecca"],
-    "la73 de barranco": ["La 73"],
-    "la picada ceviche": ["La Picada Cebicheria"],
-    "canas terraza marina chiclayo": ["Cañas Restaurante Marino"],
-    "jose antonio": ["Restaurante José Antonio"],
-    "udon asian food": ["UDON"],
-    "el tambo restaurante by hotel melia": ["Meliá Lima"],
-    "focaccia": ["Focaccia San Isidro"],
-    "alma by casa andina": ["Casa Andina Premium", "Alma Cocina Viva"]
+    "la bistecca pasta grill": [
+      "La Bistecca"
+    ],
+    "la73 de barranco": [
+      "La 73"
+    ],
+    "la picada ceviche": [
+      "La Picada Cebicheria"
+    ],
+    "canas terraza marina chiclayo": [
+      "Cañas Restaurante Marino"
+    ],
+    "jose antonio": [
+      "Restaurante José Antonio"
+    ],
+    "udon asian food": [
+      "UDON"
+    ],
+    "el tambo restaurante by hotel melia": [
+      "Meliá Lima"
+    ],
+    "focaccia": [
+      "Focaccia San Isidro"
+    ],
+    "alma by casa andina": [
+      "Casa Andina Premium",
+      "Alma Cocina Viva"
+    ],
+    "fridays": [
+      "TGI Fridays"
+    ],
+    "kfc": [
+      "Kentucky Fried Chicken"
+    ],
+    "la bodega de la trattoria": [
+      "Bodega de la Trattoria"
+    ],
+    "norkys": [
+      "Polleria Norkys"
+    ],
+    "mandarin restaurant buffet internacional": [
+      "Mandarin Centro de Convenciones"
+    ],
+    "ose lounge chiclayo": [
+      "Osé Creative Lounge"
+    ],
+    "parrillas don eduardo trujillo": [
+      "Don Eduardo Parrilladas"
+    ],
+    "tunupa cusco 3 al 4": [
+      "Tunupa"
+    ]
   },
   "reglas": {
-    "jose antonio": { "excluir": "hotel", "aceptarDireccion": "monteagudo 200|floresta 124" },
-    "kion": { "aceptarDireccion": "balboa 737|la mar 901|el polo 765" },
-    "panchita": { "direccion": "2 de mayo 298|primavera 557" },
-    "nina": { "direccion": "alcanfores 1332" },
-    "the market": { "requerir": "intercontinental" },
-    "udon asian food": { "excluir": "yuuki", "aceptarDireccion": "javier prado este 4200" },
-    "dona paulina": { "direccion": "el polo 297" },
-    "picnic": { "direccion": "tudela y varela 191" },
-    "el tambo restaurante by hotel melia": { "aceptarDireccion": "salaverry 2599" },
-    "focaccia": { "requerir": "^focaccia", "direccion": "santo toribio 163" },
-    "alma by casa andina": { "requerir": "casa andina premium (arequipa|cusco|miraflores)|alma cocina viva" },
-    "tinta de mar arequipa": { "direccion": "yanahuara|chullo|santa beatriz" },
-    "yaku wasi restaurante cusco": { "requerir": "wasi" },
-    "canas terraza marina chiclayo": { "requerir": "canas" }
+    "jose antonio": {
+      "excluir": "hotel",
+      "aceptarDireccion": "monteagudo 200|floresta 124"
+    },
+    "kion": {
+      "aceptarDireccion": "balboa 737|la mar 901|el polo 765"
+    },
+    "panchita": {
+      "direccion": "2 de mayo 298|primavera 557"
+    },
+    "nina": {
+      "direccion": "alcanfores 1332"
+    },
+    "the market": {
+      "requerir": "intercontinental"
+    },
+    "udon asian food": {
+      "excluir": "yuuki",
+      "aceptarDireccion": "javier prado este 4200"
+    },
+    "dona paulina": {
+      "direccion": "el polo 297"
+    },
+    "picnic": {
+      "direccion": "tudela y varela 191"
+    },
+    "el tambo restaurante by hotel melia": {
+      "aceptarDireccion": "salaverry 2599"
+    },
+    "focaccia": {
+      "requerir": "^focaccia",
+      "direccion": "santo toribio 163"
+    },
+    "alma by casa andina": {
+      "requerir": "casa andina premium (arequipa|cusco|miraflores)|alma cocina viva"
+    },
+    "tinta de mar arequipa": {
+      "direccion": "yanahuara|chullo|santa beatriz"
+    },
+    "yaku wasi restaurante cusco": {
+      "requerir": "wasi"
+    },
+    "canas terraza marina chiclayo": {
+      "requerir": "canas"
+    },
+    "mesa de piedra restaurante cultural": {
+      "aceptarDireccion": "cieneguilla"
+    }
+  },
+  "sedesIncompletas": [
+    "chinawok"
+  ],
+  "descartadosRevisados": {
+    "ChIJ2-Uc_6zHBZERZ0CqGkkZkqc": "la nacional: oficina en Av. Manuel Olguín, no es el restaurante",
+    "ChIJS2SgvabOBZERtibEpJvfMzk": "la nacional: negocio en Av. Perú (San Martín de Porres), no es una sede",
+    "ChIJ28sHUQDRBZERWYcbY_S9rsw": "papacho's: negocio en Puente Piedra, no es una sede"
   }
 }

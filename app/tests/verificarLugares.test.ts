@@ -42,7 +42,7 @@ describe('nombre del local en Google', () => {
 
 describe('dirección del local frente a las sedes investigadas', () => {
   it('toma la calle y el número del tramo que los tiene', () => {
-    expect(calleYNumero('Av. Angamos Oeste 1003, Miraflores, Lima')).toEqual({ numeros: ['1003'], calle: ['angamos', 'oeste'] });
+    expect(calleYNumero('Av. Angamos Oeste 1003, Miraflores, Lima')).toEqual({ numeros: ['1003'], calle: ['angamos'] });
     expect(calleYNumero('Jockey Plaza, Av. Javier Prado Este 4200, Surco')?.numeros).toEqual(['4200']);
     expect(calleYNumero('Larcomar, Miraflores')).toBeNull();
   });
@@ -52,6 +52,35 @@ describe('dirección del local frente a las sedes investigadas', () => {
     expect(coincideSede('Av. José Larco 1150, Miraflores 15074', 'Av. Larco 1150, Miraflores')).toBe(true);
     expect(coincideSede('Jr. García y García 181, Barranco 15063', 'Av. 28 de Julio 888, Miraflores, Lima')).toBe(false);
     expect(coincideSede('Av. Larco 888, Miraflores', 'Av. 28 de Julio 888, Miraflores, Lima')).toBe(false);
+  });
+});
+
+describe('casos reales del informe de verificación', () => {
+  it('acepta códigos de tienda pero no un número corto suelto', () => {
+    expect(nombreCoincide('Pizza Hut 019 - Larco', ['Pizza Hut'])).toBe(true);
+    expect(nombreCoincide('Burger King Miraflores | 8462', ['Burger King'])).toBe(true);
+    expect(nombreCoincide('Cafe de Lima 2', ['Café de Lima'])).toBe(false);
+  });
+
+  it('acepta otro número de la misma cuadra', () => {
+    expect(coincideSede('Av. Primavera 1067, San Borja 15037', 'Av. Primavera 1065 Chacarilla, San Borja, Lima')).toBe(true);
+    expect(coincideSede('Av. Primavera 1500, San Borja 15037', 'Av. Primavera 1065 Chacarilla, San Borja, Lima')).toBe(false);
+  });
+
+  it('no confunde el número del nombre de la calle con el del local', () => {
+    expect(coincideSede('Av. 28 de Julio 500, Miraflores', 'Av. 28 de Julio 888, Miraflores, Lima')).toBe(false);
+    expect(coincideSede('Av. 28 de Julio 880, Miraflores', 'Av. 28 de Julio 888, Miraflores, Lima')).toBe(true);
+    expect(calleYNumero('Strip Mall El Paso 28 de Julio, 2do nivel')).toBeNull();
+  });
+
+  it('entiende calles con número por nombre, abreviaturas y direcciones sin número', () => {
+    expect(coincideSede('Calle 21 961, C. 21 793, San Isidro 15036', 'Calle 21 N° 961, Urb. Corpac · San Isidro')).toBe(true);
+    expect(coincideSede('Jirón Cdad. Real 285, Santiago de Surco', 'Jirón Ciudad Real 285')).toBe(true);
+    expect(coincideSede('Av. Gral. Mendiburu, Miraflores 15074', 'Av. General Mendiburu 1007, Miraflores')).toBe(true);
+  });
+
+  it('no acepta por palabras comunes como "plaza" o "este"', () => {
+    expect(coincideSede('Real Plaza Centro Civico, Av. Garcilaso de la Vega 1337', 'Av. Javier Prado Este Nro. 4200 C.C. Jockey Plaza')).toBe(false);
   });
 });
 
