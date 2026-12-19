@@ -56,7 +56,8 @@ for clave, r in indice['restaurantes'].items():
             if not ruta:
                 continue
             n_local = ruta.split('/')[0]
-            puntaje = (c.get('calidad') or 0) + min(f.get('nitidez', 0) / 5000, 0.5)
+            # Se prefieren las tomas de clientes (fotos reales) sobre las del propio local.
+            puntaje = (c.get('calidad') or 0) + min(f.get('nitidez', 0) / 5000, 0.5) + (1 if c.get('estilo') == 'cliente' else 0)
             k = (n_local, c['tipo'])
             if k not in mejores or puntaje > mejores[k][0]:
                 mejores[k] = (puntaje, ruta)

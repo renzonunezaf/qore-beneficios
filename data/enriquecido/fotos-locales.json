@@ -1,0 +1,3815 @@
+{
+ "$comentario": "Fotos de cada local (todas, sin duplicadas) publicadas en Cloud Storage. Local N = N-ésimo place_id de lugares.json. URL: <base>/<carpeta>/<N>/<nnn>.webp (miniatura en <N>/m/). Lo genera app/scripts/fotos-masivas/todas.py.",
+ "restaurantes": {
+  "352 gastrobar by innside": {
+   "carpeta": "352-gastrobar-by-innside",
+   "locales": {
+    "1": 11
+   },
+   "nombres": {
+    "1": "352 Gastrobar"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "500 grados": {
+   "carpeta": "500-grados",
+   "locales": {
+    "1": 199
+   },
+   "nombres": {
+    "1": "500 GRADOS by Jaime Pesaque"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/071.webp"
+    }
+   }
+  },
+  "ache": {
+   "carpeta": "ache",
+   "locales": {
+    "1": 197
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/050.webp"
+    }
+   }
+  },
+  "alma by casa andina": {
+   "carpeta": "alma-by-casa-andina",
+   "locales": {
+    "1": 180,
+    "2": 184,
+    "3": 50,
+    "4": 174
+   },
+   "nombres": {
+    "1": "Casa Andina Premium Arequipa",
+    "2": "Casa Andina Premium Cusco",
+    "3": "Alma Cocina Viva",
+    "4": "Casa Andina Premium Miraflores"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/023.webp",
+     "interior": "1/120.webp"
+    },
+    "2": {
+     "exterior": "2/024.webp",
+     "interior": "2/100.webp"
+    },
+    "3": {
+     "interior": "3/013.webp"
+    },
+    "4": {
+     "interior": "4/004.webp",
+     "exterior": "4/022.webp"
+    }
+   }
+  },
+  "almacen de pizzas": {
+   "carpeta": "almacen-de-pizzas",
+   "locales": {
+    "1": 29,
+    "2": 55
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp"
+    },
+    "2": {
+     "exterior": "2/013.webp",
+     "interior": "2/039.webp"
+    }
+   }
+  },
+  "amarena": {
+   "carpeta": "amarena",
+   "locales": {
+    "1": 102
+   },
+   "nombres": {
+    "1": "Amarena La Mar"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/066.webp",
+     "exterior": "1/003.webp"
+    }
+   }
+  },
+  "amaura": {
+   "carpeta": "amaura",
+   "locales": {
+    "1": 29
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/022.webp",
+     "exterior": "1/007.webp"
+    }
+   }
+  },
+  "amore": {
+   "carpeta": "amore",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/006.webp"
+    }
+   }
+  },
+  "applebee's": {
+   "carpeta": "applebee-s",
+   "locales": {
+    "1": 13
+   },
+   "nombres": {
+    "1": "Applebee’s - La Rambla"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "blast smash burgers": {
+   "carpeta": "blast-smash-burgers",
+   "locales": {
+    "1": 27,
+    "2": 16
+   },
+   "nombres": {
+    "1": "Blast Smash Burgers - Barranco",
+    "2": "Blast Smash Burgers - Miraflores"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "bon beef": {
+   "carpeta": "bon-beef",
+   "locales": {
+    "1": 32
+   },
+   "nombres": {
+    "1": "Bon Beef Patio Panorama (Surco)"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/020.webp"
+    }
+   }
+  },
+  "bouchon": {
+   "carpeta": "bouchon",
+   "locales": {
+    "1": 31
+   },
+   "nombres": {
+    "1": "Bouchon Restaurante"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/022.webp"
+    }
+   }
+  },
+  "burger king": {
+   "carpeta": "burger-king",
+   "locales": {
+    "1": 31,
+    "10": 20,
+    "11": 7,
+    "12": 11,
+    "13": 7,
+    "14": 2,
+    "15": 8,
+    "16": 15,
+    "17": 9,
+    "18": 9,
+    "19": 10,
+    "2": 17,
+    "20": 9,
+    "3": 10,
+    "4": 33,
+    "5": 10,
+    "6": 4,
+    "7": 28,
+    "8": 3,
+    "9": 13
+   },
+   "nombres": {
+    "1": "Burger King La Merced",
+    "4": "Burger King Miraflores 8462",
+    "5": "Burger King Larcomar",
+    "7": "Burger King Cavenecia",
+    "9": "Burger King Gardenias",
+    "10": "Burger King BK10",
+    "12": "Burger King Primavera 19015",
+    "13": "Burger King - Mall del Sur",
+    "14": "Burger King Modulo",
+    "15": "Burger King La Rambla San Borja",
+    "16": "Burger King Pezet",
+    "17": "Burger King Real Plaza Salaverry",
+    "19": "Burger King La Rambla Brasil"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/020.webp",
+     "interior": "1/011.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/015.webp"
+    },
+    "3": {
+     "interior": "3/001.webp",
+     "exterior": "3/007.webp"
+    },
+    "4": {
+     "exterior": "4/001.webp",
+     "interior": "4/019.webp"
+    },
+    "5": {
+     "interior": "5/008.webp",
+     "exterior": "5/009.webp"
+    },
+    "6": {
+     "interior": "6/001.webp"
+    },
+    "7": {
+     "exterior": "7/016.webp",
+     "interior": "7/015.webp"
+    },
+    "8": {
+     "interior": "8/001.webp"
+    },
+    "9": {
+     "exterior": "9/007.webp",
+     "interior": "9/009.webp"
+    },
+    "10": {
+     "interior": "10/001.webp"
+    },
+    "11": {
+     "interior": "11/001.webp"
+    },
+    "12": {
+     "exterior": "12/001.webp",
+     "interior": "12/004.webp"
+    },
+    "13": {
+     "interior": "13/001.webp"
+    },
+    "14": {
+     "interior": "14/002.webp"
+    },
+    "15": {
+     "interior": "15/004.webp"
+    },
+    "16": {
+     "exterior": "16/013.webp",
+     "interior": "16/015.webp"
+    },
+    "17": {
+     "exterior": "17/001.webp"
+    },
+    "18": {
+     "exterior": "18/001.webp",
+     "interior": "18/003.webp"
+    },
+    "19": {
+     "exterior": "19/001.webp",
+     "interior": "19/007.webp"
+    },
+    "20": {
+     "interior": "20/001.webp"
+    }
+   }
+  },
+  "cafe de lima": {
+   "carpeta": "cafe-de-lima",
+   "locales": {
+    "1": 33,
+    "2": 35,
+    "4": 12,
+    "5": 10,
+    "6": 35,
+    "7": 10
+   },
+   "nombres": {
+    "1": "Café de Lima - Angamos",
+    "2": "Cafetería Café de Lima",
+    "4": "Café de Lima - Humano",
+    "5": "La Lima Café",
+    "6": "Lima Café",
+    "7": "Lima Café"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/020.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/003.webp"
+    },
+    "4": {
+     "exterior": "4/001.webp",
+     "interior": "4/011.webp"
+    },
+    "5": {
+     "exterior": "5/001.webp"
+    },
+    "6": {
+     "interior": "6/007.webp",
+     "exterior": "6/011.webp"
+    },
+    "7": {
+     "exterior": "7/001.webp",
+     "interior": "7/010.webp"
+    }
+   }
+  },
+  "callejon ugarte arequipa": {
+   "carpeta": "callejon-ugarte-arequipa",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "Callejón Ugarte"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/020.webp",
+     "interior": "1/030.webp"
+    }
+   }
+  },
+  "canas terraza marina chiclayo": {
+   "carpeta": "canas-terraza-marina-chiclayo",
+   "locales": {
+    "1": 20
+   },
+   "nombres": {
+    "1": "Cañas Restaurante Marino Chiclayo"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/017.webp"
+    }
+   }
+  },
+  "caplina": {
+   "carpeta": "caplina",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "Restaurante Caplina"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp"
+    }
+   }
+  },
+  "carameliza trujillo": {
+   "carpeta": "carameliza-trujillo",
+   "locales": {
+    "1": 10
+   },
+   "nombres": {
+    "1": "Carameliza Fátima"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/010.webp"
+    }
+   }
+  },
+  "casa lola": {
+   "carpeta": "casa-lola",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/007.webp",
+     "exterior": "1/019.webp"
+    }
+   }
+  },
+  "cataleya rooftop bar": {
+   "carpeta": "cataleya-rooftop-bar",
+   "locales": {
+    "1": 12
+   },
+   "nombres": {
+    "1": "Cataleya Rooftop"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "che cha tea bar": {
+   "carpeta": "che-cha-tea-bar",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "CHÉ CHÁ Food & Bar"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/017.webp",
+     "interior": "1/006.webp"
+    }
+   }
+  },
+  "chifa barrio dragon": {
+   "carpeta": "chifa-barrio-dragon",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "Chifa Barrio Dragón - Miraflores"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/021.webp"
+    }
+   }
+  },
+  "chifa pong sem": {
+   "carpeta": "chifa-pong-sem",
+   "locales": {
+    "1": 32
+   },
+   "nombres": {
+    "1": "Chifa Restaurant Pong Sem"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp"
+    }
+   }
+  },
+  "chinawok": {
+   "carpeta": "chinawok",
+   "locales": {
+    "1": 6,
+    "10": 14,
+    "11": 13,
+    "12": 10,
+    "13": 12,
+    "14": 8,
+    "15": 9,
+    "17": 12,
+    "18": 19,
+    "19": 5,
+    "2": 4,
+    "20": 6,
+    "3": 10,
+    "4": 34,
+    "5": 7,
+    "6": 10,
+    "7": 1,
+    "8": 13,
+    "9": 3
+   },
+   "nombres": {
+    "1": "China Wok",
+    "7": "China wok",
+    "17": "CHINAWOK Jesús María",
+    "18": "Peru China Wok"
+   },
+   "portadas": {
+    "3": {
+     "interior": "3/001.webp"
+    },
+    "4": {
+     "exterior": "4/034.webp"
+    },
+    "6": {
+     "exterior": "6/001.webp"
+    },
+    "8": {
+     "interior": "8/001.webp"
+    },
+    "9": {
+     "interior": "9/002.webp"
+    },
+    "10": {
+     "exterior": "10/003.webp"
+    },
+    "11": {
+     "interior": "11/003.webp"
+    },
+    "12": {
+     "interior": "12/004.webp"
+    },
+    "13": {
+     "exterior": "13/004.webp",
+     "interior": "13/007.webp"
+    },
+    "14": {
+     "interior": "14/003.webp"
+    },
+    "15": {
+     "exterior": "15/001.webp"
+    },
+    "17": {
+     "exterior": "17/001.webp"
+    },
+    "18": {
+     "exterior": "18/002.webp",
+     "interior": "18/011.webp"
+    },
+    "19": {
+     "interior": "19/001.webp"
+    },
+    "20": {
+     "interior": "20/001.webp"
+    }
+   }
+  },
+  "chung tong": {
+   "carpeta": "chung-tong",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "Gran Chifa Chung Tong"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/030.webp",
+     "interior": "1/021.webp"
+    }
+   }
+  },
+  "citron": {
+   "carpeta": "citron",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "CITRON RESTAURANTE"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/008.webp",
+     "interior": "1/024.webp"
+    }
+   }
+  },
+  "d' tinto & bife": {
+   "carpeta": "d-tinto-bife",
+   "locales": {
+    "1": 34,
+    "2": 10,
+    "3": 33
+   },
+   "nombres": {
+    "1": "D' Tinto & Bife",
+    "2": "D' Tinto & Bife",
+    "3": "D' Tinto & Bife"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/026.webp"
+    },
+    "2": {
+     "interior": "2/006.webp",
+     "exterior": "2/010.webp"
+    },
+    "3": {
+     "interior": "3/029.webp",
+     "exterior": "3/014.webp"
+    }
+   }
+  },
+  "delicass": {
+   "carpeta": "delicass",
+   "locales": {
+    "1": 33,
+    "10": 33,
+    "11": 33,
+    "12": 32,
+    "13": 33,
+    "2": 30,
+    "3": 27,
+    "4": 31,
+    "5": 23,
+    "6": 28,
+    "7": 24,
+    "8": 22,
+    "9": 32
+   },
+   "nombres": {
+    "1": "Delicass Balta Shopping",
+    "2": "Delicass Caminos del Inca",
+    "3": "Delicass Real Plaza Angamos",
+    "5": "Delicass Open Plaza Angamos",
+    "6": "Delicass Dasso",
+    "7": "Delicass El Polo",
+    "8": "Delicass Canaval y Moreyra",
+    "9": "Delicass Plaza Norte",
+    "10": "Delicass Salaverry (Dentro de Pharmax)",
+    "11": "Delicass Sta. Catalina",
+    "13": "Delicass Aeropuerto"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/017.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/021.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/009.webp"
+    },
+    "4": {
+     "interior": "4/011.webp"
+    },
+    "5": {
+     "exterior": "5/001.webp",
+     "interior": "5/008.webp"
+    },
+    "6": {
+     "exterior": "6/001.webp",
+     "interior": "6/011.webp"
+    },
+    "7": {
+     "exterior": "7/001.webp"
+    },
+    "8": {
+     "exterior": "8/001.webp",
+     "interior": "8/004.webp"
+    },
+    "9": {
+     "exterior": "9/001.webp",
+     "interior": "9/031.webp"
+    },
+    "10": {
+     "interior": "10/009.webp"
+    },
+    "11": {
+     "exterior": "11/001.webp",
+     "interior": "11/029.webp"
+    },
+    "12": {
+     "exterior": "12/001.webp",
+     "interior": "12/013.webp"
+    },
+    "13": {
+     "exterior": "13/010.webp",
+     "interior": "13/028.webp"
+    }
+   }
+  },
+  "dolce capriccio": {
+   "carpeta": "dolce-capriccio",
+   "locales": {
+    "1": 27,
+    "2": 29,
+    "3": 26
+   },
+   "nombres": {
+    "1": "Dolce Capriccio Chacarilla",
+    "2": "Dolce Capriccio Miraflores",
+    "3": "Dolce Capriccio San Isidro"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/021.webp",
+     "interior": "1/018.webp"
+    },
+    "2": {
+     "exterior": "2/002.webp",
+     "interior": "2/015.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/017.webp"
+    }
+   }
+  },
+  "don belisario": {
+   "carpeta": "don-belisario",
+   "locales": {
+    "1": 35,
+    "2": 34,
+    "3": 34,
+    "4": 33,
+    "5": 34,
+    "6": 25,
+    "7": 31
+   },
+   "nombres": {
+    "1": "Don Belisario Ovalo Higuereta",
+    "2": "Don Belisario Miraflores",
+    "3": "Don Belisario Alcanfores",
+    "4": "Don Belisario Real Plaza Salaverry",
+    "5": "DON BELISARIO Plaza Norte",
+    "7": "Don Belisario Real Plaza Pro"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/005.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/027.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/033.webp"
+    },
+    "4": {
+     "exterior": "4/033.webp",
+     "interior": "4/015.webp"
+    },
+    "5": {
+     "interior": "5/007.webp",
+     "exterior": "5/025.webp"
+    },
+    "6": {
+     "exterior": "6/002.webp",
+     "interior": "6/008.webp"
+    },
+    "7": {
+     "exterior": "7/010.webp"
+    }
+   }
+  },
+  "dona paulina": {
+   "carpeta": "dona-paulina",
+   "locales": {
+    "1": 7
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/003.webp"
+    }
+   }
+  },
+  "donde walter": {
+   "carpeta": "donde-walter",
+   "locales": {
+    "1": 34,
+    "2": 31
+   },
+   "nombres": {
+    "1": "Donde Walter - Surco",
+    "2": "Donde Walter - Santa Clara"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/032.webp",
+     "exterior": "1/020.webp"
+    },
+    "2": {
+     "interior": "2/001.webp",
+     "exterior": "2/003.webp"
+    }
+   }
+  },
+  "dunkin donuts": {
+   "carpeta": "dunkin-donuts",
+   "locales": {
+    "1": 3,
+    "2": 12,
+    "3": 5,
+    "4": 5,
+    "5": 10,
+    "6": 5,
+    "7": 10,
+    "8": 10,
+    "9": 4
+   },
+   "nombres": {
+    "1": "Dunkin' Donuts",
+    "3": "Dunkin Donuts Perú",
+    "4": "Dunkin'",
+    "5": "Dunkin donuts MODULO",
+    "6": "Dunkin'",
+    "7": "Dunkin' Donuts",
+    "8": "Dunkin' Donuts",
+    "9": "Dunkin’ Donuts"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/002.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/002.webp"
+    },
+    "4": {
+     "exterior": "4/001.webp"
+    },
+    "5": {
+     "interior": "5/004.webp"
+    },
+    "6": {
+     "interior": "6/002.webp"
+    },
+    "8": {
+     "exterior": "8/008.webp",
+     "interior": "8/005.webp"
+    },
+    "9": {
+     "exterior": "9/003.webp"
+    }
+   }
+  },
+  "edo sushi bar": {
+   "carpeta": "edo-sushi-bar",
+   "locales": {
+    "1": 35,
+    "2": 29,
+    "3": 29,
+    "4": 28,
+    "5": 25,
+    "6": 19,
+    "7": 26,
+    "8": 19,
+    "9": 24
+   },
+   "nombres": {
+    "1": "Edo Sushi Bar Miraflores",
+    "3": "Edo Sushi Bar - Sede Basadre",
+    "4": "Edo Sushi Bar Jockey Plaza",
+    "5": "Edo Sushi Bar La Molina",
+    "7": "Edo Sushi Bar Magdalena",
+    "8": "Edo Sushi Bar - Salaverry",
+    "9": "Edo Sushi Bar - Plaza San Miguel"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp",
+     "interior": "1/006.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/023.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp"
+    },
+    "4": {
+     "interior": "4/011.webp",
+     "exterior": "4/018.webp"
+    },
+    "5": {
+     "exterior": "5/001.webp"
+    },
+    "7": {
+     "exterior": "7/007.webp",
+     "interior": "7/016.webp"
+    },
+    "8": {
+     "exterior": "8/001.webp"
+    },
+    "9": {
+     "exterior": "9/013.webp",
+     "interior": "9/021.webp"
+    }
+   }
+  },
+  "ekeko grill peruano": {
+   "carpeta": "ekeko-grill-peruano",
+   "locales": {
+    "1": 1
+   },
+   "nombres": {
+    "1": "Ekeko"
+   },
+   "portadas": {}
+  },
+  "el bolivariano restaurant - bar": {
+   "carpeta": "el-bolivariano-restaurant-bar",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "El Bolivariano"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/015.webp",
+     "interior": "1/032.webp"
+    }
+   }
+  },
+  "el cevichon": {
+   "carpeta": "el-cevichon",
+   "locales": {
+    "1": 30,
+    "2": 34,
+    "3": 30,
+    "4": 30,
+    "5": 6,
+    "6": 9
+   },
+   "nombres": {
+    "5": "Cevicheria El Cevichon",
+    "6": "El Cevichon"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/004.webp",
+     "interior": "1/006.webp"
+    },
+    "2": {
+     "interior": "2/001.webp",
+     "exterior": "2/019.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/018.webp"
+    },
+    "4": {
+     "exterior": "4/001.webp",
+     "interior": "4/009.webp"
+    },
+    "5": {
+     "exterior": "5/004.webp"
+    },
+    "6": {
+     "exterior": "6/002.webp"
+    }
+   }
+  },
+  "el tablon": {
+   "carpeta": "el-tablon",
+   "locales": {
+    "1": 34,
+    "2": 34,
+    "3": 20,
+    "4": 13
+   },
+   "nombres": {
+    "2": "El Tablón Cayma",
+    "3": "El Tablón - Cusco",
+    "4": "El Tablón Larapa"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp",
+     "interior": "1/026.webp"
+    },
+    "2": {
+     "interior": "2/012.webp",
+     "exterior": "2/030.webp"
+    },
+    "3": {
+     "interior": "3/011.webp"
+    },
+    "4": {
+     "exterior": "4/001.webp",
+     "interior": "4/012.webp"
+    }
+   }
+  },
+  "el tambo restaurante by hotel melia": {
+   "carpeta": "el-tambo-restaurante-by-hotel-melia",
+   "locales": {
+    "1": 27
+   },
+   "nombres": {
+    "1": "Meliá Lima"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/027.webp",
+     "exterior": "1/012.webp"
+    }
+   }
+  },
+  "focaccia": {
+   "carpeta": "focaccia",
+   "locales": {
+    "1": 20
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/004.webp"
+    }
+   }
+  },
+  "fridays": {
+   "carpeta": "fridays",
+   "locales": {
+    "1": 34,
+    "10": 24,
+    "11": 16,
+    "12": 10,
+    "13": 25,
+    "14": 15,
+    "15": 11,
+    "16": 11,
+    "17": 8,
+    "18": 18,
+    "2": 23,
+    "3": 18,
+    "4": 25,
+    "5": 14,
+    "6": 26,
+    "7": 23,
+    "8": 25,
+    "9": 24
+   },
+   "nombres": {
+    "1": "Fridays La Rambla",
+    "2": "Fridays Chacarilla",
+    "3": "Fridays Real Plaza Salaverry",
+    "4": "Fridays Óvalo Gutiérrez",
+    "5": "Fridays Real Plaza Primavera",
+    "6": "Fridays Jockey Plaza",
+    "7": "Fridays Open Plaza La Marina",
+    "8": "Fridays Larcomar",
+    "9": "Fridays Plaza San Miguel",
+    "10": "Fridays Mall del Sur",
+    "11": "Fridays Plaza Norte",
+    "12": "Fridays Ovalo Monitor",
+    "13": "Fridays Aeropuerto Internacional",
+    "14": "Fridays Puruchuco",
+    "15": "Fridays Mall Aventura Santa Anita",
+    "16": "Fridays Mall Aventura San Juan De Lurigancho",
+    "17": "Fridays El Polo",
+    "18": "Fridays MallPlaza Comas"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp",
+     "interior": "1/021.webp"
+    },
+    "2": {
+     "exterior": "2/006.webp",
+     "interior": "2/003.webp"
+    },
+    "3": {
+     "interior": "3/001.webp"
+    },
+    "4": {
+     "exterior": "4/008.webp",
+     "interior": "4/020.webp"
+    },
+    "5": {
+     "exterior": "5/001.webp",
+     "interior": "5/011.webp"
+    },
+    "6": {
+     "exterior": "6/001.webp",
+     "interior": "6/023.webp"
+    },
+    "7": {
+     "interior": "7/021.webp",
+     "exterior": "7/009.webp"
+    },
+    "8": {
+     "interior": "8/013.webp",
+     "exterior": "8/016.webp"
+    },
+    "9": {
+     "interior": "9/015.webp"
+    },
+    "10": {
+     "exterior": "10/001.webp",
+     "interior": "10/021.webp"
+    },
+    "11": {
+     "exterior": "11/014.webp",
+     "interior": "11/008.webp"
+    },
+    "12": {
+     "exterior": "12/001.webp"
+    },
+    "13": {
+     "interior": "13/024.webp",
+     "exterior": "13/004.webp"
+    },
+    "14": {
+     "exterior": "14/010.webp",
+     "interior": "14/005.webp"
+    },
+    "15": {
+     "exterior": "15/001.webp"
+    },
+    "16": {
+     "exterior": "16/004.webp",
+     "interior": "16/003.webp"
+    },
+    "17": {
+     "interior": "17/003.webp",
+     "exterior": "17/005.webp"
+    },
+    "18": {
+     "interior": "18/004.webp",
+     "exterior": "18/012.webp"
+    }
+   }
+  },
+  "gour meat": {
+   "carpeta": "gour-meat",
+   "locales": {
+    "1": 35,
+    "2": 20
+   },
+   "nombres": {
+    "1": "GourMeat Parrilla Argentina",
+    "2": "GOUR MEAT (CARNES Y PARRILLAS) San borja"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp",
+     "interior": "1/035.webp"
+    },
+    "2": {
+     "exterior": "2/006.webp",
+     "interior": "2/013.webp"
+    }
+   }
+  },
+  "huascar combate peruano": {
+   "carpeta": "huascar-combate-peruano",
+   "locales": {
+    "1": 34,
+    "2": 31
+   },
+   "nombres": {
+    "1": "HUÁSCAR ~ Combate Peruano",
+    "2": "HUÁSCAR ~ Combate Peruano"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/010.webp",
+     "interior": "1/029.webp"
+    },
+    "2": {
+     "interior": "2/004.webp",
+     "exterior": "2/009.webp"
+    }
+   }
+  },
+  "ignacio taberna criolla": {
+   "carpeta": "ignacio-taberna-criolla",
+   "locales": {
+    "1": 21
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "ihop": {
+   "carpeta": "ihop",
+   "locales": {
+    "1": 33,
+    "2": 29
+   },
+   "nombres": {
+    "2": "IHOP Applebee's"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp",
+     "interior": "1/028.webp"
+    },
+    "2": {
+     "exterior": "2/009.webp",
+     "interior": "2/023.webp"
+    }
+   }
+  },
+  "issei cocina nikkei": {
+   "carpeta": "issei-cocina-nikkei",
+   "locales": {
+    "1": 30
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/021.webp"
+    }
+   }
+  },
+  "johnny rockets": {
+   "carpeta": "johnny-rockets",
+   "locales": {
+    "1": 34,
+    "2": 31,
+    "3": 28
+   },
+   "nombres": {
+    "3": "Johnny Rockets - Mega Plaza"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp",
+     "interior": "1/013.webp"
+    },
+    "2": {
+     "exterior": "2/018.webp",
+     "interior": "2/026.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/015.webp"
+    }
+   }
+  },
+  "jose antonio": {
+   "carpeta": "jose-antonio",
+   "locales": {
+    "1": 35,
+    "2": 34
+   },
+   "nombres": {
+    "1": "José Antonio - San Borja"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/021.webp",
+     "exterior": "1/019.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/030.webp"
+    }
+   }
+  },
+  "juicy lucy": {
+   "carpeta": "juicy-lucy",
+   "locales": {
+    "1": 34,
+    "2": 32,
+    "3": 32,
+    "4": 33,
+    "5": 33,
+    "6": 34,
+    "7": 32
+   },
+   "nombres": {
+    "1": "Juicy Lucy - Leuro",
+    "2": "Juicy Lucy Jose Larco",
+    "3": "Juicy Lucy - La Rambla",
+    "4": "Juicy Lucy Alpina",
+    "5": "Juicy Lucy Jockey",
+    "6": "Juicy Lucy - Dos de Mayo",
+    "7": "Juicy Lucy - Polo"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/008.webp"
+    },
+    "2": {
+     "exterior": "2/009.webp",
+     "interior": "2/026.webp"
+    },
+    "3": {
+     "exterior": "3/013.webp",
+     "interior": "3/026.webp"
+    },
+    "4": {
+     "exterior": "4/010.webp",
+     "interior": "4/014.webp"
+    },
+    "5": {
+     "interior": "5/023.webp"
+    },
+    "6": {
+     "exterior": "6/017.webp",
+     "interior": "6/005.webp"
+    },
+    "7": {
+     "interior": "7/014.webp"
+    }
+   }
+  },
+  "kafi wasi arequipa": {
+   "carpeta": "kafi-wasi-arequipa",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "Kafi Wasi Café Tostaduría"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/021.webp",
+     "interior": "1/011.webp"
+    }
+   }
+  },
+  "kaldis specialty coffee": {
+   "carpeta": "kaldis-specialty-coffee",
+   "locales": {
+    "1": 34,
+    "2": 35,
+    "3": 20,
+    "4": 27
+   },
+   "nombres": {
+    "1": "Kaldis Specialty Coffee Recavarren",
+    "2": "Kaldis Specialty Coffee Grimaldo",
+    "3": "Kaldis Specialty Coffee Juan de aliaga",
+    "4": "Kaldis Specialty Coffee San Isidro"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/009.webp",
+     "exterior": "1/010.webp"
+    },
+    "2": {
+     "interior": "2/014.webp",
+     "exterior": "2/011.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/008.webp"
+    },
+    "4": {
+     "interior": "4/018.webp"
+    }
+   }
+  },
+  "kanagawa trujillo": {
+   "carpeta": "kanagawa-trujillo",
+   "locales": {
+    "1": 20
+   },
+   "nombres": {
+    "1": "Kanagawa Nikkei"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/007.webp"
+    }
+   }
+  },
+  "kauza restaurante": {
+   "carpeta": "kauza-restaurante",
+   "locales": {
+    "1": 35,
+    "2": 34
+   },
+   "nombres": {
+    "1": "Kauza Restaurante - Miraflores",
+    "2": "Kauza Restaurante - San Isidro"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp",
+     "interior": "1/031.webp"
+    },
+    "2": {
+     "interior": "2/030.webp"
+    }
+   }
+  },
+  "kfc": {
+   "carpeta": "kfc",
+   "locales": {
+    "1": 28,
+    "10": 7,
+    "11": 4,
+    "12": 11,
+    "13": 12,
+    "14": 26,
+    "15": 31,
+    "16": 25,
+    "17": 24,
+    "18": 5,
+    "19": 26,
+    "2": 11,
+    "20": 24,
+    "3": 8,
+    "4": 27,
+    "5": 10,
+    "6": 29,
+    "7": 8,
+    "8": 26,
+    "9": 7
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/003.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/007.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/006.webp"
+    },
+    "4": {
+     "interior": "4/010.webp",
+     "exterior": "4/025.webp"
+    },
+    "5": {
+     "interior": "5/001.webp",
+     "exterior": "5/005.webp"
+    },
+    "6": {
+     "interior": "6/008.webp",
+     "exterior": "6/025.webp"
+    },
+    "7": {
+     "interior": "7/002.webp"
+    },
+    "8": {
+     "interior": "8/014.webp",
+     "exterior": "8/019.webp"
+    },
+    "9": {
+     "interior": "9/005.webp"
+    },
+    "10": {
+     "interior": "10/005.webp"
+    },
+    "12": {
+     "interior": "12/009.webp",
+     "exterior": "12/010.webp"
+    },
+    "13": {
+     "exterior": "13/008.webp"
+    },
+    "14": {
+     "exterior": "14/010.webp",
+     "interior": "14/002.webp"
+    },
+    "15": {
+     "exterior": "15/010.webp",
+     "interior": "15/023.webp"
+    },
+    "16": {
+     "interior": "16/002.webp",
+     "exterior": "16/018.webp"
+    },
+    "17": {
+     "exterior": "17/004.webp",
+     "interior": "17/020.webp"
+    },
+    "18": {
+     "exterior": "18/001.webp"
+    },
+    "19": {
+     "exterior": "19/004.webp",
+     "interior": "19/017.webp"
+    },
+    "20": {
+     "exterior": "20/015.webp",
+     "interior": "20/004.webp"
+    }
+   }
+  },
+  "kion": {
+   "carpeta": "kion",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "KION peruvian chinese Balboa"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/021.webp"
+    }
+   }
+  },
+  "kouxin chifa bar": {
+   "carpeta": "kouxin-chifa-bar",
+   "locales": {
+    "1": 19
+   },
+   "nombres": {
+    "1": "KOU-XIN"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/005.webp",
+     "exterior": "1/004.webp"
+    }
+   }
+  },
+  "la bistecca pasta grill": {
+   "carpeta": "la-bistecca-pasta-grill",
+   "locales": {
+    "1": 33,
+    "2": 35,
+    "3": 9,
+    "4": 34,
+    "5": 35
+   },
+   "nombres": {
+    "1": "La Bistecca - Buffet Ilimitado San Isidro",
+    "2": "La Bistecca - Buffet Ilimitado Chacarilla",
+    "3": "La Bistecca - Buffet Ilimitado Jockey Plaza",
+    "4": "La Bistecca - Buffet Ilimitado Salaverry",
+    "5": "La Bistecca - Buffet Ilimitado San Miguel"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/005.webp",
+     "interior": "1/011.webp"
+    },
+    "2": {
+     "interior": "2/021.webp",
+     "exterior": "2/004.webp"
+    },
+    "3": {
+     "interior": "3/009.webp"
+    },
+    "4": {
+     "exterior": "4/029.webp",
+     "interior": "4/020.webp"
+    },
+    "5": {
+     "exterior": "5/001.webp",
+     "interior": "5/005.webp"
+    }
+   }
+  },
+  "la bodega de la trattoria": {
+   "carpeta": "la-bodega-de-la-trattoria",
+   "locales": {
+    "1": 35,
+    "10": 35,
+    "11": 35,
+    "2": 35,
+    "3": 10,
+    "4": 33,
+    "5": 10,
+    "6": 35,
+    "7": 20,
+    "8": 34,
+    "9": 11
+   },
+   "nombres": {
+    "1": "La Bodega de la Trattoria - Armendariz",
+    "2": "La Bodega de la Trattoria - Borgoño",
+    "3": "La Bodega De La Trattoria CC Primavera",
+    "5": "Bodega de la Trattoria - Centro Cívico",
+    "7": "La Bodega de la Trattoria - CC. Rambla",
+    "9": "Bodega de la Trattoria - C.C. Cenco Malls La",
+    "11": "La Bodega de la Trattoria - Plaza San Miguel"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/003.webp"
+    },
+    "2": {
+     "exterior": "2/011.webp",
+     "interior": "2/014.webp"
+    },
+    "3": {
+     "exterior": "3/004.webp",
+     "interior": "3/006.webp"
+    },
+    "4": {
+     "exterior": "4/021.webp",
+     "interior": "4/019.webp"
+    },
+    "5": {
+     "interior": "5/010.webp"
+    },
+    "6": {
+     "exterior": "6/011.webp",
+     "interior": "6/015.webp"
+    },
+    "7": {
+     "interior": "7/014.webp"
+    },
+    "8": {
+     "exterior": "8/034.webp",
+     "interior": "8/030.webp"
+    },
+    "9": {
+     "exterior": "9/006.webp",
+     "interior": "9/011.webp"
+    },
+    "10": {
+     "interior": "10/035.webp"
+    },
+    "11": {
+     "exterior": "11/001.webp",
+     "interior": "11/031.webp"
+    }
+   }
+  },
+  "la bonbonniere": {
+   "carpeta": "la-bonbonniere",
+   "locales": {
+    "1": 35,
+    "2": 33,
+    "3": 34
+   },
+   "nombres": {
+    "1": "La Bonbonniere Restaurant"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp",
+     "interior": "1/022.webp"
+    },
+    "2": {
+     "exterior": "2/027.webp",
+     "interior": "2/019.webp"
+    },
+    "3": {
+     "interior": "3/010.webp",
+     "exterior": "3/007.webp"
+    }
+   }
+  },
+  "la cabrera": {
+   "carpeta": "la-cabrera",
+   "locales": {
+    "1": 34,
+    "2": 32
+   },
+   "nombres": {
+    "1": "La Cabrera Miraflores",
+    "2": "La Cabrera El Polo"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/025.webp"
+    },
+    "2": {
+     "interior": "2/001.webp"
+    }
+   }
+  },
+  "la catalina arequipa": {
+   "carpeta": "la-catalina-arequipa",
+   "locales": {
+    "1": 35,
+    "2": 30,
+    "3": 10,
+    "4": 22,
+    "5": 31,
+    "7": 31
+   },
+   "nombres": {
+    "1": "La Catalina - Arequipa Center",
+    "2": "La Catalina - Mercaderes 72",
+    "3": "La Catalina - Mall Aventura",
+    "4": "La Catalina - Francisco Mostajo",
+    "5": "La Catalina - Av. EE.UU",
+    "7": "La Catalina - Trinidad Morán"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/011.webp"
+    },
+    "2": {
+     "interior": "2/004.webp"
+    },
+    "3": {
+     "exterior": "3/010.webp"
+    },
+    "4": {
+     "exterior": "4/001.webp",
+     "interior": "4/009.webp"
+    },
+    "5": {
+     "exterior": "5/001.webp",
+     "interior": "5/027.webp"
+    },
+    "7": {
+     "interior": "7/001.webp",
+     "exterior": "7/019.webp"
+    }
+   }
+  },
+  "la cava del asador arequipa": {
+   "carpeta": "la-cava-del-asador-arequipa",
+   "locales": {
+    "1": 13
+   },
+   "nombres": {
+    "1": "La Cava del Asador"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/008.webp"
+    }
+   }
+  },
+  "la criolla picanteria arequipa": {
+   "carpeta": "la-criolla-picanteria-arequipa",
+   "locales": {
+    "1": 5
+   },
+   "nombres": {
+    "1": "La Criolla"
+   },
+   "portadas": {}
+  },
+  "la crocante": {
+   "carpeta": "la-crocante",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/021.webp",
+     "interior": "1/016.webp"
+    }
+   }
+  },
+  "la cuadra de salvador": {
+   "carpeta": "la-cuadra-de-salvador",
+   "locales": {
+    "1": 33,
+    "2": 35,
+    "3": 20,
+    "4": 35
+   },
+   "nombres": {
+    "1": "La Cuadra de Salvador - Steakhouse",
+    "2": "La Cuadra de Salvador - Steakhouse",
+    "3": "La Cuadra de Salvador - Steakhouse",
+    "4": "La Cuadra de Salvador - Steakhouse"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/005.webp",
+     "exterior": "1/032.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/010.webp"
+    },
+    "3": {
+     "interior": "3/012.webp"
+    },
+    "4": {
+     "interior": "4/006.webp",
+     "exterior": "4/031.webp"
+    }
+   }
+  },
+  "la nacional": {
+   "carpeta": "la-nacional",
+   "locales": {
+    "1": 20,
+    "10": 34,
+    "11": 3,
+    "13": 30,
+    "15": 10,
+    "16": 35,
+    "17": 35,
+    "18": 3,
+    "2": 35,
+    "3": 34,
+    "4": 34,
+    "5": 12,
+    "6": 20,
+    "7": 34,
+    "8": 31,
+    "9": 35
+   },
+   "nombres": {
+    "1": "La Nacional Chacarilla",
+    "2": "La Nacional Centro Civico",
+    "3": "La Nacional La Mar",
+    "4": "La Nacional La Rambla",
+    "5": "Edificio La Nacional",
+    "6": "El Nacional",
+    "7": "La Nacional Megaplaza",
+    "8": "La Nacional Santa Anita",
+    "9": "La Nacional Puruchuco",
+    "10": "Estadio Nacional del Perú",
+    "11": "Edificio De Seguros La Nacional",
+    "13": "Radio Nacional del Perú 🇵🇪",
+    "15": "Viva Nacional oficial",
+    "16": "Estación Estadio Nacional",
+    "17": "Museo Nacional de Arqueología, Antropología",
+    "18": "LANACIONAL"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    },
+    "2": {
+     "interior": "2/009.webp",
+     "exterior": "2/010.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/015.webp"
+    },
+    "4": {
+     "exterior": "4/001.webp",
+     "interior": "4/017.webp"
+    },
+    "6": {
+     "exterior": "6/010.webp"
+    },
+    "7": {
+     "interior": "7/006.webp"
+    },
+    "9": {
+     "interior": "9/021.webp"
+    },
+    "15": {
+     "exterior": "15/001.webp",
+     "interior": "15/004.webp"
+    }
+   }
+  },
+  "la picada ceviche": {
+   "carpeta": "la-picada-ceviche",
+   "locales": {
+    "1": 34,
+    "2": 27
+   },
+   "nombres": {
+    "1": "La Picada Cebicheria - Valle Hermoso",
+    "2": "La Picada Cebicheria"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/029.webp"
+    },
+    "2": {
+     "exterior": "2/013.webp",
+     "interior": "2/022.webp"
+    }
+   }
+  },
+  "la piccolina": {
+   "carpeta": "la-piccolina",
+   "locales": {
+    "1": 35,
+    "2": 20,
+    "3": 21,
+    "4": 1,
+    "5": 20,
+    "6": 18
+   },
+   "nombres": {
+    "1": "La Piccolina - Salguero",
+    "2": "La Piccolina - Chacarilla",
+    "3": "La Piccolina - La Encalada",
+    "4": "La Piccolina Miraflores",
+    "5": "La Piccolina - San Borja",
+    "6": "La Piccolina - San Isidro"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/006.webp",
+     "interior": "1/021.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp"
+    },
+    "3": {
+     "interior": "3/003.webp",
+     "exterior": "3/012.webp"
+    },
+    "5": {
+     "exterior": "5/003.webp",
+     "interior": "5/004.webp"
+    },
+    "6": {
+     "exterior": "6/001.webp"
+    }
+   }
+  },
+  "la plaza bar & grill by casa andina": {
+   "carpeta": "la-plaza-bar-grill-by-casa-andina",
+   "locales": {
+    "1": 20,
+    "2": 35
+   },
+   "nombres": {
+    "1": "La Plaza Bar&Grill",
+    "2": "La Plaza Bar & Grill"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    },
+    "2": {
+     "interior": "2/031.webp"
+    }
+   }
+  },
+  "la plazita": {
+   "carpeta": "la-plazita",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "La Plazita Lima"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/028.webp"
+    }
+   }
+  },
+  "la principal": {
+   "carpeta": "la-principal",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/011.webp"
+    }
+   }
+  },
+  "la tabasquena arequipa": {
+   "carpeta": "la-tabasquena-arequipa",
+   "locales": {
+    "1": 19
+   },
+   "nombres": {
+    "1": "LA TABASQUEÑA AQP"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "la vaca loca": {
+   "carpeta": "la-vaca-loca",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/018.webp",
+     "exterior": "1/009.webp"
+    }
+   }
+  },
+  "la73 de barranco": {
+   "carpeta": "la73-de-barranco",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "La 73"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/007.webp"
+    }
+   }
+  },
+  "locos x el asado": {
+   "carpeta": "locos-x-el-asado",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/014.webp"
+    }
+   }
+  },
+  "longhorn grill & drinks": {
+   "carpeta": "longhorn-grill-drinks",
+   "locales": {
+    "1": 35,
+    "10": 13,
+    "11": 33,
+    "2": 30,
+    "3": 34,
+    "4": 33,
+    "5": 31,
+    "6": 34,
+    "7": 28,
+    "8": 33,
+    "9": 9
+   },
+   "nombres": {
+    "1": "LongHorn Grill & Drinks - San Borja",
+    "2": "LongHorn Grill & Drinks - Centro Civico",
+    "3": "LongHorn Grill & Drinks - Jockey Plaza",
+    "4": "LongHorn Grill & Drinks - San Isidro",
+    "5": "LongHorn Grill & Drinks - Salaverry",
+    "6": "LongHorn Grill & Drinks - San Miguel",
+    "7": "LongHorn Grill & Drinks - Santa Anita",
+    "8": "LongHorn Grill & Drinks - Mega Plaza",
+    "9": "LongHorn Grill & Drinks - Plaza Norte",
+    "10": "LongHorn Grill & Drinks - San Juan",
+    "11": "LongHorn Grill & Drinks - Puruchuco"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/021.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/016.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp"
+    },
+    "4": {
+     "interior": "4/011.webp",
+     "exterior": "4/007.webp"
+    },
+    "5": {
+     "exterior": "5/009.webp",
+     "interior": "5/028.webp"
+    },
+    "6": {
+     "interior": "6/001.webp",
+     "exterior": "6/021.webp"
+    },
+    "7": {
+     "interior": "7/019.webp",
+     "exterior": "7/010.webp"
+    },
+    "8": {
+     "exterior": "8/001.webp",
+     "interior": "8/010.webp"
+    },
+    "11": {
+     "interior": "11/007.webp"
+    }
+   }
+  },
+  "lucio caffe": {
+   "carpeta": "lucio-caffe",
+   "locales": {
+    "1": 35,
+    "10": 35,
+    "11": 35,
+    "2": 20,
+    "3": 34,
+    "4": 35,
+    "5": 30,
+    "6": 29,
+    "7": 35,
+    "8": 11,
+    "9": 35
+   },
+   "nombres": {
+    "1": "Lucio Caffe",
+    "2": "Lucio Caffè Caminos del Inca",
+    "4": "Lucio Caffe",
+    "5": "Lucio Caffè",
+    "6": "Lucio Caffe",
+    "7": "Lucio Caffe",
+    "8": "Lucio Caffe",
+    "9": "Lucio Caffé Larcomar",
+    "10": "Lucio Caffè",
+    "11": "Lucio Caffe"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/004.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/016.webp"
+    },
+    "3": {
+     "interior": "3/007.webp",
+     "exterior": "3/013.webp"
+    },
+    "4": {
+     "exterior": "4/001.webp",
+     "interior": "4/005.webp"
+    },
+    "5": {
+     "exterior": "5/001.webp",
+     "interior": "5/013.webp"
+    },
+    "6": {
+     "exterior": "6/001.webp",
+     "interior": "6/005.webp"
+    },
+    "7": {
+     "interior": "7/016.webp",
+     "exterior": "7/008.webp"
+    },
+    "9": {
+     "exterior": "9/001.webp",
+     "interior": "9/030.webp"
+    },
+    "10": {
+     "exterior": "10/001.webp",
+     "interior": "10/035.webp"
+    },
+    "11": {
+     "exterior": "11/011.webp",
+     "interior": "11/021.webp"
+    }
+   }
+  },
+  "macchia": {
+   "carpeta": "macchia",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/030.webp"
+    }
+   }
+  },
+  "mad burger": {
+   "carpeta": "mad-burger",
+   "locales": {
+    "1": 19
+   },
+   "nombres": {
+    "1": "Mad Burger La Mar"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/005.webp"
+    }
+   }
+  },
+  "maki lovers": {
+   "carpeta": "maki-lovers",
+   "locales": {
+    "1": 32,
+    "2": 14,
+    "3": 26
+   },
+   "nombres": {
+    "1": "Maki Lovers Comas",
+    "2": "MakiLovers - Pro",
+    "3": "Maki Lovers Carabayllo"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/028.webp"
+    },
+    "2": {
+     "interior": "2/011.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/026.webp"
+    }
+   }
+  },
+  "mandarin restaurant buffet internacional": {
+   "carpeta": "mandarin-restaurant-buffet-internacional",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "MANDARÍN CENTRO DE CONVENCIONES - BUFFET"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/009.webp",
+     "interior": "1/023.webp"
+    }
+   }
+  },
+  "manta arequipa": {
+   "carpeta": "manta-arequipa",
+   "locales": {
+    "1": 35,
+    "2": 34
+   },
+   "nombres": {
+    "1": "Manta Yanahuara",
+    "2": "Manta - Centro"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/007.webp"
+    },
+    "2": {
+     "exterior": "2/005.webp",
+     "interior": "2/020.webp"
+    }
+   }
+  },
+  "marella cevicheria arequipa": {
+   "carpeta": "marella-cevicheria-arequipa",
+   "locales": {
+    "1": 20
+   },
+   "nombres": {
+    "1": "MARELLA - CEVICHERÍA"
+   },
+   "portadas": {}
+  },
+  "mares arequipa": {
+   "carpeta": "mares-arequipa",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "Mares"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/020.webp"
+    }
+   }
+  },
+  "masa sobre mesa": {
+   "carpeta": "masa-sobre-mesa",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/010.webp"
+    }
+   }
+  },
+  "master 10 coffee burger": {
+   "carpeta": "master-10-coffee-burger",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "Master 10"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/020.webp"
+    }
+   }
+  },
+  "matsuei": {
+   "carpeta": "matsuei",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "Matsuei Peru"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/031.webp"
+    }
+   }
+  },
+  "mattoni": {
+   "carpeta": "mattoni",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/021.webp"
+    }
+   }
+  },
+  "mercado 28": {
+   "carpeta": "mercado-28",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "Mercado 28 Miraflores"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/012.webp",
+     "exterior": "1/019.webp"
+    }
+   }
+  },
+  "mesa de piedra restaurante cultural": {
+   "carpeta": "mesa-de-piedra-restaurante-cultural",
+   "locales": {
+    "1": 33
+   },
+   "nombres": {
+    "1": "Mesa de Piedra - Restaurante Cultural"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/004.webp"
+    }
+   }
+  },
+  "mis costillitas arequipa": {
+   "carpeta": "mis-costillitas-arequipa",
+   "locales": {
+    "1": 19,
+    "2": 26,
+    "3": 7
+   },
+   "nombres": {
+    "1": "Mis Costillitas",
+    "2": "Mis Costillitas Porongoche AQP",
+    "3": "Mis Costillitas Real Plaza AQP"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/004.webp",
+     "exterior": "1/010.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp"
+    },
+    "3": {
+     "interior": "3/001.webp"
+    }
+   }
+  },
+  "mumis arequipa": {
+   "carpeta": "mumis-arequipa",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "MUMIS"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/007.webp",
+     "exterior": "1/021.webp"
+    }
+   }
+  },
+  "nanka": {
+   "carpeta": "nanka",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/011.webp",
+     "exterior": "1/006.webp"
+    }
+   }
+  },
+  "nau": {
+   "carpeta": "nau",
+   "locales": {
+    "1": 22
+   },
+   "nombres": {
+    "1": "NAU Nikkei Rooftop - InterContinental Lima Mi"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/007.webp"
+    }
+   }
+  },
+  "nina": {
+   "carpeta": "nina",
+   "locales": {
+    "1": 30
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/019.webp"
+    }
+   }
+  },
+  "norkys": {
+   "carpeta": "norkys",
+   "locales": {
+    "1": 25,
+    "10": 33,
+    "11": 29,
+    "12": 10,
+    "13": 32,
+    "14": 33,
+    "15": 24,
+    "16": 15,
+    "17": 31,
+    "18": 24,
+    "19": 35,
+    "2": 29,
+    "20": 15,
+    "3": 34,
+    "4": 33,
+    "5": 4,
+    "6": 16,
+    "7": 6,
+    "8": 35,
+    "9": 14
+   },
+   "nombres": {
+    "1": "Restaurante Pollería Norkys",
+    "2": "Norkys Bolichera",
+    "3": "Norky's",
+    "4": "Norky's",
+    "5": "Norkys - Mall del Sur",
+    "6": "Norky's",
+    "8": "Norky's",
+    "9": "Norky's",
+    "10": "Norky's - San Borja",
+    "11": "Norky´s",
+    "12": "Norky's",
+    "13": "Norky's",
+    "14": "Norky's",
+    "15": "Polleria Norkys Villa El Salvador",
+    "16": "Norky's",
+    "17": "Norky's",
+    "18": "Norky's",
+    "20": "Polleria Norky's avi 1"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/006.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/016.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp"
+    },
+    "4": {
+     "exterior": "4/019.webp"
+    },
+    "5": {
+     "interior": "5/001.webp"
+    },
+    "7": {
+     "exterior": "7/001.webp"
+    },
+    "8": {
+     "interior": "8/029.webp",
+     "exterior": "8/011.webp"
+    },
+    "9": {
+     "exterior": "9/001.webp",
+     "interior": "9/005.webp"
+    },
+    "11": {
+     "interior": "11/001.webp"
+    },
+    "12": {
+     "exterior": "12/001.webp",
+     "interior": "12/010.webp"
+    },
+    "13": {
+     "exterior": "13/001.webp"
+    },
+    "14": {
+     "interior": "14/023.webp"
+    },
+    "16": {
+     "exterior": "16/010.webp"
+    },
+    "18": {
+     "exterior": "18/001.webp"
+    },
+    "19": {
+     "exterior": "19/001.webp"
+    },
+    "20": {
+     "exterior": "20/001.webp"
+    }
+   }
+  },
+  "nt taco": {
+   "carpeta": "nt-taco",
+   "locales": {
+    "1": 18
+   },
+   "nombres": {
+    "1": "NT Taco Miraflores"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/007.webp",
+     "interior": "1/010.webp"
+    }
+   }
+  },
+  "olivar bistro by sonesta hotel miraflores": {
+   "carpeta": "olivar-bistro-by-sonesta-hotel-miraflores",
+   "locales": {
+    "1": 33
+   },
+   "nombres": {
+    "1": "El Olivar Restaurant Bar (Sonesta Hotel El Ol"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "oliver": {
+   "carpeta": "oliver",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "Oliver Restaurante"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/011.webp",
+     "exterior": "1/030.webp"
+    }
+   }
+  },
+  "ose lounge chiclayo": {
+   "carpeta": "ose-lounge-chiclayo",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "Osé Lounge"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/007.webp"
+    }
+   }
+  },
+  "osso burger": {
+   "carpeta": "osso-burger",
+   "locales": {
+    "1": 30
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/029.webp",
+     "exterior": "1/024.webp"
+    }
+   }
+  },
+  "osso restaurante": {
+   "carpeta": "osso-restaurante",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {
+    "1": "OSSO San Isidro"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/011.webp",
+     "exterior": "1/030.webp"
+    }
+   }
+  },
+  "ozu asian & peruvian cuisine": {
+   "carpeta": "ozu-asian-peruvian-cuisine",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "Ozu - Asian Peruvian Cuisine"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/031.webp"
+    }
+   }
+  },
+  "panchita": {
+   "carpeta": "panchita",
+   "locales": {
+    "1": 32,
+    "2": 30
+   },
+   "nombres": {
+    "1": "Panchita - Miraflores",
+    "2": "Panchita - Chacarilla"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/005.webp",
+     "exterior": "1/019.webp"
+    },
+    "2": {
+     "interior": "2/006.webp",
+     "exterior": "2/017.webp"
+    }
+   }
+  },
+  "pankos sangucheria peruana": {
+   "carpeta": "pankos-sangucheria-peruana",
+   "locales": {
+    "1": 20
+   },
+   "nombres": {
+    "1": "PANKOS Sangucheria Peruana"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/011.webp",
+     "exterior": "1/003.webp"
+    }
+   }
+  },
+  "papa johns": {
+   "carpeta": "papa-johns",
+   "locales": {
+    "1": 33,
+    "10": 17,
+    "11": 29,
+    "12": 13,
+    "13": 29,
+    "14": 28,
+    "15": 30,
+    "16": 6,
+    "17": 14,
+    "18": 27,
+    "19": 23,
+    "2": 30,
+    "20": 14,
+    "3": 25,
+    "4": 8,
+    "5": 18,
+    "6": 18,
+    "7": 9,
+    "8": 6,
+    "9": 25
+   },
+   "nombres": {
+    "1": "Papa John's Barranco",
+    "2": "Papa John's Benavides (Miraflores)",
+    "3": "Papa Johns Pizza",
+    "4": "Papa Johns Pizza",
+    "5": "Papa John's Miotta",
+    "6": "Papa John's Próceres",
+    "7": "Papa Johns Pizza",
+    "8": "Papa Johns Jockey Plaza",
+    "9": "Papa John’s Jr. Ucayali",
+    "10": "Papa John's Mall del Sur",
+    "11": "Papa John's Comandante Espinar",
+    "13": "Papa John's Lince",
+    "14": "Papa John's Camacho",
+    "15": "Papa John's Canadá",
+    "16": "Papa Johns Pizza",
+    "17": "Papa John's El Polo",
+    "18": "Papa John's San Borja",
+    "19": "Papa John's Aramburú",
+    "20": "Papa John's Aviación"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/032.webp"
+    },
+    "2": {
+     "exterior": "2/014.webp",
+     "interior": "2/013.webp"
+    },
+    "3": {
+     "exterior": "3/006.webp",
+     "interior": "3/019.webp"
+    },
+    "4": {
+     "exterior": "4/003.webp"
+    },
+    "5": {
+     "interior": "5/003.webp",
+     "exterior": "5/005.webp"
+    },
+    "6": {
+     "interior": "6/003.webp",
+     "exterior": "6/006.webp"
+    },
+    "7": {
+     "exterior": "7/001.webp"
+    },
+    "8": {
+     "exterior": "8/001.webp"
+    },
+    "9": {
+     "interior": "9/011.webp",
+     "exterior": "9/017.webp"
+    },
+    "10": {
+     "exterior": "10/010.webp"
+    },
+    "11": {
+     "exterior": "11/021.webp",
+     "interior": "11/015.webp"
+    },
+    "13": {
+     "exterior": "13/008.webp"
+    },
+    "14": {
+     "interior": "14/020.webp",
+     "exterior": "14/001.webp"
+    },
+    "15": {
+     "interior": "15/019.webp",
+     "exterior": "15/026.webp"
+    },
+    "16": {
+     "exterior": "16/001.webp"
+    },
+    "18": {
+     "exterior": "18/004.webp",
+     "interior": "18/022.webp"
+    },
+    "19": {
+     "exterior": "19/007.webp"
+    },
+    "20": {
+     "interior": "20/013.webp",
+     "exterior": "20/001.webp"
+    }
+   }
+  },
+  "papacho's": {
+   "carpeta": "papacho-s",
+   "locales": {
+    "1": 34,
+    "2": 10,
+    "3": 5
+   },
+   "nombres": {
+    "3": "PAPACHO'S RESTAURANT"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/030.webp",
+     "interior": "1/011.webp"
+    },
+    "2": {
+     "interior": "2/001.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/002.webp"
+    }
+   }
+  },
+  "parrillas don eduardo trujillo": {
+   "carpeta": "parrillas-don-eduardo-trujillo",
+   "locales": {
+    "1": 30
+   },
+   "nombres": {
+    "1": "Don Eduardo Parrilladas"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/026.webp"
+    }
+   }
+  },
+  "pasion ceviche": {
+   "carpeta": "pasion-ceviche",
+   "locales": {
+    "1": 10
+   },
+   "nombres": {},
+   "portadas": {}
+  },
+  "pescados capitales": {
+   "carpeta": "pescados-capitales",
+   "locales": {
+    "1": 35,
+    "2": 33
+   },
+   "nombres": {
+    "1": "Pescados Capitales Miraflores",
+    "2": "Pescados Capitales Chacarilla"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/010.webp"
+    },
+    "2": {
+     "interior": "2/020.webp",
+     "exterior": "2/029.webp"
+    }
+   }
+  },
+  "pezcadores arequipa": {
+   "carpeta": "pezcadores-arequipa",
+   "locales": {
+    "1": 33
+   },
+   "nombres": {
+    "1": "Pezcadores"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "piadineria": {
+   "carpeta": "piadineria",
+   "locales": {
+    "1": 11
+   },
+   "nombres": {
+    "1": "La Piadineria"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/005.webp"
+    }
+   }
+  },
+  "picnic": {
+   "carpeta": "picnic",
+   "locales": {
+    "1": 20
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "pizza hut": {
+   "carpeta": "pizza-hut",
+   "locales": {
+    "1": 11,
+    "10": 34,
+    "11": 29,
+    "12": 10,
+    "13": 4,
+    "14": 7,
+    "15": 3,
+    "16": 19,
+    "17": 2,
+    "18": 10,
+    "2": 35,
+    "20": 28,
+    "3": 26,
+    "4": 16,
+    "5": 18,
+    "6": 35,
+    "7": 33,
+    "8": 14,
+    "9": 6
+   },
+   "nombres": {
+    "1": "Pizza Hut - La Merced",
+    "2": "Pizza Hut - Benavides",
+    "3": "Pizza Hut - Armendáriz",
+    "5": "Pizza Hut - Pedro Venturo",
+    "6": "Pizza Hut - Espinar",
+    "7": "Pizza Hut - Lima",
+    "8": "Pizza Hut - Mall del Sur",
+    "9": "Pizza Hut 029 - Chorrillos",
+    "11": "Pizza Hut 019 - Larco",
+    "12": "Pizza Hut - Limatambo",
+    "13": "Pizza Hut 533 - Los Héroes",
+    "16": "Pizza Hut - Aviación",
+    "17": "Pizza Hut - Atocongo",
+    "20": "Pizza Hut - Aramburú"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/011.webp"
+    },
+    "2": {
+     "exterior": "2/011.webp",
+     "interior": "2/003.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/005.webp"
+    },
+    "4": {
+     "exterior": "4/003.webp"
+    },
+    "5": {
+     "interior": "5/002.webp",
+     "exterior": "5/003.webp"
+    },
+    "6": {
+     "interior": "6/033.webp",
+     "exterior": "6/031.webp"
+    },
+    "7": {
+     "interior": "7/021.webp",
+     "exterior": "7/022.webp"
+    },
+    "8": {
+     "interior": "8/002.webp"
+    },
+    "9": {
+     "interior": "9/001.webp"
+    },
+    "11": {
+     "exterior": "11/001.webp"
+    },
+    "12": {
+     "exterior": "12/006.webp"
+    },
+    "14": {
+     "interior": "14/001.webp"
+    },
+    "15": {
+     "exterior": "15/001.webp",
+     "interior": "15/002.webp"
+    },
+    "16": {
+     "exterior": "16/008.webp",
+     "interior": "16/004.webp"
+    },
+    "18": {
+     "exterior": "18/006.webp",
+     "interior": "18/008.webp"
+    },
+    "20": {
+     "exterior": "20/019.webp",
+     "interior": "20/021.webp"
+    }
+   }
+  },
+  "pizzarte": {
+   "carpeta": "pizzarte",
+   "locales": {
+    "1": 12,
+    "2": 24
+   },
+   "nombres": {
+    "1": "PIZZARTE - Alcanfores",
+    "2": "PIZZARTE - Pizza Artesanal"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/008.webp"
+    }
+   }
+  },
+  "poke 51": {
+   "carpeta": "poke-51",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/020.webp"
+    }
+   }
+  },
+  "poke boss": {
+   "carpeta": "poke-boss",
+   "locales": {
+    "1": 19,
+    "2": 7,
+    "3": 14
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/010.webp",
+     "exterior": "1/018.webp"
+    },
+    "2": {
+     "interior": "2/001.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/010.webp"
+    }
+   }
+  },
+  "pollizos": {
+   "carpeta": "pollizos",
+   "locales": {
+    "1": 34
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/019.webp",
+     "exterior": "1/005.webp"
+    }
+   }
+  },
+  "popeyes": {
+   "carpeta": "popeyes",
+   "locales": {
+    "1": 16,
+    "10": 11,
+    "11": 29,
+    "12": 7,
+    "13": 9,
+    "14": 34,
+    "15": 10,
+    "16": 7,
+    "17": 24,
+    "18": 11,
+    "19": 9,
+    "2": 20,
+    "20": 4,
+    "3": 15,
+    "4": 30,
+    "5": 9,
+    "6": 21,
+    "7": 34,
+    "8": 18,
+    "9": 4
+   },
+   "nombres": {
+    "1": "Popeyes Aurora",
+    "2": "Popeyes Benavides",
+    "4": "Popeyes Larco",
+    "6": "Popeye's",
+    "7": "Popeyes Magdalena",
+    "8": "Popeyes Real Plaza Salaverry",
+    "9": "Popeyes Alfonso Ugarte",
+    "10": "Popeyes - Plaza Norte",
+    "11": "Popeyes Centro Cívico",
+    "13": "Popeyes Rambla Brasil",
+    "14": "Popeyes Metro Canadá",
+    "17": "Popeyes Strip La Mar",
+    "19": "Popeyes Bellavista",
+    "20": "Popeyes - Cenco La Molina"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/005.webp"
+    },
+    "2": {
+     "interior": "2/010.webp",
+     "exterior": "2/007.webp"
+    },
+    "3": {
+     "exterior": "3/006.webp",
+     "interior": "3/004.webp"
+    },
+    "4": {
+     "exterior": "4/005.webp"
+    },
+    "5": {
+     "interior": "5/001.webp"
+    },
+    "6": {
+     "exterior": "6/015.webp",
+     "interior": "6/011.webp"
+    },
+    "7": {
+     "exterior": "7/001.webp",
+     "interior": "7/013.webp"
+    },
+    "8": {
+     "interior": "8/012.webp",
+     "exterior": "8/008.webp"
+    },
+    "9": {
+     "exterior": "9/003.webp"
+    },
+    "10": {
+     "interior": "10/011.webp"
+    },
+    "11": {
+     "interior": "11/012.webp",
+     "exterior": "11/001.webp"
+    },
+    "12": {
+     "exterior": "12/001.webp"
+    },
+    "13": {
+     "interior": "13/001.webp"
+    },
+    "14": {
+     "interior": "14/005.webp",
+     "exterior": "14/020.webp"
+    },
+    "15": {
+     "exterior": "15/001.webp",
+     "interior": "15/006.webp"
+    },
+    "16": {
+     "interior": "16/006.webp"
+    },
+    "17": {
+     "exterior": "17/001.webp",
+     "interior": "17/018.webp"
+    },
+    "18": {
+     "interior": "18/007.webp"
+    },
+    "19": {
+     "interior": "19/007.webp"
+    }
+   }
+  },
+  "presto italoperuana": {
+   "carpeta": "presto-italoperuana",
+   "locales": {
+    "1": 35,
+    "2": 27,
+    "3": 27,
+    "4": 20,
+    "5": 15,
+    "6": 13,
+    "7": 19,
+    "8": 8,
+    "9": 9
+   },
+   "nombres": {
+    "1": "Presto Italo Peruana - Mercaderes",
+    "2": "Presto Italo Peruana - Av. EEUU",
+    "3": "Presto Italo Peruana - Jerusalén",
+    "4": "Presto Italo Peruana - Av. Dolores",
+    "5": "Presto Italo Peruana - Morán",
+    "6": "Presto Italo Peruana - Av. Ejercito",
+    "7": "Presto Italo Peruana - C.C. CAYMA",
+    "8": "Presto Italo Peruana - AQP Center",
+    "9": "Presto Italo Peruana - Mall Aventura"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/027.webp",
+     "interior": "1/021.webp"
+    },
+    "2": {
+     "exterior": "2/009.webp"
+    },
+    "3": {
+     "exterior": "3/001.webp",
+     "interior": "3/005.webp"
+    },
+    "4": {
+     "exterior": "4/001.webp",
+     "interior": "4/013.webp"
+    },
+    "5": {
+     "interior": "5/005.webp"
+    },
+    "6": {
+     "exterior": "6/007.webp",
+     "interior": "6/010.webp"
+    },
+    "7": {
+     "interior": "7/005.webp"
+    },
+    "8": {
+     "exterior": "8/001.webp"
+    },
+    "9": {
+     "interior": "9/001.webp"
+    }
+   }
+  },
+  "qarbon parrillas y ahumados piura": {
+   "carpeta": "qarbon-parrillas-y-ahumados-piura",
+   "locales": {
+    "1": 33
+   },
+   "nombres": {
+    "1": "Qarbon"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/006.webp"
+    }
+   }
+  },
+  "r18 restaurante & bar": {
+   "carpeta": "r18-restaurante-bar",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "interior": "1/030.webp",
+     "exterior": "1/021.webp"
+    }
+   }
+  },
+  "rasson": {
+   "carpeta": "rasson",
+   "locales": {
+    "1": 33
+   },
+   "nombres": {
+    "1": "Rasson Brasas Gourmet"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/010.webp",
+     "interior": "1/006.webp"
+    }
+   }
+  },
+  "resserva carnes y vinos": {
+   "carpeta": "resserva-carnes-y-vinos",
+   "locales": {
+    "1": 33
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/010.webp"
+    }
+   }
+  },
+  "restaurant chifa lung fung": {
+   "carpeta": "restaurant-chifa-lung-fung",
+   "locales": {
+    "1": 33
+   },
+   "nombres": {
+    "1": "Chifa Lung Fung"
+   },
+   "portadas": {}
+  },
+  "restaurante zonico by hotel nhow lima": {
+   "carpeta": "restaurante-zonico-by-hotel-nhow-lima",
+   "locales": {
+    "1": 33
+   },
+   "nombres": {
+    "1": "Hotel nhow Lima"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/016.webp",
+     "exterior": "1/029.webp"
+    }
+   }
+  },
+  "salchicheria alemana haus": {
+   "carpeta": "salchicheria-alemana-haus",
+   "locales": {
+    "1": 19
+   },
+   "nombres": {
+    "1": "Salchicheria Alemana Haus"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/003.webp"
+    }
+   }
+  },
+  "san remo trujillo": {
+   "carpeta": "san-remo-trujillo",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "San Remo"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/011.webp"
+    }
+   }
+  },
+  "sapiens": {
+   "carpeta": "sapiens",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "SAPIENS x Jaime Pesaque"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/031.webp",
+     "exterior": "1/021.webp"
+    }
+   }
+  },
+  "senor limon": {
+   "carpeta": "senor-limon",
+   "locales": {
+    "1": 34,
+    "2": 35,
+    "3": 34,
+    "4": 28,
+    "5": 28,
+    "6": 27,
+    "7": 22,
+    "8": 29
+   },
+   "nombres": {
+    "1": "Señor limón Cercado de Lima",
+    "4": "Señor Limón Avenida Guillermo Prescott 415",
+    "6": "Señor Limón en la Avenida Universitaria",
+    "7": "Señor Limon San Isidro 370",
+    "8": "Señor Limón Constructores"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp"
+    },
+    "2": {
+     "exterior": "2/011.webp"
+    },
+    "3": {
+     "exterior": "3/030.webp",
+     "interior": "3/020.webp"
+    },
+    "4": {
+     "interior": "4/008.webp"
+    },
+    "5": {
+     "interior": "5/001.webp",
+     "exterior": "5/015.webp"
+    },
+    "6": {
+     "exterior": "6/001.webp",
+     "interior": "6/023.webp"
+    },
+    "7": {
+     "exterior": "7/001.webp"
+    },
+    "8": {
+     "exterior": "8/001.webp"
+    }
+   }
+  },
+  "surba trujillo": {
+   "carpeta": "surba-trujillo",
+   "locales": {
+    "1": 9,
+    "2": 14,
+    "3": 7
+   },
+   "nombres": {
+    "1": "Surba Bubble Tea - El Molino",
+    "2": "Surba Bubble Tea - Juan Pablo II",
+    "3": "Surba Bubble Tea - El Golf"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/008.webp"
+    },
+    "3": {
+     "interior": "3/001.webp"
+    }
+   }
+  },
+  "tanta": {
+   "carpeta": "tanta",
+   "locales": {
+    "1": 31,
+    "10": 27,
+    "11": 35,
+    "12": 1,
+    "2": 31,
+    "3": 30,
+    "4": 30,
+    "5": 31,
+    "6": 31,
+    "7": 30,
+    "8": 9,
+    "9": 29
+   },
+   "nombres": {
+    "2": "Tanta de Miraflores",
+    "4": "Tanta San Isidro",
+    "5": "Tanta Jockey Plaza",
+    "6": "Tanta San Borja",
+    "8": "Restaurant Tanta's",
+    "9": "Tanta San Miguel",
+    "10": "Tanta El Polo",
+    "12": "Lima Tanta ‍"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/009.webp"
+    },
+    "2": {
+     "exterior": "2/028.webp",
+     "interior": "2/015.webp"
+    },
+    "3": {
+     "interior": "3/002.webp",
+     "exterior": "3/009.webp"
+    },
+    "4": {
+     "interior": "4/009.webp",
+     "exterior": "4/017.webp"
+    },
+    "5": {
+     "exterior": "5/010.webp",
+     "interior": "5/017.webp"
+    },
+    "6": {
+     "exterior": "6/027.webp",
+     "interior": "6/018.webp"
+    },
+    "7": {
+     "interior": "7/018.webp",
+     "exterior": "7/027.webp"
+    },
+    "8": {
+     "interior": "8/009.webp"
+    },
+    "9": {
+     "interior": "9/009.webp",
+     "exterior": "9/010.webp"
+    },
+    "10": {
+     "interior": "10/014.webp",
+     "exterior": "10/015.webp"
+    },
+    "11": {
+     "interior": "11/011.webp"
+    }
+   }
+  },
+  "teresita el legado": {
+   "carpeta": "teresita-el-legado",
+   "locales": {
+    "1": 33,
+    "2": 20
+   },
+   "nombres": {
+    "1": "Teresita El Legado - Comas",
+    "2": "Teresita El Legado - Surquilllo"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/010.webp",
+     "interior": "1/019.webp"
+    },
+    "2": {
+     "exterior": "2/001.webp",
+     "interior": "2/016.webp"
+    }
+   }
+  },
+  "the market": {
+   "carpeta": "the-market",
+   "locales": {
+    "1": 10
+   },
+   "nombres": {
+    "1": "The Market- InterContinental Lima Miraflores"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/004.webp"
+    }
+   }
+  },
+  "tinta de mar arequipa": {
+   "carpeta": "tinta-de-mar-arequipa",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "Tinta"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/031.webp"
+    }
+   }
+  },
+  "tony roma's": {
+   "carpeta": "tony-roma-s",
+   "locales": {
+    "1": 33
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp"
+    }
+   }
+  },
+  "trattoria mambrino": {
+   "carpeta": "trattoria-mambrino",
+   "locales": {
+    "1": 35,
+    "2": 35
+   },
+   "nombres": {},
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/011.webp"
+    },
+    "2": {
+     "interior": "2/011.webp",
+     "exterior": "2/007.webp"
+    }
+   }
+  },
+  "tunupa cusco 3 al 4": {
+   "carpeta": "tunupa-cusco-3-al-4",
+   "locales": {
+    "1": 18
+   },
+   "nombres": {
+    "1": "Restaurante Tunupa"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/004.webp"
+    }
+   }
+  },
+  "udon asian food": {
+   "carpeta": "udon-asian-food",
+   "locales": {
+    "1": 19
+   },
+   "nombres": {
+    "1": "UDON Jockey Plaza"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    }
+   }
+  },
+  "up burger": {
+   "carpeta": "up-burger",
+   "locales": {
+    "1": 12,
+    "2": 2
+   },
+   "nombres": {
+    "2": "Up Burger Jockey Plaza"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/008.webp"
+    }
+   }
+  },
+  "valentini cafe pizza": {
+   "carpeta": "valentini-cafe-pizza",
+   "locales": {
+    "1": 34,
+    "2": 32
+   },
+   "nombres": {
+    "1": "Valentini Café - Miraflores",
+    "2": "Valentini Café - Surco"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp",
+     "exterior": "1/021.webp"
+    },
+    "2": {
+     "interior": "2/008.webp"
+    }
+   }
+  },
+  "villa chicken": {
+   "carpeta": "villa-chicken",
+   "locales": {
+    "1": 35,
+    "10": 35,
+    "11": 15,
+    "12": 33,
+    "13": 32,
+    "14": 33,
+    "15": 32,
+    "16": 30,
+    "17": 32,
+    "18": 11,
+    "19": 9,
+    "2": 28,
+    "20": 3,
+    "3": 1,
+    "4": 35,
+    "5": 34,
+    "6": 32,
+    "7": 35,
+    "8": 12,
+    "9": 16
+   },
+   "nombres": {
+    "7": "Villa Chicken San Isidro",
+    "18": "Villa Chicken Casa Unión",
+    "20": "Villa Chicken (Republica Dominicana)"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/011.webp",
+     "interior": "1/025.webp"
+    },
+    "2": {
+     "interior": "2/012.webp",
+     "exterior": "2/024.webp"
+    },
+    "4": {
+     "interior": "4/027.webp",
+     "exterior": "4/034.webp"
+    },
+    "5": {
+     "interior": "5/010.webp"
+    },
+    "6": {
+     "interior": "6/017.webp",
+     "exterior": "6/028.webp"
+    },
+    "7": {
+     "exterior": "7/011.webp",
+     "interior": "7/019.webp"
+    },
+    "8": {
+     "interior": "8/006.webp"
+    },
+    "9": {
+     "exterior": "9/016.webp"
+    },
+    "10": {
+     "exterior": "10/011.webp",
+     "interior": "10/009.webp"
+    },
+    "11": {
+     "interior": "11/011.webp"
+    },
+    "12": {
+     "interior": "12/005.webp",
+     "exterior": "12/010.webp"
+    },
+    "13": {
+     "interior": "13/021.webp",
+     "exterior": "13/018.webp"
+    },
+    "14": {
+     "exterior": "14/029.webp",
+     "interior": "14/024.webp"
+    },
+    "15": {
+     "exterior": "15/004.webp",
+     "interior": "15/011.webp"
+    },
+    "16": {
+     "exterior": "16/027.webp",
+     "interior": "16/014.webp"
+    },
+    "17": {
+     "exterior": "17/021.webp",
+     "interior": "17/023.webp"
+    },
+    "18": {
+     "exterior": "18/001.webp",
+     "interior": "18/007.webp"
+    },
+    "19": {
+     "exterior": "19/001.webp",
+     "interior": "19/003.webp"
+    }
+   }
+  },
+  "yaku wasi restaurante cusco": {
+   "carpeta": "yaku-wasi-restaurante-cusco",
+   "locales": {
+    "1": 27
+   },
+   "nombres": {
+    "1": "Yaku Wasi Restaurante Bar"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/014.webp"
+    }
+   }
+  },
+  "yamakawa": {
+   "carpeta": "yamakawa",
+   "locales": {
+    "1": 35,
+    "2": 16
+   },
+   "nombres": {
+    "1": "Yamakawa Cevicheria Nikkei - Miraflores",
+    "2": "Yamakawa Cevicheria Nikkei"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp"
+    }
+   }
+  },
+  "yunta": {
+   "carpeta": "yunta",
+   "locales": {
+    "1": 24,
+    "2": 34,
+    "4": 9
+   },
+   "nombres": {
+    "1": "Yunta Restaurante",
+    "4": "Yunta Bar Perú"
+   },
+   "portadas": {
+    "1": {
+     "interior": "1/001.webp"
+    },
+    "2": {
+     "interior": "2/001.webp"
+    },
+    "4": {
+     "interior": "4/007.webp",
+     "exterior": "4/008.webp"
+    }
+   }
+  },
+  "yuuki": {
+   "carpeta": "yuuki",
+   "locales": {
+    "1": 35
+   },
+   "nombres": {
+    "1": "YUUKI ASIAN STREET FOOD"
+   },
+   "portadas": {
+    "1": {
+     "exterior": "1/001.webp",
+     "interior": "1/014.webp"
+    }
+   }
+  }
+ }
+}

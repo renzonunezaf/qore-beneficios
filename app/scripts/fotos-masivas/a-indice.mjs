@@ -17,10 +17,14 @@ for (const carpeta of carpetas) {
   const sel = path.join(lote, slug(carpeta), 'seleccion.json');
   if (!existsSync(sel)) continue;
   const fotos = JSON.parse(readFileSync(sel, 'utf8'));
-  if (!fotos.length) continue;
   const clave = claves.find((k) => soloAlfa(k) === soloAlfa(carpeta));
   if (!clave) {
     sinClave.push(carpeta);
+    continue;
+  }
+  // Sin fotos que cumplan (p. ej. solo había promocionales): se quita la entrada anterior.
+  if (!fotos.length) {
+    delete indice.restaurantes[clave];
     continue;
   }
   indice.restaurantes[clave] = {
