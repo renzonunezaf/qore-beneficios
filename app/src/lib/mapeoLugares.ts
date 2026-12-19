@@ -66,6 +66,8 @@ export interface CandidatoLugar {
   id: string;
   nombre: string;
   estado: string | null;
+  /** Dirección en Google: solo para decidir en el momento (no se guarda). */
+  direccion?: string | null;
 }
 
 export interface EleccionLugares {
@@ -86,7 +88,17 @@ export interface ReglaNombre {
   requerir?: string;
   /** El nombre en Google debe tener las mismas palabras clave que el comercio. */
   exacto?: boolean;
+  /** Expresión regular que la dirección en Google debe cumplir (además del nombre). */
+  direccion?: string;
+  /**
+   * Expresión regular de direcciones investigadas (calle y número): si la dirección en Google
+   * coincide, el local se acepta aunque Google lo nombre distinto (p. ej. "Balboa" para Kion).
+   */
+  aceptarDireccion?: string;
 }
+
+const cumple = (patron: string | undefined, texto: string | null | undefined): boolean =>
+  Boolean(patron && texto && new RegExp(patron, 'i').test(normalizar(texto)));
 
 export function cumpleRegla(nombreGoogle: string, comercio: string, regla: ReglaNombre | undefined): boolean {
   if (!regla) return true;
@@ -112,15 +124,17 @@ export function elegirLugares(
   const descartados: string[] = [];
   const nombres = [comercio, ...alias];
   for (const c of candidatos) {
-    const valido =
-      esPlaceId(c.id) &&
-      c.estado !== 'CLOSED_PERMANENTLY' &&
+    const porDireccion = cumple(regla?.aceptarDireccion, c.direccion);
+    const porNombre =
       nombres.some((n) => coincideNombre(c.nombre, n)) &&
-      cumpleRegla(c.nombre, comercio, regla);
+      cumpleRegla(c.nombre, comercio, regla) &&
+      (!regla?.direccion || cumple(regla.direccion, c.direccion));
+    const valido = esPlaceId(c.id) && c.estado !== 'CLOSED_PERMANENTLY' && (porDireccion || porNombre);
+    const etiqueta = c.direccion ? `${c.nombre} · ${c.direccion}` : c.nombre;
     if (valido && !ids.includes(c.id)) {
       ids.push(c.id);
-      aceptados.push(c.nombre);
-    } else if (!valido) descartados.push(c.nombre);
+      aceptados.push(etiqueta);
+    } else if (!valido) descartados.push(etiqueta);
   }
   return { ids, aceptados, descartados };
 }

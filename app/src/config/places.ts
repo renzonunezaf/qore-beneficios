@@ -59,15 +59,41 @@ export const PLACES = {
   },
 } as const;
 
+interface Rectangulo {
+  low: { latitude: number; longitude: number };
+  high: { latitude: number; longitude: number };
+}
+
 /**
- * Mapeo de locales (src/dev/mapearLugares.ts): una búsqueda por restaurante, restringida a
- * Lima Metropolitana y Callao, pidiendo solo lo necesario para reconocer el local.
+ * Mapeo de locales (src/dev/mapearLugares.ts): una búsqueda por restaurante y ciudad,
+ * restringida al área de esa ciudad, pidiendo solo lo necesario para reconocer el local.
  */
 export const MAPEO_LUGARES = {
-  ciudad: 'Lima',
-  /** Rectángulo de Lima Metropolitana y Callao (sur-oeste → nor-este). */
-  rectangulo: { low: { latitude: -12.55, longitude: -77.2 }, high: { latitude: -11.7, longitude: -76.7 } },
-  campos: ['places.id', 'places.displayName', 'places.businessStatus'],
+  /** Ciudad de los locales investigados (sedes con dirección). */
+  ciudadLocales: 'Lima',
+  /**
+   * Área de búsqueda de cada ciudad (sur-oeste → nor-este), con sus balnearios cercanos.
+   * Una ciudad del catálogo sin área aquí no se mapea (el informe la lista).
+   */
+  ciudades: {
+    Lima: { low: { latitude: -12.55, longitude: -77.2 }, high: { latitude: -11.7, longitude: -76.7 } },
+    Arequipa: { low: { latitude: -16.55, longitude: -71.7 }, high: { latitude: -16.3, longitude: -71.4 } },
+    Cusco: { low: { latitude: -13.6, longitude: -72.05 }, high: { latitude: -13.45, longitude: -71.85 } },
+    Trujillo: { low: { latitude: -8.2, longitude: -79.15 }, high: { latitude: -8.0, longitude: -78.95 } },
+    Piura: { low: { latitude: -5.3, longitude: -80.75 }, high: { latitude: -5.1, longitude: -80.55 } },
+    Chiclayo: { low: { latitude: -6.88, longitude: -79.95 }, high: { latitude: -6.7, longitude: -79.78 } },
+  } as Readonly<Record<string, Rectangulo>>,
+  /**
+   * Ciudad real de restaurantes que el catálogo del BCP ubica mal (clave → ciudades).
+   * Revisado a mano: su nombre y su descripción indican otra ciudad.
+   */
+  ciudadesCorregidas: {
+    'tunupa cusco 3 al 4': ['Cusco'],
+    'mumis arequipa': ['Arequipa'],
+    'mares arequipa': ['Arequipa'],
+  } as Readonly<Record<string, readonly string[]>>,
+  /** La dirección se usa solo para decidir en el momento si el local es el correcto (no se guarda). */
+  campos: ['places.id', 'places.displayName', 'places.businessStatus', 'places.formattedAddress'],
   maxResultados: 20,
   /** Pausa entre búsquedas (milisegundos), para no saturar la cuota por minuto. */
   pausaMs: 250,
@@ -80,21 +106,36 @@ export const MAPEO_LUGARES = {
     'la bistecca pasta grill': ['La Bistecca'],
     'la73 de barranco': ['La 73'],
     'la picada ceviche': ['La Picada Cebicheria'],
+    'canas terraza marina chiclayo': ['Cañas Restaurante Marino'],
+    'jose antonio': ['Restaurante José Antonio'],
+    'udon asian food': ['UDON'],
+    'el tambo restaurante by hotel melia': ['Meliá Lima'],
+    focaccia: ['Focaccia San Isidro'],
+    'alma by casa andina': ['Casa Andina Premium', 'Alma Cocina Viva'],
   } as Readonly<Record<string, readonly string[]>>,
   /**
    * Reglas revisadas a mano para nombres que se confunden con otros negocios
    * (clave del restaurante → regla). `excluir` y `requerir` son expresiones regulares sobre
    * el nombre en Google; `exacto` exige el mismo nombre (sin palabras genéricas).
    */
+  // Direcciones tomadas de los locales investigados (data/enriquecido/contactos.json y notas).
   reglas: {
-    'jose antonio': { excluir: 'hotel' },
-    kion: { excluir: 'balboa' },
-    panchita: { excluir: 'caldo|anticucher|\\btia\\b' },
-    nina: { exacto: true },
+    'jose antonio': { excluir: 'hotel', aceptarDireccion: 'monteagudo 200|floresta 124' },
+    kion: { aceptarDireccion: 'balboa 737|la mar 901|el polo 765' },
+    panchita: { direccion: '2 de mayo 298|primavera 557' },
+    nina: { direccion: 'alcanfores 1332' },
     'the market': { requerir: 'intercontinental' },
-    'udon asian food': { excluir: 'yuuki' },
-    'dona paulina': { exacto: true },
-    picnic: { excluir: 'parque' },
+    'udon asian food': { excluir: 'yuuki', aceptarDireccion: 'javier prado este 4200' },
+    'dona paulina': { direccion: 'el polo 297' },
+    picnic: { direccion: 'tudela y varela 191' },
+    'el tambo restaurante by hotel melia': { aceptarDireccion: 'salaverry 2599' },
+    // En Santo Toribio 163 (Centro Empresarial Real) hay varios negocios: nombre y dirección.
+    focaccia: { requerir: '^focaccia', direccion: 'santo toribio 163' },
+    // Alma funciona dentro de los Casa Andina Premium de Arequipa, Cusco y Miraflores.
+    'alma by casa andina': { requerir: 'casa andina premium (arequipa|cusco|miraflores)|alma cocina viva' },
+    'tinta de mar arequipa': { direccion: 'yanahuara|chullo|santa beatriz' },
+    'yaku wasi restaurante cusco': { requerir: 'wasi' },
+    'canas terraza marina chiclayo': { requerir: 'canas' },
   } as Readonly<Record<string, ReglaNombre>>,
 } as const;
 

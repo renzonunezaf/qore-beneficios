@@ -52,9 +52,9 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
   const { ubicacion, pedir } = useUbicacion();
   const cerca = ubicacion.estado === 'ok' ? ubicacion.coordenadas : null;
   const consulta = [b.comercio, ciudad, ENLACES.pais].filter(Boolean).join(' ');
-  // Locales mapeados en Google (solo en la ciudad del mapeo): se piden todos y se muestran
-  // solo esos, así no se cuelan negocios con nombres parecidos.
-  const mapeados = useMemo(() => (ciudad === MAPEO_LUGARES.ciudad ? placeIdsDe(b) : []), [b, ciudad]);
+  // Locales mapeados en Google (de todas sus ciudades): se piden todos y se muestran solo esos,
+  // así no se cuelan negocios con nombres parecidos. Los de otra ciudad no salen en esta búsqueda.
+  const mapeados = useMemo(() => placeIdsDe(b), [b]);
   const resultado = useLugares(consulta, cerca, mapeados.length > PLACES.maxResultados ? mapeados.length : undefined);
 
   // Con ubicación: se agrega la distancia y se ordena del más cercano al más lejano.
@@ -74,7 +74,7 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
     resultado.estado === 'error' || resultado.estado === 'sin-clave' || (resultado.estado === 'ok' && !lugares.length);
   // Locales investigados (del sitio del restaurante): solo los de la ciudad mapeada (Lima).
   const localesPropios = useMemo(
-    () => (ciudad === MAPEO_LUGARES.ciudad ? localesDe(investigadoDe(b).contacto) : []),
+    () => (ciudad === MAPEO_LUGARES.ciudadLocales ? localesDe(investigadoDe(b).contacto) : []),
     [b, ciudad],
   );
 

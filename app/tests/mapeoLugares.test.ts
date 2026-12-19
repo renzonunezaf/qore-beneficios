@@ -68,6 +68,25 @@ describe('reglas revisadas', () => {
   });
 });
 
+describe('reglas por dirección', () => {
+  const c = (nombre: string, direccion: string, id = ID) => ({ id, nombre, estado: 'OPERATIONAL', direccion });
+
+  it('exige la dirección además del nombre', () => {
+    const r = elegirLugares([c('Nina', 'Calle Alcanfores 1332, Miraflores'), c('Nina', 'Av. Perú 5, SMP', `${ID}x`)], 'NINA', [], {
+      direccion: 'alcanfores 1332',
+    });
+    expect(r.ids).toEqual([ID]);
+  });
+
+  it('acepta por dirección investigada aunque el nombre sea otro', () => {
+    const r = elegirLugares([c('Balboa', 'Av. Vasco Núñez de Balboa 737, Miraflores')], 'Kion', [], {
+      aceptarDireccion: 'balboa 737',
+    });
+    expect(r.ids).toEqual([ID]);
+    expect(r.aceptados).toEqual(['Balboa · Av. Vasco Núñez de Balboa 737, Miraflores']);
+  });
+});
+
 describe('validarLugares', () => {
   it('guarda solo place_id válidos y sin repetir', () => {
     expect(

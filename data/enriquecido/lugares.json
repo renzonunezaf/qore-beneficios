@@ -1,6 +1,6 @@
 {
   "$comentario": "Locales de cada restaurante en Google Maps: solo place_id (Google permite guardarlos sin límite; el resto de su contenido no).",
-  "generadoEn": "2026-12-19T00:35:38.707Z",
+  "generadoEn": "2026-12-19T08:05:06.287Z",
   "restaurantes": {
     "352 gastrobar by innside": {
       "placeIds": [
@@ -18,7 +18,12 @@
       ]
     },
     "alma by casa andina": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJa_6W_hlLQpERff7qbF8DCFc",
+        "ChIJ4Y6JPAvWbZERUTQ_TylWtOk",
+        "ChIJD8K5xRvIBZER2n5Y3w913so",
+        "ChIJuZEFKNHIBZERVk0-a7BE-MY"
+      ]
     },
     "almacen de pizzas": {
       "placeIds": [
@@ -97,9 +102,24 @@
         "ChIJTyr6TcjIBZERyyDTWqnEoaY"
       ]
     },
+    "callejon ugarte arequipa": {
+      "placeIds": [
+        "ChIJYZT6jJZLQpERPzl_mR9jcyw"
+      ]
+    },
+    "canas terraza marina chiclayo": {
+      "placeIds": [
+        "ChIJd-LWCujvTJARyMHIJCFcNyk"
+      ]
+    },
     "caplina": {
       "placeIds": [
         "ChIJ8dkDInrIBZERje_7Pni7CP8"
+      ]
+    },
+    "carameliza trujillo": {
+      "placeIds": [
+        "ChIJmY95NwA9rZERpYW4mNhJzbg"
       ]
     },
     "casa lola": {
@@ -204,7 +224,9 @@
       ]
     },
     "dona paulina": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJB_keH07HBZERYM4SxtM0YLw"
+      ]
     },
     "donde walter": {
       "placeIds": [
@@ -258,11 +280,23 @@
         "ChIJdVF3uk7FBZERPE-wyVk6fb8"
       ]
     },
+    "el tablon": {
+      "placeIds": [
+        "ChIJD5hipqtLQpER2Po27idLIfs",
+        "ChIJ9Wg8EEJKQpER-kxrnNlTiYs",
+        "ChIJ9yqoIQDVbZERRTSmd9l9ZDU",
+        "ChIJaxaYGAB_bpER1x-Is9wZJQM"
+      ]
+    },
     "el tambo restaurante by hotel melia": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJs66xkVPIBZERbugNtHSHQ8g"
+      ]
     },
     "focaccia": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJeyzgXQvJBZERGBJOKLtOP5c"
+      ]
     },
     "fridays": {
       "placeIds": [
@@ -322,7 +356,10 @@
       ]
     },
     "jose antonio": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJQR9gROvHBZERTVs7ZLG0gyE",
+        "ChIJD4w0d63JBZERRV5sMriW100"
+      ]
     },
     "juicy lucy": {
       "placeIds": [
@@ -335,12 +372,22 @@
         "ChIJ32ODhf3HBZERsoBwodCrAWU"
       ]
     },
+    "kafi wasi arequipa": {
+      "placeIds": [
+        "ChIJw9QmKVpKQpERH3VzVL5rquQ"
+      ]
+    },
     "kaldis specialty coffee": {
       "placeIds": [
         "ChIJrVpWBCLIBZER8JH7vYCivvc",
         "ChIJ859XzUPJBZERmBLF9-PvnAo",
         "ChIJlXb2RwDJBZERbHsZjBAs5II",
         "ChIJzwwzew_JBZERmqwjuaD-v1I"
+      ]
+    },
+    "kanagawa trujillo": {
+      "placeIds": [
+        "ChIJPSuHAJk9rZERGPSk3C5xWfo"
       ]
     },
     "kauza restaurante": {
@@ -374,7 +421,9 @@
       ]
     },
     "kion": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJLRyZK8LJBZERTc_L2idI51A"
+      ]
     },
     "kouxin chifa bar": {
       "placeIds": [
@@ -416,6 +465,27 @@
       "placeIds": [
         "ChIJ51YVBRfIBZERryI6iYziEWo",
         "ChIJQz-kJ0PHBZERwGnvqzEpPCI"
+      ]
+    },
+    "la catalina arequipa": {
+      "placeIds": [
+        "ChIJn82na91LQpERDigoqNKjpxs",
+        "ChIJ_XvQOB1LQpERjgIN151qMjA",
+        "ChIJm-NlFi9LQpERQoTAatKZcVw",
+        "ChIJGb49ZhFLQpERur6WADpUsEU",
+        "ChIJGyBwofxLQpERKi7Tw_tC89A",
+        "ChIJX-hX9ItLQpERTFgjDdm2-5w",
+        "ChIJ1f052CtLQpERyegTLcuwQ5s"
+      ]
+    },
+    "la cava del asador arequipa": {
+      "placeIds": [
+        "ChIJiyBxcABLQpEROQlAECEzu0E"
+      ]
+    },
+    "la criolla picanteria arequipa": {
+      "placeIds": [
+        "ChIJ4fYCAm5LQpER7r6r1dwJdVk"
       ]
     },
     "la crocante": {
@@ -487,6 +557,11 @@
         "ChIJgfjRWGjIBZERct0G6Ky81H0"
       ]
     },
+    "la tabasquena arequipa": {
+      "placeIds": [
+        "ChIJiSdtAOtLQpERLKEQcCBo-HY"
+      ]
+    },
     "la vaca loca": {
       "placeIds": [
         "ChIJC6vCyD7IBZERrZ3Aj6d0jOY"
@@ -554,8 +629,21 @@
         "ChIJpxsXN9THBZERT9WPqm7S1Ys"
       ]
     },
+    "manta arequipa": {
+      "placeIds": [
+        "ChIJm3Gx_GBKQpER8T8fLFYIV3I",
+        "ChIJ-VtTHP5KQpERRGBt-sG4bG8"
+      ]
+    },
+    "marella cevicheria arequipa": {
+      "placeIds": [
+        "ChIJYdT5VbBLQpERrrknXplTeZ0"
+      ]
+    },
     "mares arequipa": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJGXdnQV5KQpER5Dc4hLjrsOg"
+      ]
     },
     "masa sobre mesa": {
       "placeIds": [
@@ -587,8 +675,17 @@
         "ChIJtetFyd_qBZERHEF-CdsSrio"
       ]
     },
+    "mis costillitas arequipa": {
+      "placeIds": [
+        "ChIJGREn8kJKQpER3ZTXFO9kHVQ",
+        "ChIJ-TODY7xLQpERUkfgwRWxh3w",
+        "ChIJb4_xhHZLQpER7Fvd2rDRdeY"
+      ]
+    },
     "mumis arequipa": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJgw11hulLQpERzx9QqkNgnJ8"
+      ]
     },
     "nanka": {
       "placeIds": [
@@ -601,7 +698,9 @@
       ]
     },
     "nina": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJVVVIduG3BZER71jdW_Bsa5w"
+      ]
     },
     "norkys": {
       "placeIds": [
@@ -642,6 +741,11 @@
         "ChIJXaIjPb7JBZERzNbWgB5HoaM"
       ]
     },
+    "ose lounge chiclayo": {
+      "placeIds": [
+        "ChIJ9a10jizvTJARtB3JiRd8t6E"
+      ]
+    },
     "osso burger": {
       "placeIds": [
         "ChIJ6y90raCZBZER7tcuUh1Vdps"
@@ -658,7 +762,10 @@
       ]
     },
     "panchita": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJRY1ylxfIBZERqGq4nJw313s",
+        "ChIJFyh3TevHBZER2kDKMeAGeTA"
+      ]
     },
     "pankos sangucheria peruana": {
       "placeIds": [
@@ -698,6 +805,11 @@
         "ChIJMUjIXwDJBZERbQMUN4VyCzc"
       ]
     },
+    "parrillas don eduardo trujillo": {
+      "placeIds": [
+        "ChIJ59RPHtE9rZERdPjWqq46l2U"
+      ]
+    },
     "pasion ceviche": {
       "placeIds": [
         "ChIJV7rNHLHJBZERlldYevDMe6E"
@@ -709,6 +821,11 @@
         "ChIJ7cJBo5bHBZERmoI6zfaJO70"
       ]
     },
+    "pezcadores arequipa": {
+      "placeIds": [
+        "ChIJzYY6IqpLQpER1lri3RrQ9cc"
+      ]
+    },
     "piadineria": {
       "placeIds": [
         "ChIJbUGsMQ7JBZERY0n_bJ0hLvs",
@@ -716,7 +833,9 @@
       ]
     },
     "picnic": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJJaEVPQDJBZERSwB2x1-fkSc"
+      ]
     },
     "pizza hut": {
       "placeIds": [
@@ -789,6 +908,24 @@
         "ChIJp4i0FADHBZEReWObM1biH2A"
       ]
     },
+    "presto italoperuana": {
+      "placeIds": [
+        "ChIJOa7Nw1ZKQpERmzYSishXPX0",
+        "ChIJVZ_JE99KQpERIVEw8O9E9RM",
+        "ChIJhT4RyFFKQpERMSPBxoyKbxs",
+        "ChIJ-Vwj5OJKQpERGFl88dJ5gXw",
+        "ChIJzXf_QldKQpERfwxTftnKtu8",
+        "ChIJidhpY0NKQpERk1BgxQRa8_M",
+        "ChIJDSCWSEJKQpERJPy758CMoUc",
+        "ChIJwaIgUXVLQpER1MxMaRASjlI",
+        "ChIJaclgpvxLQpERngAx-LA1CJc"
+      ]
+    },
+    "qarbon parrillas y ahumados piura": {
+      "placeIds": [
+        "ChIJU5vSwHoRSpARK5AmyCp1xH0"
+      ]
+    },
     "r18 restaurante & bar": {
       "placeIds": [
         "ChIJYR3OpqjJBZERYxC9rSayofk"
@@ -819,6 +956,11 @@
         "ChIJYz-zO6PJBZERtv8ReGUjuMw"
       ]
     },
+    "san remo trujillo": {
+      "placeIds": [
+        "ChIJw3yaHXc9rZERtA87PJo6aV4"
+      ]
+    },
     "sapiens": {
       "placeIds": [
         "ChIJw_LKnz7JBZER-9a46ycbHNY"
@@ -834,6 +976,13 @@
         "ChIJH353d3PJBZERwezVWdkxqxw",
         "ChIJe0sFOC_JBZER6ee-ecWmOmM",
         "ChIJLRJapyHHBZERi6AUJE1vz8k"
+      ]
+    },
+    "surba trujillo": {
+      "placeIds": [
+        "ChIJC8dFAZo9rZER5ZvRo87ry1E",
+        "ChIJ3w6MjDo9rZERUM9blDWSfZA",
+        "ChIJL2AVxg09rZERcH6Vt6TYEPM"
       ]
     },
     "tanta": {
@@ -859,7 +1008,14 @@
       ]
     },
     "the market": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJsxpZoOG3BZERy5AkcJX-_i0"
+      ]
+    },
+    "tinta de mar arequipa": {
+      "placeIds": [
+        "ChIJmSZrjGdKQpER5NzlWOItwas"
+      ]
     },
     "tony roma's": {
       "placeIds": [
@@ -873,10 +1029,15 @@
       ]
     },
     "tunupa cusco 3 al 4": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJr-pWFTt_bpERFd5jOGaxwUw",
+        "ChIJA72WPwDVbZERxOVqVvqOPXg"
+      ]
     },
     "udon asian food": {
-      "placeIds": []
+      "placeIds": [
+        "ChIJ59AvdgDHBZERu1FVnbYx35s"
+      ]
     },
     "up burger": {
       "placeIds": [
@@ -912,6 +1073,11 @@
         "ChIJRzz0dwDJBZERI_BcufQoVqQ",
         "ChIJPex4WgDJBZERhrmVJ8KW3sc",
         "ChIJLQD7AADJBZERkoC3OpQEju8"
+      ]
+    },
+    "yaku wasi restaurante cusco": {
+      "placeIds": [
+        "ChIJKQ5t8MHXbZERZKYaMp_Be7g"
       ]
     },
     "yamakawa": {
