@@ -12,6 +12,9 @@
     "referer": "https://renzonunezaf.github.io/",
     "urlPublicada": "https://renzonunezaf.github.io/qore-beneficios/coordenadas.json",
     "$verificacion": "Al pedir cada local se verifica con su nombre y su dirección en Google (scripts/lib/verificarLugares.mjs). La investigación guardó como máximo topeSedes sedes por restaurante: con menos, la lista de Lima se considera completa.",
+    "$frenos": "Por ejecución: como máximo maxConsultas pedidas a Google; se detiene ante el tope diario (HTTP 429) o tras fallosSeguidos errores seguidos.",
+    "maxConsultas": 600,
+    "fallosSeguidos": 10,
     "topeSedes": 8,
     "areaLima": { "sur": -12.55, "oeste": -77.2, "norte": -11.7, "este": -76.7 }
   },

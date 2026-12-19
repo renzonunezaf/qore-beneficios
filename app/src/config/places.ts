@@ -22,6 +22,22 @@ export const COORDENADAS_LOCALES = {
   diasCache: 30,
 } as const;
 
+export type TipoConsumo = 'busqueda' | 'rutas';
+
+/**
+ * Freno por navegador (lib/presupuestoGoogle.ts), además de los topes del proyecto en Google
+ * Cloud: corta un bucle de llamadas en un navegador antes de que agote la cuota de todos.
+ * `busqueda` cuenta búsquedas de Places; `rutas`, elementos de Routes (un local = uno).
+ */
+export const PRESUPUESTO_GOOGLE = {
+  clave: 'qore.v1.presupuestoGoogle',
+  topes: {
+    busqueda: { porDia: 25, porMinuto: 6 },
+    rutas: { porDia: 150, porMinuto: 4 },
+  },
+  mensaje: 'Este navegador llegó a su tope de consultas a Google por hoy. Mañana vuelve a funcionar.',
+} as const satisfies { clave: string; topes: Record<TipoConsumo, { porDia: number; porMinuto: number }>; mensaje: string };
+
 /**
  * Distancia y tiempo en ruta (Routes API, Compute Route Matrix) desde la ubicación del usuario
  * a los locales más cercanos en línea recta. En auto y sin tráfico en vivo (SKU Essentials).

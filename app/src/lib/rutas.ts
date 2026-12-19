@@ -3,6 +3,7 @@
  * (Compute Route Matrix). No se guarda: depende de dónde está el usuario en ese momento.
  */
 import { RUTAS } from '@/config/places';
+import { reservarConsumo } from '@/lib/presupuestoGoogle';
 import type { Coordenadas } from '@/types/lugares';
 
 export type ModoRuta = 'WALK' | 'DRIVE';
@@ -24,6 +25,8 @@ export async function pedirRutas(
   hacerFetch: typeof fetch = fetch,
 ): Promise<Record<string, Ruta>> {
   if (!destinos.length) return {};
+  // Freno por navegador: cada local cuenta como un elemento de Routes.
+  if (!reservarConsumo('rutas', destinos.length)) throw new Error('Tope de rutas de este navegador');
   const r = await hacerFetch(RUTAS.url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'X-Goog-Api-Key': clave, 'X-Goog-FieldMask': RUTAS.campos },

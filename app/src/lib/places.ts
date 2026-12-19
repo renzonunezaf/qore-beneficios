@@ -4,7 +4,8 @@
  * Función pura respecto de sus entradas (la clave y `fetch` se reciben como parámetros)
  * para poder probarla. No guarda nada: los términos de Google limitan el almacenamiento.
  */
-import { PLACES } from '@/config/places';
+import { PLACES, PRESUPUESTO_GOOGLE } from '@/config/places';
+import { reservarConsumo } from '@/lib/presupuestoGoogle';
 import type { Coordenadas, FotoLugar, Lugar, RespuestaLugares } from '@/types/lugares';
 
 /** Forma (parcial) de la respuesta de Places API (New). */
@@ -106,6 +107,9 @@ export async function buscarLugares(
   if (coordenadaValida(cerca)) {
     cuerpo.locationBias = { circle: { center: { latitude: cerca.lat, longitude: cerca.lng }, radius: PLACES.radioCercania } };
   }
+
+  // Freno por navegador (además del tope diario del proyecto en Google Cloud).
+  if (!reservarConsumo('busqueda')) return { estado: 'error', mensaje: PRESUPUESTO_GOOGLE.mensaje };
 
   const tiempo = AbortSignal.timeout(PLACES.tiempoEspera);
   const signal = opciones.signal ? AbortSignal.any([opciones.signal, tiempo]) : tiempo;

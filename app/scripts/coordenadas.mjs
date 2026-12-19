@@ -115,8 +115,14 @@ async function pedir(ids, porId, k) {
   let fallidos = 0;
   let siguiente = 0;
   let ultimoError = '';
+  // Frenos: un error de código no debe poder agotar la cuota de Google.
+  let seguidos = 0;
+  let detenido = '';
+  const detener = (motivo) => {
+    detenido ||= motivo;
+  };
   const trabajador = async () => {
-    while (siguiente < ids.length) {
+    while (siguiente < ids.length && !detenido) {
       const id = ids[siguiente++];
       try {
         const r = await fetch(`https://places.googleapis.com/v1/places/${encodeURIComponent(id)}`, {
@@ -131,8 +137,11 @@ async function pedir(ids, porId, k) {
         if (!r.ok) {
           fallidos++;
           ultimoError = `HTTP ${r.status}`;
+          if (r.status === 429) detener('Google respondió 429 (tope diario)');
+          else if (++seguidos >= C.fallosSeguidos) detener(`${seguidos} errores seguidos`);
           continue;
         }
+        seguidos = 0;
         const j = await r.json();
         const lat = j.location?.latitude;
         const lng = j.location?.longitude;
@@ -154,11 +163,12 @@ async function pedir(ids, porId, k) {
       } catch (e) {
         fallidos++;
         ultimoError = String(e?.message ?? e);
+        if (++seguidos >= C.fallosSeguidos) detener(`${seguidos} errores seguidos`);
       }
     }
   };
   await Promise.all(Array.from({ length: Math.min(C.concurrencia, ids.length) }, trabajador));
-  return { puntos, descartados, informe, fallidos, ultimoError };
+  return { puntos, descartados, informe, fallidos, ultimoError, detenido, sinPedir: ids.length - siguiente };
 }
 
 const porId = restaurantesPorLocal();
@@ -179,7 +189,8 @@ if (faltan.length) {
   if (!k) {
     console.log(`Coordenadas: faltan ${faltan.length} y no hay clave de Google (VITE_GOOGLE_PLACES_API_KEY).`);
   } else {
-    const r = await pedir(faltan, porId, k);
+    // Freno: como máximo maxConsultas por ejecución (el resto, en la siguiente).
+    const r = await pedir(faltan.slice(0, C.maxConsultas), porId, k);
     for (const id of Object.keys(r.puntos)) {
       delete descartados[id];
       pendientes.delete(id);
@@ -190,6 +201,8 @@ if (faltan.length) {
     }
     Object.assign(puntos, r.puntos);
     Object.assign(descartados, r.descartados);
+    if (r.detenido) console.log(`Coordenadas: detenido (${r.detenido}); ${r.sinPedir} sin pedir.`);
+    if (faltan.length > C.maxConsultas) console.log(`Coordenadas: ${faltan.length - C.maxConsultas} quedan para la siguiente ejecución (máximo ${C.maxConsultas}).`);
     console.log(
       `Coordenadas: ${r.informe.length} locales pedidos a Google (${Object.keys(r.descartados).length} descartados por no ser el restaurante), ${r.fallidos} sin respuesta${r.ultimoError ? ` (${r.ultimoError})` : ''}.`,
     );
