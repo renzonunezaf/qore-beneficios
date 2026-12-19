@@ -14,14 +14,14 @@
     "$fotos": "Fotos del local: enlaces a imágenes del sitio oficial de cada restaurante (no se copian).",
     "fotos": "fotos.json",
     "trabajoFotos": "fotos",
-    "$fotosElegidas": "Fotos elegidas a mano (las mejores tomas que trae Renzo): la selección vive en el índice; `npm run fotos:elegidas` las optimiza a WebP sin metadatos en public/.",
+    "$fotosElegidas": "Fotos elegidas (las mejores tomas que trae Renzo): la selección vive en el índice; `npm run fotos:elegidas` las optimiza a WebP sin metadatos en public/. La carpeta de cada restaurante se busca en `origenes`, en orden.",
     "fotosElegidas": {
       "indice": "fotos-elegidas.json",
-      "origen": "C:/Users/marce/OneDrive/Downloads/Restaurantes",
+      "origenes": ["C:/Users/marce/OneDrive/Downloads/Restaurantes", "C:/Users/marce/OneDrive/Downloads/Fotos_Restaurantes"],
       "destinoPublico": "public/fotos-elegidas",
       "rutaPublica": "fotos-elegidas",
-      "anchoMaximo": 1600,
-      "calidadWebp": 80,
+      "anchoMaximo": 1200,
+      "calidadWebp": 78,
       "python": "python"
     },
     "$lugares": "Locales de cada restaurante en Google: solo sus place_id (lo único que Google permite guardar). Se generan desde la app en desarrollo (README).",

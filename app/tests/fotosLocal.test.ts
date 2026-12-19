@@ -29,6 +29,7 @@ describe('validarFotosElegidas', () => {
               { archivo: '2.jpg', tipo: 'plato' },
               { archivo: '3.jpg', tipo: 'plato', ruta: '../../secreto.webp' },
               { archivo: '4.jpg', tipo: 'otro', ruta: 'fotos-elegidas/tanta/04.webp' },
+              { archivo: 'Local 1/5.jpg', tipo: 'bebida', descripcion: 'Chilcano', ruta: 'fotos-elegidas/tanta/05.webp' },
             ],
           },
         },
@@ -37,6 +38,7 @@ describe('validarFotosElegidas', () => {
     );
     expect(r.tanta).toEqual([
       { url: '/qore-beneficios/fotos-elegidas/tanta/01.webp', tipo: 'exterior', descripcion: 'Fachada', origen: 'elegida', pagina: null, sede: null },
+      { url: '/qore-beneficios/fotos-elegidas/tanta/05.webp', tipo: 'bebida', descripcion: 'Chilcano', origen: 'elegida', pagina: null, sede: null },
     ]);
   });
 });

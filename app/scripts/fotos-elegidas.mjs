@@ -5,7 +5,8 @@
  *   npm run fotos:elegidas -- "<clave>"    → solo ese restaurante
  *
  * Lee data/enriquecido/fotos-elegidas.json, toma cada foto de
- * <fotosElegidas.origen>/<carpeta>/<archivo>, la optimiza (WebP, ancho máximo, sin
+ * <origen>/<carpeta>/<archivo> (el primero de fotosElegidas.origenes que tenga esa carpeta;
+ * `archivo` puede incluir la subcarpeta del local), la optimiza (WebP, ancho máximo, sin
  * metadatos) en public/fotos-elegidas/<carpeta-normalizada>/NN.webp y escribe su `ruta` en
  * el índice. Las fotos de un restaurante que ya no estén en su lista se dejan de usar (los
  * archivos sobrantes se informan; no se borran).
@@ -24,7 +25,9 @@ const archivoIndice = path.resolve(raizApp, E.directorio, C.indice);
 const indice = JSON.parse(readFileSync(archivoIndice, 'utf8'));
 const soloClave = process.argv[2];
 
-const TIPOS = new Set(['exterior', 'interior', 'plato']);
+const TIPOS = new Set(['exterior', 'interior', 'plato', 'bebida']);
+/** Primera carpeta de origen que tenga la carpeta del restaurante. */
+const origenDe = (carpeta) => C.origenes.find((o) => existsSync(path.join(o, carpeta))) ?? C.origenes[0];
 /** "Chifa Lung Fung" → "chifa-lung-fung". */
 const carpetaWeb = (t) =>
   t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -38,8 +41,9 @@ for (const [clave, r] of Object.entries(indice.restaurantes)) {
     continue;
   }
   const web = carpetaWeb(r.carpeta);
+  const raiz = origenDe(r.carpeta);
   r.fotos.forEach((f, i) => {
-    const origen = path.join(C.origen, r.carpeta, f.archivo);
+    const origen = path.join(raiz, r.carpeta, f.archivo);
     if (!TIPOS.has(f.tipo)) return errores.push(`${clave} / ${f.archivo}: tipo inválido "${f.tipo}"`);
     if (!existsSync(origen)) return errores.push(`${clave} / ${f.archivo}: no existe ${origen}`);
     const nombre = `${String(i + 1).padStart(2, '0')}.webp`;

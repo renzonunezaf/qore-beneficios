@@ -1,5 +1,5 @@
 /**
- * Fotos del local, de dos orígenes, clasificadas en exterior, interior y plato:
+ * Fotos del local, de dos orígenes, clasificadas en exterior, interior, plato y bebida:
  *  - Elegidas (data/enriquecido/fotos-elegidas.json): las mejores tomas seleccionadas a mano,
  *    optimizadas en public/ por `npm run fotos:elegidas`. Van primero.
  *  - Oficiales (data/enriquecido/fotos.json): imágenes del sitio del restaurante, enlazadas.
@@ -10,8 +10,8 @@ import crudoElegidas from '@datos-fotos-elegidas';
 import { claveRestaurante } from '@/lib/cocina';
 import type { Beneficio } from '@/types/beneficio';
 
-export type TipoFoto = 'exterior' | 'interior' | 'plato';
-export const TIPOS_FOTO: readonly TipoFoto[] = ['exterior', 'interior', 'plato'];
+export type TipoFoto = 'exterior' | 'interior' | 'plato' | 'bebida';
+export const TIPOS_FOTO: readonly TipoFoto[] = ['exterior', 'interior', 'plato', 'bebida'];
 
 export interface FotoLocal {
   url: string;

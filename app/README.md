@@ -123,11 +123,19 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
    `npm run fotos:pendientes -- 5`, investigar con agentes (`resultado-N.json`) y
    `npm run fotos:unir`, que comprueba que cada enlace siga cargando. Nunca fotos de Google
    Maps, redes sociales ni delivery.
-   - **Fotos elegidas a mano** (las mejores tomas, se muestran primero): deja las fotos en
-     `Downloads\Restaurantes\<Restaurante>\`, registra la selección (archivo, tipo y
-     descripción, unas 10 por restaurante) en `data/enriquecido/fotos-elegidas.json` y corre
-     `npm run fotos:elegidas`. Las convierte a WebP de 1600 px sin metadatos en
-     `public/fotos-elegidas/` y escribe su `ruta` en el índice.
+   - **Fotos elegidas** (las mejores tomas, se muestran primero): deja las fotos en
+     `Downloads\Fotos_Restaurantes\<Restaurante>\` (pueden ir por subcarpeta de local) o en
+     `Downloads\Restaurantes\<Restaurante>\`. Para elegir el top 10 de muchas fotos:
+     1. Un filtro local quita duplicadas, fotos chicas (< 700 px) y, si hay muchas, deja hasta
+        96 candidatas repartidas entre locales; arma hojas de 16 miniaturas numeradas.
+     2. Agentes con un modelo económico (Haiku) clasifican cada foto: tipo (exterior, interior,
+        plato, bebida, carta, otro), estilo (cliente, profesional, gráfico), calidad de 1 a 5,
+        si sirve, descripción y tema (plato o rincón del local).
+     3. Se arma el top 10 con cupos (1 exterior, 2 interiores, 1 bebida, platos distintos),
+        prefiriendo las tomas de clientes, y se revisa la hoja final de cada restaurante.
+     4. La selección (archivo, tipo y descripción) va a `data/enriquecido/fotos-elegidas.json`
+        y `npm run fotos:elegidas` las convierte a WebP de 1200 px sin metadatos en
+        `public/fotos-elegidas/` y escribe su `ruta` en el índice.
 7. **Locales en Google de los restaurantes nuevos:** `qoreMapearLugares({ soloNuevos: true })`
    (ver "Mapeo de locales"). Google recomienda refrescar los `place_id` cada tanto: una vez al
    año, `qoreMapearLugares()` completo.

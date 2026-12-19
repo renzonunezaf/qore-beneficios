@@ -84,7 +84,7 @@ export const TEXTOS_DETALLE = {
   fotosLocal: {
     titulo: 'Fotos del local',
     todas: 'Todas',
-    tipos: { exterior: 'Exterior', interior: 'Interior', plato: 'Platos' },
+    tipos: { exterior: 'Exterior', interior: 'Interior', plato: 'Platos', bebida: 'Bebidas' },
     fuente: 'Fotos del sitio oficial de',
     ampliar: (descripcion: string) => `Ampliar: ${descripcion}`,
     verEnSitio: 'Ver en el sitio oficial',
