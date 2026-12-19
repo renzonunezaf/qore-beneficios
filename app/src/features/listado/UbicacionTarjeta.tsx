@@ -50,7 +50,7 @@ export function UbicacionTarjeta({ beneficio: b }: { beneficio: Beneficio }) {
       {abierta && (
         <Cajon abierto alCerrar={() => setAbierta(false)} titulo={T.titulo(b.comercio)}>
           <p className={estilos.ayuda}>{T.ayuda}</p>
-          <ListaLocales comercio={b.comercio} locales={locales} abrirEnMaps={T.abrirEnMaps} />
+          <ListaLocales comercio={b.comercio} locales={locales} abrirEnMaps={T.abrirEnMaps} conTiempos />
           {ubicacion.ciudades.length > 0 && (
             <p className={estilos.ayuda}>
               {T.tambienEn}: {ubicacion.ciudades.join(', ')}

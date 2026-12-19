@@ -35,7 +35,7 @@ export const PRESUPUESTO_GOOGLE = {
   topes: {
     busqueda: { porDia: 25, porMinuto: 6 },
     rutas: { porDia: 150, porMinuto: 4 },
-    trafico: { porDia: 60, porMinuto: 2 },
+    trafico: { porDia: 100, porMinuto: 6 },
   },
   mensaje: 'Este navegador llegó a su tope de consultas a Google por hoy. Mañana vuelve a funcionar.',
 } as const satisfies { clave: string; topes: Record<TipoConsumo, { porDia: number; porMinuto: number }>; mensaje: string };

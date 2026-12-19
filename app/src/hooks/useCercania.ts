@@ -21,6 +21,7 @@ import { leerGuardadas, type MapaCoordenadas } from '@/lib/coordenadas';
 import { leerOrigen, serializarOrigen, type Origen } from '@/lib/origen';
 import { distanciaMetros } from '@/lib/distancia';
 import { placeIdsDe } from '@/lib/lugaresMapeados';
+import { recordarPuntoDePartida } from '@/lib/puntoDePartida';
 import { pedirMuestrasTrafico, pedirRutas, type ModoRuta, type Ruta } from '@/lib/rutas';
 import { elegirMuestras, factorDe, factorPara, rumbo, type FactorDireccion } from '@/lib/trafico';
 import type { Beneficio } from '@/types/beneficio';
@@ -156,6 +157,8 @@ export function useCercania(beneficios: readonly Beneficio[], activo: boolean, e
   }, [beneficios, coordenadas, desde]);
 
   const claveDesde = desde ? `${desde.lat},${desde.lng}` : '';
+  // Para otras partes de la app (ventana de locales): el punto de partida actual.
+  useEffect(() => recordarPuntoDePartida(desde), [desde]);
 
   // Rutas a los locales más cercanos de lo que se está viendo; solo los aún no pedidos.
   useEffect(() => {

@@ -94,3 +94,51 @@ export async function pedirMuestrasTrafico(
   }
   return salida;
 }
+
+/** Distancia y tiempo hasta una dirección (null si Google no encontró ruta). */
+export interface TiempoDireccion {
+  metros: number;
+  segundos: number;
+}
+
+/**
+ * Distancia y tiempo desde `origen` hasta direcciones escritas (Google las ubica). En auto se
+ * pide con tráfico en vivo (tarifa Pro, freno `trafico`); a pie, sin tráfico (freno `rutas`).
+ * Sirve para locales investigados aunque no estén mapeados en Google.
+ */
+export async function pedirTiemposADirecciones(
+  origen: Coordenadas,
+  direcciones: readonly string[],
+  clave: string,
+  modo: ModoRuta,
+  hacerFetch: typeof fetch = fetch,
+): Promise<Array<TiempoDireccion | null>> {
+  const salida: Array<TiempoDireccion | null> = direcciones.map(() => null);
+  if (!direcciones.length) return salida;
+  const enAuto = modo === 'DRIVE';
+  if (!reservarConsumo(enAuto ? 'trafico' : 'rutas', direcciones.length)) throw new Error('Tope de este navegador');
+  const r = await hacerFetch(RUTAS.url, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-Goog-Api-Key': clave,
+      'X-Goog-FieldMask': 'originIndex,destinationIndex,distanceMeters,duration,condition',
+    },
+    body: JSON.stringify({
+      origins: [punto(origen)],
+      destinations: direcciones.map((d) => ({ waypoint: { address: d } })),
+      travelMode: modo,
+      ...(enAuto ? { routingPreference: 'TRAFFIC_AWARE' } : {}),
+      languageCode: 'es',
+      regionCode: 'PE',
+    }),
+  });
+  if (!r.ok) throw new Error(`Routes ${r.status}`);
+  const elementos = (await r.json()) as Array<{ destinationIndex?: number; distanceMeters?: number; duration?: string; condition?: string }>;
+  for (const e of Array.isArray(elementos) ? elementos : []) {
+    const segundos = Number.parseInt(e.duration ?? '', 10);
+    if (e.destinationIndex === undefined || e.condition !== 'ROUTE_EXISTS' || typeof e.distanceMeters !== 'number' || !Number.isFinite(segundos)) continue;
+    salida[e.destinationIndex] = { metros: e.distanceMeters, segundos };
+  }
+  return salida;
+}

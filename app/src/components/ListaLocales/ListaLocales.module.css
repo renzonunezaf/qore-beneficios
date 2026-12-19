@@ -45,3 +45,11 @@
   color: var(--c-texto-3);
   overflow-wrap: anywhere;
 }
+
+/* Distancia y tiempo desde el punto de partida: en una línea aparte, con el acento. */
+.texto .tiempo {
+  margin-top: 2px;
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio, 500);
+  color: var(--c-acento);
+}
