@@ -9,6 +9,9 @@
  *     tráfico en vivo) y los ordena por distancia por calles. El resto sigue por línea recta.
  *     Las rutas ya pedidas desde el mismo punto se reutilizan mientras la página siga abierta:
  *     al cambiar de filtro solo se piden los locales nuevos.
+ *  5. Tráfico aproximado: unas pocas rutas de muestra con tráfico (una por dirección) dan un
+ *     factor que se aplica a los tiempos en auto de esa dirección (lib/trafico.ts). Se
+ *     reutiliza 15 minutos desde el mismo punto.
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { CLAVE_PLACES, COORDENADAS_LOCALES, RUTAS } from '@/config/places';
@@ -18,7 +21,8 @@ import { leerGuardadas, type MapaCoordenadas } from '@/lib/coordenadas';
 import { leerOrigen, serializarOrigen, type Origen } from '@/lib/origen';
 import { distanciaMetros } from '@/lib/distancia';
 import { placeIdsDe } from '@/lib/lugaresMapeados';
-import { pedirRutas, type ModoRuta, type Ruta } from '@/lib/rutas';
+import { pedirMuestrasTrafico, pedirRutas, type ModoRuta, type Ruta } from '@/lib/rutas';
+import { elegirMuestras, factorDe, factorPara, rumbo, type FactorDireccion } from '@/lib/trafico';
 import type { Beneficio } from '@/types/beneficio';
 
 export type EstadoCercania = 'inactiva' | 'buscando' | 'lista' | 'error';
@@ -90,6 +94,9 @@ export function useCercania(beneficios: readonly Beneficio[], activo: boolean, e
   const [cargando, setCargando] = useState(false);
   const [errorCoordenadas, setErrorCoordenadas] = useState<string | null>(null);
   const [rutas, setRutas] = useState<RutasDesde>({ desde: '', porId: {} });
+  const [trafico, setTrafico] = useState<{ desde: string; factores: FactorDireccion[] }>({ desde: '', factores: [] });
+  /** Última vez que se pidieron muestras de tráfico (y desde dónde): una vez cada 15 minutos. */
+  const traficoPedido = useRef<{ desde: string; t: number }>({ desde: '', t: 0 });
   /** Locales ya pedidos desde el punto actual (con o sin respuesta), para no volver a pedirlos. */
   const pedidas = useRef<{ desde: string; ids: Set<string> }>({ desde: '', ids: new Set() });
 
@@ -180,17 +187,48 @@ export function useCercania(beneficios: readonly Beneficio[], activo: boolean, e
     });
   }, [activo, desde, claveDesde, cargando, masCercano, coordenadas, enfoque]);
 
+  // Tráfico aproximado: muestras con tráfico, una por dirección, entre los destinos en auto.
+  useEffect(() => {
+    if (!activo || !desde || cargando || !masCercano.size || !CLAVE_PLACES) return;
+    const ahora = Date.now();
+    const previo = traficoPedido.current;
+    if (previo.desde === claveDesde && ahora - previo.t < RUTAS.trafico.vigenciaMs) return;
+    const enAuto = destinosParaRutas(enfoque, masCercano, RUTAS.maxDestinos).flatMap((m) => {
+      const c = coordenadas[m.id];
+      return c && m.metros > RUTAS.metrosAPie ? [{ ...m, coordenadas: c }] : [];
+    });
+    if (!enAuto.length) return;
+    // Se marca antes de pedir: si falla, no se reintenta hasta que venza (sin bucles).
+    traficoPedido.current = { desde: claveDesde, t: ahora };
+    const muestras = elegirMuestras(desde, enAuto);
+    pedirMuestrasTrafico(desde, muestras, CLAVE_PLACES)
+      .then((r) => {
+        const factores = muestras.flatMap((m) => {
+          const x = r[m.id];
+          const f = x ? factorDe(x.segundos, x.segundosSinTrafico) : null;
+          return f ? [{ rumbo: rumbo(desde, m.coordenadas), factor: f }] : [];
+        });
+        if (factores.length) setTrafico({ desde: claveDesde, factores });
+      })
+      .catch(() => {
+        // Sin tráfico (freno, tope o error): los tiempos quedan sin tráfico.
+      });
+  }, [activo, desde, claveDesde, cargando, masCercano, coordenadas, enfoque]);
+
   /** Distancia a mostrar: en ruta si se calculó, si no en línea recta. */
   const cercania = useCallback(
     (b: Beneficio): Cercania | null => {
       const m = masCercano.get(b);
       if (!m) return null;
       const ruta = rutas.desde === claveDesde ? rutas.porId[m.id] : undefined;
-      return ruta
-        ? { metros: ruta.metros, segundos: ruta.segundos, modo: ruta.modo }
-        : { metros: m.metros, segundos: null, modo: null };
+      if (!ruta) return { metros: m.metros, segundos: null, modo: null };
+      // En auto, con el factor de tráfico de su dirección (si se midió desde este punto).
+      const c = coordenadas[m.id];
+      const factor =
+        ruta.modo === 'DRIVE' && desde && c && trafico.desde === claveDesde ? factorPara(desde, c, trafico.factores) : 1;
+      return { metros: ruta.metros, segundos: Math.round(ruta.segundos * factor), modo: ruta.modo };
     },
-    [masCercano, rutas, claveDesde],
+    [masCercano, rutas, claveDesde, coordenadas, desde, trafico],
   );
 
   /** Clave de orden: distancia por calles si hay ruta; si no, va después, por línea recta. */

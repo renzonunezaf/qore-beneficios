@@ -52,3 +52,45 @@ export async function pedirRutas(
   }
   return salida;
 }
+
+/** Tiempo con y sin tráfico de una muestra. */
+export interface MuestraTrafico {
+  segundos: number;
+  segundosSinTrafico: number;
+}
+
+/**
+ * Muestras con tráfico en vivo (en auto, tarifa Pro): Google devuelve el tiempo con tráfico
+ * (`duration`) y sin tráfico (`staticDuration`). Ver lib/trafico.ts.
+ */
+export async function pedirMuestrasTrafico(
+  origen: Coordenadas,
+  destinos: ReadonlyArray<{ id: string; coordenadas: Coordenadas }>,
+  clave: string,
+  hacerFetch: typeof fetch = fetch,
+): Promise<Record<string, MuestraTrafico>> {
+  if (!destinos.length) return {};
+  // Freno por navegador propio: las muestras usan la tarifa Pro.
+  if (!reservarConsumo('trafico', destinos.length)) throw new Error('Tope de tráfico de este navegador');
+  const r = await hacerFetch(RUTAS.url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-Goog-Api-Key': clave, 'X-Goog-FieldMask': RUTAS.camposTrafico },
+    body: JSON.stringify({
+      origins: [punto(origen)],
+      destinations: destinos.map((d) => punto(d.coordenadas)),
+      travelMode: 'DRIVE',
+      routingPreference: 'TRAFFIC_AWARE',
+    }),
+  });
+  if (!r.ok) throw new Error(`Routes ${r.status}`);
+  const elementos = (await r.json()) as Array<{ destinationIndex?: number; duration?: string; staticDuration?: string; condition?: string }>;
+  const salida: Record<string, MuestraTrafico> = {};
+  for (const e of Array.isArray(elementos) ? elementos : []) {
+    const d = e.destinationIndex !== undefined ? destinos[e.destinationIndex] : undefined;
+    const segundos = Number.parseInt(e.duration ?? '', 10);
+    const segundosSinTrafico = Number.parseInt(e.staticDuration ?? '', 10);
+    if (!d || e.condition !== 'ROUTE_EXISTS' || !Number.isFinite(segundos) || !Number.isFinite(segundosSinTrafico)) continue;
+    salida[d.id] = { segundos, segundosSinTrafico };
+  }
+  return salida;
+}

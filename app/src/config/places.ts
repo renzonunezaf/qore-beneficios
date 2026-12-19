@@ -22,18 +22,20 @@ export const COORDENADAS_LOCALES = {
   diasCache: 30,
 } as const;
 
-export type TipoConsumo = 'busqueda' | 'rutas';
+export type TipoConsumo = 'busqueda' | 'rutas' | 'trafico';
 
 /**
  * Freno por navegador (lib/presupuestoGoogle.ts), además de los topes del proyecto en Google
  * Cloud: corta un bucle de llamadas en un navegador antes de que agote la cuota de todos.
- * `busqueda` cuenta búsquedas de Places; `rutas`, elementos de Routes (un local = uno).
+ * `busqueda` cuenta búsquedas de Places; `rutas`, elementos de Routes (un local = uno);
+ * `trafico`, elementos de Routes con tráfico (las muestras, tarifa Pro).
  */
 export const PRESUPUESTO_GOOGLE = {
   clave: 'qore.v1.presupuestoGoogle',
   topes: {
     busqueda: { porDia: 25, porMinuto: 6 },
     rutas: { porDia: 150, porMinuto: 4 },
+    trafico: { porDia: 60, porMinuto: 2 },
   },
   mensaje: 'Este navegador llegó a su tope de consultas a Google por hoy. Mañana vuelve a funcionar.',
 } as const satisfies { clave: string; topes: Record<TipoConsumo, { porDia: number; porMinuto: number }>; mensaje: string };
@@ -50,6 +52,22 @@ export const RUTAS = {
   metrosAPie: 2_000,
   /** Locales (los más cercanos en línea recta) a los que se calcula la ruta. */
   maxDestinos: 25,
+  /**
+   * Tráfico aproximado: en vez de pedir las 25 rutas con tráfico (tarifa Pro, el doble), se
+   * piden unas pocas de muestra, una por dirección desde el punto de partida. Google devuelve
+   * en cada una el tiempo con tráfico y sin tráfico; su cociente (factor) se aplica a las
+   * demás rutas en auto que van en la misma dirección.
+   */
+  trafico: {
+    /** Muestras por consulta, cada una en un sector de 360/muestras grados. */
+    muestras: 3,
+    /** Se reutilizan los factores desde el mismo punto durante este tiempo. */
+    vigenciaMs: 15 * 60_000,
+    /** Límites del factor (protege de respuestas raras). */
+    factorMinimo: 1,
+    factorMaximo: 3,
+  },
+  camposTrafico: 'originIndex,destinationIndex,duration,staticDuration,condition',
 } as const;
 
 export const PLACES = {
