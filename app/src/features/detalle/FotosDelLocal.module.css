@@ -1,0 +1,77 @@
+.fotos {
+  display: grid;
+  gap: var(--e-2);
+  min-width: 0;
+}
+
+/* Fila de miniaturas que se desliza horizontalmente. */
+.fila {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 104px;
+  gap: 6px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+
+.fila::-webkit-scrollbar {
+  display: none;
+}
+
+.fila li {
+  scroll-snap-align: start;
+}
+
+.miniatura {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--c-superficie-2);
+  cursor: zoom-in;
+}
+
+.miniatura img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.etiqueta {
+  position: absolute;
+  left: 4px;
+  bottom: 4px;
+  padding: 1px 6px;
+  border-radius: var(--r-full, 999px);
+  background: rgb(0 0 0 / 0.6);
+  color: #fff;
+  font-size: 10px;
+  font-weight: var(--peso-medio);
+}
+
+.verTodas {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-acento);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  cursor: pointer;
+}
+
+@media (min-width: 641px) {
+  .fila {
+    grid-auto-columns: 120px;
+  }
+}

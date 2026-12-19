@@ -64,6 +64,39 @@
   color: var(--c-acento);
 }
 
+/* Fotos de cada local cuando Google no responde. */
+.fotosLocales {
+  display: grid;
+  gap: var(--e-4);
+  margin-bottom: var(--e-4);
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+.fotosLocal {
+  display: grid;
+  gap: var(--e-2);
+  min-width: 0;
+}
+
+.fotosLocal h3 {
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-semi, 600);
+  color: var(--c-texto);
+}
+
+.fotosLocal h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.fotosLocal h3 svg {
+  color: var(--c-acento);
+}
+
 /* Esqueleto de carga */
 .cargando {
   display: grid;

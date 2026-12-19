@@ -5,15 +5,19 @@
 
 .barra {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: var(--e-3);
+  min-width: 0;
 }
 
 .accionesBarra {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--e-4);
+  gap: var(--e-2) var(--e-4);
+  min-width: 0;
 }
 
 .volver,

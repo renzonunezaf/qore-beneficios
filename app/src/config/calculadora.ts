@@ -37,6 +37,9 @@ export const TEXTOS_CALCULADORA = {
   menu: {
     abrir: 'Menú',
     abrirActiva: 'Menú (calculadora activa)',
+    titulo: 'Menú',
+    calculadora: 'Calculadora de ahorro',
+    apariencia: 'Apariencia',
     ayuda: 'Ingresa cuánto calculas gastar para ordenar los beneficios por ahorro y verlo en Comparar.',
     listo: 'Listo',
   },

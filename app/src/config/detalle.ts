@@ -71,6 +71,15 @@ export const TEXTOS_DETALLE = {
       error: 'No se pudieron cargar las fotos. Puede que se haya alcanzado el tope diario; mañana vuelven. Mientras tanto, usa "Cómo llegar".',
       ayuda: 'Las fotos vienen de Google Maps.',
     },
+    /** Fotos propias de cada local (todas, publicadas por la app). */
+    fotosDelLocal: {
+      verTodas: (n: number) => (n === 1 ? 'Ver la foto' : `Ver las ${n} fotos`),
+      exterior: 'Exterior',
+      interior: 'Interior',
+      alt: (local: string, n: number) => `Foto ${n} de ${local}`,
+      ampliar: (n: number) => `Ampliar la foto ${n}`,
+      porLocal: 'Fotos de cada local',
+    },
     atribucion: 'Dirección, horario y calificación: Google Maps. Las distancias son en línea recta.',
     aviso: 'Verifica que el local sea el correcto: los resultados vienen de una búsqueda por nombre.',
     avisoVerificados: 'Locales identificados uno por uno en Google Maps para este restaurante.',

@@ -38,6 +38,12 @@ declare module '@datos-fotos-elegidas' {
   export default datos;
 }
 
+/** Fotos por local publicadas en Cloud Storage; se valida en lib/fotosPorLocal.ts. */
+declare module '@datos-fotos-locales' {
+  const datos: unknown;
+  export default datos;
+}
+
 /** Locales mapeados en Google (solo place_id); se valida en lib/lugaresMapeados.ts. */
 declare module '@datos-lugares' {
   const datos: unknown;

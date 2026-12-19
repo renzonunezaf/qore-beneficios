@@ -22,6 +22,8 @@ import { RENDIMIENTO_LISTADO, TEXTOS_LISTADO as L } from '@/config/listado';
 import { Aviso } from '@/components/Aviso/Aviso';
 import { Boton } from '@/components/Boton/Boton';
 import { Cajon } from '@/components/Cajon/Cajon';
+import { SelectorTema } from '@/components/SelectorTema/SelectorTema';
+import { useTema } from '@/hooks/useTema';
 import { Vacio } from '@/components/Vacio/Vacio';
 import { BarraCalculadora } from '@/features/calculadora/BarraCalculadora';
 import { BandejaComparar } from '@/features/comparar/BandejaComparar';
@@ -72,6 +74,8 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const [cajonAbierto, setCajonAbierto] = useState(false);
   const [menuAbierto, setMenuAbierto] = useState(false);
   const M = TEXTOS_CALCULADORA.menu;
+  // El tema se elige en el menú ☰ (Layout lo aplica; ambos comparten lo guardado).
+  const tema = useTema();
   const hoy = useMemo(() => hoyISO(), []);
 
   // Ordenar por ahorro sin monto no tiene sentido: se usa el orden inicial.
@@ -356,13 +360,18 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
       <Cajon
         abierto={menuAbierto}
         alCerrar={() => setMenuAbierto(false)}
-        titulo={TEXTOS_CALCULADORA.titulo}
+        titulo={M.titulo}
         pie={
           <Boton variante="primario" completo onClick={() => setMenuAbierto(false)}>
             {M.listo}
           </Boton>
         }
       >
+        <h3 className={estilos.tituloMenu}>{M.apariencia}</h3>
+        <div className={estilos.temaMenu}>
+          <SelectorTema valor={tema.opcion} alCambiar={tema.setOpcion} />
+        </div>
+        <h3 className={estilos.tituloMenu}>{M.calculadora}</h3>
         <p className={estilos.ayudaMenu}>{M.ayuda}</p>
         <BarraCalculadora
           monto={calculadora.monto}

@@ -24,7 +24,9 @@ import { ListaLocales } from '@/components/ListaLocales/ListaLocales';
 import { formatearNumero } from '@/lib/formato';
 import type { Beneficio } from '@/types/beneficio';
 import type { Lugar } from '@/types/lugares';
+import { fotosDeLocal, localesConFotos } from '@/lib/fotosPorLocal';
 import { FotosLugar } from './FotosLugar';
+import { FotosDelLocal } from './FotosDelLocal';
 import { Seccion } from './Seccion';
 import estilos from './SeccionDonde.module.css';
 
@@ -77,6 +79,9 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
     () => (ciudad === MAPEO_LUGARES.ciudadLocales ? localesDe(investigadoDe(b).contacto) : []),
     [b, ciudad],
   );
+  // Fotos propias por local (Local N = N-ésimo place_id mapeado).
+  const conFotos = useMemo(() => localesConFotos(b), [b]);
+  const nombreLocal = (n: number) => conFotos.find((l) => l.numero === n)?.nombre ?? null;
 
   return (
     <Seccion
@@ -133,11 +138,36 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
               <li key={id}>
                 <a href={urlMapsLugar(b.comercio, id)} target="_blank" rel="noreferrer">
                   <MapPin size={13} aria-hidden />
-                  {T.donde.local(i + 1)}
+                  {nombreLocal(i + 1) ?? T.donde.local(i + 1)}
                 </a>
               </li>
             ))}
           </ul>
+        </div>
+      )}
+      {/* Sin la lista de Google, las fotos de cada local van aparte, con el nombre del local. */}
+      {sinListaGoogle && conFotos.length > 0 && (
+        <div className={estilos.fotosLocales}>
+          <p>{T.donde.fotosDelLocal.porLocal}</p>
+          {conFotos.map((l) => {
+            const id = mapeados[l.numero - 1];
+            const titulo = l.nombre ?? b.comercio;
+            return (
+              <div key={l.numero} className={estilos.fotosLocal}>
+                <h3>
+                  {id ? (
+                    <a href={urlMapsLugar(b.comercio, id)} target="_blank" rel="noreferrer">
+                      <MapPin size={13} aria-hidden />
+                      {titulo}
+                    </a>
+                  ) : (
+                    titulo
+                  )}
+                </h3>
+                <FotosDelLocal local={l} titulo={titulo} />
+              </div>
+            );
+          })}
         </div>
       )}
       {resultado.estado === 'ok' && resultado.lugares.length === 0 && (
@@ -176,7 +206,12 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
                     </ul>
                   </details>
                 )}
-                <FotosLugar lugar={l} />
+                {(() => {
+                  // Fotos propias del local si las hay (sin consultas a Google); si no, las de Google.
+                  const n = mapeados.indexOf(l.id) + 1;
+                  const propias = n > 0 ? fotosDeLocal(b, n) : null;
+                  return propias ? <FotosDelLocal local={propias} titulo={l.nombre} /> : <FotosLugar lugar={l} />;
+                })()}
                 <div className={estilos.acciones}>
                   {l.urlMaps && (
                     <a href={l.urlMaps} target="_blank" rel="noreferrer">

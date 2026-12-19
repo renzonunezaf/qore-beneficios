@@ -24,6 +24,11 @@
       "calidadWebp": 78,
       "python": "python"
     },
+    "$fotosLocales": "Todas las fotos de cada local (sin duplicadas), en WebP, publicadas en Cloud Storage (proyecto personal qore-beneficios). El índice solo guarda cuántas hay por local; las URL se arman con la base. Lo generan scripts/fotos-masivas/todas.py y portadas.py.",
+    "fotosLocales": {
+      "indice": "fotos-locales.json",
+      "salida": "C:/Users/marce/proyectos/qore-fotos-web"
+    },
     "$lugares": "Locales de cada restaurante en Google: solo sus place_id (lo único que Google permite guardar). Se generan desde la app en desarrollo (README).",
     "lugares": "lugares.json",
     "rutaGuardarLugares": "/__qore/guardar-lugares",

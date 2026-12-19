@@ -4,7 +4,8 @@ Uso: python -I seleccion.py <carpeta_origen> <carpeta_lote> [<restaurante> ...]
 
 Reglas:
 - Fuera: no aptas, duplicados, no candidatas, tipo carta/otro, estilo gráfico.
-- Se prefieren tomas de cliente (+1 al puntaje); las profesionales solo compiten con eso en contra.
+- Solo tomas de clientes: fuera las profesionales, gráficas y las de fondo blanco (detectado
+  en el borde de la imagen, sin IA).
 - Cupos: 1 exterior, 2 interiores, 1 bebida, el resto platos; nunca dos fotos del mismo tema
   (mismo plato o mismo rincón del local).
 - Puntaje: calidad (1-5) manda; la nitidez medida desempata.
@@ -16,6 +17,7 @@ import unicodedata
 import re
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 TOTAL = 10
@@ -26,6 +28,24 @@ ORDEN = {'exterior': 0, 'interior': 1, 'plato': 2, 'bebida': 3}
 def slug(t):
     t = unicodedata.normalize('NFD', t).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
+
+
+def fondo_blanco(ruta):
+    """True si el borde de la foto es casi todo blanco y sin color (foto promocional de estudio)."""
+    try:
+        with Image.open(ruta) as im:
+            im.draft('RGB', (240, 240))
+            im = ImageOps.exif_transpose(im).convert('RGB')
+            im.thumbnail((240, 240))
+            a = np.asarray(im, dtype=np.int16)
+    except Exception:  # noqa: BLE001
+        return False
+    h, w, _ = a.shape
+    bh, bw = max(h // 12, 2), max(w // 12, 2)
+    borde = np.concatenate([a[:bh].reshape(-1, 3), a[-bh:].reshape(-1, 3), a[:, :bw].reshape(-1, 3), a[:, -bw:].reshape(-1, 3)])
+    claro = borde.min(axis=1) > 225
+    gris = (borde.max(axis=1) - borde.min(axis=1)) < 18
+    return float((claro & gris).mean()) > 0.55
 
 
 def tema(c):
@@ -55,13 +75,21 @@ def elegir(origen, lote, nombre):
             continue
         if not (origen / nombre / m['archivo']).exists():  # la carpeta cambió después del manifiesto
             continue
-        if not c.get('apta') or c.get('tipo') not in ORDEN or c.get('estilo') == 'grafico':
+        if not c.get('apta') or c.get('tipo') not in ORDEN:
+            continue
+        # Solo tomas reales de clientes: nada de fotos promocionales ni de estudio.
+        if c.get('estilo') != 'cliente' or fondo_blanco(origen / nombre / m['archivo']):
             continue
         puntaje = (c.get('calidad') or 0) + 0.5 * min(m['nitidez'] / nit_max, 1)
         if c.get('estilo') == 'cliente':
             puntaje += 1
         candidatas.append({**c, 'archivo': m['archivo'], 'puntaje': round(puntaje, 2)})
     candidatas.sort(key=lambda c: -c['puntaje'])
+    # Con varios locales, exterior e interior van por local (portadas.py), no en el top 10:
+    # una fachada de un local no representa a los demás.
+    varios_locales = len({f.get('local') for f in man.values() if f.get('local')}) > 1
+    if varios_locales:
+        candidatas = [c for c in candidatas if c['tipo'] in ('plato', 'bebida')]
 
     elegidas, temas, usados = [], set(), {k: 0 for k in CUPOS}
 

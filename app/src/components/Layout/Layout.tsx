@@ -8,13 +8,13 @@ import { FondoAnimado } from '@/components/FondoAnimado/FondoAnimado';
 import { CARGA } from '@/lib/datos';
 import { Navegacion } from '@/components/Navegacion/Navegacion';
 import { SelectorNivel } from '@/components/SelectorNivel/SelectorNivel';
-import { SelectorTema } from '@/components/SelectorTema/SelectorTema';
 import { useNivel } from '@/hooks/useNivel';
 import { useTema } from '@/hooks/useTema';
 import estilos from './Layout.module.css';
 
 export function Layout() {
-  const { opcion, setOpcion } = useTema();
+  // Aplica el tema guardado; se elige en el menú ☰ del listado.
+  useTema();
   const [nivel, setNivel] = useNivel();
 
   return (
@@ -22,12 +22,7 @@ export function Layout() {
       <FondoAnimado />
       <Encabezado
         navegacion={<Navegacion variante="superior" />}
-        acciones={
-          <>
-            <SelectorNivel valor={nivel} alCambiar={setNivel} />
-            <SelectorTema valor={opcion} alCambiar={setOpcion} />
-          </>
-        }
+        acciones={<SelectorNivel valor={nivel} alCambiar={setNivel} />}
       />
       <main className={estilos.principal}>
         {CARGA.ok && <AvisoRenovacion beneficios={CARGA.dataset.beneficios} />}

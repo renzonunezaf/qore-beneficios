@@ -14,6 +14,12 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  /*
+   * Red de seguridad: nada puede ensanchar la página más que la pantalla (en Chrome Android
+   * eso hace que la página abra alejada). `clip` no crea un contenedor de scroll, así que
+   * no afecta a los elementos `sticky`.
+   */
+  overflow-x: clip;
 }
 
 body {

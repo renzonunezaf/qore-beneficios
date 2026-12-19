@@ -38,6 +38,8 @@
 /* ---- Contenido ---- */
 .contenido {
   display: grid;
+  /* La columna nunca crece por el contenido (evita que la página se ensanche en celulares). */
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--e-4);
   min-width: 0;
 }
@@ -49,13 +51,24 @@
   font-size: var(--texto-xs);
 }
 
+/* Búsqueda, filtros y menú: siempre a la vista, pegados debajo del encabezado. */
 .barra {
+  position: sticky;
+  top: var(--alto-encabezado);
+  z-index: 5;
   display: flex;
   gap: var(--e-2);
+  margin-inline: calc(var(--e-2) * -1);
+  padding: var(--e-2);
+  border-radius: var(--r-lg);
+  background: color-mix(in srgb, var(--c-fondo) 78%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 .busqueda {
   flex: 1;
+  min-width: 0;
   display: flex;
   align-items: center;
   gap: var(--e-2);
@@ -142,6 +155,17 @@
 /* Marca invisible al final de la lista: al acercarse se dibuja la siguiente tanda. */
 .centinela {
   height: 1px;
+}
+
+.tituloMenu {
+  margin-bottom: var(--e-2);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-semi, 600);
+  color: var(--c-texto);
+}
+
+.temaMenu {
+  margin-bottom: var(--e-6);
 }
 
 .ayudaMenu {
@@ -240,7 +264,8 @@
 
 .rejilla {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  /* min(): en pantallas de menos de 300 px la columna se achica en vez de ensanchar la página. */
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
   gap: var(--e-4);
 }
 
