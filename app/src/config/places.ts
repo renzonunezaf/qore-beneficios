@@ -9,6 +9,7 @@
  */
 
 import type { ReglaNombre } from '@/lib/mapeoLugares';
+import MAPEO_REVISADO from './mapeo-lugares.json';
 
 /**
  * Coordenadas de cada local (para ordenar por cercanía). Las genera scripts/coordenadas.mjs
@@ -123,45 +124,12 @@ export const MAPEO_LUGARES = {
   /** Pausa entre búsquedas (milisegundos), para no saturar la cuota por minuto. */
   pausaMs: 250,
   /**
-   * Nombres con que Google conoce a algunos restaurantes (clave del restaurante → nombres).
-   * Se buscan y se aceptan además del nombre del BCP. Revisado a mano: agregar aquí los
-   * casos que el informe del mapeo deja "sin locales" aunque Google sí los tenga.
+   * Nombres con que Google conoce a algunos restaurantes y reglas para nombres que se
+   * confunden con otros negocios (revisados a mano, en config/mapeo-lugares.json: también los
+   * usa la verificación al publicar).
    */
-  alias: {
-    'la bistecca pasta grill': ['La Bistecca'],
-    'la73 de barranco': ['La 73'],
-    'la picada ceviche': ['La Picada Cebicheria'],
-    'canas terraza marina chiclayo': ['Cañas Restaurante Marino'],
-    'jose antonio': ['Restaurante José Antonio'],
-    'udon asian food': ['UDON'],
-    'el tambo restaurante by hotel melia': ['Meliá Lima'],
-    focaccia: ['Focaccia San Isidro'],
-    'alma by casa andina': ['Casa Andina Premium', 'Alma Cocina Viva'],
-  } as Readonly<Record<string, readonly string[]>>,
-  /**
-   * Reglas revisadas a mano para nombres que se confunden con otros negocios
-   * (clave del restaurante → regla). `excluir` y `requerir` son expresiones regulares sobre
-   * el nombre en Google; `exacto` exige el mismo nombre (sin palabras genéricas).
-   */
-  // Direcciones tomadas de los locales investigados (data/enriquecido/contactos.json y notas).
-  reglas: {
-    'jose antonio': { excluir: 'hotel', aceptarDireccion: 'monteagudo 200|floresta 124' },
-    kion: { aceptarDireccion: 'balboa 737|la mar 901|el polo 765' },
-    panchita: { direccion: '2 de mayo 298|primavera 557' },
-    nina: { direccion: 'alcanfores 1332' },
-    'the market': { requerir: 'intercontinental' },
-    'udon asian food': { excluir: 'yuuki', aceptarDireccion: 'javier prado este 4200' },
-    'dona paulina': { direccion: 'el polo 297' },
-    picnic: { direccion: 'tudela y varela 191' },
-    'el tambo restaurante by hotel melia': { aceptarDireccion: 'salaverry 2599' },
-    // En Santo Toribio 163 (Centro Empresarial Real) hay varios negocios: nombre y dirección.
-    focaccia: { requerir: '^focaccia', direccion: 'santo toribio 163' },
-    // Alma funciona dentro de los Casa Andina Premium de Arequipa, Cusco y Miraflores.
-    'alma by casa andina': { requerir: 'casa andina premium (arequipa|cusco|miraflores)|alma cocina viva' },
-    'tinta de mar arequipa': { direccion: 'yanahuara|chullo|santa beatriz' },
-    'yaku wasi restaurante cusco': { requerir: 'wasi' },
-    'canas terraza marina chiclayo': { requerir: 'canas' },
-  } as Readonly<Record<string, ReglaNombre>>,
+  alias: MAPEO_REVISADO.alias as Readonly<Record<string, readonly string[]>>,
+  reglas: MAPEO_REVISADO.reglas as Readonly<Record<string, ReglaNombre>>,
 } as const;
 
 /** Clave de Google inyectada al compilar (vacía si no se configuró). */

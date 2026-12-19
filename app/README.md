@@ -92,10 +92,29 @@ Para generarlo o actualizarlo (cuesta una búsqueda por restaurante, unas 125):
 
    Se ejecuta en el navegador porque la clave solo acepta consultas desde localhost y el sitio.
    Devuelve un informe con los nombres aceptados y descartados para revisarlos (no se guardan).
-3. Si un nombre se confunde con otro negocio o Google lo escribe distinto, ajusta
-   `MAPEO_LUGARES.reglas` o `MAPEO_LUGARES.alias` en `src/config/places.ts` y vuelve a mapear
-   esas claves.
+3. Si un nombre se confunde con otro negocio o Google lo escribe distinto, ajusta `reglas` o
+   `alias` en `src/config/mapeo-lugares.json` y vuelve a mapear esas claves.
 4. Baja la cuota a 30 y reinicia `npm run dev` si `lugares.json` se creó por primera vez.
+5. Verifica el mapeo (ver abajo) y quita lo que no sea el restaurante.
+
+### Verificación de locales y coordenadas
+
+Al publicar, `npm run coordenadas` pide a Google la ubicación, el nombre y la dirección de cada
+local (el nombre y la dirección solo en memoria) y guarda en `public/coordenadas.json` solo las
+coordenadas de los que son el restaurante ([scripts/lib/verificarLugares.mjs](scripts/lib/verificarLugares.mjs)):
+
+- si su dirección coincide con una sede investigada (calle y número), se acepta;
+- si investigamos todas sus sedes de Lima (menos de 8) y no coincide con ninguna, se descarta;
+- si no, el nombre en Google debe ser el del comercio, sin palabras antes ni un número extra
+  (así "Cafe de Lima 2" no pasa por Café de Lima).
+
+Para revisarlo en tu PC (unas 513 consultas de la cuota `GetPlaceRequest per day`):
+
+- `npm run coordenadas -- --informe <archivo.tsv>`: tabla con el veredicto, el nombre y la
+  dirección en Google de cada local (no la subas a git);
+- `npm run coordenadas -- --podar`: quita de `lugares.json` los locales descartados.
+
+Si cambias las reglas, sube `VERSION` en `scripts/coordenadas.mjs` para verificar todo de nuevo.
 
 ## Renovación trimestral del catálogo
 

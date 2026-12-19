@@ -1,27 +1,46 @@
 /**
  * Coordenadas de los locales mapeados (para ordenar por cercanía), generadas una sola vez
- * al publicar en lugar de pedirlas desde cada navegador.
+ * al publicar en lugar de pedirlas desde cada navegador, y verificación de cada local.
  *
- *   npm run coordenadas
+ *   npm run coordenadas                                  → al publicar (también en tu PC)
+ *   npm run coordenadas -- --informe <archivo.tsv>        → además, informe para revisar a mano
+ *   npm run coordenadas -- --podar                        → quita de lugares.json los descartados
  *
- * Escribe public/coordenadas.json ({ t, puntos: { place_id: [lat, lng] } }), que no va a git.
- * Google permite guardar latitud/longitud hasta 30 días: si el archivo tiene menos de
- * `diasVigencia` días se reutiliza y solo se piden los place_id que falten; si es más antiguo
- * se vuelven a pedir todos. En tu PC, antes de consultar a Google, intenta copiar el archivo
- * del sitio publicado si está vigente.
+ * Escribe public/coordenadas.json ({ v, t, puntos: { place_id: [lat, lng] }, descartados:
+ * { place_id: motivo }, pendientes: [place_id] }), que no va a git. `pendientes` son puntos de
+ * una versión anterior aún sin verificar: se siguen usando hasta que Google responda.
  *
- * Si Google no responde (por ejemplo, el tope diario), se conserva lo que haya y la
- * publicación sigue: el script nunca hace fallar el build.
+ * Por cada local pide a Google su ubicación, nombre, dirección y estado. El nombre y la
+ * dirección se usan solo en el momento para decidir si el local es el restaurante
+ * (scripts/lib/verificarLugares.mjs) y no se guardan; solo quedan sus coordenadas (Google
+ * permite guardarlas hasta 30 días) o el motivo del descarte. El informe con nombres y
+ * direcciones es solo para revisarlo en tu PC: no se escribe en CI.
+ *
+ * Si el archivo tiene menos de `diasVigencia` días se reutiliza y solo se piden los locales
+ * nuevos; si es más antiguo o de otra versión, se vuelven a pedir todos. Si Google no
+ * responde (por ejemplo, el tope diario), se conserva lo que haya y la publicación sigue:
+ * el script nunca hace fallar el build.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { normalizar, nombresDe, verificarLugar } from './lib/verificarLugares.mjs';
+
+/** Sube al cambiar las reglas de verificación: obliga a pedir y verificar todo de nuevo. */
+const VERSION = 2;
 
 const raizApp = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const config = JSON.parse(readFileSync(path.join(raizApp, 'proyecto.config.json'), 'utf8'));
+const leerJson = (ruta) => JSON.parse(readFileSync(ruta, 'utf8'));
+const config = leerJson(path.join(raizApp, 'proyecto.config.json'));
 const C = config.coordenadas;
 const salida = path.join(raizApp, C.archivo);
+const dirEnriquecido = path.resolve(raizApp, config.enriquecido.directorio);
+const rutaLugares = path.join(dirEnriquecido, 'lugares.json');
 const DIA_MS = 86_400_000;
+
+const args = process.argv.slice(2);
+const rutaInforme = args.includes('--informe') ? args[args.indexOf('--informe') + 1] : null;
+const podar = args.includes('--podar');
 
 /** Clave de Google: variable de entorno (CI) o app/.env.local (tu PC). */
 function clave() {
@@ -32,20 +51,44 @@ function clave() {
   return linea ? linea.slice(linea.indexOf('=') + 1).trim() : '';
 }
 
-/** Todos los place_id de data/enriquecido/lugares.json. */
-function placeIds() {
-  const lugares = JSON.parse(readFileSync(path.resolve(raizApp, config.enriquecido.directorio, 'lugares.json'), 'utf8'));
-  const ids = Object.values(lugares.restaurantes ?? {}).flatMap((r) => (Array.isArray(r?.placeIds) ? r.placeIds : []));
-  return [...new Set(ids.filter((id) => typeof id === 'string' && /^[A-Za-z0-9_-]{10,}$/.test(id)))];
+const claveRestaurante = (comercio) => normalizar(comercio).replace(/[´’‘`]/g, "'");
+const esPlaceId = (id) => typeof id === 'string' && /^[A-Za-z0-9_-]{10,}$/.test(id);
+
+/** Lo que se sabe de cada restaurante para verificar sus locales, por place_id. */
+function restaurantesPorLocal() {
+  const lugares = leerJson(rutaLugares).restaurantes ?? {};
+  const dataset = leerJson(path.resolve(raizApp, config.datos.directorio, config.datos.archivo));
+  const contactos = leerJson(path.join(dirEnriquecido, config.enriquecido.contactos)).restaurantes ?? {};
+  const revisado = leerJson(path.join(raizApp, 'src/config/mapeo-lugares.json'));
+  const comercios = new Map(dataset.beneficios.map((b) => [claveRestaurante(b.comercio), b.comercio]));
+  const ciudades = [...new Set(dataset.beneficios.flatMap((b) => b.ciudades))];
+
+  const porId = new Map();
+  for (const [clave, r] of Object.entries(lugares)) {
+    const sedes = (contactos[clave]?.sedesLima ?? []).map((s) => s.direccion).filter(Boolean);
+    const info = {
+      clave,
+      nombres: nombresDe(comercios.get(clave) ?? clave, ciudades, revisado.alias[clave] ?? []),
+      sedes,
+      sedesCompletas: sedes.length > 0 && sedes.length < C.topeSedes,
+      regla: revisado.reglas[clave],
+    };
+    for (const id of r?.placeIds ?? []) if (esPlaceId(id) && !porId.has(id)) porId.set(id, info);
+  }
+  return porId;
 }
 
-/** Archivo válido y vigente (o null). */
+/**
+ * Archivo válido y vigente (o null). Si es de otra versión, sus puntos quedan pendientes de
+ * verificar (se siguen usando mientras tanto).
+ */
 function leer(texto) {
   try {
     const g = JSON.parse(texto);
     if (typeof g?.t !== 'number' || typeof g.puntos !== 'object' || !g.puntos) return null;
     if (Date.now() - g.t > C.diasVigencia * DIA_MS) return null;
-    return g;
+    if (g.v !== VERSION) return { t: g.t, puntos: g.puntos, descartados: {}, pendientes: Object.keys(g.puntos) };
+    return { ...g, descartados: g.descartados ?? {}, pendientes: g.pendientes ?? [] };
   } catch {
     return null;
   }
@@ -60,8 +103,15 @@ async function desdeSitio() {
   }
 }
 
-async function pedir(ids, k) {
+const enLima = (lat, lng) => {
+  const a = C.areaLima;
+  return lat >= a.sur && lat <= a.norte && lng >= a.oeste && lng <= a.este;
+};
+
+async function pedir(ids, porId, k) {
   const puntos = {};
+  const descartados = {};
+  const informe = [];
   let fallidos = 0;
   let siguiente = 0;
   let ultimoError = '';
@@ -71,7 +121,11 @@ async function pedir(ids, k) {
       try {
         const r = await fetch(`https://places.googleapis.com/v1/places/${encodeURIComponent(id)}`, {
           // La clave está restringida por sitio: se identifica como el sitio publicado.
-          headers: { 'X-Goog-Api-Key': k, 'X-Goog-FieldMask': 'location', Referer: C.referer },
+          headers: {
+            'X-Goog-Api-Key': k,
+            'X-Goog-FieldMask': 'location,displayName,formattedAddress,businessStatus',
+            Referer: C.referer,
+          },
           signal: AbortSignal.timeout(15_000),
         });
         if (!r.ok) {
@@ -82,8 +136,21 @@ async function pedir(ids, k) {
         const j = await r.json();
         const lat = j.location?.latitude;
         const lng = j.location?.longitude;
-        if (typeof lat === 'number' && typeof lng === 'number') puntos[id] = [lat, lng];
-        else fallidos++;
+        if (typeof lat !== 'number' || typeof lng !== 'number') {
+          fallidos++;
+          continue;
+        }
+        const restaurante = porId.get(id);
+        const lugar = {
+          nombre: j.displayName?.text ?? '',
+          direccion: j.formattedAddress ?? null,
+          estado: j.businessStatus ?? null,
+          enLima: enLima(lat, lng),
+        };
+        const { valido, motivo } = verificarLugar(lugar, restaurante);
+        if (valido) puntos[id] = [lat, lng];
+        else descartados[id] = motivo;
+        informe.push([restaurante.clave, valido ? 'acepta' : 'DESCARTA', motivo, lugar.nombre, lugar.direccion ?? '', id]);
       } catch (e) {
         fallidos++;
         ultimoError = String(e?.message ?? e);
@@ -91,29 +158,65 @@ async function pedir(ids, k) {
     }
   };
   await Promise.all(Array.from({ length: Math.min(C.concurrencia, ids.length) }, trabajador));
-  return { puntos, fallidos, ultimoError };
+  return { puntos, descartados, informe, fallidos, ultimoError };
 }
 
-const ids = placeIds();
+const porId = restaurantesPorLocal();
+const ids = [...porId.keys()];
 let actual = existsSync(salida) ? leer(readFileSync(salida, 'utf8')) : null;
-if (!actual && !process.env.CI) actual = await desdeSitio();
-const base = actual ?? { t: Date.now(), puntos: {} };
+if (!actual && !process.env.CI && !rutaInforme) actual = await desdeSitio();
+const base = actual ?? { t: Date.now(), puntos: {}, descartados: {}, pendientes: [] };
 // Solo los locales que siguen mapeados.
-const puntos = Object.fromEntries(Object.entries(base.puntos).filter(([id]) => ids.includes(id)));
-const faltan = ids.filter((id) => !puntos[id]);
+const sigue = ([id]) => porId.has(id);
+const puntos = Object.fromEntries(Object.entries(base.puntos).filter(sigue));
+const descartados = Object.fromEntries(Object.entries(base.descartados).filter(sigue));
+const pendientes = new Set(base.pendientes.filter((id) => porId.has(id)));
+// Con --informe se vuelven a pedir todos, para poder revisarlos.
+const faltan = rutaInforme ? ids : ids.filter((id) => (!puntos[id] || pendientes.has(id)) && !descartados[id]);
 
 if (faltan.length) {
   const k = clave();
   if (!k) {
     console.log(`Coordenadas: faltan ${faltan.length} y no hay clave de Google (VITE_GOOGLE_PLACES_API_KEY).`);
   } else {
-    const r = await pedir(faltan, k);
+    const r = await pedir(faltan, porId, k);
+    for (const id of Object.keys(r.puntos)) {
+      delete descartados[id];
+      pendientes.delete(id);
+    }
+    for (const id of Object.keys(r.descartados)) {
+      delete puntos[id];
+      pendientes.delete(id);
+    }
     Object.assign(puntos, r.puntos);
-    console.log(`Coordenadas: ${Object.keys(r.puntos).length} pedidas a Google, ${r.fallidos} sin respuesta${r.ultimoError ? ` (${r.ultimoError})` : ''}.`);
+    Object.assign(descartados, r.descartados);
+    console.log(
+      `Coordenadas: ${r.informe.length} locales pedidos a Google (${Object.keys(r.descartados).length} descartados por no ser el restaurante), ${r.fallidos} sin respuesta${r.ultimoError ? ` (${r.ultimoError})` : ''}.`,
+    );
+    if (rutaInforme && !process.env.CI) {
+      const filas = r.informe.sort((a, b) => a[0].localeCompare(b[0]) || a[1].localeCompare(b[1]));
+      writeFileSync(rutaInforme, ['restaurante\tveredicto\tmotivo\tnombre en Google\tdirección en Google\tplace_id', ...filas.map((f) => f.join('\t'))].join('\n'));
+      console.log(`Informe para revisar: ${rutaInforme}`);
+    }
   }
 }
 
 // El plazo corre desde la tanda más antigua: si se reutilizó un archivo, conserva su fecha.
 const t = actual && Object.keys(puntos).length ? base.t : Date.now();
-writeFileSync(salida, JSON.stringify({ t, puntos }));
-console.log(`Coordenadas: ${Object.keys(puntos).length} de ${ids.length} locales en ${path.relative(raizApp, salida)} (desde ${new Date(t).toISOString().slice(0, 10)}).`);
+writeFileSync(salida, JSON.stringify({ v: VERSION, t, puntos, descartados, pendientes: [...pendientes] }));
+const motivos = Object.values(descartados).reduce((m, x) => ({ ...m, [x]: (m[x] ?? 0) + 1 }), {});
+console.log(
+  `Coordenadas: ${Object.keys(puntos).length} de ${ids.length} locales en ${path.relative(raizApp, salida)} (desde ${new Date(t).toISOString().slice(0, 10)}); sin verificar: ${pendientes.size}; descartados: ${Object.keys(descartados).length} ${JSON.stringify(motivos)}.`,
+);
+
+if (podar && Object.keys(descartados).length) {
+  const lugares = leerJson(rutaLugares);
+  let quitados = 0;
+  for (const r of Object.values(lugares.restaurantes ?? {})) {
+    const antes = r.placeIds?.length ?? 0;
+    r.placeIds = (r.placeIds ?? []).filter((id) => !descartados[id]);
+    quitados += antes - r.placeIds.length;
+  }
+  writeFileSync(rutaLugares, `${JSON.stringify(lugares, null, 2)}\n`);
+  console.log(`lugares.json: quitados ${quitados} locales descartados.`);
+}

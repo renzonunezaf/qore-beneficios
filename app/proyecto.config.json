@@ -10,7 +10,10 @@
     "diasVigencia": 25,
     "concurrencia": 8,
     "referer": "https://renzonunezaf.github.io/",
-    "urlPublicada": "https://renzonunezaf.github.io/qore-beneficios/coordenadas.json"
+    "urlPublicada": "https://renzonunezaf.github.io/qore-beneficios/coordenadas.json",
+    "$verificacion": "Al pedir cada local se verifica con su nombre y su dirección en Google (scripts/lib/verificarLugares.mjs). La investigación guardó como máximo topeSedes sedes por restaurante: con menos, la lista de Lima se considera completa.",
+    "topeSedes": 8,
+    "areaLima": { "sur": -12.55, "oeste": -77.2, "norte": -11.7, "este": -76.7 }
   },
   "enriquecido": {
     "$comentario": "Datos agregados por la app al dataset del BCP (no los genera el procesador).",
