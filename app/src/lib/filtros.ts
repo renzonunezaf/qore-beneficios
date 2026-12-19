@@ -86,6 +86,12 @@ export function cumpleCocina(b: Beneficio, f: Filtros, ctx: ContextoFiltro): boo
   return estilos.some((e) => f.cocinas.includes(e));
 }
 
+/** Distrito: basta con que tenga un local en alguno de los elegidos. */
+export function cumpleDistrito(b: Beneficio, f: Filtros, ctx: ContextoFiltro): boolean {
+  if (!f.distritos.length || !ctx.distritosDe) return true;
+  return ctx.distritosDe(b).some((d) => f.distritos.includes(d));
+}
+
 /** Día de la salida: se ocultan solo los que con seguridad no valen ese día. */
 export function cumpleFecha(b: Beneficio, f: Filtros): boolean {
   return f.fecha === null || evaluarDia(b, f.fecha).estado !== 'excluida';
@@ -97,6 +103,7 @@ export function cumpleFiltros(b: Beneficio, f: Filtros, ctx: ContextoFiltro): bo
     cumpleNivel(b, ctx.nivel) &&
     (!f.soloVigentes || estaVigente(b, ctx.hoy) === true) &&
     (!f.ciudades.length || b.ciudades.some((c) => f.ciudades.includes(c))) &&
+    cumpleDistrito(b, f, ctx) &&
     cumpleCocina(b, f, ctx) &&
     cumpleFecha(b, f) &&
     (!f.tipos.length || f.tipos.includes(b.descuento.tipo)) &&
@@ -125,6 +132,7 @@ export function filtrarBeneficios(
 export function contarFiltrosActivos(f: Filtros, iniciales: Filtros): number {
   let n = 0;
   if (f.ciudades.length) n++;
+  if (f.distritos.length) n++;
   if (f.cocinas.length) n++;
   if (f.fecha !== iniciales.fecha) n++;
   if (f.modalidades.length) n++;

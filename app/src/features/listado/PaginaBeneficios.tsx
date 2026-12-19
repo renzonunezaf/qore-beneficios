@@ -4,7 +4,10 @@
  * Con un monto en la calculadora, los beneficios porcentuales muestran su ahorro y se pueden
  * ordenar por él; los de precio fijo, soles de descuento y cortesía se listan aparte.
  */
-import { useCallback, useDeferredValue, useMemo, useState } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { ID_RANURA_ENCABEZADO } from '@/components/Encabezado/Encabezado';
+import { distritosDeBeneficio } from '@/lib/ubicacion';
 import {
   ArrowDownWideNarrow,
   ArrowUpNarrowWide,
@@ -65,7 +68,10 @@ const OPCIONES_VISTA: ReadonlyArray<{ valor: Vista; etiqueta: string; Icono: Luc
 
 export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const { filtros, orden, actualizar, ordenar, limpiar } = useFiltros();
-  const [nivel] = useNivel();
+  const [nivel, setNivel] = useNivel();
+  // La barra de búsqueda y filtros va dentro del encabezado (portal a su ranura).
+  const [ranura, setRanura] = useState<HTMLElement | null>(null);
+  useEffect(() => setRanura(document.getElementById(ID_RANURA_ENCABEZADO)), []);
   const [vista, setVista] = useVista();
   const { resolver, estilosDe } = useCocinas();
   const calculadora = useCalculadora();
@@ -86,7 +92,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
     () => beneficios.filter((b) => cumpleNivel(b, nivel) && (!filtros.soloVigentes || estaVigente(b, hoy) === true)),
     [beneficios, nivel, filtros.soloVigentes, hoy],
   );
-  const facetas = useMemo(() => calcularFacetas(base, estilosDe), [base, estilosDe]);
+  const facetas = useMemo(() => calcularFacetas(base, estilosDe, distritosDeBeneficio), [base, estilosDe]);
   const conteoMarcas = useMemo(
     () => ({
       favoritos: base.filter((b) => favoritos.has(b.id)).length,
@@ -121,7 +127,14 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
 
   const { calculables, otros, total } = useMemo(() => {
     const efectivos = { ...filtros, texto: textoDiferido };
-    const filtrados = filtrarBeneficios(beneficios, efectivos, { hoy, nivel, estilosDe, favoritos, usados });
+    const filtrados = filtrarBeneficios(beneficios, efectivos, {
+      hoy,
+      nivel,
+      estilosDe,
+      distritosDe: distritosDeBeneficio,
+      favoritos,
+      usados,
+    });
     const ordenados = ordenarBeneficios(filtrados, ordenEfectivo, (b) => ahorroParaOrden(b, calculadora.monto));
     const items = ordenados.map((b) => itemsPorId.get(b.id)!);
     // Con monto: los no porcentuales van aparte (no tienen ahorro calculable).
@@ -170,7 +183,15 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const conteo = L.conteo(total, totalNivel);
 
   const panel = (
-    <PanelFiltros filtros={filtros} actualizar={actualizar} facetas={facetas} hoy={hoy} conteoMarcas={conteoMarcas} />
+    <PanelFiltros
+      filtros={filtros}
+      actualizar={actualizar}
+      facetas={facetas}
+      hoy={hoy}
+      conteoMarcas={conteoMarcas}
+      nivel={nivel}
+      setNivel={setNivel}
+    />
   );
 
   const cambiarOrden = (campo: CampoOrden) => {
@@ -219,6 +240,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
           <Aviso titulo={L.nivelParcial.titulo(nivel)}>{L.nivelParcial.texto(formatearLista(nivelesCompletos), nivel)}</Aviso>
         )}
 
+        {ranura && createPortal(
         <div className={estilos.barra}>
           <label className={estilos.busqueda}>
             <Search size={18} aria-hidden />
@@ -255,7 +277,9 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
           >
             <Menu size={18} aria-hidden />
           </button>
-        </div>
+        </div>,
+        ranura,
+        )}
 
         <div className={estilos.resumen}>
           <p className={estilos.conteo} aria-live="polite">

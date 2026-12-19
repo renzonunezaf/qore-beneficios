@@ -19,6 +19,8 @@ export interface Filtros {
   texto: string;
   /** Ciudades elegidas (vacío = todas). Basta con que el beneficio aplique en una. */
   ciudades: string[];
+  /** Distritos de Lima elegidos (vacío = todos). Basta con que tenga un local en uno. */
+  distritos: string[];
   /** Estilos de cocina elegidos (ids; vacío = todos). Basta con que tenga uno. */
   cocinas: string[];
   /** Día de la salida: oculta lo que no vale ese día (`null` = cualquier día). */
@@ -57,4 +59,6 @@ export interface ContextoFiltro {
   usados?: ReadonlySet<string>;
   /** Estilos de cocina de un beneficio (sugeridos o corregidos). Sin función no se filtra por cocina. */
   estilosDe?: (b: Beneficio) => readonly string[];
+  /** Distritos de Lima con locales del beneficio. Sin función no se filtra por distrito. */
+  distritosDe?: (b: Beneficio) => readonly string[];
 }

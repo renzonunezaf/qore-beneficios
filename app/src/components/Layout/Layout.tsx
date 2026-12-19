@@ -7,23 +7,17 @@ import { Encabezado } from '@/components/Encabezado/Encabezado';
 import { FondoAnimado } from '@/components/FondoAnimado/FondoAnimado';
 import { CARGA } from '@/lib/datos';
 import { Navegacion } from '@/components/Navegacion/Navegacion';
-import { SelectorNivel } from '@/components/SelectorNivel/SelectorNivel';
-import { useNivel } from '@/hooks/useNivel';
 import { useTema } from '@/hooks/useTema';
 import estilos from './Layout.module.css';
 
 export function Layout() {
-  // Aplica el tema guardado; se elige en el menú ☰ del listado.
+  // Aplica el tema guardado; se elige en el menú ☰ del listado. El nivel Qore está en Filtros.
   useTema();
-  const [nivel, setNivel] = useNivel();
 
   return (
     <>
       <FondoAnimado />
-      <Encabezado
-        navegacion={<Navegacion variante="superior" />}
-        acciones={<SelectorNivel valor={nivel} alCambiar={setNivel} />}
-      />
+      <Encabezado navegacion={<Navegacion variante="superior" />} />
       <main className={estilos.principal}>
         {CARGA.ok && <AvisoRenovacion beneficios={CARGA.dataset.beneficios} />}
         <Outlet />

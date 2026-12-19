@@ -39,6 +39,7 @@ export function leerFiltros(p: URLSearchParams): Filtros {
   return {
     texto: p.get(P.texto) ?? i.texto,
     ciudades: lista(p, P.ciudades),
+    distritos: lista(p, P.distritos),
     cocinas: lista(p, P.cocinas),
     fecha: RE_FECHA.test(p.get(P.fecha) ?? '') ? p.get(P.fecha) : i.fecha,
     modalidades: lista(p, P.modalidades).filter((m): m is ClaveModalidad => MODALIDADES.includes(m as ClaveModalidad)),
@@ -83,6 +84,7 @@ export function escribirEstado(base: URLSearchParams, f: Filtros, orden: Orden):
 
   poner(P.texto, f.texto.trim() ? f.texto : null);
   poner(P.ciudades, unir(f.ciudades));
+  poner(P.distritos, unir(f.distritos));
   poner(P.cocinas, unir(f.cocinas));
   poner(P.fecha, f.fecha);
   poner(P.modalidades, unir(f.modalidades));

@@ -10,12 +10,18 @@ import { contarPor } from './agrupar';
 
 export interface Facetas {
   ciudades: Array<[string, number]>;
+  /** Distritos de Lima con su cantidad de beneficios, de más a menos. */
+  distritos: Array<[string, number]>;
   cocinas: Map<string, number>;
   tipos: Map<TipoDescuento, number>;
   modalidades: Record<ClaveModalidad, number>;
 }
 
-export function calcularFacetas(base: readonly Beneficio[], estilosDe: (b: Beneficio) => readonly string[]): Facetas {
+export function calcularFacetas(
+  base: readonly Beneficio[],
+  estilosDe: (b: Beneficio) => readonly string[],
+  distritosDe: (b: Beneficio) => readonly string[] = () => [],
+): Facetas {
   const modalidades: Record<ClaveModalidad, number> = { salon: 0, paraLlevar: 0, delivery: 0 };
   for (const b of base) {
     (Object.keys(modalidades) as ClaveModalidad[]).forEach((k) => {
@@ -24,6 +30,7 @@ export function calcularFacetas(base: readonly Beneficio[], estilosDe: (b: Benef
   }
   return {
     ciudades: contarPor(base, (b) => b.ciudades),
+    distritos: contarPor(base, (b) => distritosDe(b)),
     cocinas: new Map(
       contarPor(base, (b) => {
         const e = estilosDe(b);

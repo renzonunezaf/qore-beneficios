@@ -39,6 +39,9 @@ export function FiltrosActivos({ filtros: f, actualizar, limpiar }: Props) {
       etiqueta: `${NOMBRES_DIAS[diaDeSemana(f.fecha)]} ${formatearFecha(f.fecha)}`,
       quitar: { fecha: null },
     });
+  f.distritos.forEach((d) =>
+    chips.push({ clave: `distrito-${d}`, etiqueta: d, quitar: { distritos: f.distritos.filter((x) => x !== d) } }),
+  );
   f.cocinas.forEach((c) =>
     chips.push({ clave: `cocina-${c}`, etiqueta: ETIQUETA_COCINA.get(c) ?? c, quitar: { cocinas: f.cocinas.filter((x) => x !== c) } }),
   );

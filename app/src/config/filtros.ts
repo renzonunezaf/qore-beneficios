@@ -9,6 +9,7 @@ import { UMBRALES } from './app';
 export const FILTROS_INICIALES: Filtros = {
   texto: '',
   ciudades: [],
+  distritos: [],
   cocinas: [],
   fecha: null,
   modalidades: [],
@@ -74,6 +75,24 @@ export const TEXTOS_FILTROS = {
   limpiar: 'Limpiar filtros',
   buscar: 'Buscar restaurante, plato o condición…',
   ciudad: 'Ciudad',
+  distrito: 'Distrito (Lima)',
+  distritoAyuda: 'Según los locales que publica cada restaurante.',
+  /** Secciones del panel, agrupadas por la pregunta que responden. */
+  secciones: {
+    nivel: 'Mi nivel Qore',
+    cuando: '¿Cuándo vas?',
+    donde: '¿Dónde?',
+    antojo: '¿Qué se te antoja?',
+    descuento: 'Descuento',
+    marcas: 'Mis marcas',
+    mas: 'Más opciones',
+  },
+  nivelAyuda: 'Se guarda en este navegador. Muestra solo los beneficios de tu nivel.',
+  verTodos: (n: number) => `Ver todos (${n})`,
+  verMenos: 'Ver menos',
+  quitarSeccion: 'Quitar',
+  /** Opciones visibles antes de "Ver todos" en listas largas. */
+  visiblesAntesDeVerTodos: 10,
   modalidad: 'Modalidad',
   incluirNoIndica: 'Incluir los que no indican modalidad',
   modalidadAyuda: 'En las tarjetas: verde = permite, tachado = no permite, punteado = no indica.',
@@ -101,6 +120,7 @@ export const TEXTOS_FILTROS = {
 export const PARAMETROS_URL = {
   texto: 'q',
   ciudades: 'ciudad',
+  distritos: 'distrito',
   cocinas: 'cocina',
   fecha: 'dia',
   modalidades: 'modalidad',

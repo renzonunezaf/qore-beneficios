@@ -137,6 +137,18 @@ export function ubicacionDe(b: Beneficio, contacto = investigadoDe(b).contacto):
   };
 }
 
+const DISTRITOS_CACHE = new WeakMap<Beneficio, string[]>();
+
+/** Distritos de Lima de un beneficio (para filtrar); se calculan una sola vez por beneficio. */
+export function distritosDeBeneficio(b: Beneficio): string[] {
+  let d = DISTRITOS_CACHE.get(b);
+  if (!d) {
+    d = ubicacionDe(b).distritos;
+    DISTRITOS_CACHE.set(b, d);
+  }
+  return d;
+}
+
 /** Texto corto: "San Isidro, Miraflores +3 · Cusco" y el texto completo para el título. */
 export function textoUbicacion(u: Ubicacion, maxDistritos: number): { corto: string; completo: string } {
   const visibles = u.distritos.slice(0, maxDistritos);

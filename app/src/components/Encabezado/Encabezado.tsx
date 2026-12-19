@@ -6,6 +6,9 @@ import { Link } from 'react-router';
 import { APP } from '@/config/app';
 import estilos from './Encabezado.module.css';
 
+/** Id del contenedor del encabezado donde una pantalla puede poner sus controles (portal). */
+export const ID_RANURA_ENCABEZADO = 'ranura-encabezado';
+
 interface Props {
   /** Navegación principal (pestañas). */
   navegacion?: ReactNode;
@@ -28,7 +31,9 @@ export function Encabezado({ navegacion, acciones }: Props) {
           </span>
         </Link>
         {navegacion && <nav className={estilos.navegacion}>{navegacion}</nav>}
-        <div className={estilos.acciones}>{acciones}</div>
+        {/* Ranura que llena cada pantalla (el listado pone aquí búsqueda, filtros y menú). */}
+        <div id={ID_RANURA_ENCABEZADO} className={estilos.ranura} />
+        {acciones && <div className={estilos.acciones}>{acciones}</div>}
       </div>
     </header>
   );
