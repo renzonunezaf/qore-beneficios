@@ -27,6 +27,7 @@ export function FotosDelLocal({ local, titulo }: Props) {
 
   const paraVisor: FotoVisor[] = fotos.map((f, i) => ({
     src: f.url,
+    miniatura: f.miniatura,
     alt: T.alt(titulo, i + 1),
     pie: (
       <>

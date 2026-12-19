@@ -86,6 +86,8 @@ export const TEXTOS_VISOR = {
   anterior: 'Foto anterior',
   siguiente: 'Foto siguiente',
   posicion: (i: number, n: number) => `${i} de ${n}`,
+  miniaturas: 'Todas las fotos',
+  irA: (i: number, n: number) => `Ver la foto ${i} de ${n}`,
 } as const;
 
 export const TEMA = {

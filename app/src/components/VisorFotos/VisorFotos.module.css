@@ -146,3 +146,84 @@
     animation: none;
   }
 }
+
+/* Tira de miniaturas (carrusel): se desplaza de lado; la actual, resaltada. */
+.visor figure {
+  grid-template-rows: minmax(0, 1fr) auto auto;
+}
+
+.conTira .marco img {
+  max-height: calc(96dvh - 56px - 92px);
+}
+
+.tira {
+  display: flex;
+  gap: var(--e-2);
+  padding: 0 var(--e-4) var(--e-3);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: #4a4b52 transparent;
+}
+
+.miniatura {
+  flex: 0 0 auto;
+  width: 96px;
+  height: 72px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: #16171b;
+  opacity: 0.55;
+  cursor: pointer;
+  scroll-snap-align: center;
+  transition:
+    opacity var(--t-rapida),
+    border-color var(--t-rapida),
+    transform var(--t-rapida);
+}
+
+.miniatura img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.miniatura:hover,
+.miniatura:focus-visible {
+  opacity: 0.9;
+}
+
+.miniatura[aria-selected='true'] {
+  opacity: 1;
+  border-color: var(--c-acento);
+  transform: translateY(-2px);
+}
+
+/* Celular: miniaturas más chicas para dejarle espacio a la foto. */
+@media (max-width: 640px) {
+  .conTira .marco img {
+    max-height: calc(100dvh - 72px - 68px);
+  }
+
+  .miniatura {
+    width: 64px;
+    height: 48px;
+  }
+
+  .tira {
+    padding-bottom: calc(var(--e-3) + env(safe-area-inset-bottom));
+  }
+
+  .conTira figcaption {
+    padding-bottom: var(--e-2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .miniatura {
+    transition: none;
+  }
+}

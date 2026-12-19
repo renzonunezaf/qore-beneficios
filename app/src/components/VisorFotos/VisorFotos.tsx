@@ -2,6 +2,9 @@
  * Visor de fotos ampliadas (cuadro de diálogo modal).
  * - Escritorio: casi toda la ventana. Celular: pantalla completa.
  * - Flechas en pantalla y del teclado (← →), deslizar con el dedo, Escape o ✕ para cerrar.
+ * - Tira de miniaturas abajo (tipo carrusel) para ver qué fotos hay y saltar a cualquiera; la
+ *   actual queda resaltada y centrada. Las miniaturas usan la misma imagen ya cargada en la
+ *   galería (o su versión pequeña), así no se piden fotos nuevas a Google.
  * Lo usan las fotos del sitio oficial y las de Google Maps.
  */
 import { useEffect, useRef, type ReactNode } from 'react';
@@ -12,6 +15,8 @@ import estilos from './VisorFotos.module.css';
 export interface FotoVisor {
   src: string;
   alt: string;
+  /** Versión pequeña para la tira de miniaturas (si no hay, se usa `src`). */
+  miniatura?: string;
   /** Texto bajo la foto (tipo, descripción, autor…). */
   pie?: ReactNode;
   /** Enlace a la fuente de la foto. */
@@ -33,10 +38,17 @@ const UMBRAL_DESLIZAR = 50;
 export function VisorFotos({ fotos, indice, cambiar, cerrar }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
   const inicioToque = useRef<number | null>(null);
+  const tira = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     ref.current?.showModal();
   }, []);
+
+  // La miniatura actual, siempre a la vista (centrada en la tira).
+  useEffect(() => {
+    const boton = tira.current?.children[indice] as HTMLElement | undefined;
+    boton?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+  }, [indice]);
 
   const f = fotos[indice];
   if (!f) return null;
@@ -46,7 +58,7 @@ export function VisorFotos({ fotos, indice, cambiar, cerrar }: Props) {
   return (
     <dialog
       ref={ref}
-      className={estilos.visor}
+      className={`${estilos.visor} ${varias ? estilos.conTira : ''}`}
       onClose={cerrar}
       onClick={(e) => e.target === e.currentTarget && cerrar()}
       onKeyDown={(e) => {
@@ -78,6 +90,29 @@ export function VisorFotos({ fotos, indice, cambiar, cerrar }: Props) {
             )}
           </span>
         </figcaption>
+        {varias && (
+          <div ref={tira} className={estilos.tira} role="tablist" aria-label={T.miniaturas}>
+            {fotos.map((foto, i) => (
+              <button
+                key={foto.src}
+                type="button"
+                role="tab"
+                aria-selected={i === indice}
+                aria-label={T.irA(i + 1, fotos.length)}
+                className={estilos.miniatura}
+                onClick={() => cambiar(i)}
+              >
+                <img
+                  src={foto.miniatura ?? foto.src}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  referrerPolicy={foto.sinReferrer ? 'no-referrer' : undefined}
+                />
+              </button>
+            ))}
+          </div>
+        )}
       </figure>
       {varias && (
         <>
