@@ -187,30 +187,18 @@
   min-width: 0;
 }
 
+/* Nombre del restaurante: lo primero que se lee; hasta dos líneas antes de recortarse. */
 .comercio {
-  font-size: var(--texto-md);
-  font-weight: var(--peso-fuerte);
-  letter-spacing: -0.01em;
+  font-size: var(--texto-2xl);
+  font-weight: var(--peso-titulo);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
   overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-/* Ubicación: dato clave para elegir, más visible que un texto secundario. */
-.ciudades {
-  display: flex;
-  align-items: flex-start;
-  gap: 5px;
-  margin-top: 2px;
-  font-size: var(--texto-sm);
-  font-weight: var(--peso-medio);
-  color: var(--c-texto-2);
-}
-
-.ciudades svg {
-  flex-shrink: 0;
-  margin-top: 2px;
-  color: var(--c-acento);
+  overflow-wrap: anywhere;
 }
 
 .resto {

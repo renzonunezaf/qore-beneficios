@@ -49,6 +49,74 @@ export function distritosDe(contacto: ContactoInvestigado | null): string[] {
   return [...vistos];
 }
 
+/**
+ * Calle o lugar de una sede, sin el número: "Av. Conquistadores 299, San Isidro" →
+ * "Av. Conquistadores". Si no hay dirección, el nombre de la sede sin el distrito
+ * ("San Isidro - Conquistadores" → "Conquistadores").
+ */
+export function viaDeSede(sede: SedeInvestigada, distrito: string | null): string | null {
+  const primerTramo = sede.direccion?.split(',')[0]?.trim();
+  if (primerTramo) {
+    const sinNumero = primerTramo.replace(/\s+(n[°º.]?|nro\.?|#)?\s*\d[\d\s\-–/]*[a-z]?$/i, '').trim();
+    if (sinNumero && (!distrito || normalizar(sinNumero) !== normalizar(distrito))) return sinNumero;
+  }
+  if (sede.nombre) {
+    const sinDistrito = distrito
+      ? sede.nombre.replace(new RegExp(escapar(distrito), 'i'), '').replace(/^[\s\-–·|,]+|[\s\-–·|,]+$/g, '')
+      : sede.nombre;
+    if (sinDistrito.trim()) return sinDistrito.trim();
+  }
+  return null;
+}
+
+export interface LocalUbicado {
+  /** "Miraflores", o "Miraflores (Av. Larco)" si hay más de un local en el distrito. */
+  etiqueta: string;
+  distrito: string | null;
+  sede: SedeInvestigada;
+}
+
+/**
+ * Locales de Lima con una etiqueta corta para elegir: el distrito; si un distrito tiene varios
+ * locales, se agrega la calle. Sin distrito reconocido, el nombre o la calle de la sede.
+ * Ordenados por distrito, como se leen en un mapa mental de Lima.
+ */
+export function localesDe(contacto: ContactoInvestigado | null): LocalUbicado[] {
+  const sedes = contacto?.sedesLima ?? [];
+  const conDistrito = sedes.map((sede) => ({ sede, distrito: distritoDeSede(sede) }));
+  const porDistrito = new Map<string, number>();
+  for (const { distrito } of conDistrito) if (distrito) porDistrito.set(distrito, (porDistrito.get(distrito) ?? 0) + 1);
+
+  const locales = conDistrito.map(({ sede, distrito }) => {
+    const via = viaDeSede(sede, distrito);
+    const etiqueta = distrito
+      ? (porDistrito.get(distrito) ?? 0) > 1 && via
+        ? `${distrito} (${via})`
+        : distrito
+      : (sede.nombre ?? via ?? sede.direccion ?? '');
+    return { etiqueta, distrito, sede };
+  });
+
+  // Misma calle en el mismo distrito: se usa la dirección con su número ("Av. Prescott 415").
+  const cuenta = new Map<string, number>();
+  for (const l of locales) cuenta.set(l.etiqueta, (cuenta.get(l.etiqueta) ?? 0) + 1);
+  for (const l of locales) {
+    const conNumero = l.sede.direccion?.split(',')[0]?.trim();
+    if ((cuenta.get(l.etiqueta) ?? 0) > 1 && l.distrito && conNumero) l.etiqueta = `${l.distrito} (${conNumero})`;
+  }
+
+  // Si aún se repiten (sin dirección), se numeran para distinguirlas.
+  const vistas = new Map<string, number>();
+  for (const l of locales) {
+    const n = (vistas.get(l.etiqueta) ?? 0) + 1;
+    vistas.set(l.etiqueta, n);
+    if (n > 1) l.etiqueta = `${l.etiqueta} · ${n}`;
+  }
+  return locales
+    .filter((l) => l.etiqueta)
+    .sort((a, z) => (a.distrito ?? '\uffff').localeCompare(z.distrito ?? '\uffff', 'es') || a.etiqueta.localeCompare(z.etiqueta, 'es'));
+}
+
 export interface Ubicacion {
   /** Distritos de Lima donde hay locales (vacío si no se conocen). */
   distritos: string[];

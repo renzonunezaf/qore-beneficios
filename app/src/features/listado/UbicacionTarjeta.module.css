@@ -1,0 +1,72 @@
+/*
+ * Botón de ubicación: separado del nombre y con área amplia para tocarlo. Queda por encima
+ * del enlace "estirado" de la tarjeta (que lleva a la ficha).
+ */
+.boton {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  min-height: 40px;
+  margin-top: var(--e-2);
+  padding: 0 var(--e-3);
+  border: 1px solid var(--c-borde);
+  border-radius: var(--r-pill);
+  background: var(--c-superficie-2);
+  color: var(--c-texto);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color var(--t-rapida),
+    border-color var(--t-rapida);
+}
+
+.boton:hover,
+.boton:focus-visible {
+  background: var(--c-superficie-3);
+  border-color: var(--c-acento);
+}
+
+.boton svg {
+  flex-shrink: 0;
+  color: var(--c-acento);
+}
+
+.boton span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flecha {
+  opacity: 0.8;
+}
+
+.texto {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: var(--e-2);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-medio);
+  color: var(--c-texto-2);
+}
+
+.texto svg {
+  flex-shrink: 0;
+  color: var(--c-acento);
+}
+
+.ayuda {
+  margin-bottom: var(--e-3);
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+.ayuda:last-child {
+  margin: var(--e-3) 0 0;
+}

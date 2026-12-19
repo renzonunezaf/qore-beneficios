@@ -19,6 +19,14 @@ export const RENDIMIENTO_LISTADO = {
 
 export const TEXTOS_LISTADO = {
   region: 'Beneficios',
+  /** Botón de ubicación de la tarjeta y ventana con los locales. */
+  ubicacion: {
+    abrir: (n: number) => (n === 1 ? 'Ver el local' : `Ver los ${n} locales`),
+    titulo: (comercio: string) => `Locales de ${comercio}`,
+    ayuda: 'Toca un local para abrirlo en Google Maps.',
+    abrirEnMaps: 'abrir en Google Maps',
+    tambienEn: 'También en',
+  },
   /** Accesos directos de la tarjeta (carta y WhatsApp investigados). */
   accesos: {
     carta: 'Carta',

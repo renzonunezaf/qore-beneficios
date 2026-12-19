@@ -19,7 +19,6 @@ import {
   FileText,
   Globe,
   Mail,
-  MapPin,
   Phone,
   RefreshCw,
   Search,
@@ -39,7 +38,6 @@ import {
   tieneDatos,
   ultimaCopia,
   urlCopia,
-  urlMapsSede,
   whatsappPrincipal,
 } from '@/lib/contactoInvestigado';
 import { segmentarContacto } from '@/lib/contacto';
@@ -316,26 +314,7 @@ export function SeccionCartaContacto({ beneficio: b, orden }: { beneficio: Benef
               </ListaPlegable>
             </div>
           )}
-
-          {c.sedesLima.length > 0 && (
-            <div className={estilos.bloque}>
-              <h3>{T.sedes}</h3>
-              <ListaPlegable total={c.sedesLima.length} className={estilos.sedes}>
-                {c.sedesLima.map((s) => (
-                  <li key={`${s.nombre}-${s.direccion}`}>
-                    <MapPin size={14} aria-hidden />
-                    <div>
-                      {s.nombre && <strong>{s.nombre}</strong>}
-                      {s.direccion && <span>{s.direccion}</span>}
-                    </div>
-                    <a href={urlMapsSede(b.comercio, s)} target="_blank" rel="noreferrer">
-                      {T.verEnMaps}
-                    </a>
-                  </li>
-                ))}
-              </ListaPlegable>
-            </div>
-          )}
+          {/* Los locales (con su distrito) están en "Dónde y cuándo". */}
         </>
       )}
 

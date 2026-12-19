@@ -225,38 +225,4 @@
   color: var(--c-texto-2);
 }
 
-.sedes {
-  display: grid;
-  gap: var(--e-2);
-}
-
-.sedes li {
-  display: grid;
-  grid-template-columns: 14px minmax(0, 1fr) auto;
-  align-items: start;
-  gap: var(--e-2);
-  font-size: var(--texto-xs);
-  color: var(--c-texto-2);
-}
-
-.sedes li > svg {
-  margin-top: 2px;
-  color: var(--c-acento);
-}
-
-.sedes li div {
-  display: grid;
-  gap: 1px;
-}
-
-.sedes strong {
-  color: var(--c-texto);
-  font-weight: var(--peso-medio);
-}
-
-.sedes li > a {
-  font-weight: var(--peso-medio);
-  white-space: nowrap;
-}
-
 

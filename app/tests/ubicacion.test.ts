@@ -2,7 +2,7 @@
  * Pruebas de la ubicación por distritos (src/lib/ubicacion.ts).
  */
 import { describe, expect, it } from 'vitest';
-import { distritoDeSede, distritoEnTexto, distritosDe, textoUbicacion, ubicacionDe } from '@/lib/ubicacion';
+import { distritoDeSede, distritoEnTexto, distritosDe, localesDe, textoUbicacion, ubicacionDe, viaDeSede } from '@/lib/ubicacion';
 import type { ContactoInvestigado } from '@/types/contactos';
 import { crearBeneficio } from './fabrica';
 
@@ -52,6 +52,36 @@ describe('distritoDeSede', () => {
 
   it('sin coincidencias no adivina', () => {
     expect(distritoDeSede({ nombre: 'Chacarilla', direccion: null, fuente: F })).toBeNull();
+  });
+});
+
+describe('localesDe y viaDeSede', () => {
+  it('etiqueta por distrito y agrega la calle si el distrito se repite', () => {
+    const l = localesDe(
+      contacto([
+        { direccion: 'Av. Larco 1150, Miraflores' },
+        { direccion: 'Calle Berlín 168, Miraflores' },
+        { direccion: 'Av. San Luis 2050, San Borja' },
+      ]),
+    );
+    expect(l.map((x) => x.etiqueta)).toEqual(['Miraflores (Av. Larco)', 'Miraflores (Calle Berlín)', 'San Borja']);
+  });
+
+  it('sin dirección usa el nombre de la sede sin el distrito', () => {
+    const l = localesDe(contacto([{ nombre: 'San Isidro - Conquistadores' }, { nombre: 'San Isidro - Prescott' }]));
+    expect(l.map((x) => x.etiqueta)).toEqual(['San Isidro (Conquistadores)', 'San Isidro (Prescott)']);
+  });
+
+  it('sin distrito reconocido muestra el nombre; repetidos se numeran', () => {
+    const l = localesDe(
+      contacto([{ nombre: 'Sede Principal' }, { nombre: 'Sede Principal' }, { direccion: 'Av. Larco 1, Miraflores' }, { direccion: 'Av. Larco 9, Miraflores' }]),
+    );
+    // Misma calle: se distingue por el número; sin datos, se numera.
+    expect(l.map((x) => x.etiqueta)).toEqual(['Miraflores (Av. Larco 1)', 'Miraflores (Av. Larco 9)', 'Sede Principal', 'Sede Principal · 2']);
+  });
+
+  it('quita el número de la calle', () => {
+    expect(viaDeSede({ nombre: null, direccion: 'Av. José Larco N° 1150, Miraflores', fuente: F }, 'Miraflores')).toBe('Av. José Larco');
   });
 });
 

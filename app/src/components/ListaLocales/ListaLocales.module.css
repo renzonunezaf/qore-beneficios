@@ -1,0 +1,47 @@
+/* Cada local es una fila grande y fácil de tocar. */
+.lista {
+  display: grid;
+  gap: var(--e-2);
+}
+
+.lista a {
+  display: flex;
+  align-items: center;
+  gap: var(--e-3);
+  min-height: 56px;
+  padding: var(--e-3) var(--e-4);
+  border-radius: var(--r-md);
+  background: var(--c-superficie-2);
+  color: var(--c-texto);
+  text-decoration: none;
+  transition: background-color var(--t-rapida);
+}
+
+.lista a:hover,
+.lista a:focus-visible {
+  background: var(--c-superficie-3);
+}
+
+.pin,
+.ir {
+  flex-shrink: 0;
+  color: var(--c-acento);
+}
+
+.texto {
+  display: grid;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.texto strong {
+  font-size: var(--texto-md);
+  font-weight: var(--peso-fuerte);
+}
+
+.texto span {
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+  overflow-wrap: anywhere;
+}

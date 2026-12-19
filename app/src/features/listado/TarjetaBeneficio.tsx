@@ -3,7 +3,7 @@
  * Jerarquía: comercio → descuento y tope → modalidad y estilo → vencimiento y avisos.
  */
 import { memo, useRef } from 'react';
-import { BadgeCheck, MapPin } from 'lucide-react';
+import { BadgeCheck } from 'lucide-react';
 import { Link } from 'react-router';
 import { NOMBRE_TRANSICION_PORTADA, rutaDetalle } from '@/config/rutas';
 import { SIN_DATO } from '@/config/textos';
@@ -11,9 +11,7 @@ import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
 import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorModalidad';
 import { Insignia } from '@/components/Insignia/Insignia';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
-import { MAX_DISTRITOS_TARJETA } from '@/config/distritos';
 import { textoDescuento, textoTope } from '@/lib/presentacion';
-import { textoUbicacion, ubicacionDe } from '@/lib/ubicacion';
 import { AccesosRapidos } from './AccesosRapidos';
 import { Avisos } from './Avisos';
 import { EstadoDia } from './EstadoDia';
@@ -24,6 +22,7 @@ import { InsigniaUso } from '@/features/marcas/InsigniaUso';
 import type { AccionMarcas } from '@/hooks/useMarcas';
 import { BotonComparar } from './BotonComparar';
 import type { AccionComparar, ItemListado } from './tipos';
+import { UbicacionTarjeta } from './UbicacionTarjeta';
 import { Vencimiento } from './Vencimiento';
 import estilos from './TarjetaBeneficio.module.css';
 
@@ -41,7 +40,6 @@ export const TarjetaBeneficio = memo(function TarjetaBeneficio({ item, comparar,
   const { beneficio: b, estilo, dia } = item;
   const descuento = textoDescuento(b);
   const tope = textoTope(b);
-  const ubicacion = textoUbicacion(ubicacionDe(b), MAX_DISTRITOS_TARJETA);
   // Uso único ya usado: la tarjeta se atenúa (sigue visible y se puede desmarcar).
   const agotado = marcas.estado(b) === 'agotado';
   const destino = rutaDetalle(b.id);
@@ -89,11 +87,8 @@ export const TarjetaBeneficio = memo(function TarjetaBeneficio({ item, comparar,
               {b.comercio}
             </Link>
           </h3>
-          {/* Ubicación: distritos de los locales de Lima (si se conocen) y demás ciudades. */}
-          <p className={estilos.ciudades} title={ubicacion.completo}>
-            <MapPin size={13} aria-hidden />
-            <span>{ubicacion.corto}</span>
-          </p>
+          {/* Ubicación: distritos de los locales (botón que abre la lista de locales). */}
+          <UbicacionTarjeta beneficio={b} />
         </div>
       </header>
 

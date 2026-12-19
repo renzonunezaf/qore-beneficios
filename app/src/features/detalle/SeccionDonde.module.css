@@ -23,6 +23,15 @@
   margin-bottom: var(--e-4);
 }
 
+/* Locales investigados cuando no hay lista de Google: filas grandes con distrito y dirección. */
+.propios {
+  display: grid;
+  gap: var(--e-2);
+  margin-bottom: var(--e-4);
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
 /* Locales mapeados cuando Google no responde: enlaces directos a cada ficha en Maps. */
 .mapeados {
   display: grid;

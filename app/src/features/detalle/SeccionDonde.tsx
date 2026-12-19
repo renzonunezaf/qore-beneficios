@@ -18,6 +18,9 @@ import { useUbicacion } from '@/hooks/useUbicacion';
 import { distanciaMetros, formatearDistancia } from '@/lib/distancia';
 import { urlMaps, urlMapsCercaDeMi, urlMapsLugar } from '@/lib/enlaces';
 import { placeIdsDe } from '@/lib/lugaresMapeados';
+import { investigadoDe } from '@/lib/contactoInvestigado';
+import { localesDe } from '@/lib/ubicacion';
+import { ListaLocales } from '@/components/ListaLocales/ListaLocales';
 import { formatearNumero } from '@/lib/formato';
 import type { Beneficio } from '@/types/beneficio';
 import type { Lugar } from '@/types/lugares';
@@ -67,6 +70,13 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
     return cerca ? conDistancia.sort((a, z) => (a.distancia ?? Infinity) - (z.distancia ?? Infinity)) : conDistancia;
   }, [resultado, cerca, mapeados]);
   const verificados = lugares.length > 0 && lugares.every(({ lugar }) => mapeados.includes(lugar.id));
+  const sinListaGoogle =
+    resultado.estado === 'error' || resultado.estado === 'sin-clave' || (resultado.estado === 'ok' && !lugares.length);
+  // Locales investigados (del sitio del restaurante): solo los de la ciudad mapeada (Lima).
+  const localesPropios = useMemo(
+    () => (ciudad === MAPEO_LUGARES.ciudad ? localesDe(investigadoDe(b).contacto) : []),
+    [b, ciudad],
+  );
 
   return (
     <Seccion
@@ -105,8 +115,17 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
       )}
       {resultado.estado === 'sin-clave' && <p className={estilos.mensaje}>{T.donde.sinClave}</p>}
       {resultado.estado === 'error' && <p className={estilos.mensaje}>{resultado.mensaje}</p>}
-      {/* Sin datos de Google (tope diario, sin clave): igual se puede abrir cada local en Maps. */}
-      {(resultado.estado === 'error' || resultado.estado === 'sin-clave') && mapeados.length > 0 && (
+      {/*
+        Sin la lista de Google (tope diario, sin clave, sin resultados): los locales
+        investigados, cada uno con su distrito y enlace a Maps. Si no hay, los mapeados.
+      */}
+      {sinListaGoogle && localesPropios.length > 0 && (
+        <div className={estilos.propios}>
+          <p>{T.donde.localesPropios(localesPropios.length)}</p>
+          <ListaLocales comercio={b.comercio} locales={localesPropios} abrirEnMaps={T.donde.abrirEnMaps} />
+        </div>
+      )}
+      {sinListaGoogle && !localesPropios.length && mapeados.length > 0 && (
         <div className={estilos.mapeados}>
           <p>{T.donde.localesMapeados(mapeados.length)}</p>
           <ul>

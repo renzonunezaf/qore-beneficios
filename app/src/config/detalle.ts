@@ -77,6 +77,9 @@ export const TEXTOS_DETALLE = {
     localesMapeados: (n: number) =>
       n === 1 ? 'Su local en Google Maps (fotos, horario y reseñas):' : `Sus ${n} locales en Google Maps (fotos, horario y reseñas):`,
     local: (n: number) => `Local ${n}`,
+    localesPropios: (n: number) =>
+      n === 1 ? 'Su local (toca para abrirlo en Google Maps):' : `Sus ${n} locales (toca uno para abrirlo en Google Maps):`,
+    abrirEnMaps: 'abrir en Google Maps',
   },
   fotosLocal: {
     titulo: 'Fotos del local',
@@ -128,12 +131,10 @@ export const TEXTOS_DETALLE = {
     llamar: 'Llamar',
     telefonos: 'Teléfonos',
     usos: { reservas: 'Reservas', delivery: 'Delivery', general: 'General' },
-    sedes: 'Locales en Lima',
     /** Teléfonos y locales visibles antes de "Ver todos". */
     visiblesPorLista: 3,
     verTodos: (n: number) => `Ver todos (${n})`,
     verMenos: 'Ver menos',
-    verEnMaps: 'Ver en Maps',
     redes: { instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok' },
   },
   /** Pie plegado de la ficha: notas y fuentes de lo investigado. */
