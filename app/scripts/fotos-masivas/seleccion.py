@@ -53,6 +53,8 @@ def elegir(origen, lote, nombre):
         m = man.get(c.get('n'))
         if not m or not m.get('candidata') or c.get('n') in vetadas:
             continue
+        if not (origen / nombre / m['archivo']).exists():  # la carpeta cambió después del manifiesto
+            continue
         if not c.get('apta') or c.get('tipo') not in ORDEN or c.get('estilo') == 'grafico':
             continue
         puntaje = (c.get('calidad') or 0) + 0.5 * min(m['nitidez'] / nit_max, 1)

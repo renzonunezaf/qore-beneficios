@@ -391,61 +391,61 @@
         {
           "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 003.jpg",
           "tipo": "exterior",
-          "descripcion": "Fachada con plantas en macetas",
+          "descripcion": "Fachada con plantas y entrada de vidrio",
           "ruta": "fotos-elegidas/amarena/01.webp"
         },
         {
-          "archivo": "Amarena - 067.jpg",
+          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 026.jpg",
           "tipo": "interior",
-          "descripcion": "Salón con barra blanca y mesas",
+          "descripcion": "Salón con estantes y mesas redondas",
           "ruta": "fotos-elegidas/amarena/02.webp"
         },
         {
-          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 076.jpg",
+          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 067.jpg",
           "tipo": "interior",
-          "descripcion": "Espejo redondo y mesas de madera",
+          "descripcion": "Barra con mesas y ladrillo blanco",
           "ruta": "fotos-elegidas/amarena/03.webp"
         },
         {
-          "archivo": "Amarena - 066.jpg",
+          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 030.jpg",
           "tipo": "plato",
-          "descripcion": "Arepas con pulled pork y guacamole",
+          "descripcion": "Hamburguesa con papas en cubos",
           "ruta": "fotos-elegidas/amarena/04.webp"
         },
         {
-          "archivo": "Amarena - 038.jpg",
+          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 048.jpg",
           "tipo": "plato",
-          "descripcion": "Huevos en salsa roja con pan rústico",
+          "descripcion": "Shakshuka con huevo pochado y pan",
           "ruta": "fotos-elegidas/amarena/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 066.jpg",
+          "tipo": "plato",
+          "descripcion": "Arepas con carne desmechada y queso",
+          "ruta": "fotos-elegidas/amarena/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 077.jpg",
+          "tipo": "plato",
+          "descripcion": "Sándwich de roast beef con rúcula",
+          "ruta": "fotos-elegidas/amarena/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 080.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con huevo revuelto y pan oscuro",
+          "ruta": "fotos-elegidas/amarena/08.webp"
         },
         {
           "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 094.jpg",
           "tipo": "plato",
           "descripcion": "Sándwiches y jugo naranja sobre mesa",
-          "ruta": "fotos-elegidas/amarena/06.webp"
-        },
-        {
-          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 015.jpg",
-          "tipo": "plato",
-          "descripcion": "Sándwich, aguacate y arepas en mesa",
-          "ruta": "fotos-elegidas/amarena/07.webp"
-        },
-        {
-          "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 088.jpg",
-          "tipo": "plato",
-          "descripcion": "Sándwich de carne en pan integral",
-          "ruta": "fotos-elegidas/amarena/08.webp"
-        },
-        {
-          "archivo": "Amarena - 030.jpg",
-          "tipo": "plato",
-          "descripcion": "Hamburguesa con papas rústicas",
           "ruta": "fotos-elegidas/amarena/09.webp"
         },
         {
           "archivo": "Local 1 - Amarena La Mar/Amarena - Local 1 - Amarena La Mar - 014.jpg",
           "tipo": "bebida",
-          "descripcion": "Latte en taza sobre madera",
+          "descripcion": "Café latte con arte en mesa",
           "ruta": "fotos-elegidas/amarena/10.webp"
         }
       ]
@@ -6644,51 +6644,51 @@
           "ruta": "fotos-elegidas/papa-johns/01.webp"
         },
         {
-          "archivo": "Local 11 - Papa John's Comandante Espinar/Papa Johns - Local 11 - Papa John's Comandante Espinar - 024.jpg",
+          "archivo": "Local 18 - Papa John's San Borja/Papa Johns - Local 18 - Papa John's San Borja - 029.jpg",
           "tipo": "interior",
-          "descripcion": "Salón rojo con mesas y mostrador",
+          "descripcion": "Salón moderno con techo de madera",
           "ruta": "fotos-elegidas/papa-johns/02.webp"
         },
         {
-          "archivo": "Local 9 - Papa John’s Jr. Ucayali/Papa Johns - Local 9 - Papa John’s Jr. Ucayali - 016.jpg",
+          "archivo": "Local 2 - Papa John's Benavides (Miraflores)/Papa Johns - Local 2 - Papa John's Benavides (Miraflores) - 016.jpg",
           "tipo": "interior",
-          "descripcion": "Pared decorada con marcos y botellas",
+          "descripcion": "Mostrador con menú y personal al fondo",
           "ruta": "fotos-elegidas/papa-johns/03.webp"
-        },
-        {
-          "archivo": "Local 10 - Papa John's Mall del Sur/Papa Johns - Local 10 - Papa John's Mall del Sur - 005.jpg",
-          "tipo": "plato",
-          "descripcion": "Porción de pizza con aceitunas y chile",
-          "ruta": "fotos-elegidas/papa-johns/04.webp"
-        },
-        {
-          "archivo": "Local 4 - Papa Johns Pizza/Papa Johns - Local 4 - Papa Johns Pizza - 028.jpg",
-          "tipo": "plato",
-          "descripcion": "Pizza de pollo y verduras sobre mesa",
-          "ruta": "fotos-elegidas/papa-johns/05.webp"
-        },
-        {
-          "archivo": "Local 11 - Papa John's Comandante Espinar/Papa Johns - Local 11 - Papa John's Comandante Espinar - 007.jpg",
-          "tipo": "plato",
-          "descripcion": "Pizza en caja con palitos de pan",
-          "ruta": "fotos-elegidas/papa-johns/06.webp"
         },
         {
           "archivo": "Local 12/Papa Johns - Local 12 - 015.jpg",
           "tipo": "plato",
           "descripcion": "Pizza de pepperoni sobre fondo morado",
+          "ruta": "fotos-elegidas/papa-johns/04.webp"
+        },
+        {
+          "archivo": "Local 19 - Papa John's Aramburú/Papa Johns - Local 19 - Papa John's Aramburú - 035.jpg",
+          "tipo": "plato",
+          "descripcion": "Tres pizzas sobre fondo verde",
+          "ruta": "fotos-elegidas/papa-johns/05.webp"
+        },
+        {
+          "archivo": "Local 20 - Papa John's Aviación/Papa Johns - Local 20 - Papa John's Aviación - 014.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con aceitunas y jamón en caja",
+          "ruta": "fotos-elegidas/papa-johns/06.webp"
+        },
+        {
+          "archivo": "Local 6 - Papa John's Próceres/Papa Johns - Local 6 - Papa John's Próceres - 025.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza entera sobre pala de madera",
           "ruta": "fotos-elegidas/papa-johns/07.webp"
         },
         {
-          "archivo": "Local 1 - Papa John's Barranco/Papa Johns - Local 1 - Papa John's Barranco - 006.jpg",
+          "archivo": "Local 7 - Papa Johns Pizza/Papa Johns - Local 7 - Papa Johns Pizza - 017.jpg",
           "tipo": "plato",
-          "descripcion": "Pizzas en caja con bebidas en mesa",
+          "descripcion": "Dos pizzas de pepperoni en cajas con ajo",
           "ruta": "fotos-elegidas/papa-johns/08.webp"
         },
         {
-          "archivo": "Local 4 - Papa Johns Pizza/Papa Johns - Local 4 - Papa Johns Pizza - 022.jpg",
+          "archivo": "Local 15 - Papa John's Canadá/Papa Johns - Local 15 - Papa John's Canadá - 013.jpg",
           "tipo": "plato",
-          "descripcion": "Tres pizzas sobre fondo verde",
+          "descripcion": "Pizza de queso en caja abierta",
           "ruta": "fotos-elegidas/papa-johns/09.webp"
         },
         {
@@ -6696,6 +6696,2421 @@
           "tipo": "bebida",
           "descripcion": "Botella de Inca Kola sobre fondo gris",
           "ruta": "fotos-elegidas/papa-johns/10.webp"
+        }
+      ]
+    },
+    "papacho's": {
+      "carpeta": "Papacho's",
+      "fotos": [
+        {
+          "archivo": "Local 3 - PAPACHO'S RESTAURANT/Papacho's - Local 3 - PAPACHO'S RESTAURANT - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada del restaurante con letrero de fuego",
+          "ruta": "fotos-elegidas/papacho-s/01.webp"
+        },
+        {
+          "archivo": "Local 1/Papacho's - Local 1 - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra con botellas iluminadas",
+          "ruta": "fotos-elegidas/papacho-s/02.webp"
+        },
+        {
+          "archivo": "Local 1/Papacho's - Local 1 - 030.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con sillas blancas y neón azul",
+          "ruta": "fotos-elegidas/papacho-s/03.webp"
+        },
+        {
+          "archivo": "Local 1/Papacho's - Local 1 - 026.jpg",
+          "tipo": "plato",
+          "descripcion": "Bistec con huevo frito y pico de gallo",
+          "ruta": "fotos-elegidas/papacho-s/04.webp"
+        },
+        {
+          "archivo": "Local 1/Papacho's - Local 1 - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Alitas glaseadas con salsa cremosa",
+          "ruta": "fotos-elegidas/papacho-s/05.webp"
+        },
+        {
+          "archivo": "Local 1/Papacho's - Local 1 - 022.jpg",
+          "tipo": "plato",
+          "descripcion": "Alitas fritas coreanas con ajonjolí",
+          "ruta": "fotos-elegidas/papacho-s/06.webp"
+        },
+        {
+          "archivo": "Local 1/Papacho's - Local 1 - 027.jpg",
+          "tipo": "plato",
+          "descripcion": "Milanesa con papas, arroz y ensalada",
+          "ruta": "fotos-elegidas/papacho-s/07.webp"
+        },
+        {
+          "archivo": "Local 1/Papacho's - Local 1 - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Alitas con pico de gallo en canasta",
+          "ruta": "fotos-elegidas/papacho-s/08.webp"
+        },
+        {
+          "archivo": "Local 1/Papacho's - Local 1 - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con papas en canasta metálica",
+          "ruta": "fotos-elegidas/papacho-s/09.webp"
+        },
+        {
+          "archivo": "Local 1/Papacho's - Local 1 - 015.jpg",
+          "tipo": "bebida",
+          "descripcion": "Bebida rosada en vaso alto",
+          "ruta": "fotos-elegidas/papacho-s/10.webp"
+        }
+      ]
+    },
+    "parrillas don eduardo trujillo": {
+      "carpeta": "Parrillas Don Eduardo Trujillo",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 026.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón lleno con árboles y comensales",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 024.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra central circular con copas",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 002.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con árboles y mesas largas",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 025.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra con taburetes altos y botellas",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 022.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife con papas y palta",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 012.jpg",
+          "tipo": "plato",
+          "descripcion": "Corte de res a la parrilla en plato blanco",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Costillas a la parrilla con ensalada",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 028.jpg",
+          "tipo": "plato",
+          "descripcion": "Papas, ensalada y pollo a la parrilla",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/08.webp"
+        },
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Cortando carne en tabla de madera",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Don Eduardo Parrilladas/Parrillas Don Eduardo Trujillo - Local 1 - Don Eduardo Parrilladas - 023.jpg",
+          "tipo": "bebida",
+          "descripcion": "Dos tragos con menta y fruta",
+          "ruta": "fotos-elegidas/parrillas-don-eduardo-trujillo/10.webp"
+        }
+      ]
+    },
+    "pasion ceviche": {
+      "carpeta": "Pasión Ceviche",
+      "fotos": [
+        {
+          "archivo": "Local 1/Pasión Ceviche - Local 1 - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Seco de cabrito con frijoles en bowl azul",
+          "ruta": "fotos-elegidas/pasion-ceviche/01.webp"
+        },
+        {
+          "archivo": "Local 1/Pasión Ceviche - Local 1 - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche de conchas en bowl azul",
+          "ruta": "fotos-elegidas/pasion-ceviche/02.webp"
+        },
+        {
+          "archivo": "Local 1/Pasión Ceviche - Local 1 - 008.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz con mariscos en cacerola",
+          "ruta": "fotos-elegidas/pasion-ceviche/03.webp"
+        },
+        {
+          "archivo": "Local 1/Pasión Ceviche - Local 1 - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz verde con cordero en plato de mármol",
+          "ruta": "fotos-elegidas/pasion-ceviche/04.webp"
+        },
+        {
+          "archivo": "Local 1/Pasión Ceviche - Local 1 - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Causa rellena con carne y camote",
+          "ruta": "fotos-elegidas/pasion-ceviche/05.webp"
+        },
+        {
+          "archivo": "Local 1/Pasión Ceviche - Local 1 - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche con choclo y pescado frito",
+          "ruta": "fotos-elegidas/pasion-ceviche/06.webp"
+        }
+      ]
+    },
+    "pescados capitales": {
+      "carpeta": "Pescados Capitales",
+      "fotos": [
+        {
+          "archivo": "Local 2 - Pescados Capitales Chacarilla/Pescados Capitales - Local 2 - Pescados Capitales Chacarilla - 031.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada con letrero Pescados Capitales",
+          "ruta": "fotos-elegidas/pescados-capitales/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Pescados Capitales Miraflores/Pescados Capitales - Local 1 - Pescados Capitales Miraflores - 010.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con barra y estantes de botellas",
+          "ruta": "fotos-elegidas/pescados-capitales/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Pescados Capitales Miraflores/Pescados Capitales - Local 1 - Pescados Capitales Miraflores - 021.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mural de colores y mesas",
+          "ruta": "fotos-elegidas/pescados-capitales/03.webp"
+        },
+        {
+          "archivo": "Local 2 - Pescados Capitales Chacarilla/Pescados Capitales - Local 2 - Pescados Capitales Chacarilla - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche con choclo y calamares fritos",
+          "ruta": "fotos-elegidas/pescados-capitales/04.webp"
+        },
+        {
+          "archivo": "Local 2 - Pescados Capitales Chacarilla/Pescados Capitales - Local 2 - Pescados Capitales Chacarilla - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Salmón a la plancha con quinua",
+          "ruta": "fotos-elegidas/pescados-capitales/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Pescados Capitales Miraflores/Pescados Capitales - Local 1 - Pescados Capitales Miraflores - 030.jpg",
+          "tipo": "plato",
+          "descripcion": "Conchas a la parmesana con limón",
+          "ruta": "fotos-elegidas/pescados-capitales/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Pescados Capitales Miraflores/Pescados Capitales - Local 1 - Pescados Capitales Miraflores - 024.jpg",
+          "tipo": "plato",
+          "descripcion": "Tres mini cebiches en tabla de madera",
+          "ruta": "fotos-elegidas/pescados-capitales/07.webp"
+        },
+        {
+          "archivo": "Local 2 - Pescados Capitales Chacarilla/Pescados Capitales - Local 2 - Pescados Capitales Chacarilla - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Pescado con salsa verde y alcaparras",
+          "ruta": "fotos-elegidas/pescados-capitales/08.webp"
+        },
+        {
+          "archivo": "Local 2 - Pescados Capitales Chacarilla/Pescados Capitales - Local 2 - Pescados Capitales Chacarilla - 032.jpg",
+          "tipo": "plato",
+          "descripcion": "Conchas de abanico sobre piedra",
+          "ruta": "fotos-elegidas/pescados-capitales/09.webp"
+        },
+        {
+          "archivo": "Local 2 - Pescados Capitales Chacarilla/Pescados Capitales - Local 2 - Pescados Capitales Chacarilla - 026.jpg",
+          "tipo": "bebida",
+          "descripcion": "Pisco sour con espuma y ají",
+          "ruta": "fotos-elegidas/pescados-capitales/10.webp"
+        }
+      ]
+    },
+    "pezcadores arequipa": {
+      "carpeta": "Pezcadores Arequipa",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas amarillas y sillas negras",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 031.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con murales de surf y sillas negras",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 019.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche de mariscos con camote",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz y mariscos en bandeja de vidrio",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 008.jpg",
+          "tipo": "plato",
+          "descripcion": "Plato variado con pollo frito y arroz",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 022.jpg",
+          "tipo": "plato",
+          "descripcion": "Pulpo sobre sartén con choclo",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 029.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche y arroz con mariscos en plato",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Calamares fritos y ceviche con cervezas",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/08.webp"
+        },
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 013.jpg",
+          "tipo": "plato",
+          "descripcion": "Brochetas de mariscos en sartén de hierro",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Pezcadores/Pezcadores Arequipa - Local 1 - Pezcadores - 017.jpg",
+          "tipo": "bebida",
+          "descripcion": "Cóctel amarillo con piña en copa",
+          "ruta": "fotos-elegidas/pezcadores-arequipa/10.webp"
+        }
+      ]
+    },
+    "piadineria": {
+      "carpeta": "Piadineria",
+      "fotos": [
+        {
+          "archivo": "Local 1 - La Piadineria/Piadineria - Local 1 - La Piadineria - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada con pizarra de piadinas artesanales",
+          "ruta": "fotos-elegidas/piadineria/01.webp"
+        },
+        {
+          "archivo": "Local 1 - La Piadineria/Piadineria - Local 1 - La Piadineria - 005.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con lámparas rojas y barra",
+          "ruta": "fotos-elegidas/piadineria/02.webp"
+        },
+        {
+          "archivo": "Local 1 - La Piadineria/Piadineria - Local 1 - La Piadineria - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Piadina dulce con fresas y plátano",
+          "ruta": "fotos-elegidas/piadineria/03.webp"
+        },
+        {
+          "archivo": "Local 1 - La Piadineria/Piadineria - Local 1 - La Piadineria - 006.jpg",
+          "tipo": "plato",
+          "descripcion": "Piadina con lechuga y salmón",
+          "ruta": "fotos-elegidas/piadineria/04.webp"
+        },
+        {
+          "archivo": "Local 1 - La Piadineria/Piadineria - Local 1 - La Piadineria - 008.jpg",
+          "tipo": "bebida",
+          "descripcion": "Café con espuma en vaso negro",
+          "ruta": "fotos-elegidas/piadineria/05.webp"
+        }
+      ]
+    },
+    "picnic": {
+      "carpeta": "Picnic",
+      "fotos": [
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con barra y estantes de botellas",
+          "ruta": "fotos-elegidas/picnic/01.webp"
+        },
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Crema catalana en ramekin blanco",
+          "ruta": "fotos-elegidas/picnic/02.webp"
+        },
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 002.jpg",
+          "tipo": "plato",
+          "descripcion": "Pescado con puré amarillo y salsa oscura",
+          "ruta": "fotos-elegidas/picnic/03.webp"
+        },
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 012.jpg",
+          "tipo": "plato",
+          "descripcion": "Tacos de carne con queso y limón",
+          "ruta": "fotos-elegidas/picnic/04.webp"
+        },
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 019.jpg",
+          "tipo": "plato",
+          "descripcion": "Raviolis verdes con salsa cremosa",
+          "ruta": "fotos-elegidas/picnic/05.webp"
+        },
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre caliente con helado en ramekin rojo",
+          "ruta": "fotos-elegidas/picnic/06.webp"
+        },
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 017.jpg",
+          "tipo": "plato",
+          "descripcion": "Calamares fritos con limón y salsa",
+          "ruta": "fotos-elegidas/picnic/07.webp"
+        },
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Verduras a la parrilla con copas de vino",
+          "ruta": "fotos-elegidas/picnic/08.webp"
+        },
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con entradas y jugo naranja",
+          "ruta": "fotos-elegidas/picnic/09.webp"
+        },
+        {
+          "archivo": "Local 1/Picnic - Local 1 - 006.jpg",
+          "tipo": "bebida",
+          "descripcion": "Cóctel con espuma de chocolate en copa",
+          "ruta": "fotos-elegidas/picnic/10.webp"
+        }
+      ]
+    },
+    "pizza hut": {
+      "carpeta": "Pizza Hut",
+      "fotos": [
+        {
+          "archivo": "Local 11 - Pizza Hut 019 - Larco/Pizza Hut - Local 11 - Pizza Hut 019 - Larco - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada roja con letrero Pizza Hut",
+          "ruta": "fotos-elegidas/pizza-hut/01.webp"
+        },
+        {
+          "archivo": "Local 7 - Pizza Hut - Lima/Pizza Hut - Local 7 - Pizza Hut - Lima - 023.jpg",
+          "tipo": "interior",
+          "descripcion": "Mostrador con letrero Pizza Hut",
+          "ruta": "fotos-elegidas/pizza-hut/02.webp"
+        },
+        {
+          "archivo": "Local 20 - Pizza Hut - Aramburú/Pizza Hut - Local 20 - Pizza Hut - Aramburú - 023.jpg",
+          "tipo": "interior",
+          "descripcion": "Mostrador con menú de pizzas",
+          "ruta": "fotos-elegidas/pizza-hut/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Pizza Hut - La Merced/Pizza Hut - Local 1 - Pizza Hut - La Merced - 013.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza en sartén de hierro con pepperoni y carne",
+          "ruta": "fotos-elegidas/pizza-hut/04.webp"
+        },
+        {
+          "archivo": "Local 16 - Pizza Hut - Aviación/Pizza Hut - Local 16 - Pizza Hut - Aviación - 025.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con gaseosa y postre en sartén",
+          "ruta": "fotos-elegidas/pizza-hut/05.webp"
+        },
+        {
+          "archivo": "Local 8 - Pizza Hut - Mall del Sur/Pizza Hut - Local 8 - Pizza Hut - Mall del Sur - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza mixta con carne y pimientos",
+          "ruta": "fotos-elegidas/pizza-hut/06.webp"
+        },
+        {
+          "archivo": "Local 10/Pizza Hut - Local 10 - 012.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con pepperoni, aceitunas y chorizo",
+          "ruta": "fotos-elegidas/pizza-hut/07.webp"
+        },
+        {
+          "archivo": "Local 17 - Pizza Hut - Atocongo/Pizza Hut - Local 17 - Pizza Hut - Atocongo - 011.jpg",
+          "tipo": "plato",
+          "descripcion": "Dos pizzas de pepperoni en tablas",
+          "ruta": "fotos-elegidas/pizza-hut/08.webp"
+        },
+        {
+          "archivo": "Local 18/Pizza Hut - Local 18 - 002.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza de queso con tocino en caja",
+          "ruta": "fotos-elegidas/pizza-hut/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Pizza Hut - La Merced/Pizza Hut - Local 1 - Pizza Hut - La Merced - 008.jpg",
+          "tipo": "bebida",
+          "descripcion": "Botella de Coca-Cola sobre fondo blanco",
+          "ruta": "fotos-elegidas/pizza-hut/10.webp"
+        }
+      ]
+    },
+    "pizzarte": {
+      "carpeta": "Pizzarte",
+      "fotos": [
+        {
+          "archivo": "Local 2 - PIZZARTE - Pizza Artesanal/Pizzarte - Local 2 - PIZZARTE - Pizza Artesanal - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada con letrero Pizzarte y pizarra",
+          "ruta": "fotos-elegidas/pizzarte/01.webp"
+        },
+        {
+          "archivo": "Local 1 - PIZZARTE - Alcanfores/Pizzarte - Local 1 - PIZZARTE - Alcanfores - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Local con vitrinas y lámparas colgantes",
+          "ruta": "fotos-elegidas/pizzarte/02.webp"
+        },
+        {
+          "archivo": "Local 2 - PIZZARTE - Pizza Artesanal/Pizzarte - Local 2 - PIZZARTE - Pizza Artesanal - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra con botellas de cerveza artesanal",
+          "ruta": "fotos-elegidas/pizzarte/03.webp"
+        },
+        {
+          "archivo": "Local 2 - PIZZARTE - Pizza Artesanal/Pizzarte - Local 2 - PIZZARTE - Pizza Artesanal - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con champiñones, salchicha y aceitunas",
+          "ruta": "fotos-elegidas/pizzarte/04.webp"
+        },
+        {
+          "archivo": "Local 2 - PIZZARTE - Pizza Artesanal/Pizzarte - Local 2 - PIZZARTE - Pizza Artesanal - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza margarita en caja Pizzarte",
+          "ruta": "fotos-elegidas/pizzarte/05.webp"
+        },
+        {
+          "archivo": "Local 2 - PIZZARTE - Pizza Artesanal/Pizzarte - Local 2 - PIZZARTE - Pizza Artesanal - 024.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza de pepperoni y albahaca",
+          "ruta": "fotos-elegidas/pizzarte/06.webp"
+        },
+        {
+          "archivo": "Local 1 - PIZZARTE - Alcanfores/Pizzarte - Local 1 - PIZZARTE - Alcanfores - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza de jamón y albahaca en tabla de madera",
+          "ruta": "fotos-elegidas/pizzarte/07.webp"
+        },
+        {
+          "archivo": "Local 2 - PIZZARTE - Pizza Artesanal/Pizzarte - Local 2 - PIZZARTE - Pizza Artesanal - 026.jpg",
+          "tipo": "plato",
+          "descripcion": "Sándwich relleno con bonsái al fondo",
+          "ruta": "fotos-elegidas/pizzarte/08.webp"
+        },
+        {
+          "archivo": "Local 2 - PIZZARTE - Pizza Artesanal/Pizzarte - Local 2 - PIZZARTE - Pizza Artesanal - 023.jpg",
+          "tipo": "plato",
+          "descripcion": "Porción de pizza con jamón y orégano",
+          "ruta": "fotos-elegidas/pizzarte/09.webp"
+        },
+        {
+          "archivo": "Local 2 - PIZZARTE - Pizza Artesanal/Pizzarte - Local 2 - PIZZARTE - Pizza Artesanal - 027.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza de champiñones con crema blanca",
+          "ruta": "fotos-elegidas/pizzarte/10.webp"
+        }
+      ]
+    },
+    "poke 51": {
+      "carpeta": "Poke 51",
+      "fotos": [
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 021.jpg",
+          "tipo": "exterior",
+          "descripcion": "Terraza con sombrilla y sillas",
+          "ruta": "fotos-elegidas/poke-51/01.webp"
+        },
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza con sofás y ventanales",
+          "ruta": "fotos-elegidas/poke-51/02.webp"
+        },
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 017.jpg",
+          "tipo": "plato",
+          "descripcion": "Poke bowl con salmón y langostinos",
+          "ruta": "fotos-elegidas/poke-51/03.webp"
+        },
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 024.jpg",
+          "tipo": "plato",
+          "descripcion": "Tostaditas de cangrejo con salsa",
+          "ruta": "fotos-elegidas/poke-51/04.webp"
+        },
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 019.jpg",
+          "tipo": "plato",
+          "descripcion": "Tostadas de salmón con palta",
+          "ruta": "fotos-elegidas/poke-51/05.webp"
+        },
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Poke bowl de salmón con palta",
+          "ruta": "fotos-elegidas/poke-51/06.webp"
+        },
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 029.jpg",
+          "tipo": "plato",
+          "descripcion": "Láminas de pescado en crema amarilla",
+          "ruta": "fotos-elegidas/poke-51/07.webp"
+        },
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 026.jpg",
+          "tipo": "plato",
+          "descripcion": "Poke bowl con chips y vegetales",
+          "ruta": "fotos-elegidas/poke-51/08.webp"
+        },
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 022.jpg",
+          "tipo": "plato",
+          "descripcion": "Rolls de palta con ajonjolí",
+          "ruta": "fotos-elegidas/poke-51/09.webp"
+        },
+        {
+          "archivo": "Local 1/Poke 51 - Local 1 - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Nigiri de salmón con tobiko",
+          "ruta": "fotos-elegidas/poke-51/10.webp"
+        }
+      ]
+    },
+    "poke boss": {
+      "carpeta": "Poke Boss",
+      "fotos": [
+        {
+          "archivo": "Local 3/Poke Boss - Local 3 - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada con letrero Poke Boss",
+          "ruta": "fotos-elegidas/poke-boss/01.webp"
+        },
+        {
+          "archivo": "Local 1/Poke Boss - Local 1 - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Mostrador con letrero Poke Boss y lámparas",
+          "ruta": "fotos-elegidas/poke-boss/02.webp"
+        },
+        {
+          "archivo": "Local 1/Poke Boss - Local 1 - 008.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con ventanales y banderines",
+          "ruta": "fotos-elegidas/poke-boss/03.webp"
+        },
+        {
+          "archivo": "Local 2/Poke Boss - Local 2 - 008.jpg",
+          "tipo": "plato",
+          "descripcion": "Bowl con chips y botella de jugo",
+          "ruta": "fotos-elegidas/poke-boss/04.webp"
+        },
+        {
+          "archivo": "Local 3/Poke Boss - Local 3 - 011.jpg",
+          "tipo": "plato",
+          "descripcion": "Vaso de açaí con fresas y mango",
+          "ruta": "fotos-elegidas/poke-boss/05.webp"
+        },
+        {
+          "archivo": "Local 1/Poke Boss - Local 1 - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Bowl con chips, pollo y huevo",
+          "ruta": "fotos-elegidas/poke-boss/06.webp"
+        },
+        {
+          "archivo": "Local 2/Poke Boss - Local 2 - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Bowl de atún con arroz y algas",
+          "ruta": "fotos-elegidas/poke-boss/07.webp"
+        },
+        {
+          "archivo": "Local 1/Poke Boss - Local 1 - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Bowl con camote, nueces y jugo",
+          "ruta": "fotos-elegidas/poke-boss/08.webp"
+        },
+        {
+          "archivo": "Local 2/Poke Boss - Local 2 - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Bowl de camarones con algas",
+          "ruta": "fotos-elegidas/poke-boss/09.webp"
+        },
+        {
+          "archivo": "Local 1/Poke Boss - Local 1 - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Bowl con mango, salmón y algas",
+          "ruta": "fotos-elegidas/poke-boss/10.webp"
+        }
+      ]
+    },
+    "pollizos": {
+      "carpeta": "Pollizos",
+      "fotos": [
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 005.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada con puerta arqueada",
+          "ruta": "fotos-elegidas/pollizos/01.webp"
+        },
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 019.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con plantas colgantes y público",
+          "ruta": "fotos-elegidas/pollizos/02.webp"
+        },
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 033.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo con papas moradas y ensalada",
+          "ruta": "fotos-elegidas/pollizos/03.webp"
+        },
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 035.jpg",
+          "tipo": "plato",
+          "descripcion": "Waffle de churro con salsa de caramelo",
+          "ruta": "fotos-elegidas/pollizos/04.webp"
+        },
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con papas y salsa",
+          "ruta": "fotos-elegidas/pollizos/05.webp"
+        },
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre cremoso con frutos rojos",
+          "ruta": "fotos-elegidas/pollizos/06.webp"
+        },
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo empanizado con salsa vertida",
+          "ruta": "fotos-elegidas/pollizos/07.webp"
+        },
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 030.jpg",
+          "tipo": "plato",
+          "descripcion": "Macarrones con queso y migas",
+          "ruta": "fotos-elegidas/pollizos/08.webp"
+        },
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Waffle con pollo frito y mantequilla",
+          "ruta": "fotos-elegidas/pollizos/09.webp"
+        },
+        {
+          "archivo": "Local 1/Pollizos - Local 1 - 028.jpg",
+          "tipo": "bebida",
+          "descripcion": "Mojito verde con menta y lima",
+          "ruta": "fotos-elegidas/pollizos/10.webp"
+        }
+      ]
+    },
+    "popeyes": {
+      "carpeta": "Popeyes",
+      "fotos": [
+        {
+          "archivo": "Local 4 - Popeyes Larco/Popeyes - Local 4 - Popeyes Larco - 006.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada amarilla en calle arbolada",
+          "ruta": "fotos-elegidas/popeyes/01.webp"
+        },
+        {
+          "archivo": "Local 7 - Popeyes Magdalena/Popeyes - Local 7 - Popeyes Magdalena - 013.jpg",
+          "tipo": "interior",
+          "descripcion": "Mostrador con mural de colores",
+          "ruta": "fotos-elegidas/popeyes/02.webp"
+        },
+        {
+          "archivo": "Local 11 - Popeyes Centro Cívico/Popeyes - Local 11 - Popeyes Centro Cívico - 014.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con sillas naranjas y piso a rayas",
+          "ruta": "fotos-elegidas/popeyes/03.webp"
+        },
+        {
+          "archivo": "Local 11 - Popeyes Centro Cívico/Popeyes - Local 11 - Popeyes Centro Cívico - 033.png",
+          "tipo": "plato",
+          "descripcion": "Caja de pollo frito con papas",
+          "ruta": "fotos-elegidas/popeyes/04.webp"
+        },
+        {
+          "archivo": "Local 2 - Popeyes Benavides/Popeyes - Local 2 - Popeyes Benavides - 030.png",
+          "tipo": "plato",
+          "descripcion": "Tiras de pollo con salsas",
+          "ruta": "fotos-elegidas/popeyes/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Popeyes Aurora/Popeyes - Local 1 - Popeyes Aurora - 019.png",
+          "tipo": "plato",
+          "descripcion": "Pollo con papas y gaseosa Inca Kola",
+          "ruta": "fotos-elegidas/popeyes/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Popeyes Aurora/Popeyes - Local 1 - Popeyes Aurora - 018.jpg",
+          "tipo": "plato",
+          "descripcion": "Combo familiar con papas y salsas",
+          "ruta": "fotos-elegidas/popeyes/07.webp"
+        },
+        {
+          "archivo": "Local 16/Popeyes - Local 16 - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Bandeja de pollo con papas y salsas",
+          "ruta": "fotos-elegidas/popeyes/08.webp"
+        },
+        {
+          "archivo": "Local 20 - Popeyes - Cenco La Molina/Popeyes - Local 20 - Popeyes - Cenco La Molina - 010.png",
+          "tipo": "plato",
+          "descripcion": "Papas cajún en vaso",
+          "ruta": "fotos-elegidas/popeyes/09.webp"
+        },
+        {
+          "archivo": "Local 20 - Popeyes - Cenco La Molina/Popeyes - Local 20 - Popeyes - Cenco La Molina - 008.png",
+          "tipo": "plato",
+          "descripcion": "Wrap de pollo con papas y gaseosa",
+          "ruta": "fotos-elegidas/popeyes/10.webp"
+        }
+      ]
+    },
+    "presto italoperuana": {
+      "carpeta": "Presto Italoperuana",
+      "fotos": [
+        {
+          "archivo": "Local 6 - Presto Italo Peruana - Av. Ejercito/Presto Italoperuana - Local 6 - Presto Italo Peruana - Av. Ejercito - 021.jpg",
+          "tipo": "exterior",
+          "descripcion": "Edificio rojo tras reja metálica",
+          "ruta": "fotos-elegidas/presto-italoperuana/01.webp"
+        },
+        {
+          "archivo": "Local 5 - Presto Italo Peruana - Morán/Presto Italoperuana - Local 5 - Presto Italo Peruana - Morán - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra de cuadros con personas al fondo",
+          "ruta": "fotos-elegidas/presto-italoperuana/02.webp"
+        },
+        {
+          "archivo": "Local 3 - Presto Italo Peruana - Jerusalén/Presto Italoperuana - Local 3 - Presto Italo Peruana - Jerusalén - 008.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón largo con clientes al fondo",
+          "ruta": "fotos-elegidas/presto-italoperuana/03.webp"
+        },
+        {
+          "archivo": "Local 5 - Presto Italo Peruana - Morán/Presto Italoperuana - Local 5 - Presto Italo Peruana - Morán - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Lasaña con pan de ajo y gaseosa",
+          "ruta": "fotos-elegidas/presto-italoperuana/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Presto Italo Peruana - Mercaderes/Presto Italoperuana - Local 1 - Presto Italo Peruana - Mercaderes - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Dos pizzas junto a botella de chicha",
+          "ruta": "fotos-elegidas/presto-italoperuana/05.webp"
+        },
+        {
+          "archivo": "Local 5 - Presto Italo Peruana - Morán/Presto Italoperuana - Local 5 - Presto Italo Peruana - Morán - 012.png",
+          "tipo": "plato",
+          "descripcion": "Seis pizzas vistas desde arriba",
+          "ruta": "fotos-elegidas/presto-italoperuana/06.webp"
+        },
+        {
+          "archivo": "Local 3 - Presto Italo Peruana - Jerusalén/Presto Italoperuana - Local 3 - Presto Italo Peruana - Jerusalén - 031.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con aceitunas, pan de ajo y vino",
+          "ruta": "fotos-elegidas/presto-italoperuana/07.webp"
+        },
+        {
+          "archivo": "Local 2 - Presto Italo Peruana - Av. EEUU/Presto Italoperuana - Local 2 - Presto Italo Peruana - Av. EEUU - 018.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre de galleta Oreo con salsa",
+          "ruta": "fotos-elegidas/presto-italoperuana/08.webp"
+        },
+        {
+          "archivo": "Local 3 - Presto Italo Peruana - Jerusalén/Presto Italoperuana - Local 3 - Presto Italo Peruana - Jerusalén - 015.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con pepperoni vista desde arriba",
+          "ruta": "fotos-elegidas/presto-italoperuana/09.webp"
+        },
+        {
+          "archivo": "Local 2 - Presto Italo Peruana - Av. EEUU/Presto Italoperuana - Local 2 - Presto Italo Peruana - Av. EEUU - 032.png",
+          "tipo": "plato",
+          "descripcion": "Pizza con queso estirado al levantar",
+          "ruta": "fotos-elegidas/presto-italoperuana/10.webp"
+        }
+      ]
+    },
+    "qarbon parrillas y ahumados piura": {
+      "carpeta": "Qarbon Parrillas y Ahumados Piura",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada de dos pisos con madera",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 006.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra de madera con clientes y taburetes",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 020.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza con faroles y plantas",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Costillas BBQ con papas y salsas",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 023.jpg",
+          "tipo": "plato",
+          "descripcion": "Papas fritas junto a letrero Qarbon",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 027.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife con ensalada y salsas",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Bandeja de ahumados con papas fritas",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 032.jpg",
+          "tipo": "plato",
+          "descripcion": "Carne salteada con arroz y papas",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/08.webp"
+        },
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 009.jpg",
+          "tipo": "bebida",
+          "descripcion": "Cerveza Stella Artois en copa",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Qarbon/Qarbon Parrillas y Ahumados Piura - Local 1 - Qarbon - 025.jpg",
+          "tipo": "bebida",
+          "descripcion": "Trago amarillo con fruta en copa",
+          "ruta": "fotos-elegidas/qarbon-parrillas-y-ahumados-piura/10.webp"
+        }
+      ]
+    },
+    "r18 restaurante & bar": {
+      "carpeta": "R18 Restaurante & Bar",
+      "fotos": [
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 021.jpg",
+          "tipo": "exterior",
+          "descripcion": "Letrero R18 con luces colgantes",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/01.webp"
+        },
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 030.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra con murales y televisores",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/02.webp"
+        },
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con barra y mesas de madera",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/03.webp"
+        },
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 006.jpg",
+          "tipo": "plato",
+          "descripcion": "Bistec con arroz, papas y ensalada",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/04.webp"
+        },
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 008.jpg",
+          "tipo": "plato",
+          "descripcion": "Milanesa con papas fritas y jugo verde",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/05.webp"
+        },
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 015.jpg",
+          "tipo": "plato",
+          "descripcion": "Saltado con huevos fritos y arroz",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/06.webp"
+        },
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Bistec a lo pobre con huevo y plátano",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/07.webp"
+        },
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 013.jpg",
+          "tipo": "plato",
+          "descripcion": "Fettuccine con carne, tomate y cebolla",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/08.webp"
+        },
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 035.jpg",
+          "tipo": "plato",
+          "descripcion": "Bistec en plancha con papas y verduras",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/09.webp"
+        },
+        {
+          "archivo": "Local 1/R18 Restaurante & Bar - Local 1 - 016.jpg",
+          "tipo": "bebida",
+          "descripcion": "Jugo verde con lima en vaso alto",
+          "ruta": "fotos-elegidas/r18-restaurante-bar/10.webp"
+        }
+      ]
+    },
+    "rasson": {
+      "carpeta": "Rasson",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 011.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada nocturna con letrero Rasson",
+          "ruta": "fotos-elegidas/rasson/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 006.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra de cocina abierta con letrero",
+          "ruta": "fotos-elegidas/rasson/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 016.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera y sillas",
+          "ruta": "fotos-elegidas/rasson/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 026.jpg",
+          "tipo": "plato",
+          "descripcion": "Papas con huevo y salchichas en bandeja",
+          "ruta": "fotos-elegidas/rasson/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 033.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo a la brasa con papas y bebida",
+          "ruta": "fotos-elegidas/rasson/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 023.jpg",
+          "tipo": "plato",
+          "descripcion": "Aros de cebolla con salsa oscura",
+          "ruta": "fotos-elegidas/rasson/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Papas bolitas gratinadas con queso derretido",
+          "ruta": "fotos-elegidas/rasson/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 022.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con queso y papas fritas",
+          "ruta": "fotos-elegidas/rasson/08.webp"
+        },
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Parrilla mixta con pollo, brochetas y papas",
+          "ruta": "fotos-elegidas/rasson/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Rasson Brasas Gourmet/Rasson - Local 1 - Rasson Brasas Gourmet - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Anticuchos de carne con papas",
+          "ruta": "fotos-elegidas/rasson/10.webp"
+        }
+      ]
+    },
+    "resserva carnes y vinos": {
+      "carpeta": "Resserva Carnes y Vinos",
+      "fotos": [
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada de Resserva Prime Steakhouse de noche",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/01.webp"
+        },
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 010.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza de vidrio con copa de vino",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/02.webp"
+        },
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Empanadas con limón en plato azul",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/03.webp"
+        },
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 023.jpg",
+          "tipo": "plato",
+          "descripcion": "Parrilla mixta con cortes y chorizos",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/04.webp"
+        },
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 031.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife con verduras asadas y vino",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/05.webp"
+        },
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con bife, verduras y empanadas",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/06.webp"
+        },
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 034.jpg",
+          "tipo": "plato",
+          "descripcion": "Ensalada de palta junto a parrilla",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/07.webp"
+        },
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 015.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife con ensalada y verduras asadas",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/08.webp"
+        },
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 032.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife en plancha con dos cortes",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/09.webp"
+        },
+        {
+          "archivo": "Local 1/Resserva Carnes y Vinos - Local 1 - 029.jpg",
+          "tipo": "bebida",
+          "descripcion": "Copa de vino tinto junto a botella",
+          "ruta": "fotos-elegidas/resserva-carnes-y-vinos/10.webp"
+        }
+      ]
+    },
+    "restaurante zonico by hotel nhow lima": {
+      "carpeta": "Restaurante Zönico by Hotel nhow Lima",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Hotel nhow Lima/Restaurante Zönico by Hotel nhow Lima - Local 1 - Hotel nhow Lima - 031.jpg",
+          "tipo": "exterior",
+          "descripcion": "Terraza en azotea con sillones y sombrillas",
+          "ruta": "fotos-elegidas/restaurante-zonico-by-hotel-nhow-lima/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Hotel nhow Lima/Restaurante Zönico by Hotel nhow Lima - Local 1 - Hotel nhow Lima - 016.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra con cortinas de colores",
+          "ruta": "fotos-elegidas/restaurante-zonico-by-hotel-nhow-lima/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Hotel nhow Lima/Restaurante Zönico by Hotel nhow Lima - Local 1 - Hotel nhow Lima - 007.jpg",
+          "tipo": "interior",
+          "descripcion": "Lounge con sillones y lámparas naranjas",
+          "ruta": "fotos-elegidas/restaurante-zonico-by-hotel-nhow-lima/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Hotel nhow Lima/Restaurante Zönico by Hotel nhow Lima - Local 1 - Hotel nhow Lima - 017.jpg",
+          "tipo": "interior",
+          "descripcion": "Sala privada con mesas y sillas amarillas",
+          "ruta": "fotos-elegidas/restaurante-zonico-by-hotel-nhow-lima/04.webp"
+        }
+      ]
+    },
+    "salchicheria alemana haus": {
+      "carpeta": "Salchichería Alemana Haus",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 003.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada con letreros de Alemana Fest",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 001.png",
+          "tipo": "interior",
+          "descripcion": "Terraza con toldo rojo y mesas",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 006.jpg",
+          "tipo": "interior",
+          "descripcion": "Estantes con vinos y productos",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 008.jpg",
+          "tipo": "interior",
+          "descripcion": "Estantes con productos gourmet",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Costillas barbacoa en bandeja de madera",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 013.jpg",
+          "tipo": "plato",
+          "descripcion": "Tabla de fiambres y pan horneado",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 017.jpg",
+          "tipo": "plato",
+          "descripcion": "Parrilla con salchichas, chucrut y papas",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Milanesa con papas fritas",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/08.webp"
+        },
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con rúcula y jamón",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Salchicheria Alemana Haus/Salchichería Alemana Haus - Local 1 - Salchicheria Alemana Haus - 018.jpg",
+          "tipo": "bebida",
+          "descripcion": "Café con espuma en taza",
+          "ruta": "fotos-elegidas/salchicheria-alemana-haus/10.webp"
+        }
+      ]
+    },
+    "san remo trujillo": {
+      "carpeta": "San Remo Trujillo",
+      "fotos": [
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Entrada con arco y letrero Cusqueña",
+          "ruta": "fotos-elegidas/san-remo-trujillo/01.webp"
+        },
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con comensales y lámpara de araña",
+          "ruta": "fotos-elegidas/san-remo-trujillo/02.webp"
+        },
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 010.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra con botellas y taburetes",
+          "ruta": "fotos-elegidas/san-remo-trujillo/03.webp"
+        },
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 033.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza especial entera con piña",
+          "ruta": "fotos-elegidas/san-remo-trujillo/04.webp"
+        },
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con duraznos y frutos rojos",
+          "ruta": "fotos-elegidas/san-remo-trujillo/05.webp"
+        },
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza hawaiana sobre tabla de madera",
+          "ruta": "fotos-elegidas/san-remo-trujillo/06.webp"
+        },
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con pizzas y lasaña",
+          "ruta": "fotos-elegidas/san-remo-trujillo/07.webp"
+        },
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Lasaña gratinada con jarra de sangría",
+          "ruta": "fotos-elegidas/san-remo-trujillo/08.webp"
+        },
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 008.jpg",
+          "tipo": "plato",
+          "descripcion": "Carne con papas fritas y puré",
+          "ruta": "fotos-elegidas/san-remo-trujillo/09.webp"
+        },
+        {
+          "archivo": "Local 1 - San Remo/San Remo Trujillo - Local 1 - San Remo - 006.jpg",
+          "tipo": "bebida",
+          "descripcion": "Sangría con fruta en copa",
+          "ruta": "fotos-elegidas/san-remo-trujillo/10.webp"
+        }
+      ]
+    },
+    "sapiens": {
+      "carpeta": "Sapiens",
+      "fotos": [
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 021.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada nocturna con plantas y vidrio",
+          "ruta": "fotos-elegidas/sapiens/01.webp"
+        },
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 031.jpg",
+          "tipo": "interior",
+          "descripcion": "Cocina de parrilla con carnes colgadas",
+          "ruta": "fotos-elegidas/sapiens/02.webp"
+        },
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con plantas y paredes de cristal",
+          "ruta": "fotos-elegidas/sapiens/03.webp"
+        },
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Plato de autor sobre fondo oscuro",
+          "ruta": "fotos-elegidas/sapiens/04.webp"
+        },
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 013.jpg",
+          "tipo": "plato",
+          "descripcion": "Tabla de embutidos y salchichones",
+          "ruta": "fotos-elegidas/sapiens/05.webp"
+        },
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 026.jpg",
+          "tipo": "plato",
+          "descripcion": "Pulpo con erizo y crumble crocante",
+          "ruta": "fotos-elegidas/sapiens/06.webp"
+        },
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 015.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife a la parrilla en plato blanco",
+          "ruta": "fotos-elegidas/sapiens/07.webp"
+        },
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 022.jpg",
+          "tipo": "plato",
+          "descripcion": "Conchas de abanico gratinadas con limón",
+          "ruta": "fotos-elegidas/sapiens/08.webp"
+        },
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Fideos negros con camarones y hongos",
+          "ruta": "fotos-elegidas/sapiens/09.webp"
+        },
+        {
+          "archivo": "Local 1 - SAPIENS x Jaime Pesaque/Sapiens - Local 1 - SAPIENS x Jaime Pesaque - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Anticuchos con cebolla morada encurtida",
+          "ruta": "fotos-elegidas/sapiens/10.webp"
+        }
+      ]
+    },
+    "senor limon": {
+      "carpeta": "Señor Limón",
+      "fotos": [
+        {
+          "archivo": "Local 6 - Señor Limón en la Avenida Universitaria/Señor Limón - Local 6 - Señor Limón en la Avenida Universitaria - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada de madera con letrero verde",
+          "ruta": "fotos-elegidas/senor-limon/01.webp"
+        },
+        {
+          "archivo": "Local 6 - Señor Limón en la Avenida Universitaria/Señor Limón - Local 6 - Señor Limón en la Avenida Universitaria - 031.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza cubierta con mesas de madera",
+          "ruta": "fotos-elegidas/senor-limon/02.webp"
+        },
+        {
+          "archivo": "Local 3/Señor Limón - Local 3 - 021.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con estructura de bambú y plantas",
+          "ruta": "fotos-elegidas/senor-limon/03.webp"
+        },
+        {
+          "archivo": "Local 7 - Señor Limon San Isidro 370/Señor Limón - Local 7 - Señor Limon San Isidro 370 - 024.png",
+          "tipo": "plato",
+          "descripcion": "Ceviche con arroz negro y choclo",
+          "ruta": "fotos-elegidas/senor-limon/04.webp"
+        },
+        {
+          "archivo": "Local 4 - Señor Limón Avenida Guillermo Prescott 415/Señor Limón - Local 4 - Señor Limón Avenida Guillermo Prescott 415 - 035.png",
+          "tipo": "plato",
+          "descripcion": "Ceviche amarillo con camote y choclo",
+          "ruta": "fotos-elegidas/senor-limon/05.webp"
+        },
+        {
+          "archivo": "Local 7 - Señor Limon San Isidro 370/Señor Limón - Local 7 - Señor Limon San Isidro 370 - 005.png",
+          "tipo": "plato",
+          "descripcion": "Ceviche con arroz y mariscos en bandeja",
+          "ruta": "fotos-elegidas/senor-limon/06.webp"
+        },
+        {
+          "archivo": "Local 4 - Señor Limón Avenida Guillermo Prescott 415/Señor Limón - Local 4 - Señor Limón Avenida Guillermo Prescott 415 - 009.png",
+          "tipo": "plato",
+          "descripcion": "Ceviche con camote y choclo",
+          "ruta": "fotos-elegidas/senor-limon/07.webp"
+        },
+        {
+          "archivo": "Local 4 - Señor Limón Avenida Guillermo Prescott 415/Señor Limón - Local 4 - Señor Limón Avenida Guillermo Prescott 415 - 034.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche morado con champiñones",
+          "ruta": "fotos-elegidas/senor-limon/08.webp"
+        },
+        {
+          "archivo": "Local 4 - Señor Limón Avenida Guillermo Prescott 415/Señor Limón - Local 4 - Señor Limón Avenida Guillermo Prescott 415 - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Rollitos amarillos con pulpo",
+          "ruta": "fotos-elegidas/senor-limon/09.webp"
+        },
+        {
+          "archivo": "Local 2/Señor Limón - Local 2 - 013.jpg",
+          "tipo": "bebida",
+          "descripcion": "Bebidas y sushi sobre mantel azul",
+          "ruta": "fotos-elegidas/senor-limon/10.webp"
+        }
+      ]
+    },
+    "surba trujillo": {
+      "carpeta": "Surba Trujillo",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Surba Bubble Tea - El Molino/Surba Trujillo - Local 1 - Surba Bubble Tea - El Molino - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada del local con letrero Surba",
+          "ruta": "fotos-elegidas/surba-trujillo/01.webp"
+        },
+        {
+          "archivo": "Local 3 - Surba Bubble Tea - El Golf/Surba Trujillo - Local 3 - Surba Bubble Tea - El Golf - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con paredes de madera y logo",
+          "ruta": "fotos-elegidas/surba-trujillo/02.webp"
+        },
+        {
+          "archivo": "Local 2 - Surba Bubble Tea - Juan Pablo II/Surba Trujillo - Local 2 - Surba Bubble Tea - Juan Pablo II - 009.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra con TV y mesa con flores",
+          "ruta": "fotos-elegidas/surba-trujillo/03.webp"
+        },
+        {
+          "archivo": "Local 2 - Surba Bubble Tea - Juan Pablo II/Surba Trujillo - Local 2 - Surba Bubble Tea - Juan Pablo II - 014.jpg",
+          "tipo": "plato",
+          "descripcion": "Mochi de chocolate partido en plato blanco",
+          "ruta": "fotos-elegidas/surba-trujillo/04.webp"
+        },
+        {
+          "archivo": "Local 2 - Surba Bubble Tea - Juan Pablo II/Surba Trujillo - Local 2 - Surba Bubble Tea - Juan Pablo II - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Empanada rellena de manzana",
+          "ruta": "fotos-elegidas/surba-trujillo/05.webp"
+        },
+        {
+          "archivo": "Local 2 - Surba Bubble Tea - Juan Pablo II/Surba Trujillo - Local 2 - Surba Bubble Tea - Juan Pablo II - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Galleta con chocolate y caramelo",
+          "ruta": "fotos-elegidas/surba-trujillo/06.webp"
+        },
+        {
+          "archivo": "Local 2 - Surba Bubble Tea - Juan Pablo II/Surba Trujillo - Local 2 - Surba Bubble Tea - Juan Pablo II - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Galleta con Oreo y crema",
+          "ruta": "fotos-elegidas/surba-trujillo/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Surba Bubble Tea - El Molino/Surba Trujillo - Local 1 - Surba Bubble Tea - El Molino - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Mochi relleno de crema amarilla",
+          "ruta": "fotos-elegidas/surba-trujillo/08.webp"
+        },
+        {
+          "archivo": "Local 2 - Surba Bubble Tea - Juan Pablo II/Surba Trujillo - Local 2 - Surba Bubble Tea - Juan Pablo II - 008.jpg",
+          "tipo": "plato",
+          "descripcion": "Mochi rosado relleno de mermelada",
+          "ruta": "fotos-elegidas/surba-trujillo/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Surba Bubble Tea - El Molino/Surba Trujillo - Local 1 - Surba Bubble Tea - El Molino - 006.jpg",
+          "tipo": "bebida",
+          "descripcion": "Té con leche y perlas sobre madera",
+          "ruta": "fotos-elegidas/surba-trujillo/10.webp"
+        }
+      ]
+    },
+    "tanta": {
+      "carpeta": "Tanta",
+      "fotos": [
+        {
+          "archivo": "Local 6 - Tanta San Borja/Tanta - Local 6 - Tanta San Borja - 031.jpg",
+          "tipo": "exterior",
+          "descripcion": "Terraza con café en mesa de mármol",
+          "ruta": "fotos-elegidas/tanta/01.webp"
+        },
+        {
+          "archivo": "Local 9 - Tanta San Miguel/Tanta - Local 9 - Tanta San Miguel - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con techo de madera y lámparas",
+          "ruta": "fotos-elegidas/tanta/02.webp"
+        },
+        {
+          "archivo": "Local 6 - Tanta San Borja/Tanta - Local 6 - Tanta San Borja - 021.jpg",
+          "tipo": "interior",
+          "descripcion": "Vitrina navideña con panes",
+          "ruta": "fotos-elegidas/tanta/03.webp"
+        },
+        {
+          "archivo": "Local 9 - Tanta San Miguel/Tanta - Local 9 - Tanta San Miguel - 035.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo en salsa rosada con arroz y choclo",
+          "ruta": "fotos-elegidas/tanta/04.webp"
+        },
+        {
+          "archivo": "Local 11/Tanta - Local 11 - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Carne en salsa con papas y cebolla",
+          "ruta": "fotos-elegidas/tanta/05.webp"
+        },
+        {
+          "archivo": "Local 11/Tanta - Local 11 - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Tortilla con carne salteada",
+          "ruta": "fotos-elegidas/tanta/06.webp"
+        },
+        {
+          "archivo": "Local 7/Tanta - Local 7 - 017.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con varios platos peruanos",
+          "ruta": "fotos-elegidas/tanta/07.webp"
+        },
+        {
+          "archivo": "Local 6 - Tanta San Borja/Tanta - Local 6 - Tanta San Borja - 032.jpg",
+          "tipo": "plato",
+          "descripcion": "Bandeja de postres miniatura",
+          "ruta": "fotos-elegidas/tanta/08.webp"
+        },
+        {
+          "archivo": "Local 10 - Tanta El Polo/Tanta - Local 10 - Tanta El Polo - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Costillas glaseadas con choclo",
+          "ruta": "fotos-elegidas/tanta/09.webp"
+        },
+        {
+          "archivo": "Local 2 - Tanta de Miraflores/Tanta - Local 2 - Tanta de Miraflores - 035.jpg",
+          "tipo": "bebida",
+          "descripcion": "Copas rojas en barra",
+          "ruta": "fotos-elegidas/tanta/10.webp"
+        }
+      ]
+    },
+    "teresita el legado": {
+      "carpeta": "Teresita el Legado",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Teresita El Legado - Comas/Teresita el Legado - Local 1 - Teresita El Legado - Comas - 011.jpg",
+          "tipo": "exterior",
+          "descripcion": "Patio nocturno con luces y letrero",
+          "ruta": "fotos-elegidas/teresita-el-legado/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Teresita El Legado - Comas/Teresita el Legado - Local 1 - Teresita El Legado - Comas - 021.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas de madera y barra",
+          "ruta": "fotos-elegidas/teresita-el-legado/02.webp"
+        },
+        {
+          "archivo": "Local 2 - Teresita El Legado - Surquilllo/Teresita el Legado - Local 2 - Teresita El Legado - Surquilllo - 016.jpg",
+          "tipo": "interior",
+          "descripcion": "Estante decorativo junto a ventana",
+          "ruta": "fotos-elegidas/teresita-el-legado/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Teresita El Legado - Comas/Teresita el Legado - Local 1 - Teresita El Legado - Comas - 018.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife cortado con papas y hierbas",
+          "ruta": "fotos-elegidas/teresita-el-legado/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Teresita El Legado - Comas/Teresita el Legado - Local 1 - Teresita El Legado - Comas - 006.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife en plancha negra",
+          "ruta": "fotos-elegidas/teresita-el-legado/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Teresita El Legado - Comas/Teresita el Legado - Local 1 - Teresita El Legado - Comas - 022.jpg",
+          "tipo": "plato",
+          "descripcion": "Tomahawk a la parrilla con papas",
+          "ruta": "fotos-elegidas/teresita-el-legado/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Teresita El Legado - Comas/Teresita el Legado - Local 1 - Teresita El Legado - Comas - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Parrilla mixta con papas y chorizo",
+          "ruta": "fotos-elegidas/teresita-el-legado/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Teresita El Legado - Comas/Teresita el Legado - Local 1 - Teresita El Legado - Comas - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife con ajo, papa y choclo",
+          "ruta": "fotos-elegidas/teresita-el-legado/08.webp"
+        },
+        {
+          "archivo": "Local 1 - Teresita El Legado - Comas/Teresita el Legado - Local 1 - Teresita El Legado - Comas - 015.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo y papas en plancha de hierro",
+          "ruta": "fotos-elegidas/teresita-el-legado/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Teresita El Legado - Comas/Teresita el Legado - Local 1 - Teresita El Legado - Comas - 028.jpg",
+          "tipo": "bebida",
+          "descripcion": "Cócteles con naranja en vasos",
+          "ruta": "fotos-elegidas/teresita-el-legado/10.webp"
+        }
+      ]
+    },
+    "the market": {
+      "carpeta": "The Market",
+      "fotos": [
+        {
+          "archivo": "Local 1 - The Market- InterContinental Lima Miraflores/The Market - Local 1 - The Market- InterContinental Lima Miraflores - 004.jpg",
+          "tipo": "interior",
+          "descripcion": "Mesa de mármol con silla de madera",
+          "ruta": "fotos-elegidas/the-market/01.webp"
+        },
+        {
+          "archivo": "Local 1 - The Market- InterContinental Lima Miraflores/The Market - Local 1 - The Market- InterContinental Lima Miraflores - 007.jpg",
+          "tipo": "interior",
+          "descripcion": "Comedor con ventanal y vista al mar",
+          "ruta": "fotos-elegidas/the-market/02.webp"
+        },
+        {
+          "archivo": "Local 1 - The Market- InterContinental Lima Miraflores/The Market - Local 1 - The Market- InterContinental Lima Miraflores - 006.jpg",
+          "tipo": "interior",
+          "descripcion": "Estación de buffet con lámparas de calor",
+          "ruta": "fotos-elegidas/the-market/03.webp"
+        },
+        {
+          "archivo": "Local 1 - The Market- InterContinental Lima Miraflores/The Market - Local 1 - The Market- InterContinental Lima Miraflores - 008.jpg",
+          "tipo": "interior",
+          "descripcion": "Barra de madera con pizarra",
+          "ruta": "fotos-elegidas/the-market/04.webp"
+        },
+        {
+          "archivo": "Local 1 - The Market- InterContinental Lima Miraflores/The Market - Local 1 - The Market- InterContinental Lima Miraflores - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con banquetas y mesas de madera",
+          "ruta": "fotos-elegidas/the-market/05.webp"
+        },
+        {
+          "archivo": "Local 1 - The Market- InterContinental Lima Miraflores/The Market - Local 1 - The Market- InterContinental Lima Miraflores - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Sopa de fideos en olla de piedra",
+          "ruta": "fotos-elegidas/the-market/06.webp"
+        },
+        {
+          "archivo": "Local 1 - The Market- InterContinental Lima Miraflores/The Market - Local 1 - The Market- InterContinental Lima Miraflores - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Bowl de palta, pepino y brotes",
+          "ruta": "fotos-elegidas/the-market/07.webp"
+        },
+        {
+          "archivo": "Local 1 - The Market- InterContinental Lima Miraflores/The Market - Local 1 - The Market- InterContinental Lima Miraflores - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche con jugo de naranja",
+          "ruta": "fotos-elegidas/the-market/08.webp"
+        }
+      ]
+    },
+    "tinta de mar arequipa": {
+      "carpeta": "Tinta de Mar Arequipa",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 031.jpg",
+          "tipo": "exterior",
+          "descripcion": "Escalera y terraza con sombrillas",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 022.jpg",
+          "tipo": "plato",
+          "descripcion": "Plato con frituras, ceviche y papa rellena",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 033.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche cremoso con cebolla en plato",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 015.jpg",
+          "tipo": "plato",
+          "descripcion": "Rollitos con zanahoria junto a cerveza",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 018.jpg",
+          "tipo": "plato",
+          "descripcion": "Conchas gratinadas sobre parrilla",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 012.jpg",
+          "tipo": "plato",
+          "descripcion": "Pescado frito con cebolla y camote",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 019.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz con mariscos y ceviche",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 024.jpg",
+          "tipo": "plato",
+          "descripcion": "Bandeja dividida con arroz y ceviche",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/08.webp"
+        },
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Empanaditas con salsa amarilla y lima",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Tinta/Tinta de Mar Arequipa - Local 1 - Tinta - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Pescado en salsa rosada con choclo",
+          "ruta": "fotos-elegidas/tinta-de-mar-arequipa/10.webp"
+        }
+      ]
+    },
+    "tony roma's": {
+      "carpeta": "Tony Roma's",
+      "fotos": [
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 011.jpg",
+          "tipo": "exterior",
+          "descripcion": "Entrada con letrero Tony Roma's y árboles",
+          "ruta": "fotos-elegidas/tony-roma-s/01.webp"
+        },
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 031.jpg",
+          "tipo": "exterior",
+          "descripcion": "Pizarra de menú frente a la entrada",
+          "ruta": "fotos-elegidas/tony-roma-s/02.webp"
+        },
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Tabla con alitas, bastones y dips",
+          "ruta": "fotos-elegidas/tony-roma-s/03.webp"
+        },
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 023.jpg",
+          "tipo": "plato",
+          "descripcion": "Costillas BBQ con papas y coleslaw",
+          "ruta": "fotos-elegidas/tony-roma-s/04.webp"
+        },
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 017.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife con puré y vainitas en pizarra",
+          "ruta": "fotos-elegidas/tony-roma-s/05.webp"
+        },
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa de cerdo BBQ con queso",
+          "ruta": "fotos-elegidas/tony-roma-s/06.webp"
+        },
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 006.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife con papas fritas y lima",
+          "ruta": "fotos-elegidas/tony-roma-s/07.webp"
+        },
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 013.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife con papa al horno y salsas",
+          "ruta": "fotos-elegidas/tony-roma-s/08.webp"
+        },
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 019.jpg",
+          "tipo": "plato",
+          "descripcion": "Hamburguesa con papas en plato",
+          "ruta": "fotos-elegidas/tony-roma-s/09.webp"
+        },
+        {
+          "archivo": "Local 1/Tony Roma's - Local 1 - 035.jpg",
+          "tipo": "plato",
+          "descripcion": "Bife con arroz y papas",
+          "ruta": "fotos-elegidas/tony-roma-s/10.webp"
+        }
+      ]
+    },
+    "trattoria mambrino": {
+      "carpeta": "Trattoria Mambrino",
+      "fotos": [
+        {
+          "archivo": "Local 2/Trattoria Mambrino - Local 2 - 007.jpg",
+          "tipo": "exterior",
+          "descripcion": "Patio con muro verde y plantas",
+          "ruta": "fotos-elegidas/trattoria-mambrino/01.webp"
+        },
+        {
+          "archivo": "Local 2/Trattoria Mambrino - Local 2 - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con sillones rojos y ventanal",
+          "ruta": "fotos-elegidas/trattoria-mambrino/02.webp"
+        },
+        {
+          "archivo": "Local 2/Trattoria Mambrino - Local 2 - 004.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con lámpara y estanterías",
+          "ruta": "fotos-elegidas/trattoria-mambrino/03.webp"
+        },
+        {
+          "archivo": "Local 1/Trattoria Mambrino - Local 1 - 023.jpg",
+          "tipo": "plato",
+          "descripcion": "Espagueti con mariscos y salsa de tomate",
+          "ruta": "fotos-elegidas/trattoria-mambrino/04.webp"
+        },
+        {
+          "archivo": "Local 1/Trattoria Mambrino - Local 1 - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Linguine con camarones, limón y migas",
+          "ruta": "fotos-elegidas/trattoria-mambrino/05.webp"
+        },
+        {
+          "archivo": "Local 2/Trattoria Mambrino - Local 2 - 025.jpg",
+          "tipo": "plato",
+          "descripcion": "Carne con tagliatelle verdes y parmesano",
+          "ruta": "fotos-elegidas/trattoria-mambrino/06.webp"
+        },
+        {
+          "archivo": "Local 1/Trattoria Mambrino - Local 1 - 014.jpg",
+          "tipo": "plato",
+          "descripcion": "Fettuccine con camarones y hongos",
+          "ruta": "fotos-elegidas/trattoria-mambrino/07.webp"
+        },
+        {
+          "archivo": "Local 1/Trattoria Mambrino - Local 1 - 029.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre de chocolate con crumble",
+          "ruta": "fotos-elegidas/trattoria-mambrino/08.webp"
+        },
+        {
+          "archivo": "Local 1/Trattoria Mambrino - Local 1 - 033.jpg",
+          "tipo": "plato",
+          "descripcion": "Pasta con camarones y lima en plato",
+          "ruta": "fotos-elegidas/trattoria-mambrino/09.webp"
+        },
+        {
+          "archivo": "Local 1/Trattoria Mambrino - Local 1 - 035.jpg",
+          "tipo": "bebida",
+          "descripcion": "Cóctel espumoso con gotas naranja",
+          "ruta": "fotos-elegidas/trattoria-mambrino/10.webp"
+        }
+      ]
+    },
+    "tunupa cusco 3 al 4": {
+      "carpeta": "Tunupa Cusco 3 al 4",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Restaurante Tunupa/Tunupa Cusco 3 al 4 - Local 1 - Restaurante Tunupa - 005.jpg",
+          "tipo": "exterior",
+          "descripcion": "Cerros y jardines verdes del local",
+          "ruta": "fotos-elegidas/tunupa-cusco-3-al-4/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Restaurante Tunupa/Tunupa Cusco 3 al 4 - Local 1 - Restaurante Tunupa - 004.jpg",
+          "tipo": "exterior",
+          "descripcion": "Arco de entrada con letrero Tunupa",
+          "ruta": "fotos-elegidas/tunupa-cusco-3-al-4/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Restaurante Tunupa/Tunupa Cusco 3 al 4 - Local 1 - Restaurante Tunupa - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Comedor largo con vigas de madera",
+          "ruta": "fotos-elegidas/tunupa-cusco-3-al-4/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Restaurante Tunupa/Tunupa Cusco 3 al 4 - Local 1 - Restaurante Tunupa - 010.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mural y mesas de madera",
+          "ruta": "fotos-elegidas/tunupa-cusco-3-al-4/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Restaurante Tunupa/Tunupa Cusco 3 al 4 - Local 1 - Restaurante Tunupa - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con mesas altas y taburetes rojos",
+          "ruta": "fotos-elegidas/tunupa-cusco-3-al-4/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Restaurante Tunupa/Tunupa Cusco 3 al 4 - Local 1 - Restaurante Tunupa - 006.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre helado con chocolate sobre plato blanco",
+          "ruta": "fotos-elegidas/tunupa-cusco-3-al-4/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Restaurante Tunupa/Tunupa Cusco 3 al 4 - Local 1 - Restaurante Tunupa - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Caldo claro con fideos y zanahoria",
+          "ruta": "fotos-elegidas/tunupa-cusco-3-al-4/07.webp"
+        }
+      ]
+    },
+    "udon asian food": {
+      "carpeta": "Udon Asian Food",
+      "fotos": [
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón moderno con pantalla azul y mesas",
+          "ruta": "fotos-elegidas/udon-asian-food/01.webp"
+        },
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Udon en caldo con tofu y hongos",
+          "ruta": "fotos-elegidas/udon-asian-food/02.webp"
+        },
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 004.jpg",
+          "tipo": "plato",
+          "descripcion": "Ramen blanco con huevo y chashu",
+          "ruta": "fotos-elegidas/udon-asian-food/03.webp"
+        },
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Sushi con cebolla crocante y salsa",
+          "ruta": "fotos-elegidas/udon-asian-food/04.webp"
+        },
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 006.jpg",
+          "tipo": "plato",
+          "descripcion": "Yakiudon salteado con pollo y vegetales",
+          "ruta": "fotos-elegidas/udon-asian-food/05.webp"
+        },
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 014.jpg",
+          "tipo": "plato",
+          "descripcion": "Udon en caldo con huevo y hongos",
+          "ruta": "fotos-elegidas/udon-asian-food/06.webp"
+        },
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 012.jpg",
+          "tipo": "plato",
+          "descripcion": "Dumplings dorados sobre hoja de bambú",
+          "ruta": "fotos-elegidas/udon-asian-food/07.webp"
+        },
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Udon en caldo oscuro con tofu frito",
+          "ruta": "fotos-elegidas/udon-asian-food/08.webp"
+        },
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 008.jpg",
+          "tipo": "plato",
+          "descripcion": "Fideos salteados con huevo y lima",
+          "ruta": "fotos-elegidas/udon-asian-food/09.webp"
+        },
+        {
+          "archivo": "Local 1 - UDON Jockey Plaza/Udon Asian Food - Local 1 - UDON Jockey Plaza - 009.jpg",
+          "tipo": "bebida",
+          "descripcion": "Bebida amarilla con borde de sal y pajita",
+          "ruta": "fotos-elegidas/udon-asian-food/10.webp"
+        }
+      ]
+    },
+    "up burger": {
+      "carpeta": "Up Burger",
+      "fotos": [
+        {
+          "archivo": "Local 1/Up Burger - Local 1 - 014.jpg",
+          "tipo": "interior",
+          "descripcion": "Caja con letrero ORDENA y menús",
+          "ruta": "fotos-elegidas/up-burger/01.webp"
+        },
+        {
+          "archivo": "Local 1/Up Burger - Local 1 - 002.jpg",
+          "tipo": "plato",
+          "descripcion": "Smash burger con papas crinkle",
+          "ruta": "fotos-elegidas/up-burger/02.webp"
+        },
+        {
+          "archivo": "Local 2 - Up Burger Jockey Plaza/Up Burger - Local 2 - Up Burger Jockey Plaza - 002.jpg",
+          "tipo": "plato",
+          "descripcion": "Burger cheddar con pepinillos sobre fondo blanco",
+          "ruta": "fotos-elegidas/up-burger/03.webp"
+        },
+        {
+          "archivo": "Local 1/Up Burger - Local 1 - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Papas crinkle en caja sobre bandeja",
+          "ruta": "fotos-elegidas/up-burger/04.webp"
+        },
+        {
+          "archivo": "Local 1/Up Burger - Local 1 - 012.jpg",
+          "tipo": "plato",
+          "descripcion": "Burger doble con huevo frito y cheddar",
+          "ruta": "fotos-elegidas/up-burger/05.webp"
+        },
+        {
+          "archivo": "Local 1/Up Burger - Local 1 - 019.jpg",
+          "tipo": "plato",
+          "descripcion": "Burger bacon BBQ con papas y Coca-Cola",
+          "ruta": "fotos-elegidas/up-burger/06.webp"
+        },
+        {
+          "archivo": "Local 2 - Up Burger Jockey Plaza/Up Burger - Local 2 - Up Burger Jockey Plaza - 001.jpg",
+          "tipo": "plato",
+          "descripcion": "Burger con cebolla crocante y papas",
+          "ruta": "fotos-elegidas/up-burger/07.webp"
+        },
+        {
+          "archivo": "Local 2 - Up Burger Jockey Plaza/Up Burger - Local 2 - Up Burger Jockey Plaza - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Burger de pollo crispy con pepinillos",
+          "ruta": "fotos-elegidas/up-burger/08.webp"
+        },
+        {
+          "archivo": "Local 1/Up Burger - Local 1 - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Burger cheddar con pepinillos y papas",
+          "ruta": "fotos-elegidas/up-burger/09.webp"
+        },
+        {
+          "archivo": "Local 1/Up Burger - Local 1 - 008.jpg",
+          "tipo": "bebida",
+          "descripcion": "Batido de chocolate con topping en vaso",
+          "ruta": "fotos-elegidas/up-burger/10.webp"
+        }
+      ]
+    },
+    "valentini cafe pizza": {
+      "carpeta": "Valentini Café Pizza",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Valentini Café - Miraflores/Valentini Café Pizza - Local 1 - Valentini Café - Miraflores - 021.jpg",
+          "tipo": "exterior",
+          "descripcion": "Entrada con puerta y letrero Valentini",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/01.webp"
+        },
+        {
+          "archivo": "Local 2 - Valentini Café - Surco/Valentini Café Pizza - Local 2 - Valentini Café - Surco - 009.png",
+          "tipo": "interior",
+          "descripcion": "Barra con vitrinas de pastelería",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Valentini Café - Miraflores/Valentini Café Pizza - Local 1 - Valentini Café - Miraflores - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Terraza con toldo rojo y mesas",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/03.webp"
+        },
+        {
+          "archivo": "Local 2 - Valentini Café - Surco/Valentini Café Pizza - Local 2 - Valentini Café - Surco - 005.jpg",
+          "tipo": "plato",
+          "descripcion": "Sándwich de serrano y rúcula en plato azul",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Valentini Café - Miraflores/Valentini Café Pizza - Local 1 - Valentini Café - Miraflores - 010.jpg",
+          "tipo": "plato",
+          "descripcion": "Espagueti con albahaca y copa de vino",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Valentini Café - Miraflores/Valentini Café Pizza - Local 1 - Valentini Café - Miraflores - 029.png",
+          "tipo": "plato",
+          "descripcion": "Croissants sobre plato azul",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/06.webp"
+        },
+        {
+          "archivo": "Local 2 - Valentini Café - Surco/Valentini Café Pizza - Local 2 - Valentini Café - Surco - 013.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con jamón serrano y rúcula",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/07.webp"
+        },
+        {
+          "archivo": "Local 2 - Valentini Café - Surco/Valentini Café Pizza - Local 2 - Valentini Café - Surco - 025.jpg",
+          "tipo": "plato",
+          "descripcion": "Pan relleno de queso cortado en tabla",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/08.webp"
+        },
+        {
+          "archivo": "Local 2 - Valentini Café - Surco/Valentini Café Pizza - Local 2 - Valentini Café - Surco - 029.jpg",
+          "tipo": "plato",
+          "descripcion": "Huevos revueltos, tocino y pan tostado",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Valentini Café - Miraflores/Valentini Café Pizza - Local 1 - Valentini Café - Miraflores - 020.jpg",
+          "tipo": "bebida",
+          "descripcion": "Chocolate caliente con malvaviscos navideño",
+          "ruta": "fotos-elegidas/valentini-cafe-pizza/10.webp"
+        }
+      ]
+    },
+    "villa chicken": {
+      "carpeta": "Villa Chicken",
+      "fotos": [
+        {
+          "archivo": "Local 18 - Villa Chicken Casa Unión/Villa Chicken - Local 18 - Villa Chicken Casa Unión - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Reja ornamental con patio interior",
+          "ruta": "fotos-elegidas/villa-chicken/01.webp"
+        },
+        {
+          "archivo": "Local 5/Villa Chicken - Local 5 - 011.jpg",
+          "tipo": "interior",
+          "descripcion": "Atrio con balcones, plantas y faroles",
+          "ruta": "fotos-elegidas/villa-chicken/02.webp"
+        },
+        {
+          "archivo": "Local 5/Villa Chicken - Local 5 - 033.jpg",
+          "tipo": "interior",
+          "descripcion": "Fuente con reja y plantas en patio",
+          "ruta": "fotos-elegidas/villa-chicken/03.webp"
+        },
+        {
+          "archivo": "Local 11/Villa Chicken - Local 11 - 006.jpg",
+          "tipo": "plato",
+          "descripcion": "Costillas BBQ con papas y vegetales",
+          "ruta": "fotos-elegidas/villa-chicken/04.webp"
+        },
+        {
+          "archivo": "Local 6/Villa Chicken - Local 6 - 028.jpg",
+          "tipo": "plato",
+          "descripcion": "Parrilla mixta sobre tabla con servilleta",
+          "ruta": "fotos-elegidas/villa-chicken/05.webp"
+        },
+        {
+          "archivo": "Local 19/Villa Chicken - Local 19 - 002.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo a la leña con papas en tabla",
+          "ruta": "fotos-elegidas/villa-chicken/06.webp"
+        },
+        {
+          "archivo": "Local 15/Villa Chicken - Local 15 - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con pollo, papas y bebidas",
+          "ruta": "fotos-elegidas/villa-chicken/07.webp"
+        },
+        {
+          "archivo": "Local 15/Villa Chicken - Local 15 - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo a la parrilla en brochetas y bebidas",
+          "ruta": "fotos-elegidas/villa-chicken/08.webp"
+        },
+        {
+          "archivo": "Local 9/Villa Chicken - Local 9 - 002.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo con papas, ensalada y limonada",
+          "ruta": "fotos-elegidas/villa-chicken/09.webp"
+        },
+        {
+          "archivo": "Local 8/Villa Chicken - Local 8 - 003.jpg",
+          "tipo": "plato",
+          "descripcion": "Papas fritas en canasta con carne al fondo",
+          "ruta": "fotos-elegidas/villa-chicken/10.webp"
+        }
+      ]
+    },
+    "yaku wasi restaurante cusco": {
+      "carpeta": "Yaku Wasi Restaurante Cusco",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 017.jpg",
+          "tipo": "interior",
+          "descripcion": "Patio colonial con techo de vidrio y mesas",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 021.jpg",
+          "tipo": "interior",
+          "descripcion": "Patio con sofás grises y mesas bajas",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 019.jpg",
+          "tipo": "interior",
+          "descripcion": "Botella de vino y copas en mesa",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Pizza con jamón, aceitunas y salchicha",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 018.jpg",
+          "tipo": "plato",
+          "descripcion": "Plato con puré y guarnición amarilla",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 025.jpg",
+          "tipo": "plato",
+          "descripcion": "Papas al horno con mantequilla y pan",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 029.jpg",
+          "tipo": "plato",
+          "descripcion": "Pescado con ensalada, camote y garbanzos",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Pan y croqueta sobre cerámica con hojas",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/08.webp"
+        },
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 022.png",
+          "tipo": "plato",
+          "descripcion": "Plato con crema blanca y mariscos",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/09.webp"
+        },
+        {
+          "archivo": "Local 1 - Yaku Wasi Restaurante Bar/Yaku Wasi Restaurante Cusco - Local 1 - Yaku Wasi Restaurante Bar - 014.jpg",
+          "tipo": "plato",
+          "descripcion": "Carne con tomates sobre salsa naranja",
+          "ruta": "fotos-elegidas/yaku-wasi-restaurante-cusco/10.webp"
+        }
+      ]
+    },
+    "yamakawa": {
+      "carpeta": "Yamakawa",
+      "fotos": [
+        {
+          "archivo": "Local 1 - Yamakawa Cevicheria Nikkei - Miraflores/Yamakawa - Local 1 - Yamakawa Cevicheria Nikkei - Miraflores - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Terraza con sombrilla y letrero Yamakawa",
+          "ruta": "fotos-elegidas/yamakawa/01.webp"
+        },
+        {
+          "archivo": "Local 1 - Yamakawa Cevicheria Nikkei - Miraflores/Yamakawa - Local 1 - Yamakawa Cevicheria Nikkei - Miraflores - 015.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche con chicharrón y choclo",
+          "ruta": "fotos-elegidas/yamakawa/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Yamakawa Cevicheria Nikkei - Miraflores/Yamakawa - Local 1 - Yamakawa Cevicheria Nikkei - Miraflores - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Chupe de pescado con concha y pescado",
+          "ruta": "fotos-elegidas/yamakawa/03.webp"
+        },
+        {
+          "archivo": "Local 1 - Yamakawa Cevicheria Nikkei - Miraflores/Yamakawa - Local 1 - Yamakawa Cevicheria Nikkei - Miraflores - 030.jpg",
+          "tipo": "plato",
+          "descripcion": "Tallarines salteados con mariscos",
+          "ruta": "fotos-elegidas/yamakawa/04.webp"
+        },
+        {
+          "archivo": "Local 1 - Yamakawa Cevicheria Nikkei - Miraflores/Yamakawa - Local 1 - Yamakawa Cevicheria Nikkei - Miraflores - 018.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz con mariscos y verduras",
+          "ruta": "fotos-elegidas/yamakawa/05.webp"
+        },
+        {
+          "archivo": "Local 2 - Yamakawa Cevicheria Nikkei/Yamakawa - Local 2 - Yamakawa Cevicheria Nikkei - 019.jpg",
+          "tipo": "plato",
+          "descripcion": "Lomo saltado con arroz en plato azul",
+          "ruta": "fotos-elegidas/yamakawa/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Yamakawa Cevicheria Nikkei - Miraflores/Yamakawa - Local 1 - Yamakawa Cevicheria Nikkei - Miraflores - 025.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche con camote, choclo y cancha",
+          "ruta": "fotos-elegidas/yamakawa/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Yamakawa Cevicheria Nikkei - Miraflores/Yamakawa - Local 1 - Yamakawa Cevicheria Nikkei - Miraflores - 029.jpg",
+          "tipo": "plato",
+          "descripcion": "Lomo con tacu tacu y papas fritas",
+          "ruta": "fotos-elegidas/yamakawa/08.webp"
+        },
+        {
+          "archivo": "Local 1 - Yamakawa Cevicheria Nikkei - Miraflores/Yamakawa - Local 1 - Yamakawa Cevicheria Nikkei - Miraflores - 007.jpg",
+          "tipo": "plato",
+          "descripcion": "Sudado de mariscos con conchas y papa amarilla",
+          "ruta": "fotos-elegidas/yamakawa/09.webp"
+        },
+        {
+          "archivo": "Local 2 - Yamakawa Cevicheria Nikkei/Yamakawa - Local 2 - Yamakawa Cevicheria Nikkei - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Ceviche con chifles y salsa cremosa",
+          "ruta": "fotos-elegidas/yamakawa/10.webp"
+        }
+      ]
+    },
+    "yunta": {
+      "carpeta": "Yunta",
+      "fotos": [
+        {
+          "archivo": "Local 4 - Yunta Bar Perú/Yunta - Local 4 - Yunta Bar Perú - 009.jpg",
+          "tipo": "exterior",
+          "descripcion": "Puerta roja con letrero Yunta Bar Lounge",
+          "ruta": "fotos-elegidas/yunta/01.webp"
+        },
+        {
+          "archivo": "Local 2/Yunta - Local 2 - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con pizarra escrita y mostrador",
+          "ruta": "fotos-elegidas/yunta/02.webp"
+        },
+        {
+          "archivo": "Local 1 - Yunta Restaurante/Yunta - Local 1 - Yunta Restaurante - 001.jpg",
+          "tipo": "interior",
+          "descripcion": "Patio con árbol y barra de bar al fondo",
+          "ruta": "fotos-elegidas/yunta/03.webp"
+        },
+        {
+          "archivo": "Local 2/Yunta - Local 2 - 017.jpg",
+          "tipo": "plato",
+          "descripcion": "Fettuccine con camarones y arvejas",
+          "ruta": "fotos-elegidas/yunta/04.webp"
+        },
+        {
+          "archivo": "Local 2/Yunta - Local 2 - 027.jpg",
+          "tipo": "plato",
+          "descripcion": "Causa rellena de pollo con palta",
+          "ruta": "fotos-elegidas/yunta/05.webp"
+        },
+        {
+          "archivo": "Local 1 - Yunta Restaurante/Yunta - Local 1 - Yunta Restaurante - 016.jpg",
+          "tipo": "plato",
+          "descripcion": "Parrilla mixta de carnes en sartén",
+          "ruta": "fotos-elegidas/yunta/06.webp"
+        },
+        {
+          "archivo": "Local 1 - Yunta Restaurante/Yunta - Local 1 - Yunta Restaurante - 013.jpg",
+          "tipo": "plato",
+          "descripcion": "Paella de conchas y mariscos en sartén",
+          "ruta": "fotos-elegidas/yunta/07.webp"
+        },
+        {
+          "archivo": "Local 1 - Yunta Restaurante/Yunta - Local 1 - Yunta Restaurante - 024.jpg",
+          "tipo": "plato",
+          "descripcion": "Postre de chocolate con forma de toro",
+          "ruta": "fotos-elegidas/yunta/08.webp"
+        },
+        {
+          "archivo": "Local 2/Yunta - Local 2 - 013.jpg",
+          "tipo": "plato",
+          "descripcion": "Bistec a lo pobre con huevo y plátano",
+          "ruta": "fotos-elegidas/yunta/09.webp"
+        },
+        {
+          "archivo": "Local 4 - Yunta Bar Perú/Yunta - Local 4 - Yunta Bar Perú - 010.jpg",
+          "tipo": "bebida",
+          "descripcion": "Whisky Red Label con cerveza y vaso",
+          "ruta": "fotos-elegidas/yunta/10.webp"
+        }
+      ]
+    },
+    "yuuki": {
+      "carpeta": "Yuuki",
+      "fotos": [
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 001.jpg",
+          "tipo": "exterior",
+          "descripcion": "Fachada de edificio iluminada al atardecer",
+          "ruta": "fotos-elegidas/yuuki/01.webp"
+        },
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 014.jpg",
+          "tipo": "interior",
+          "descripcion": "Salón con letreros de neón y mesas",
+          "ruta": "fotos-elegidas/yuuki/02.webp"
+        },
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 015.jpg",
+          "tipo": "interior",
+          "descripcion": "Pared con letreros de neón coloridos",
+          "ruta": "fotos-elegidas/yuuki/03.webp"
+        },
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 034.jpg",
+          "tipo": "plato",
+          "descripcion": "Mesa con ramen, sushi, bebidas y arroz",
+          "ruta": "fotos-elegidas/yuuki/04.webp"
+        },
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 029.jpg",
+          "tipo": "plato",
+          "descripcion": "Ramen con espinaca, chashu y huevo",
+          "ruta": "fotos-elegidas/yuuki/05.webp"
+        },
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 028.jpg",
+          "tipo": "plato",
+          "descripcion": "Mariscos salteados en plancha con hierbas",
+          "ruta": "fotos-elegidas/yuuki/06.webp"
+        },
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 009.jpg",
+          "tipo": "plato",
+          "descripcion": "Sushi uramaki con entradas y sopa",
+          "ruta": "fotos-elegidas/yuuki/07.webp"
+        },
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 027.jpg",
+          "tipo": "plato",
+          "descripcion": "Bento con fideos, tempura, sushi y arroz",
+          "ruta": "fotos-elegidas/yuuki/08.webp"
+        },
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 017.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo frito con salsa, fideos y ensalada",
+          "ruta": "fotos-elegidas/yuuki/09.webp"
+        },
+        {
+          "archivo": "Local 1 - YUUKI ASIAN STREET FOOD/Yuuki - Local 1 - YUUKI ASIAN STREET FOOD - 020.jpg",
+          "tipo": "plato",
+          "descripcion": "Okonomiyaki con salsa y mayonesa",
+          "ruta": "fotos-elegidas/yuuki/10.webp"
         }
       ]
     }
