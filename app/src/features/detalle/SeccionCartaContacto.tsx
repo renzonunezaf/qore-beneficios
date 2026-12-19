@@ -55,7 +55,7 @@ const T = TEXTOS_DETALLE.contacto;
 const fechaDe = (iso: string) => formatearFecha(iso.slice(0, 10));
 
 /** Texto libre (notas) con sus URLs, teléfonos y correos convertidos en enlaces. */
-function TextoConEnlaces({ texto }: { texto: string }) {
+export function TextoConEnlaces({ texto }: { texto: string }) {
   return (
     <>
       {segmentarContacto(texto).map((s, i) => {
@@ -335,15 +335,6 @@ export function SeccionCartaContacto({ beneficio: b, orden }: { beneficio: Benef
                 ))}
               </ListaPlegable>
             </div>
-          )}
-
-          {c.notas && (
-            <details className={estilos.notas}>
-              <summary>{T.notas}</summary>
-              <p>
-                <TextoConEnlaces texto={c.notas} />
-              </p>
-            </details>
           )}
         </>
       )}

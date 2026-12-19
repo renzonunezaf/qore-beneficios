@@ -1,0 +1,937 @@
+{
+  "$comentario": "Locales de cada restaurante en Google Maps: solo place_id (Google permite guardarlos sin límite; el resto de su contenido no).",
+  "generadoEn": "2026-12-19T00:35:38.707Z",
+  "restaurantes": {
+    "352 gastrobar by innside": {
+      "placeIds": [
+        "ChIJWe5s2RLJBZERchghEaeFfaA"
+      ]
+    },
+    "500 grados": {
+      "placeIds": [
+        "ChIJX0TFS0fIBZERf-HStP0tP0o"
+      ]
+    },
+    "ache": {
+      "placeIds": [
+        "ChIJ7dd0wx3IBZERPVdfM4ykG90"
+      ]
+    },
+    "alma by casa andina": {
+      "placeIds": []
+    },
+    "almacen de pizzas": {
+      "placeIds": [
+        "ChIJU_ZqggfIBZER0WqyHtPsO60",
+        "ChIJrSZvYQDJBZERf8uNS0h4EiI"
+      ]
+    },
+    "amarena": {
+      "placeIds": [
+        "ChIJRfl5F6jJBZERiRHx6uFNyC4"
+      ]
+    },
+    "amaura": {
+      "placeIds": [
+        "ChIJgxS4DwDJBZER2rjhkFe8DbM"
+      ]
+    },
+    "amore": {
+      "placeIds": [
+        "ChIJ--_OiFjJBZERSNYoQ4RwviY"
+      ]
+    },
+    "applebee's": {
+      "placeIds": [
+        "ChIJW0sLegDHBZERTWZKwhnnDkA"
+      ]
+    },
+    "blast smash burgers": {
+      "placeIds": [
+        "ChIJdyV0qhS3BZERvCcyo-LbJag",
+        "ChIJqRRO8qjJBZER1aJf1jLRH-A"
+      ]
+    },
+    "bon beef": {
+      "placeIds": [
+        "ChIJ6xfjOKvHBZERmo9myMUs-IQ"
+      ]
+    },
+    "bouchon": {
+      "placeIds": [
+        "ChIJp2ATtLLJBZER5hyMnhfG87w"
+      ]
+    },
+    "burger king": {
+      "placeIds": [
+        "ChIJxSsb3f_HBZER7k03KYxyIGA",
+        "ChIJgzXbue3HBZERvCyqTJH3MQg",
+        "ChIJA0uqwMbIBZERiGcF5CCiprM",
+        "ChIJvSUh6RnIBZER4dRLzTC0l7U",
+        "ChIJ97xeruG3BZERc2kUNpi4onU",
+        "ChIJFSfEmmXIBZERD5FSW_N8Wxw",
+        "ChIJlwFGRD_IBZERZ1MqIBQyMOI",
+        "ChIJ90Nc9-bHBZERMsWLHGzQpYA",
+        "ChIJs-7gzkG5BZER9x_GzH7pYIU",
+        "ChIJVVTAFLLHBZERw_ljs3M9Xg0",
+        "ChIJB0tmTYC3BZERsTuoRrk0Vrs",
+        "ChIJLXvZzpbHBZERGRkPMZU85cY",
+        "ChIJW2Z4bkG4BZERBEFgnnK6dLU",
+        "ChIJQWuFk-bHBZERQmY5dDIivxE",
+        "ChIJY6o5rdbHBZER-FrJtY7BwHs",
+        "ChIJi0UH9kvIBZERMyYpiMTro_U",
+        "ChIJHcaFOFTIBZERdOlDQiLtDAs",
+        "ChIJG9aEyGbGBZERzgtEkvk-S_o",
+        "ChIJu5tZB-fIBZEREEa5BU3XI6A",
+        "ChIJjw2D1CzJBZERIlQ_-DbgsVU"
+      ]
+    },
+    "cafe de lima": {
+      "placeIds": [
+        "ChIJ76pt_zvIBZERT0PzM2uMUYQ",
+        "ChIJR9LK2CTJBZEROhZu9nCEcgc",
+        "ChIJeZ8uOAC3BZERisiS_bRMTB8",
+        "ChIJkedOfTfJBZERDRyZ4EWpyuQ",
+        "ChIJcZWcXLrJBZER7qdG5Yj1d2M",
+        "ChIJK8gyy7fIBZER-j8i_AXVVSM",
+        "ChIJTyr6TcjIBZERyyDTWqnEoaY"
+      ]
+    },
+    "caplina": {
+      "placeIds": [
+        "ChIJ8dkDInrIBZERje_7Pni7CP8"
+      ]
+    },
+    "casa lola": {
+      "placeIds": [
+        "ChIJgR6OIHi3BZERoABdxX32NPY"
+      ]
+    },
+    "cataleya rooftop bar": {
+      "placeIds": [
+        "ChIJVf_KCQDJBZERozQGOzleKdI"
+      ]
+    },
+    "che cha tea bar": {
+      "placeIds": [
+        "ChIJKWP-fzLJBZERYzIpncH0Ae0"
+      ]
+    },
+    "chifa barrio dragon": {
+      "placeIds": [
+        "ChIJXXYUbgC3BZER6j1zNbvmyfw"
+      ]
+    },
+    "chifa pong sem": {
+      "placeIds": [
+        "ChIJt-l_n3fIBZERw-R0cagnjkE"
+      ]
+    },
+    "chinawok": {
+      "placeIds": [
+        "ChIJNQWfXfjHBZERgNlVpdGlRsk",
+        "ChIJX_3cY2m4BZERG_Ag9clRtTo",
+        "ChIJS02tUoC3BZER4HLtbUzE_2Y",
+        "ChIJ8fTNnxnIBZERG0qwwfu_EMo",
+        "ChIJR4eSw8bIBZERjpi_kAjK0JI",
+        "ChIJk_zSOQrIBZERUnilNbFuuzs",
+        "ChIJsy9RJQDHBZERNqNLPSPc5Ro",
+        "ChIJIT-ebUG4BZERVxfNPt5BKcE",
+        "ChIJ5ax0X-bHBZERLvZUwrB8myA",
+        "ChIJOSXdmGXIBZERDpB7Z4aKxdQ",
+        "ChIJVVTAFLLHBZERHaH6FL0QbBA",
+        "ChIJCcdaB9THBZEROpKxLsQI6F8",
+        "ChIJFZs0QVTIBZERwyUglvglhJM",
+        "ChIJEVWR3U3JBZERi5mPJcKyuyc",
+        "ChIJB_UCO_3OBZERMsnzv2pJXbI",
+        "ChIJhZ3MIorFBZER8yRffPRNVZI",
+        "ChIJKS-0sdbJBZERHlrDcVuKnrI",
+        "ChIJC-KKqy_HBZERH6WZLiHQj98",
+        "ChIJz0GdyGbGBZEREbrWXZnOpAA",
+        "ChIJNY86C1jJBZERhvsq-aHI5Vg"
+      ]
+    },
+    "chung tong": {
+      "placeIds": [
+        "ChIJg3f4Agi4BZERJyAZsej7HjQ"
+      ]
+    },
+    "citron": {
+      "placeIds": [
+        "ChIJQROqB7fJBZERtZw9wyXMJ-U"
+      ]
+    },
+    "d' tinto & bife": {
+      "placeIds": [
+        "ChIJqzCp47i3BZERlA8Ge-zT1sk",
+        "ChIJMwxrVwDHBZERTqDssEvxFZw",
+        "ChIJz2vZtUPIBZERM9gfO3NfN78"
+      ]
+    },
+    "delicass": {
+      "placeIds": [
+        "ChIJyfOhlBjIBZERgHC0nrT50-4",
+        "ChIJA-ZpzIrHBZER3XKMtYzbp68",
+        "ChIJya8whObHBZER09fT8toNAZM",
+        "ChIJB4xtY7LHBZERVOkjTpV5118",
+        "ChIJffatkNbJBZERl_iaLVFxKJA",
+        "ChIJwzoyO0fIBZER3ZdOcx2Z654",
+        "ChIJ1XlgxaPHBZEROyxyQZMGE9M",
+        "ChIJi9LWPgDJBZERbqZSw7vVlh0",
+        "ChIJS7nbcv3OBZERN3M6lqc0H1k",
+        "ChIJzZtDVk3IBZERCd-GbYzW0og",
+        "ChIJ0wGMyqnJBZERWQBpfaEOBac",
+        "ChIJxZUKVnTJBZER752jJVHx9sE",
+        "ChIJu-QgHADNBZERmUAIJmP6OiQ"
+      ]
+    },
+    "dolce capriccio": {
+      "placeIds": [
+        "ChIJIXs63ojHBZER2LUArsaIE0E",
+        "ChIJafCIIT3IBZER-aUr90xVD24",
+        "ChIJv1xgf2bIBZERvdVirc-H3TU"
+      ]
+    },
+    "don belisario": {
+      "placeIds": [
+        "ChIJSU0bve3HBZERQ5kpluQd1YQ",
+        "ChIJg1oKdRnIBZERjXKyfMIcSAg",
+        "ChIJQY2zqR7IBZERZY-MbWtfGuQ",
+        "ChIJCRT3NFTIBZERa0rDO8NwCOM",
+        "ChIJv0mQPv3OBZER_Xm58q-zL4g",
+        "ChIJ_wn_LfjHBZERUzOhMLdt6Kg",
+        "ChIJbRch4MTRBZERSdowoN9GTfw"
+      ]
+    },
+    "dona paulina": {
+      "placeIds": []
+    },
+    "donde walter": {
+      "placeIds": [
+        "ChIJZ81JTNXHBZERGoTtNzxWrko",
+        "ChIJCdaCpcjDBZERFFO8Yc7JJO0"
+      ]
+    },
+    "dunkin donuts": {
+      "placeIds": [
+        "ChIJs4V57rzHBZER40SAnWoJGv0",
+        "ChIJwyXMUQDHBZEReL9JUSGtITE",
+        "ChIJMay_toG3BZERBi9CYAa9ZvE",
+        "ChIJBRhx3Bm5BZERCAIYgbDgiuA",
+        "ChIJ_VZuVUG4BZERelTNQ3gAOiU",
+        "ChIJQyBoPArIBZERxPRChai_kKc",
+        "ChIJ9VW2bJnHBZERBSxy9E9hWLU",
+        "ChIJb3V1YwDJBZERTBE6KNczsjE",
+        "ChIJser7XwDJBZERJV-IdcfEI-Y"
+      ]
+    },
+    "edo sushi bar": {
+      "placeIds": [
+        "ChIJ-4I52SLIBZERUHOxJJsbnDc",
+        "ChIJKYWoTvXHBZERZGJNRg6PJsw",
+        "ChIJKVQ_mV3IBZERE5G1wud3yDw",
+        "ChIJB4xtY7LHBZERh5zPPiu7VyE",
+        "ChIJI9n8WxrHBZERv7W7-oMbaj4",
+        "ChIJgcdZSQDHBZERIENL-BPEPgA",
+        "ChIJNS8SwVLIBZERFSomVpfjnBg",
+        "ChIJfd6unSnJBZERmbmTxRJSU2U",
+        "ChIJ5yOK_3HJBZERxjbVR6qNDB4"
+      ]
+    },
+    "ekeko grill peruano": {
+      "placeIds": [
+        "ChIJnyzRM4LVBZERx8S9w-s9jb8"
+      ]
+    },
+    "el bolivariano restaurant - bar": {
+      "placeIds": [
+        "ChIJPb0gxwTJBZERF-ZPka8eE34"
+      ]
+    },
+    "el cevichon": {
+      "placeIds": [
+        "ChIJATjvV3PJBZERqqfLUyVdBdk",
+        "ChIJn8xR48HGBZERnZjlmAIdx-Y",
+        "ChIJm2LM-PrGBZERixTMYvhJLko",
+        "ChIJq7m5T5bGBZER3iC0q4oqh28",
+        "ChIJZycFaGq3BZERaWVh-rGYVS8",
+        "ChIJdVF3uk7FBZERPE-wyVk6fb8"
+      ]
+    },
+    "el tambo restaurante by hotel melia": {
+      "placeIds": []
+    },
+    "focaccia": {
+      "placeIds": []
+    },
+    "fridays": {
+      "placeIds": [
+        "ChIJd4lFcj_HBZERjQ471dxtCBE",
+        "ChIJq_G-kZTHBZERHHfjHvX_jC4",
+        "ChIJO0YCQVTIBZERPm29tQZYWNw",
+        "ChIJeykbt3HJBZER6DasBXqF5Nw",
+        "ChIJdQKwJgDHBZERU2xNZg4Q8eA",
+        "ChIJBbZeR63HBZERJxJNRyOGBX4",
+        "ChIJc28TsXHJBZER6Rq7oOYfF1M",
+        "ChIJJUk_ueG3BZERjL-57QrmNzw",
+        "ChIJRcgqAFXJBZEReXIZ9SjAKTg",
+        "ChIJdwg_V0G4BZERvN8h1Pf5wT8",
+        "ChIJa49SPELPBZERDwqT_9ZHY8w",
+        "ChIJc0Pejy3HBZERIL1m13NhJeU",
+        "ChIJD_-gn_HNBZER-BO1hcQx6ro",
+        "ChIJD7sLWu7HBZERSukUrYyBJhI",
+        "ChIJo9p8VcPHBZER5D1l9DiKDyg",
+        "ChIJxR5DPwDFBZERs0D8PP1qYNQ",
+        "ChIJZT7cEwDHBZERbqSlj_yQkf8",
+        "ChIJtUeldMjRBZERS9JgQVoqtkg"
+      ]
+    },
+    "gour meat": {
+      "placeIds": [
+        "ChIJcWTxrDfIBZERKd1VYnCzHSU",
+        "ChIJh4Q7rNjHBZERr850M5XWkW4"
+      ]
+    },
+    "huascar combate peruano": {
+      "placeIds": [
+        "ChIJ1TrPVC3HBZERDpMZIG9y8Sg",
+        "ChIJqZeTiRDIBZERwhRo8IYxQ1s"
+      ]
+    },
+    "ignacio taberna criolla": {
+      "placeIds": [
+        "ChIJK8H9cyy3BZER4x7rf8q83AM"
+      ]
+    },
+    "ihop": {
+      "placeIds": [
+        "ChIJ_XLgbPzHBZERjAjiNg8cNKg",
+        "ChIJ24zI_7rHBZERTY8k0Cel21E"
+      ]
+    },
+    "issei cocina nikkei": {
+      "placeIds": [
+        "ChIJ5efjon_HBZERYSTStXc4mgw"
+      ]
+    },
+    "johnny rockets": {
+      "placeIds": [
+        "ChIJhTgPaz_IBZER-AdIPXs46qc",
+        "ChIJXcgmjWjJBZERwd9ZzhTW_V4",
+        "ChIJHUIOtlXOBZERIdh3uKs_jOA"
+      ]
+    },
+    "jose antonio": {
+      "placeIds": []
+    },
+    "juicy lucy": {
+      "placeIds": [
+        "ChIJO9J5EAPJBZERchuAkuJo1uM",
+        "ChIJLXBJJiTJBZERoDMD0Sz5Hhw",
+        "ChIJh4b3LnfHBZERp0Y564s7E4o",
+        "ChIJIyfjFzbIBZERF9tYV0GH7ao",
+        "ChIJvZZKeK3HBZER88ZvBIc0C44",
+        "ChIJFwKMc4TJBZERk1LT1HztlGY",
+        "ChIJ32ODhf3HBZERsoBwodCrAWU"
+      ]
+    },
+    "kaldis specialty coffee": {
+      "placeIds": [
+        "ChIJrVpWBCLIBZER8JH7vYCivvc",
+        "ChIJ859XzUPJBZERmBLF9-PvnAo",
+        "ChIJlXb2RwDJBZERbHsZjBAs5II",
+        "ChIJzwwzew_JBZERmqwjuaD-v1I"
+      ]
+    },
+    "kauza restaurante": {
+      "placeIds": [
+        "ChIJNSYHP0fJBZERmK4pKkxak_w",
+        "ChIJ6TljywfJBZERS9NxyykDCSg"
+      ]
+    },
+    "kfc": {
+      "placeIds": [
+        "ChIJDR5ZrwHIBZERPB5cgjNZMCA",
+        "ChIJ-9VejXC3BZER6pVvmI-Uu8o",
+        "ChIJjXKaEkG4BZERFhRjbU3-_lA",
+        "ChIJRSNHmOG3BZER4MoN_xK3b-I",
+        "ChIJVXlv12q4BZERqSSh_dbjCxA",
+        "ChIJCcLVwHW4BZERKcqUo1-hBX4",
+        "ChIJJRfemWXIBZERAuLzB6tvmAs",
+        "ChIJi5i5i3O4BZEROdY5a8MRLqY",
+        "ChIJ9yTTOQrIBZERDBfEvvWiNcw",
+        "ChIJwRgN9-bHBZER3is4mj1stsA",
+        "ChIJNUfKEwC3BZERUQFWXDoZ2Es",
+        "ChIJmW9ZlMbIBZER4bVOBAAtkAY",
+        "ChIJM-VwUUHHBZERBrdDkWdNye4",
+        "ChIJ8YG15TzIBZERX0sUTn3ZzVU",
+        "ChIJF5jOmRnIBZERiezsxCc5CMM",
+        "ChIJqUojBfPIBZER1g9l0Ai1CGw",
+        "ChIJV1VADbbIBZERVXSADgvPHcY",
+        "ChIJOVKMcSjHBZERR4KqS4aRrkQ",
+        "ChIJA2_qexHIBZEROkYnxO0T9Ig",
+        "ChIJaynbAWLGBZERvihIqIlwmnY"
+      ]
+    },
+    "kion": {
+      "placeIds": []
+    },
+    "kouxin chifa bar": {
+      "placeIds": [
+        "ChIJJYgZegC3BZER5a7M9vdAeMk"
+      ]
+    },
+    "la bistecca pasta grill": {
+      "placeIds": [
+        "ChIJ61ph7EDIBZERX6Q00zGwypQ",
+        "ChIJhWt9TuvHBZERU0fSg6v3Hnc",
+        "ChIJByZXCgDHBZERRgpPIO9f0uo",
+        "ChIJA_LpaVTIBZERJxHFzctXV_M",
+        "ChIJ5warh23JBZERGde7e97Xwwg"
+      ]
+    },
+    "la bodega de la trattoria": {
+      "placeIds": [
+        "ChIJQbqhgeG3BZERpYzEGvII__4",
+        "ChIJHxBFihXIBZERfsBQGz1DKVU",
+        "ChIJzVUtbwDHBZERd0EWpENFwtY",
+        "ChIJB4rmnpTHBZERcsHBlzqiJA8",
+        "ChIJ0eVFr5XJBZERz6pxA9PijwA",
+        "ChIJ-77fYbLHBZERkcZbRmr_ibI",
+        "ChIJvS-JdgDHBZERU64bXk-p8C0",
+        "ChIJUQHbAVzIBZEREvURFnf4nkU",
+        "ChIJ74xEse7HBZERqtXyidNY_WM",
+        "ChIJr-tpy1XOBZERvs_ASx3bt4Y",
+        "ChIJm4aRgW3JBZERN6NiQP3tkm8"
+      ]
+    },
+    "la bonbonniere": {
+      "placeIds": [
+        "ChIJkYRxS-C3BZERoiPur0dBqWI",
+        "ChIJXWGvnFbIBZER80q2cLjLico",
+        "ChIJYfQSZRvMBZERnj3Qa7RQzJY"
+      ]
+    },
+    "la cabrera": {
+      "placeIds": [
+        "ChIJ51YVBRfIBZERryI6iYziEWo",
+        "ChIJQz-kJ0PHBZERwGnvqzEpPCI"
+      ]
+    },
+    "la crocante": {
+      "placeIds": [
+        "ChIJk_KELDnIBZERnt-PWCYg2dw"
+      ]
+    },
+    "la cuadra de salvador": {
+      "placeIds": [
+        "ChIJtVBP-e-3BZEREmoOQ84Hgkw",
+        "ChIJT6np0YnHBZERrde2CkW3vIk",
+        "ChIJqd9GRjLHBZERXkkUO51-6DQ",
+        "ChIJ1z3DaK3JBZERmT6C6BVZNwg"
+      ]
+    },
+    "la nacional": {
+      "placeIds": [
+        "ChIJkUVlLRLHBZERc9jnf93i_o0",
+        "ChIJU1UVwcbIBZER-uPcfzQAEO4",
+        "ChIJT6BYaszJBZERRAewwfdhvU8",
+        "ChIJ2Z4_7K3HBZERkeCDm_JfRG8",
+        "ChIJIWudBwvJBZERloC1DPhWcBE",
+        "ChIJG2VHVHW3BZERfNUFmkGlfa8",
+        "ChIJmVtfOFTOBZERS538Ynvhe-Y",
+        "ChIJE_4vxGbGBZERXAAI1lOnIU4",
+        "ChIJZZA-SRbHBZERLtjUSy81F8s",
+        "ChIJ3XKGSevIBZER17U0SBd3o-8",
+        "ChIJn7PDxcnIBZERJAGtjLSdoio",
+        "ChIJtyULQgS4BZERsfM-UZ9bApk",
+        "ChIJB9l0DevIBZERnHM4QM4oxJc",
+        "ChIJ2-Uc_6zHBZERZ0CqGkkZkqc",
+        "ChIJse9W_uXPBZERzGfvto_EQ1Y",
+        "ChIJ_W78oJTIBZERJRKksfEw2S0",
+        "ChIJB5HdXwPJBZERMdtrhkqeKJw",
+        "ChIJS2SgvabOBZERtibEpJvfMzk",
+        "ChIJf8ajpie4BZERT8TgvAxyVHQ"
+      ]
+    },
+    "la picada ceviche": {
+      "placeIds": [
+        "ChIJ5V2Q4IfHBZERwHMDEql7Enk",
+        "ChIJHQg0_RPJBZER082jlus5S6c"
+      ]
+    },
+    "la piccolina": {
+      "placeIds": [
+        "ChIJt0AZiwC4BZERn_pgq39MsH0",
+        "ChIJU3Btc2vHBZERs7Y8fORvh3k",
+        "ChIJh5Fn6ZjHBZERBbNF1nbgS74",
+        "ChIJkTNoFgDJBZERH2wupE7CQJs",
+        "ChIJLceaE5fHBZERRle4Ne1LYJw",
+        "ChIJpV9mqD7JBZERkTXUDPk5h1w",
+        "ChIJxT7y3OO4BZER2AmDxIj8igI"
+      ]
+    },
+    "la plaza bar & grill by casa andina": {
+      "placeIds": [
+        "ChIJrwJIwjzJBZER6H5dA0X__tc",
+        "ChIJgW0x5hvIBZER8jhdVvJpmOM"
+      ]
+    },
+    "la plazita": {
+      "placeIds": [
+        "ChIJfekmMOK3BZERXskf5oJJ2hw"
+      ]
+    },
+    "la principal": {
+      "placeIds": [
+        "ChIJgfjRWGjIBZERct0G6Ky81H0"
+      ]
+    },
+    "la vaca loca": {
+      "placeIds": [
+        "ChIJC6vCyD7IBZERrZ3Aj6d0jOY"
+      ]
+    },
+    "la73 de barranco": {
+      "placeIds": [
+        "ChIJ41RbR-W3BZERtC40lE27kJI"
+      ]
+    },
+    "locos x el asado": {
+      "placeIds": [
+        "ChIJz8SfHQDJBZERbvAVlE2M3To"
+      ]
+    },
+    "longhorn grill & drinks": {
+      "placeIds": [
+        "ChIJK6k3stbHBZER0s2btztFu8M",
+        "ChIJ___zT5oaSpARngUiE9U5d8Y",
+        "ChIJZ4DWjLLHBZER4jq2VMfLTIw",
+        "ChIJ2UoMv0PIBZERViC_fQ3xts8",
+        "ChIJq6qqT1TIBZEREaUsz_9G9_4",
+        "ChIJ__-PcnLJBZERhFS_snLrUyg",
+        "ChIJz8C3iGbGBZERG6FqcG2pKY4",
+        "ChIJAQA8vVbOBZERohPzlHH2qzQ",
+        "ChIJ1Z0XqT_PBZERx_6OBDqvKnE",
+        "ChIJa1U3NgfFBZER1yy4bgD_DsM",
+        "ChIJFx2KCxzHBZER1ocAduh87ek"
+      ]
+    },
+    "lucio caffe": {
+      "placeIds": [
+        "ChIJif4xBQC3BZERIGnkkCnKDjA",
+        "ChIJMaSTLgDHBZERIxQf6maso_U",
+        "ChIJm_Gk5DvIBZERbzDNpbFC9EQ",
+        "ChIJE3yvga3JBZERMno_3WmKyrU",
+        "ChIJza0tkcHJBZERzTDbb39WK6U",
+        "ChIJff9Xo7_JBZERv24hSFS4FoY",
+        "ChIJ4e8fXPPHBZERCvyTMpYCDM4",
+        "ChIJQVQ2LADHBZER21ey5IfknIw",
+        "ChIJAT8t3P23BZERFcsBxUhEnO8",
+        "ChIJrcGqhW3JBZERdYeTB4OtFaM",
+        "ChIJB4xtY7LHBZER71o0KUV6OMU"
+      ]
+    },
+    "macchia": {
+      "placeIds": [
+        "ChIJ__-PFAPIBZERuw5s-bibuwI"
+      ]
+    },
+    "mad burger": {
+      "placeIds": [
+        "ChIJORagwmDJBZERNRzV6IXXOww"
+      ]
+    },
+    "maki lovers": {
+      "placeIds": [
+        "ChIJefhDqy7RBZERdnGsnQO3QW0",
+        "ChIJc5aXoB3RBZER_zy4tmZeSv4",
+        "ChIJYzw5VGjRBZER3Mnw_EW_PRM"
+      ]
+    },
+    "mandarin restaurant buffet internacional": {
+      "placeIds": [
+        "ChIJpxsXN9THBZERT9WPqm7S1Ys"
+      ]
+    },
+    "mares arequipa": {
+      "placeIds": []
+    },
+    "masa sobre mesa": {
+      "placeIds": [
+        "ChIJcZrQYVfJBZERDqusmTT3FvM"
+      ]
+    },
+    "master 10 coffee burger": {
+      "placeIds": [
+        "ChIJy4Yb1G_PBZERjAgUwBIzmaQ"
+      ]
+    },
+    "matsuei": {
+      "placeIds": [
+        "ChIJjVEVJBvHBZERIF9ah4tvi_M"
+      ]
+    },
+    "mattoni": {
+      "placeIds": [
+        "ChIJJ-Qv1izJBZERk8VA2T1aWxk"
+      ]
+    },
+    "mercado 28": {
+      "placeIds": [
+        "ChIJA7dXNcTJBZERk4wWNTdAvys"
+      ]
+    },
+    "mesa de piedra restaurante cultural": {
+      "placeIds": [
+        "ChIJtetFyd_qBZERHEF-CdsSrio"
+      ]
+    },
+    "mumis arequipa": {
+      "placeIds": []
+    },
+    "nanka": {
+      "placeIds": [
+        "ChIJpUj-nV3IBZERiAkzgYPB5sA"
+      ]
+    },
+    "nau": {
+      "placeIds": [
+        "ChIJsxpZoOG3BZERu179g0RMjac"
+      ]
+    },
+    "nina": {
+      "placeIds": []
+    },
+    "norkys": {
+      "placeIds": [
+        "ChIJm5tOjv23BZERu1vZAlBAL6U",
+        "ChIJFyd_t2q4BZERKyJ8RlYTMp4",
+        "ChIJk-Cdt2q4BZER5oLAr07insA",
+        "ChIJGdev-dW5BZERhqx1Fd8c3_g",
+        "ChIJtVWj_UO4BZERrfZXk-qtmtg",
+        "ChIJ2XGOwY_IBZERhYmOZYEF4hU",
+        "ChIJtdbC6gjHBZERiEZnLApfQWU",
+        "ChIJrZau2LXIBZER1OZN0Q1kAUM",
+        "ChIJbwLvJ53IBZER5Bg5Nm5onMQ",
+        "ChIJa5P649PHBZER9r9Tg-w_e34",
+        "ChIJ1ajd3bnIBZERc6b0tFx1s1c",
+        "ChIJD574K7rIBZERsWk-zhMYLyo",
+        "ChIJS_vreFu4BZERJJ-ptQGngCQ",
+        "ChIJM-W9R7HIBZERyX8YI7wqZoo",
+        "ChIJkzLe-0a5BZER2eTrgWxQNo4",
+        "ChIJ7zsn9fvIBZERDMs_fZEx2Zs",
+        "ChIJvQnxh8TIBZER0U2Pu_zz-5A",
+        "ChIJlY4KabrOBZERP1j-Vaj2Efs",
+        "ChIJGWeOH_DIBZER7rxFskKNCrQ",
+        "ChIJR78KqoDPBZER3Z1KNZT2nNw"
+      ]
+    },
+    "nt taco": {
+      "placeIds": [
+        "ChIJ3-20IHHJBZER0WnUIOsbtWs"
+      ]
+    },
+    "olivar bistro by sonesta hotel miraflores": {
+      "placeIds": [
+        "ChIJ8yQqwULIBZERAcfEec-GpXQ"
+      ]
+    },
+    "oliver": {
+      "placeIds": [
+        "ChIJXaIjPb7JBZERzNbWgB5HoaM"
+      ]
+    },
+    "osso burger": {
+      "placeIds": [
+        "ChIJ6y90raCZBZER7tcuUh1Vdps"
+      ]
+    },
+    "osso restaurante": {
+      "placeIds": [
+        "ChIJfTWaNUPIBZERsket5wA09YU"
+      ]
+    },
+    "ozu asian & peruvian cuisine": {
+      "placeIds": [
+        "ChIJb19mqIrHBZERXasWO8Zgqc4"
+      ]
+    },
+    "panchita": {
+      "placeIds": []
+    },
+    "pankos sangucheria peruana": {
+      "placeIds": [
+        "ChIJVwQThp_JBZERDfruzx0FocU"
+      ]
+    },
+    "papa johns": {
+      "placeIds": [
+        "ChIJ57GEgfK3BZER7zxCAxxgX18",
+        "ChIJE0ZAZADIBZERxRFG_8iGhdU",
+        "ChIJJ6LBn4rHBZERHLVrXDs_9FA",
+        "ChIJiSFI94fHBZERT3wDEsslTA8",
+        "ChIJJewPzE24BZERniSNJ-gKZmg",
+        "ChIJ1VSjjDi4BZERwCkQ_cx0H5M",
+        "ChIJIQ6oxcbIBZERf_EbhAgBTN8",
+        "ChIJLdBNXLfHBZERQmm-e5JTT3s",
+        "ChIJuzOFbrbIBZER4G9Pbhhz2P0",
+        "ChIJ6WA3aEG4BZERRNeNuHA5C08",
+        "ChIJO8fq-zzIBZERKSrYVYzQ1gM",
+        "ChIJ4_KxNADJBZERUSTxNGQKQGI",
+        "ChIJqXCn_WDIBZERhA18mwz4a_8",
+        "ChIJ5SKz-lXGBZERSfSxTr_KXLU",
+        "ChIJKTmp6YDIBZERPDyD8NRZ7Zs",
+        "ChIJcQBrKgDHBZERrJevFhCZEq8",
+        "ChIJlX5m2I_HBZERgOWS3PxQ6lc",
+        "ChIJpdW5R9HHBZERQiVoP8wyNGQ",
+        "ChIJrei_AHLIBZERvo5LoUJW8Cc",
+        "ChIJFQ4HJVzHBZERkAn4KeruFDE"
+      ]
+    },
+    "papacho's": {
+      "placeIds": [
+        "ChIJdRvwQFTIBZERnxfYa8Ye72s",
+        "ChIJlYRGegDNBZERWiGDZ4Vhj9o",
+        "ChIJ28sHUQDRBZERWYcbY_S9rsw",
+        "ChIJQ7E4LQDJBZERAlBhLg4l8t4",
+        "ChIJMUjIXwDJBZERbQMUN4VyCzc"
+      ]
+    },
+    "pasion ceviche": {
+      "placeIds": [
+        "ChIJV7rNHLHJBZERlldYevDMe6E"
+      ]
+    },
+    "pescados capitales": {
+      "placeIds": [
+        "ChIJ7-iRGTbIBZERXwYi0ltvE_s",
+        "ChIJ7cJBo5bHBZERmoI6zfaJO70"
+      ]
+    },
+    "piadineria": {
+      "placeIds": [
+        "ChIJbUGsMQ7JBZERY0n_bJ0hLvs",
+        "ChIJtbA8JEfIBZER7TVQjo_9-DY"
+      ]
+    },
+    "picnic": {
+      "placeIds": []
+    },
+    "pizza hut": {
+      "placeIds": [
+        "ChIJL76l3f_HBZERjQTOGvy5ETI",
+        "ChIJd4puwHW4BZERQWQsml3JmaE",
+        "ChIJ9ytomOG3BZERNd_4VXebA3M",
+        "ChIJ-T0TlYK3BZER-nwqMjyOhd0",
+        "ChIJYYSO4_PHBZERl8G6XKc61hI",
+        "ChIJr4C-5jzIBZERlR19NRpeGko",
+        "ChIJGyHP4sfIBZERGJUDPfIH1Ek",
+        "ChIJFQJrbEG4BZERDTXcotSGwsI",
+        "ChIJW7KcUoC3BZERaXYMnRq-zkE",
+        "ChIJs7kG6MbIBZERXlXqUg3Ace0",
+        "ChIJQ5FIxBnIBZERcfstAqssp9I",
+        "ChIJIbjj-ebHBZERqmKqF0DqtRw",
+        "ChIJF20bEGC5BZER8PxUNIcQHYk",
+        "ChIJiRfCmWXIBZER86CZ9q20hac",
+        "ChIJE2LjzHi5BZER7DVzoZCmXzw",
+        "ChIJbTw9Q9rHBZERkiZijMbbCUY",
+        "ChIJa-pI12u4BZERp4sgIWcMLLU",
+        "ChIJ0zitANTHBZERP_SWqM_yKjU",
+        "ChIJORgV90W5BZER1Rbu7vYhJcg",
+        "ChIJUevt-m3IBZERA7Gc4R7cav4"
+      ]
+    },
+    "pizzarte": {
+      "placeIds": [
+        "ChIJu4aEpQfHBZERlHSNeZF0xQM",
+        "ChIJOYF5ykTJBZERyKWZ20taRt0"
+      ]
+    },
+    "poke 51": {
+      "placeIds": [
+        "ChIJYZ4Rtw7JBZERNJIJt7n6Fnc"
+      ]
+    },
+    "poke boss": {
+      "placeIds": [
+        "ChIJufzH987JBZERGERx7WIoQ7s",
+        "ChIJJ5q3NwDJBZERxYOdef77vJE",
+        "ChIJFXM1Hw3HBZERCjcMDkAHGsE"
+      ]
+    },
+    "pollizos": {
+      "placeIds": [
+        "ChIJj_YZRQDJBZER7RHEGkPfFDg"
+      ]
+    },
+    "popeyes": {
+      "placeIds": [
+        "ChIJQ3rSYwDJBZERGs_SBp_hl_g",
+        "ChIJFY8O-Bu5BZERw7Rc1TvIqkQ",
+        "ChIJCVksX-bHBZERxy3moOFzS9Y",
+        "ChIJfZlTdBnIBZER5i-tU5VxXmc",
+        "ChIJqf9zWt-3BZERCn4XHGtnj7k",
+        "ChIJXXjioDS4BZERXW84bQI6Po8",
+        "ChIJAeUBZqzJBZERtDcSOUT7I0U",
+        "ChIJo4T9RlTIBZERCH0lnvJ7N70",
+        "ChIJpz5oXADJBZERJrlX-Z3b_mo",
+        "ChIJV1qpIP3OBZER7DUH6Xq3iPc",
+        "ChIJjTd13sbIBZERU3WeOlTSPjE",
+        "ChIJD0ChsGjFBZERmWvjVJYn9sg",
+        "ChIJ21pGWADJBZERmUTG1hN-G-k",
+        "ChIJ025AkIDIBZERgRPU9_uQ9Y0",
+        "ChIJZ04WPwC5BZERgXaY5lJeLwE",
+        "ChIJCTfHBFLJBZERXqG8bRIMkfM",
+        "ChIJ54jN0hLJBZERO1XZK0-DcBg",
+        "ChIJ3wzY5cTHBZER0m3FfAv19jM",
+        "ChIJgf_rc1jJBZERtFAdnfFlKwE",
+        "ChIJp4i0FADHBZEReWObM1biH2A"
+      ]
+    },
+    "r18 restaurante & bar": {
+      "placeIds": [
+        "ChIJYR3OpqjJBZERYxC9rSayofk"
+      ]
+    },
+    "rasson": {
+      "placeIds": [
+        "ChIJV5mT9zbIBZERdbgkZmLWF_4"
+      ]
+    },
+    "resserva carnes y vinos": {
+      "placeIds": [
+        "ChIJFzmIUdbJBZER8CrgAK5fUTo"
+      ]
+    },
+    "restaurant chifa lung fung": {
+      "placeIds": [
+        "ChIJg5ChCnDIBZERw0VWLarscqg"
+      ]
+    },
+    "restaurante zonico by hotel nhow lima": {
+      "placeIds": [
+        "ChIJoZtbfxfIBZERILRk4SldyB0"
+      ]
+    },
+    "salchicheria alemana haus": {
+      "placeIds": [
+        "ChIJYz-zO6PJBZERtv8ReGUjuMw"
+      ]
+    },
+    "sapiens": {
+      "placeIds": [
+        "ChIJw_LKnz7JBZER-9a46ycbHNY"
+      ]
+    },
+    "senor limon": {
+      "placeIds": [
+        "ChIJ3X2kxnLJBZEREsDTr0FFsKo",
+        "ChIJFYOe4kLIBZERA3Txp_qtkaY",
+        "ChIJc3kxofjGBZERsWKmLABF6G8",
+        "ChIJj8U6SVbIBZERunRe89PNVbw",
+        "ChIJf9ECp23JBZERPuQLKrrnwh0",
+        "ChIJH353d3PJBZERwezVWdkxqxw",
+        "ChIJe0sFOC_JBZER6ee-ecWmOmM",
+        "ChIJLRJapyHHBZERi6AUJE1vz8k"
+      ]
+    },
+    "tanta": {
+      "placeIds": [
+        "ChIJx8O7oZTHBZERarn2juM-US4",
+        "ChIJcRZpcB3IBZERnslL022_dbs",
+        "ChIJiUuIsuG3BZERB-KjXPNFVPU",
+        "ChIJ9Zt4y0LIBZEREreyO0Q3JWk",
+        "ChIJwXOHirLHBZERqXeWV-X2-Tg",
+        "ChIJB55rG7XHBZERggVafSnihrM",
+        "ChIJpWfwQVTIBZER1-uyt5_xPfM",
+        "ChIJ4QpurHi3BZERIQGUoXZDXh0",
+        "ChIJl1CMjm3JBZERl5zBiiZtUb0",
+        "ChIJeXlcvyTHBZERa6g7pWWVRSA",
+        "ChIJY3s48xvMBZERplK-60jT7v4",
+        "ChIJC6ISizTHBZERWkwfNMQ_V9A"
+      ]
+    },
+    "teresita el legado": {
+      "placeIds": [
+        "ChIJf90I6fXRBZERuIVbJIYDW5E",
+        "ChIJ2VRHvVTHBZERBY4Q04gpaJ8"
+      ]
+    },
+    "the market": {
+      "placeIds": []
+    },
+    "tony roma's": {
+      "placeIds": [
+        "ChIJB4xtY7LHBZERP57I6CJZ80k"
+      ]
+    },
+    "trattoria mambrino": {
+      "placeIds": [
+        "ChIJdV46S-C3BZERcGtyHY47Wog",
+        "ChIJAxkfzkDIBZERmgAx8l4VAzo"
+      ]
+    },
+    "tunupa cusco 3 al 4": {
+      "placeIds": []
+    },
+    "udon asian food": {
+      "placeIds": []
+    },
+    "up burger": {
+      "placeIds": [
+        "ChIJUXKNYRrJBZERfFEVP9Ft6bc",
+        "ChIJ-5g02T_HBZERMi13cwlcC8E"
+      ]
+    },
+    "valentini cafe pizza": {
+      "placeIds": [
+        "ChIJz7C6siLIBZERqVFgj-NhJJw",
+        "ChIJY6vnKgDHBZERE1f2pkvdTlw"
+      ]
+    },
+    "villa chicken": {
+      "placeIds": [
+        "ChIJQz9Wqhq4BZERRbtF122FZ3E",
+        "ChIJjfHcLPTJBZER9vJG7euTI-Q",
+        "ChIJ7S8mBKe3BZERLoI678QW1ww",
+        "ChIJiQHudtrHBZERhhMZNnLagJs",
+        "ChIJw7UZBrbIBZER2V3-FWwybXw",
+        "ChIJQ6E4SpjHBZERf-jOjWSV-S0",
+        "ChIJMzXEB2TIBZERmU_eFQcUlZc",
+        "ChIJocf4ZQC5BZERDyfYFDLOOn4",
+        "ChIJqaxUdTbJBZER63139FnrmEw",
+        "ChIJ9dVu1l_IBZERN0q9IdkrJoA",
+        "ChIJs3q2NwC3BZERH7EVAu_nSMA",
+        "ChIJ_1itdvDIBZER1hhXAO509wM",
+        "ChIJg5xgOanJBZERXPKm8nJGzFo",
+        "ChIJV1yzSkLJBZER8kTfK9KyPx0",
+        "ChIJM2bQFW3JBZERRJSN9TvShbY",
+        "ChIJUTEdve3GBZERJISqLa9M_Zk",
+        "ChIJpfD6ShvJBZERAjhMYj74D4o",
+        "ChIJRzz0dwDJBZERI_BcufQoVqQ",
+        "ChIJPex4WgDJBZERhrmVJ8KW3sc",
+        "ChIJLQD7AADJBZERkoC3OpQEju8"
+      ]
+    },
+    "yamakawa": {
+      "placeIds": [
+        "ChIJiWvXiRDIBZER2CkPBWZuygY",
+        "ChIJ3_cxeADJBZERytcXpeEbJAs"
+      ]
+    },
+    "yunta": {
+      "placeIds": [
+        "ChIJJcVFPADJBZERcuyx_oGcSF8",
+        "ChIJPbu91p3IBZER1B1ajBlibQM",
+        "ChIJYbZucVi3BZERh9WUtsSp89w",
+        "ChIJCbghFLbIBZER8kMxgMZ6LV4"
+      ]
+    },
+    "yuuki": {
+      "placeIds": [
+        "ChIJAx4X7-LHBZERq5bRjgckHU0"
+      ]
+    }
+  }
+}

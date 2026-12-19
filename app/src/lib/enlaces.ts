@@ -17,6 +17,13 @@ export const urlMaps = (comercio: string, ciudad: string | null): string =>
  */
 export const urlMapsCercaDeMi = (comercio: string): string => ENLACES.mapsBusqueda + consulta(comercio);
 
+/**
+ * Ficha exacta de un local en Google Maps (por su `place_id` mapeado): dirección, horario,
+ * reseñas y todas sus fotos (fachada, interior, comida).
+ */
+export const urlMapsLugar = (comercio: string, placeId: string): string =>
+  `${ENLACES.mapsBusqueda}${encodeURIComponent(comercio)}${ENLACES.mapsLugar}${encodeURIComponent(placeId)}`;
+
 /** Búsqueda de la carta en Google. */
 export const urlCarta = (comercio: string, ciudad: string | null): string =>
   ENLACES.busquedaWeb + consulta(comercio, ciudad, ENLACES.palabrasCarta);

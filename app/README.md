@@ -69,7 +69,33 @@ La clave queda visible dentro del sitio publicado, por eso en Google Cloud (proy
   no detiene el gasto: el freno real es el tope diario.
 
 Cada ficha que abres hace una búsqueda (se recuerda mientras la pestaña está abierta). Los
-resultados de Google no se guardan: sus términos lo limitan.
+resultados de Google no se guardan: sus términos lo limitan. Lo único que Google permite guardar
+son los identificadores de cada local (`place_id`): están en `data/enriquecido/lugares.json`
+(ver "Mapeo de locales").
+
+### Mapeo de locales
+
+`lugares.json` dice qué locales de Google son de cada restaurante de Lima. Con eso la ficha:
+
+- muestra solo esos locales (no se cuelan negocios con nombres parecidos) y los pide todos, aunque
+  sean más de 5;
+- si Google no responde (tope diario, sin clave), igual muestra un botón por local que abre su
+  ficha exacta en Google Maps, con todas sus fotos.
+
+Para generarlo o actualizarlo (cuesta una búsqueda por restaurante, unas 125):
+
+1. Sube temporalmente la cuota `SearchTextRequest per day` (p. ej. a 300) en Google Cloud.
+2. Con `npm run dev` abierto en http://localhost:5173, en la consola del navegador:
+   - `await qoreMapearLugares()`: todos los restaurantes de Lima;
+   - `await qoreMapearLugares({ soloNuevos: true })`: solo los que no tienen locales;
+   - `await qoreMapearLugares({ claves: ['panchita'] })`: solo esos.
+
+   Se ejecuta en el navegador porque la clave solo acepta consultas desde localhost y el sitio.
+   Devuelve un informe con los nombres aceptados y descartados para revisarlos (no se guardan).
+3. Si un nombre se confunde con otro negocio o Google lo escribe distinto, ajusta
+   `MAPEO_LUGARES.reglas` o `MAPEO_LUGARES.alias` en `src/config/places.ts` y vuelve a mapear
+   esas claves.
+4. Baja la cuota a 30 y reinicia `npm run dev` si `lugares.json` se creó por primera vez.
 
 ## Renovación trimestral del catálogo
 
@@ -97,9 +123,12 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
    `npm run fotos:pendientes -- 5`, investigar con agentes (`resultado-N.json`) y
    `npm run fotos:unir`, que comprueba que cada enlace siga cargando. Nunca fotos de Google
    Maps, redes sociales ni delivery.
-7. **Imagen para compartir:** `npm run imagen-compartir` la regenera con las cifras del nuevo
+7. **Locales en Google de los restaurantes nuevos:** `qoreMapearLugares({ soloNuevos: true })`
+   (ver "Mapeo de locales"). Google recomienda refrescar los `place_id` cada tanto: una vez al
+   año, `qoreMapearLugares()` completo.
+8. **Imagen para compartir:** `npm run imagen-compartir` la regenera con las cifras del nuevo
    catálogo (`public/compartir.jpg`).
-8. **Revisar** la app en http://localhost:5173 y **publicar** con `git push`.
+9. **Revisar** la app en http://localhost:5173 y **publicar** con `git push`.
 
 ## Comandos
 
@@ -129,6 +158,7 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
   - `cocinas.json`: estilo de cocina de cada restaurante.
   - `contactos.json`: carta, sitio, teléfonos, WhatsApp, redes y locales de Lima. Solo de fuentes
     del propio restaurante y del BCP; nunca de Google Maps.
+  - `lugares.json`: `place_id` de los locales de Lima en Google Maps (nada más de Google).
   - `cartas/indice.json`: copias de las cartas y sus versiones. Los archivos (`cartas/archivos/`)
     no van a git por su tamaño.
 - **Correcciones tuyas** (estilo de cocina, favoritos, usados) viven en el navegador.

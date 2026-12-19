@@ -1,6 +1,7 @@
 .fotos {
   display: grid;
   gap: var(--e-2);
+  min-width: 0;
 }
 
 .botones {
@@ -23,6 +24,7 @@
   font-weight: var(--peso-medio);
 }
 
+/* Escritorio: tres fotos en fila. */
 .galeria {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -35,13 +37,22 @@
   min-width: 0;
 }
 
-.galeria img {
+.miniatura {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--c-superficie-2);
+  cursor: zoom-in;
+}
+
+.miniatura img {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: var(--r-sm);
-  background: var(--c-superficie-2);
 }
 
 .autor {
@@ -59,4 +70,39 @@
 .error {
   font-size: var(--texto-xs);
   color: var(--c-alerta);
+}
+
+/*
+ * Celular: carrusel de borde a borde de la pantalla (sale de los márgenes de la tarjeta);
+ * cada foto ocupa el ancho completo y se pasa a la siguiente deslizando.
+ */
+@media (max-width: 640px) {
+  .galeria {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 100%;
+    gap: 4px;
+    width: 100vw;
+    margin-inline: calc(50% - 50vw);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  .galeria::-webkit-scrollbar {
+    display: none;
+  }
+
+  .galeria li {
+    scroll-snap-align: center;
+  }
+
+  .miniatura {
+    border-radius: 0;
+  }
+
+  .autor {
+    padding-inline: var(--e-6);
+  }
 }

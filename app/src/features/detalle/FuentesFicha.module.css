@@ -1,17 +1,19 @@
-/* Fuentes al pie de la ficha: texto pequeño y atenuado, plegado por defecto. */
-.fuentes {
+/* Pie de la ficha: notas y fuentes, en texto pequeño y atenuado, plegadas por defecto. */
+.pie {
+  display: grid;
+  gap: var(--e-2);
   padding: 0 var(--e-2);
   font-size: var(--texto-xs);
   color: var(--c-texto-3);
 }
 
-.fuentes summary {
+.bloque summary {
   cursor: pointer;
   width: fit-content;
   color: var(--c-texto-3);
 }
 
-.fuentes summary:hover {
+.bloque summary:hover {
   color: var(--c-texto-2);
 }
 
@@ -19,19 +21,34 @@
   margin: var(--e-2) 0;
 }
 
-.fuentes ul {
+.bloque ul {
   display: grid;
   gap: 4px;
   margin: 0;
   padding-left: var(--e-4);
 }
 
-.fuentes a {
+.bloque a {
   color: var(--c-texto-2);
   overflow-wrap: anywhere;
 }
 
-.dominio,
-.datos {
+.tenue {
   color: var(--c-texto-3);
+}
+
+.nota {
+  margin-top: var(--e-2);
+}
+
+.nota h3 {
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-medio);
+  color: var(--c-texto-2);
+}
+
+.nota p {
+  margin-top: 2px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }

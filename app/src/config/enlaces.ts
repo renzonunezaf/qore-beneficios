@@ -5,6 +5,8 @@
 export const ENLACES = {
   /** Búsqueda en Google Maps (API de URLs de Maps, no requiere clave). */
   mapsBusqueda: 'https://www.google.com/maps/search/?api=1&query=',
+  /** Se agrega a `mapsBusqueda` para abrir un local concreto por su place_id. */
+  mapsLugar: '&query_place_id=',
   /** Búsqueda web en Google. */
   busquedaWeb: 'https://www.google.com/search?q=',
   /** Chat de WhatsApp por número internacional sin "+". */

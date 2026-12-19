@@ -23,6 +23,38 @@
   margin-bottom: var(--e-4);
 }
 
+/* Locales mapeados cuando Google no responde: enlaces directos a cada ficha en Maps. */
+.mapeados {
+  display: grid;
+  gap: var(--e-2);
+  margin-bottom: var(--e-4);
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+.mapeados ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mapeados a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 32px;
+  padding: 0 var(--e-3);
+  border-radius: var(--r-pill);
+  background: var(--c-superficie-2);
+  color: var(--c-texto);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+}
+
+.mapeados a svg {
+  color: var(--c-acento);
+}
+
 /* Esqueleto de carga */
 .cargando {
   display: grid;

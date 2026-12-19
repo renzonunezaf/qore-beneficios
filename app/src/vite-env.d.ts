@@ -32,6 +32,12 @@ declare module '@datos-fotos' {
   export default datos;
 }
 
+/** Locales mapeados en Google (solo place_id); se valida en lib/lugaresMapeados.ts. */
+declare module '@datos-lugares' {
+  const datos: unknown;
+  export default datos;
+}
+
 /** Índice de copias locales de cartas; se valida en lib/contactosInvestigados.ts. */
 declare module '@datos-cartas' {
   const datos: unknown;

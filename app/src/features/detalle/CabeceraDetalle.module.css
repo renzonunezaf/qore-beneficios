@@ -94,23 +94,6 @@
   color: var(--c-texto-2);
 }
 
-.notasInvestigacion {
-  max-width: 760px;
-  font-size: var(--texto-xs);
-  color: var(--c-texto-2);
-}
-
-.notasInvestigacion summary {
-  cursor: pointer;
-  color: var(--c-acento);
-  font-weight: var(--peso-medio);
-}
-
-.notasInvestigacion p {
-  margin-top: var(--e-2);
-  line-height: 1.5;
-}
-
 .editar {
   display: inline-flex;
   align-items: center;

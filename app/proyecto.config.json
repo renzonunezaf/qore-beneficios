@@ -14,6 +14,9 @@
     "$fotos": "Fotos del local: enlaces a imágenes del sitio oficial de cada restaurante (no se copian).",
     "fotos": "fotos.json",
     "trabajoFotos": "fotos",
+    "$lugares": "Locales de cada restaurante en Google: solo sus place_id (lo único que Google permite guardar). Se generan desde la app en desarrollo (README).",
+    "lugares": "lugares.json",
+    "rutaGuardarLugares": "/__qore/guardar-lugares",
     "$ciudadesContactos": "Ciudades cuyos restaurantes se investigan para carta y contactos.",
     "ciudadesContactos": ["Lima"],
     "cartas": {

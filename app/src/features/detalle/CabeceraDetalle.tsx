@@ -100,14 +100,8 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
           </button>
         </div>
 
-        {/* Lo que dice la investigación sobre el tipo de comida (sus fuentes van al final de la ficha). */}
+        {/* Lo que dice la investigación sobre el tipo de comida (notas y fuentes van al final de la ficha). */}
         {inv?.descripcionBreve && <p className={estilos.investigacion}>{inv.descripcionBreve}</p>}
-        {inv?.notas && (
-          <details className={estilos.notasInvestigacion}>
-            <summary>{T.cocina.notas}</summary>
-            <p>{inv.notas}</p>
-          </details>
-        )}
 
         <div className={estilos.marcas}>
           <BotonesMarca id={b.id} marcas={marcas} variante="completo" />

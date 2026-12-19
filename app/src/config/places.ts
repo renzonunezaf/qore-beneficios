@@ -8,6 +8,8 @@
  * y con un tope diario de búsquedas.
  */
 
+import type { ReglaNombre } from '@/lib/mapeoLugares';
+
 export const PLACES = {
   url: 'https://places.googleapis.com/v1/places:searchText',
   /**
@@ -32,8 +34,10 @@ export const PLACES = {
   ],
   idioma: 'es',
   region: 'PE',
-  /** Locales devueltos por búsqueda. */
+  /** Locales devueltos por búsqueda (si el restaurante tiene más locales mapeados, se piden todos). */
   maxResultados: 5,
+  /** Máximo que acepta Google por búsqueda. */
+  maxResultadosPosibles: 20,
   /** Radio (metros) para priorizar locales cercanos cuando el usuario comparte su ubicación. */
   radioCercania: 20_000,
   /** Largo máximo del texto de búsqueda. */
@@ -47,8 +51,51 @@ export const PLACES = {
   fotos: {
     url: 'https://places.googleapis.com/v1/',
     porLocal: 3,
-    anchoMaximo: 640,
+    /**
+     * Una sola medida para la miniatura y el visor (así ampliar no es otra consulta).
+     * El costo es por foto, no por tamaño: 1200 px se ve nítido a pantalla completa.
+     */
+    anchoMaximo: 1200,
   },
+} as const;
+
+/**
+ * Mapeo de locales (src/dev/mapearLugares.ts): una búsqueda por restaurante, restringida a
+ * Lima Metropolitana y Callao, pidiendo solo lo necesario para reconocer el local.
+ */
+export const MAPEO_LUGARES = {
+  ciudad: 'Lima',
+  /** Rectángulo de Lima Metropolitana y Callao (sur-oeste → nor-este). */
+  rectangulo: { low: { latitude: -12.55, longitude: -77.2 }, high: { latitude: -11.7, longitude: -76.7 } },
+  campos: ['places.id', 'places.displayName', 'places.businessStatus'],
+  maxResultados: 20,
+  /** Pausa entre búsquedas (milisegundos), para no saturar la cuota por minuto. */
+  pausaMs: 250,
+  /**
+   * Nombres con que Google conoce a algunos restaurantes (clave del restaurante → nombres).
+   * Se buscan y se aceptan además del nombre del BCP. Revisado a mano: agregar aquí los
+   * casos que el informe del mapeo deja "sin locales" aunque Google sí los tenga.
+   */
+  alias: {
+    'la bistecca pasta grill': ['La Bistecca'],
+    'la73 de barranco': ['La 73'],
+    'la picada ceviche': ['La Picada Cebicheria'],
+  } as Readonly<Record<string, readonly string[]>>,
+  /**
+   * Reglas revisadas a mano para nombres que se confunden con otros negocios
+   * (clave del restaurante → regla). `excluir` y `requerir` son expresiones regulares sobre
+   * el nombre en Google; `exacto` exige el mismo nombre (sin palabras genéricas).
+   */
+  reglas: {
+    'jose antonio': { excluir: 'hotel' },
+    kion: { excluir: 'balboa' },
+    panchita: { excluir: 'caldo|anticucher|\\btia\\b' },
+    nina: { exacto: true },
+    'the market': { requerir: 'intercontinental' },
+    'udon asian food': { excluir: 'yuuki' },
+    'dona paulina': { exacto: true },
+    picnic: { excluir: 'parque' },
+  } as Readonly<Record<string, ReglaNombre>>,
 } as const;
 
 /** Clave de Google inyectada al compilar (vacía si no se configuró). */

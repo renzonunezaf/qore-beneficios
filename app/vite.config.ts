@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
 import { copiasCartas } from './scripts/vite-copias-cartas.ts';
+import { guardarLugares } from './scripts/vite-lugares.ts';
 
 const raizApp = path.dirname(fileURLToPath(import.meta.url));
 
@@ -21,6 +22,8 @@ interface ConfigProyecto {
     cocinas: string;
     contactos: string;
     fotos: string;
+    lugares: string;
+    rutaGuardarLugares: string;
     cartas: { archivos: string; indice: string; rutaServidor: string };
   };
   publicacion: { base: string; url: string };
@@ -57,6 +60,8 @@ export default defineConfig(({ command, isPreview }) => ({
       directorio: path.join(directorioEnriquecido, E.cartas.archivos),
       ruta: E.cartas.rutaServidor,
     }),
+    // Guarda el mapeo de locales en Google (solo en desarrollo; ver src/dev/mapearLugares.ts).
+    guardarLugares({ archivo: path.join(directorioEnriquecido, E.lugares), ruta: E.rutaGuardarLugares }),
     // Vista previa al compartir el enlace (WhatsApp, redes): etiquetas Open Graph con la URL
     // absoluta de la imagen (public/, generada con `npm run imagen-compartir`).
     {
@@ -112,6 +117,7 @@ export default defineConfig(({ command, isPreview }) => ({
       { find: /^@datos-contactos$/, replacement: enriquecido(E.contactos, 'contactos-vacio.json') },
       { find: /^@datos-cartas$/, replacement: enriquecido(E.cartas.indice, 'cartas-vacio.json') },
       { find: /^@datos-fotos$/, replacement: enriquecido(E.fotos, 'fotos-vacio.json') },
+      { find: /^@datos-lugares$/, replacement: enriquecido(E.lugares, 'lugares-vacio.json') },
       { find: /^@\//, replacement: `${path.join(raizApp, 'src')}/` },
     ],
   },

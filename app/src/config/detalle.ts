@@ -66,11 +66,17 @@ export const TEXTOS_DETALLE = {
       todasEnMaps: 'Más fotos en Google Maps (exterior, interior, comida)',
       autor: 'Foto',
       alt: (local: string, n: number) => `Foto ${n} de ${local}`,
+      ampliar: (n: number) => `Ampliar la foto ${n}`,
+      verEnMaps: 'Ver el local en Google Maps',
       error: 'No se pudieron cargar las fotos. Puede que se haya alcanzado el tope diario; mañana vuelven. Mientras tanto, usa "Cómo llegar".',
       ayuda: 'Las fotos vienen de Google Maps.',
     },
     atribucion: 'Dirección, horario y calificación: Google Maps. Las distancias son en línea recta.',
     aviso: 'Verifica que el local sea el correcto: los resultados vienen de una búsqueda por nombre.',
+    avisoVerificados: 'Locales identificados uno por uno en Google Maps para este restaurante.',
+    localesMapeados: (n: number) =>
+      n === 1 ? 'Su local en Google Maps (fotos, horario y reseñas):' : `Sus ${n} locales en Google Maps (fotos, horario y reseñas):`,
+    local: (n: number) => `Local ${n}`,
   },
   fotosLocal: {
     titulo: 'Fotos del local',
@@ -79,17 +85,12 @@ export const TEXTOS_DETALLE = {
     fuente: 'Fotos del sitio oficial de',
     ampliar: (descripcion: string) => `Ampliar: ${descripcion}`,
     verEnSitio: 'Ver en el sitio oficial',
-    cerrar: 'Cerrar',
-    anterior: 'Foto anterior',
-    siguiente: 'Foto siguiente',
-    posicion: (i: number, n: number) => `${i} de ${n}`,
   },
   contacto: {
     titulo: 'Carta y contacto',
     whatsapp: 'WhatsApp',
     vacio: 'La ficha no publica teléfonos ni enlaces de contacto.',
     segunBcp: 'Según la ficha del BCP',
-    notas: 'Notas de la investigación',
     sinInvestigar: 'Aún no investigamos la carta ni los contactos de este restaurante.',
     // Carta
     verCarta: {
@@ -135,8 +136,11 @@ export const TEXTOS_DETALLE = {
     verEnMaps: 'Ver en Maps',
     redes: { instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok' },
   },
-  /** Bloque plegado al final de la ficha con las fuentes de lo investigado. */
+  /** Pie plegado de la ficha: notas y fuentes de lo investigado. */
   fuentes: {
+    notas: 'Notas de la investigación',
+    notasCocina: 'Sobre el restaurante',
+    notasContacto: 'Sobre la carta y los contactos',
     titulo: 'Fuentes',
     ayuda: 'Dónde encontramos el tipo de comida, la carta y los contactos (no vienen del BCP).',
     datos: {
@@ -165,7 +169,6 @@ export const TEXTOS_DETALLE = {
     listo: 'Listo',
     restablecer: 'Volver a la sugerencia',
     restablecerInvestigado: 'Volver a la clasificación investigada',
-    notas: 'Notas de la investigación (locales, cierres, datos del BCP)',
     confianza: (c: 'alta' | 'media' | 'baja') => `Confianza ${c}`,
     asignado: 'Asignado por ti',
     sinEstilo: 'Sin estilo asignado',

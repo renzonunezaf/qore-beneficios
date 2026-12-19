@@ -25,16 +25,17 @@ const redondear = (n: number) => Math.round(n * 100) / 100;
 /**
  * @param consulta texto a buscar (`null` = no consultar)
  * @param cerca ubicación del usuario para priorizar locales cercanos
+ * @param maxResultados cuántos locales pedir (por defecto, los de la configuración)
  */
-export function useLugares(consulta: string | null, cerca: Coordenadas | null): EstadoLugares {
+export function useLugares(consulta: string | null, cerca: Coordenadas | null, maxResultados?: number): EstadoLugares {
   const aprox = cerca ? { lat: redondear(cerca.lat), lng: redondear(cerca.lng) } : null;
-  const clave = consulta ? JSON.stringify([consulta, aprox]) : null;
+  const clave = consulta ? JSON.stringify([consulta, aprox, maxResultados ?? null]) : null;
   const [resultado, setResultado] = useState<{ clave: string; respuesta: RespuestaLugares } | null>(null);
 
   useEffect(() => {
     if (!clave || !consulta || enMemoria.has(clave)) return;
     const control = new AbortController();
-    buscarLugares(consulta, aprox, CLAVE_PLACES, { signal: control.signal })
+    buscarLugares(consulta, aprox, CLAVE_PLACES, { signal: control.signal, maxResultados })
       .then((respuesta) => {
         // Los errores no se guardan: se reintenta en la próxima visita.
         if (respuesta.estado !== 'error') enMemoria.set(clave, respuesta);

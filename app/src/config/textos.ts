@@ -80,6 +80,14 @@ export const TEXTOS_RENOVACION = {
   inicioSiguiente: 'Siguiente periodo (estimado)',
 } as const;
 
+/** Visor de fotos ampliadas (components/VisorFotos). */
+export const TEXTOS_VISOR = {
+  cerrar: 'Cerrar',
+  anterior: 'Foto anterior',
+  siguiente: 'Foto siguiente',
+  posicion: (i: number, n: number) => `${i} de ${n}`,
+} as const;
+
 export const TEMA = {
   claro: 'Claro',
   oscuro: 'Oscuro',

@@ -4,10 +4,11 @@
  * consulta falla, quedan los enlaces.
  */
 import { useMemo, useState } from 'react';
-import { Globe, LocateFixed, MapPinned, Navigation, Phone, Star } from 'lucide-react';
+import { Globe, LocateFixed, MapPin, MapPinned, Navigation, Phone, Star } from 'lucide-react';
 import { REGION } from '@/config/app';
 import { TEXTOS_DETALLE as T } from '@/config/detalle';
 import { ENLACES } from '@/config/enlaces';
+import { MAPEO_LUGARES, PLACES } from '@/config/places';
 import { Chip } from '@/components/Chip/Chip';
 import { IconoGoogleMaps } from '@/components/IconoGoogleMaps/IconoGoogleMaps';
 import { Insignia } from '@/components/Insignia/Insignia';
@@ -15,7 +16,8 @@ import { NoIndica } from '@/components/NoIndica/NoIndica';
 import { useLugares } from '@/hooks/useLugares';
 import { useUbicacion } from '@/hooks/useUbicacion';
 import { distanciaMetros, formatearDistancia } from '@/lib/distancia';
-import { urlMaps, urlMapsCercaDeMi } from '@/lib/enlaces';
+import { urlMaps, urlMapsCercaDeMi, urlMapsLugar } from '@/lib/enlaces';
+import { placeIdsDe } from '@/lib/lugaresMapeados';
 import { formatearNumero } from '@/lib/formato';
 import type { Beneficio } from '@/types/beneficio';
 import type { Lugar } from '@/types/lugares';
@@ -47,17 +49,24 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
   const { ubicacion, pedir } = useUbicacion();
   const cerca = ubicacion.estado === 'ok' ? ubicacion.coordenadas : null;
   const consulta = [b.comercio, ciudad, ENLACES.pais].filter(Boolean).join(' ');
-  const resultado = useLugares(consulta, cerca);
+  // Locales mapeados en Google (solo en la ciudad del mapeo): se piden todos y se muestran
+  // solo esos, así no se cuelan negocios con nombres parecidos.
+  const mapeados = useMemo(() => (ciudad === MAPEO_LUGARES.ciudad ? placeIdsDe(b) : []), [b, ciudad]);
+  const resultado = useLugares(consulta, cerca, mapeados.length > PLACES.maxResultados ? mapeados.length : undefined);
 
   // Con ubicación: se agrega la distancia y se ordena del más cercano al más lejano.
   const lugares = useMemo(() => {
     if (resultado.estado !== 'ok') return [];
-    const conDistancia = resultado.lugares.map((l) => ({
+    const verificados = resultado.lugares.filter((l) => mapeados.includes(l.id));
+    // Si Google ya no devuelve los mapeados (cambió algo), se muestran los resultados tal cual.
+    const elegidos = verificados.length ? verificados : resultado.lugares;
+    const conDistancia = elegidos.map((l) => ({
       lugar: l,
       distancia: cerca && l.ubicacion ? distanciaMetros(cerca, l.ubicacion) : null,
     }));
     return cerca ? conDistancia.sort((a, z) => (a.distancia ?? Infinity) - (z.distancia ?? Infinity)) : conDistancia;
-  }, [resultado, cerca]);
+  }, [resultado, cerca, mapeados]);
+  const verificados = lugares.length > 0 && lugares.every(({ lugar }) => mapeados.includes(lugar.id));
 
   return (
     <Seccion
@@ -96,6 +105,22 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
       )}
       {resultado.estado === 'sin-clave' && <p className={estilos.mensaje}>{T.donde.sinClave}</p>}
       {resultado.estado === 'error' && <p className={estilos.mensaje}>{resultado.mensaje}</p>}
+      {/* Sin datos de Google (tope diario, sin clave): igual se puede abrir cada local en Maps. */}
+      {(resultado.estado === 'error' || resultado.estado === 'sin-clave') && mapeados.length > 0 && (
+        <div className={estilos.mapeados}>
+          <p>{T.donde.localesMapeados(mapeados.length)}</p>
+          <ul>
+            {mapeados.map((id, i) => (
+              <li key={id}>
+                <a href={urlMapsLugar(b.comercio, id)} target="_blank" rel="noreferrer">
+                  <MapPin size={13} aria-hidden />
+                  {T.donde.local(i + 1)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       {resultado.estado === 'ok' && resultado.lugares.length === 0 && (
         <p className={estilos.mensaje}>{T.donde.sinResultados}</p>
       )}
@@ -157,7 +182,7 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
             ))}
           </ul>
           <p className={estilos.atribucion}>
-            {T.donde.atribucion} {T.donde.aviso}
+            {T.donde.atribucion} {verificados ? T.donde.avisoVerificados : T.donde.aviso}
           </p>
         </>
       )}

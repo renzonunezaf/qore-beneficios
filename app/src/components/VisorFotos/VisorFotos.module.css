@@ -1,0 +1,148 @@
+/* Visor de fotos: lo más grande posible, sobre fondo negro. */
+.visor {
+  width: min(1200px, 96vw);
+  max-width: none;
+  height: auto;
+  max-height: 96dvh;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-lg);
+  background: #000;
+  color: #fff;
+  overflow: hidden;
+}
+
+.visor::backdrop {
+  background: rgb(0 0 0 / 0.85);
+}
+
+.visor figure {
+  margin: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  max-height: 96dvh;
+}
+
+.marco {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  background: #000;
+}
+
+.marco img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(96dvh - 56px);
+  object-fit: contain;
+  animation: aparecer 220ms ease-out;
+}
+
+.visor figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-2);
+  padding: var(--e-3) var(--e-4);
+  font-size: var(--texto-sm);
+  color: #c1c2c8;
+}
+
+.pie {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.pie :global(strong) {
+  color: #fff;
+}
+
+.pie a {
+  color: inherit;
+}
+
+.acciones {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e-3);
+}
+
+.acciones a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #ff7d60;
+}
+
+.cerrar,
+.flechaIzq,
+.flechaDer {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 0.55);
+  color: #fff;
+}
+
+.cerrar {
+  top: 10px;
+  right: 10px;
+}
+
+.flechaIzq,
+.flechaDer {
+  top: calc(50% - 50px);
+}
+
+.flechaIzq {
+  left: 10px;
+}
+
+.flechaDer {
+  right: 10px;
+}
+
+/* Celular: pantalla completa; la foto ocupa todo el ancho. */
+@media (max-width: 640px) {
+  .visor {
+    width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+
+  .visor figure {
+    height: 100dvh;
+    max-height: 100dvh;
+  }
+
+  .marco img {
+    width: 100%;
+    max-height: calc(100dvh - 72px);
+  }
+
+  .visor figcaption {
+    padding-bottom: calc(var(--e-3) + env(safe-area-inset-bottom));
+  }
+
+  .cerrar {
+    top: calc(10px + env(safe-area-inset-top));
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0.4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marco img {
+    animation: none;
+  }
+}

@@ -259,21 +259,4 @@
   white-space: nowrap;
 }
 
-.notas {
-  margin-top: var(--e-3);
-  font-size: var(--texto-xs);
-  color: var(--c-texto-2);
-}
-
-.notas summary {
-  cursor: pointer;
-  color: var(--c-acento);
-  font-weight: var(--peso-medio);
-}
-
-.notas p {
-  margin-top: var(--e-2);
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
 

@@ -90,7 +90,7 @@ export async function buscarLugares(
   consulta: string,
   cerca: Coordenadas | null,
   clave: string,
-  opciones: { fetch?: typeof fetch; signal?: AbortSignal } = {},
+  opciones: { fetch?: typeof fetch; signal?: AbortSignal; maxResultados?: number } = {},
 ): Promise<RespuestaLugares> {
   if (!clave) return { estado: 'sin-clave' };
   const texto = consulta.trim();
@@ -100,7 +100,8 @@ export async function buscarLugares(
     textQuery: texto,
     languageCode: PLACES.idioma,
     regionCode: PLACES.region,
-    pageSize: PLACES.maxResultados,
+    // El costo es por búsqueda, no por resultado: con locales mapeados se piden todos.
+    pageSize: Math.min(Math.max(opciones.maxResultados ?? PLACES.maxResultados, 1), PLACES.maxResultadosPosibles),
   };
   if (coordenadaValida(cerca)) {
     cuerpo.locationBias = { circle: { center: { latitude: cerca.lat, longitude: cerca.lng }, radius: PLACES.radioCercania } };
