@@ -89,9 +89,6 @@ export const TEXTOS_DETALLE = {
     whatsapp: 'WhatsApp',
     vacio: 'La ficha no publica teléfonos ni enlaces de contacto.',
     segunBcp: 'Según la ficha del BCP',
-    investigado: 'Investigado en el sitio y las redes del restaurante',
-    fuente: 'fuente',
-    fuentesTitulo: 'Fuente',
     notas: 'Notas de la investigación',
     sinInvestigar: 'Aún no investigamos la carta ni los contactos de este restaurante.',
     // Carta
@@ -137,6 +134,20 @@ export const TEXTOS_DETALLE = {
     verMenos: 'Ver menos',
     verEnMaps: 'Ver en Maps',
     redes: { instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok' },
+  },
+  /** Bloque plegado al final de la ficha con las fuentes de lo investigado. */
+  fuentes: {
+    titulo: 'Fuentes',
+    ayuda: 'Dónde encontramos el tipo de comida, la carta y los contactos (no vienen del BCP).',
+    datos: {
+      cocina: 'tipo de comida',
+      sitio: 'sitio web',
+      carta: 'carta',
+      telefonos: 'teléfonos',
+      locales: 'locales',
+      correo: 'correo',
+      reservas: 'reservas',
+    },
   },
   pago: {
     titulo: 'Pago y requisitos',

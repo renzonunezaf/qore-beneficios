@@ -2,9 +2,10 @@
  * Tarjeta de un beneficio en el listado.
  * Jerarquía: comercio → descuento y tope → modalidad y estilo → vencimiento y avisos.
  */
+import { memo, useRef } from 'react';
 import { BadgeCheck, MapPin } from 'lucide-react';
-import { Link, useViewTransitionState } from 'react-router';
-import { rutaDetalle } from '@/config/rutas';
+import { Link } from 'react-router';
+import { NOMBRE_TRANSICION_PORTADA, rutaDetalle } from '@/config/rutas';
 import { SIN_DATO } from '@/config/textos';
 import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
 import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorModalidad';
@@ -32,7 +33,11 @@ interface Props {
   marcas: AccionMarcas;
 }
 
-export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
+/**
+ * Memorizada: al buscar o filtrar, las tarjetas que siguen en la lista no se vuelven a dibujar
+ * (sus props son las mismas). Clave para que el buscador responda en el celular.
+ */
+export const TarjetaBeneficio = memo(function TarjetaBeneficio({ item, comparar, marcas }: Props) {
   const { beneficio: b, estilo, dia } = item;
   const descuento = textoDescuento(b);
   const tope = textoTope(b);
@@ -40,8 +45,17 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
   // Uso único ya usado: la tarjeta se atenúa (sigue visible y se puede desmarcar).
   const agotado = marcas.estado(b) === 'agotado';
   const destino = rutaDetalle(b.id);
-  // Solo durante la transición hacia su ficha, la foto toma el nombre compartido "portada".
-  const transicionando = useViewTransitionState(destino);
+  const portada = useRef<HTMLDivElement>(null);
+
+  /**
+   * Al abrir la ficha, la foto de ESTA tarjeta toma el nombre compartido "portada" para
+   * "volar" hasta la ficha. Se asigna en el clic (y no con useViewTransitionState) porque ese
+   * hook redibujaba todas las tarjetas en cada cambio de la URL.
+   */
+  const marcarPortada = () => {
+    const marco = portada.current?.firstElementChild as HTMLElement | null | undefined;
+    if (marco) marco.style.viewTransitionName = NOMBRE_TRANSICION_PORTADA;
+  };
 
   /** Brillo que sigue al puntero sobre la tarjeta (variables CSS --x / --y). */
   const seguirPuntero = (e: React.PointerEvent<HTMLElement>) => {
@@ -57,13 +71,8 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
       data-agotado={agotado}
       onPointerMove={seguirPuntero}
     >
-      <div className={estilos.portada}>
-        <ImagenComercio
-          url={b.urlImagen}
-          nombre={b.comercio}
-          variante="portada"
-          nombreTransicion={transicionando ? 'portada' : undefined}
-        />
+      <div className={estilos.portada} ref={portada}>
+        <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" />
         {agotado && <span className={estilos.sello}>{TEXTOS_MARCAS.yaUsado}</span>}
       </div>
       <div className={estilos.marcas}>
@@ -76,7 +85,7 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
         <div className={estilos.identidad}>
           <h3 className={estilos.comercio}>
             {/* Enlace "estirado": toda la tarjeta lleva al detalle (ver CSS). */}
-            <Link to={destino} className={estilos.enlace} viewTransition>
+            <Link to={destino} className={estilos.enlace} viewTransition onClick={marcarPortada}>
               {b.comercio}
             </Link>
           </h3>
@@ -131,4 +140,4 @@ export function TarjetaBeneficio({ item, comparar, marcas }: Props) {
       </footer>
     </article>
   );
-}
+});

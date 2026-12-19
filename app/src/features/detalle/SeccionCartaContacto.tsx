@@ -90,15 +90,6 @@ function ListaPlegable({ total, className, children }: { total: number; classNam
   );
 }
 
-/** Enlace pequeño a la fuente de un dato. */
-function Fuente({ url }: { url: string }) {
-  return (
-    <a className={estilos.fuente} href={url} target="_blank" rel="noreferrer" title={`${T.fuentesTitulo}: ${dominio(url)}`}>
-      {T.fuente}
-    </a>
-  );
-}
-
 /**
  * Traduce el resumen de scripts/cartas-descargar.mjs ("Nuevas: 0 · cambiadas: 1 · …")
  * a un mensaje claro. Si hubo error, muestra la línea del error ("✗ Comercio: motivo").
@@ -183,22 +174,22 @@ function BloqueCarta({ b, contacto, copia, clave }: { b: Beneficio; contacto: Co
       <div className={estilos.cartaDatos}>
         {!carta.oficial && <Insignia tono="alerta">{T.noOficial(dominio(carta.url))}</Insignia>}
         {copia?.cambioDetectadoEn && <Insignia tono="info">{T.copiaCambio(fechaDe(copia.cambioDetectadoEn))}</Insignia>}
-        <p>
-          {ultima && <span>{T.copiaDetalle(fechaDe(ultima.descargadaEn), formatearBytes(ultima.bytes))}</span>}
-          {ultima && copia?.verificadaEn && copia.verificadaEn.slice(0, 10) !== ultima.descargadaEn.slice(0, 10) && (
-            <span> · {T.copiaVerificada(fechaDe(copia.verificadaEn))}</span>
-          )}
-          {anterior && (
-            <>
-              {' · '}
-              <a href={urlCopia(anterior)} target="_blank" rel="noreferrer">
-                {T.copiaAnterior}
-              </a>
-            </>
-          )}
-          {ultima && ' · '}
-          <Fuente url={carta.fuente} />
-        </p>
+        {ultima && (
+          <p>
+            <span>{T.copiaDetalle(fechaDe(ultima.descargadaEn), formatearBytes(ultima.bytes))}</span>
+            {copia?.verificadaEn && copia.verificadaEn.slice(0, 10) !== ultima.descargadaEn.slice(0, 10) && (
+              <span> · {T.copiaVerificada(fechaDe(copia.verificadaEn))}</span>
+            )}
+            {anterior && (
+              <>
+                {' · '}
+                <a href={urlCopia(anterior)} target="_blank" rel="noreferrer">
+                  {T.copiaAnterior}
+                </a>
+              </>
+            )}
+          </p>
+        )}
         {copia?.estado === 'error' && copia.error && <p className={estilos.error}>{T.copiaError(copia.error)}</p>}
         {copia?.estado === 'no-descargable' && <p>{T.copiaNoDescargable}</p>}
         {carta.notas && (
@@ -319,7 +310,6 @@ export function SeccionCartaContacto({ beneficio: b, orden }: { beneficio: Benef
                         </a>
                       )}
                     </span>
-                    <Fuente url={t.fuente} />
                     <span className={estilos.etiquetas}>{[T.usos[t.uso], t.sede].filter(Boolean).join(' · ')}</span>
                   </li>
                 ))}
@@ -355,7 +345,6 @@ export function SeccionCartaContacto({ beneficio: b, orden }: { beneficio: Benef
               </p>
             </details>
           )}
-          <p className={estilos.origen}>{T.investigado}</p>
         </>
       )}
 

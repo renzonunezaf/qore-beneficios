@@ -9,6 +9,7 @@ import { REGION } from '@/config/app';
 import { TEXTOS_DETALLE as T } from '@/config/detalle';
 import { ENLACES } from '@/config/enlaces';
 import { Chip } from '@/components/Chip/Chip';
+import { IconoGoogleMaps } from '@/components/IconoGoogleMaps/IconoGoogleMaps';
 import { Insignia } from '@/components/Insignia/Insignia';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
 import { useLugares } from '@/hooks/useLugares';
@@ -61,7 +62,7 @@ export function SeccionDonde({ beneficio: b, orden, ciudadInicial }: Props) {
   return (
     <Seccion
       titulo={T.donde.titulo}
-      Icono={MapPinned}
+      Icono={IconoGoogleMaps}
       orden={orden}
       accion={
         resultado.estado === 'ok' &&

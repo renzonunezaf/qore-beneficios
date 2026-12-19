@@ -7,7 +7,7 @@ import { ArrowLeft, BadgeCheck, ExternalLink, MapPin, Pencil, Sparkles } from 'l
 import { Link } from 'react-router';
 import { ESTILOS_COCINA, TEXTOS_COCINA } from '@/config/cocinas';
 import { TEXTOS_DETALLE as T } from '@/config/detalle';
-import { RUTAS } from '@/config/rutas';
+import { NOMBRE_TRANSICION_PORTADA, RUTAS } from '@/config/rutas';
 import { Chip } from '@/components/Chip/Chip';
 import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
 import { Insignia } from '@/components/Insignia/Insignia';
@@ -62,7 +62,7 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
 
       <div className={estilos.portada}>
         {/* Nombre compartido con la foto de la tarjeta: la imagen "vuela" al abrir la ficha. */}
-        <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" nombreTransicion="portada" />
+        <ImagenComercio url={b.urlImagen} nombre={b.comercio} variante="portada" nombreTransicion={NOMBRE_TRANSICION_PORTADA} />
       </div>
 
       <div className={estilos.identidad}>
@@ -100,26 +100,8 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
           </button>
         </div>
 
-        {/* Lo que dice la investigación sobre el tipo de comida, con sus fuentes. */}
-        {inv?.descripcionBreve && (
-          <p className={estilos.investigacion}>
-            {inv.descripcionBreve}
-            {inv.fuentes.length > 0 && (
-              <span className={estilos.fuentes}>
-                {' '}
-                · {TEXTOS_COCINA.fuentes}:{' '}
-                {inv.fuentes.map((f, i) => (
-                  <span key={f.url}>
-                    {i > 0 && ', '}
-                    <a href={f.url} target="_blank" rel="noreferrer">
-                      {f.titulo}
-                    </a>
-                  </span>
-                ))}
-              </span>
-            )}
-          </p>
-        )}
+        {/* Lo que dice la investigación sobre el tipo de comida (sus fuentes van al final de la ficha). */}
+        {inv?.descripcionBreve && <p className={estilos.investigacion}>{inv.descripcionBreve}</p>}
         {inv?.notas && (
           <details className={estilos.notasInvestigacion}>
             <summary>{T.cocina.notas}</summary>

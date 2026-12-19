@@ -71,18 +71,6 @@
   color: var(--c-alerta);
 }
 
-.fuente {
-  font-size: 11px;
-  color: var(--c-texto-3);
-  text-decoration: underline;
-  text-decoration-color: var(--c-borde-fuerte);
-  text-underline-offset: 2px;
-}
-
-.fuente:hover {
-  color: var(--c-acento);
-}
-
 /* Revisar la copia (solo en desarrollo) */
 .actualizar {
   display: flex;
@@ -190,10 +178,10 @@
   gap: 6px;
 }
 
-/* Cada teléfono: número (y WhatsApp) con la fuente a la derecha; uso y sede debajo. */
+/* Cada teléfono: número (y WhatsApp); uso y sede debajo. */
 .telefonos li {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   column-gap: var(--e-2);
   row-gap: 1px;
@@ -289,8 +277,3 @@
   overflow-wrap: anywhere;
 }
 
-.origen {
-  margin-top: var(--e-3);
-  font-size: 11px;
-  color: var(--c-texto-3);
-}

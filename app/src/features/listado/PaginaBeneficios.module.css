@@ -139,32 +139,9 @@
   box-shadow: 0 0 0 2px var(--c-superficie-solida);
 }
 
-.calculadoraActiva {
-  display: inline-flex;
-  align-self: flex-start;
-  justify-self: start;
-  width: fit-content;
-  align-items: center;
-  border-radius: var(--r-pill);
-  background: var(--c-acento-suave);
-  color: var(--c-acento);
-  font-size: var(--texto-sm);
-  font-weight: var(--peso-medio);
-}
-
-.calculadoraActiva button {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  height: 32px;
-  padding: 0 var(--e-3);
-  border: 0;
-  background: none;
-  color: inherit;
-}
-
-.calculadoraActiva button + button {
-  padding: 0 var(--e-3) 0 var(--e-1);
+/* Marca invisible al final de la lista: al acercarse se dibuja la siguiente tanda. */
+.centinela {
+  height: 1px;
 }
 
 .ayudaMenu {

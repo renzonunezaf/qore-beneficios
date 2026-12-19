@@ -1,0 +1,37 @@
+/* Fuentes al pie de la ficha: texto pequeño y atenuado, plegado por defecto. */
+.fuentes {
+  padding: 0 var(--e-2);
+  font-size: var(--texto-xs);
+  color: var(--c-texto-3);
+}
+
+.fuentes summary {
+  cursor: pointer;
+  width: fit-content;
+  color: var(--c-texto-3);
+}
+
+.fuentes summary:hover {
+  color: var(--c-texto-2);
+}
+
+.ayuda {
+  margin: var(--e-2) 0;
+}
+
+.fuentes ul {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding-left: var(--e-4);
+}
+
+.fuentes a {
+  color: var(--c-texto-2);
+  overflow-wrap: anywhere;
+}
+
+.dominio,
+.datos {
+  color: var(--c-texto-3);
+}

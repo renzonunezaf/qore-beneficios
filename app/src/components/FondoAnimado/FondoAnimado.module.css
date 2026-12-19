@@ -169,6 +169,23 @@
   }
 }
 
+/*
+ * Celulares y pantallas táctiles: el fondo queda quieto. Mover ocho manchas difuminadas
+ * obliga a recomponer la pantalla en cada cuadro y le quita fluidez a la navegación y al
+ * desplazamiento; quietas se dibujan una sola vez y se ven igual.
+ */
+@media (max-width: 960px), (pointer: coarse) {
+  .mancha,
+  .destello {
+    animation: none;
+    will-change: auto;
+  }
+
+  .destello {
+    filter: none;
+  }
+}
+
 @media (max-width: 640px) {
   .mancha {
     filter: blur(60px);

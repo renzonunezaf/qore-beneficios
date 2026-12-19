@@ -2,13 +2,15 @@
  * Bloque de la ficha de detalle: tarjeta con título, ícono y contenido.
  * `orden` define su posición en el celular (en escritorio manda la columna).
  */
-import type { ReactNode } from 'react';
-import type { LucideIcon } from 'lucide-react';
+import type { ComponentType, ReactNode } from 'react';
 import estilos from './Seccion.module.css';
+
+/** Un ícono de lucide o un logo propio (p. ej. Google Maps) con la misma prop `size`. */
+type IconoSeccion = ComponentType<{ size?: number | string; 'aria-hidden'?: boolean }>;
 
 interface Props {
   titulo: string;
-  Icono: LucideIcon;
+  Icono: IconoSeccion;
   orden: number;
   ayuda?: string;
   /** Resalta el bloque (p. ej. "Lo que debes saber"). */

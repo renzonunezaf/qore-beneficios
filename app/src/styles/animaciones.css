@@ -8,12 +8,13 @@
  */
 
 @media (prefers-reduced-motion: no-preference) {
+  /* Cortas y sin espera: la pantalla nueva debe sentirse inmediata. */
   ::view-transition-old(root) {
-    animation: 180ms cubic-bezier(0.4, 0, 1, 1) both vt-salir;
+    animation: 120ms cubic-bezier(0.4, 0, 1, 1) both vt-salir;
   }
 
   ::view-transition-new(root) {
-    animation: 360ms cubic-bezier(0.2, 0, 0, 1) 60ms both vt-entrar;
+    animation: 220ms cubic-bezier(0.2, 0, 0, 1) both vt-entrar;
   }
 
   /* Foto compartida tarjeta → ficha. */

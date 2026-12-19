@@ -12,6 +12,9 @@ export const RUTAS = {
 export const RUTA_DETALLE = '/beneficio/:id';
 export const rutaDetalle = (id: string): string => `/beneficio/${encodeURIComponent(id)}`;
 
+/** Nombre de View Transition que une la foto de la tarjeta con la portada de la ficha. */
+export const NOMBRE_TRANSICION_PORTADA = 'portada';
+
 export type ClaveNavegacion = keyof typeof RUTAS;
 
 /** Pestañas de la navegación, en orden. */

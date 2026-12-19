@@ -2,6 +2,21 @@
  * Textos de la pantalla de listado que no son de filtros.
  */
 
+/**
+ * Rendimiento del listado (pensado para celulares).
+ * - La búsqueda filtra al instante; la URL se actualiza recién cuando se deja de escribir.
+ * - Se dibujan pocas tarjetas al entrar y el resto por tandas al acercarse al final.
+ */
+export const RENDIMIENTO_LISTADO = {
+  esperaUrlBusquedaMs: 400,
+  tarjetasIniciales: 18,
+  filasIniciales: 40,
+  /** Cuántas se agregan en cada tanda. */
+  tanda: 24,
+  /** Margen antes del final de la lista para pedir la siguiente tanda. */
+  margenTanda: '1200px',
+} as const;
+
 export const TEXTOS_LISTADO = {
   region: 'Beneficios',
   /** Accesos directos de la tarjeta (carta y WhatsApp investigados). */

@@ -94,11 +94,6 @@
   color: var(--c-texto-2);
 }
 
-.fuentes {
-  color: var(--c-texto-3);
-  font-size: var(--texto-xs);
-}
-
 .notasInvestigacion {
   max-width: 760px;
   font-size: var(--texto-xs);

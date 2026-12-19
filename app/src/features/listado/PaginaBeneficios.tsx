@@ -4,11 +4,10 @@
  * Con un monto en la calculadora, los beneficios porcentuales muestran su ahorro y se pueden
  * ordenar por él; los de precio fijo, soles de descuento y cortesía se listan aparte.
  */
-import { useMemo, useState } from 'react';
+import { useCallback, useDeferredValue, useMemo, useState } from 'react';
 import {
   ArrowDownWideNarrow,
   ArrowUpNarrowWide,
-  Calculator,
   LayoutGrid,
   Menu,
   Rows3,
@@ -19,26 +18,28 @@ import {
 } from 'lucide-react';
 import { TEXTOS_CALCULADORA } from '@/config/calculadora';
 import { FILTROS_INICIALES, OPCIONES_ORDEN, ORDEN_INICIAL, TEXTOS_FILTROS as T } from '@/config/filtros';
-import { TEXTOS_LISTADO as L } from '@/config/listado';
+import { RENDIMIENTO_LISTADO, TEXTOS_LISTADO as L } from '@/config/listado';
 import { Aviso } from '@/components/Aviso/Aviso';
 import { Boton } from '@/components/Boton/Boton';
 import { Cajon } from '@/components/Cajon/Cajon';
 import { Vacio } from '@/components/Vacio/Vacio';
 import { BarraCalculadora } from '@/features/calculadora/BarraCalculadora';
 import { BandejaComparar } from '@/features/comparar/BandejaComparar';
+import { useBusquedaFluida } from '@/hooks/useBusquedaFluida';
 import { useCalculadora } from '@/hooks/useCalculadora';
 import { useCocinas } from '@/hooks/useCocinas';
 import { useComparar } from '@/hooks/useComparar';
 import { useFiltros } from '@/hooks/useFiltros';
 import { useMarcas } from '@/hooks/useMarcas';
 import { useNivel } from '@/hooks/useNivel';
+import { useTandas } from '@/hooks/useTandas';
 import { useVista, type Vista } from '@/hooks/useVista';
 import { ahorroParaOrden, esCalculable } from '@/lib/ahorro';
 import { evaluarDia } from '@/lib/dias';
 import { calcularFacetas } from '@/lib/facetas';
 import { contarFiltrosActivos, cumpleNivel, filtrarBeneficios } from '@/lib/filtros';
 import { diasParaVencer, estadoVigencia, estaVigente, hoyISO } from '@/lib/fechas';
-import { formatearLista, formatearSoles } from '@/lib/formato';
+import { formatearLista } from '@/lib/formato';
 import { ordenarBeneficios } from '@/lib/orden';
 import type { Beneficio } from '@/types/beneficio';
 import type { CampoOrden, Orden } from '@/types/filtros';
@@ -91,17 +92,34 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
     [base, favoritos, usados],
   );
 
+  // Búsqueda: el campo responde al instante; la lista se filtra con el texto "diferido"
+  // (React la recalcula sin bloquear las teclas) y la URL se actualiza al dejar de escribir.
+  const escribirTexto = useCallback((texto: string) => actualizar({ texto }), [actualizar]);
+  const [texto, setTexto] = useBusquedaFluida(filtros.texto, escribirTexto, RENDIMIENTO_LISTADO.esperaUrlBusquedaMs);
+  const textoDiferido = useDeferredValue(texto);
+
+  // Un ítem por beneficio, estable mientras no cambie lo que muestra: así, al buscar o
+  // filtrar, las tarjetas memorizadas que siguen en la lista no se vuelven a dibujar.
+  const itemsPorId = useMemo(() => {
+    const mapa = new Map<string, ItemListado>();
+    for (const b of beneficios) {
+      mapa.set(b.id, {
+        beneficio: b,
+        estilo: resolver(b),
+        dia: filtros.fecha ? evaluarDia(b, filtros.fecha) : null,
+        vigencia: estadoVigencia(b, hoy),
+        diasParaVencer: diasParaVencer(b, hoy),
+        ahorro: calculadora.calcular(b),
+      });
+    }
+    return mapa;
+  }, [beneficios, resolver, filtros.fecha, hoy, calculadora.calcular]);
+
   const { calculables, otros, total } = useMemo(() => {
-    const filtrados = filtrarBeneficios(beneficios, filtros, { hoy, nivel, estilosDe, favoritos, usados });
+    const efectivos = { ...filtros, texto: textoDiferido };
+    const filtrados = filtrarBeneficios(beneficios, efectivos, { hoy, nivel, estilosDe, favoritos, usados });
     const ordenados = ordenarBeneficios(filtrados, ordenEfectivo, (b) => ahorroParaOrden(b, calculadora.monto));
-    const items: ItemListado[] = ordenados.map((b) => ({
-      beneficio: b,
-      estilo: resolver(b),
-      dia: filtros.fecha ? evaluarDia(b, filtros.fecha) : null,
-      vigencia: estadoVigencia(b, hoy),
-      diasParaVencer: diasParaVencer(b, hoy),
-      ahorro: calculadora.calcular(b),
-    }));
+    const items = ordenados.map((b) => itemsPorId.get(b.id)!);
     // Con monto: los no porcentuales van aparte (no tienen ahorro calculable).
     return calculadora.activa
       ? {
@@ -114,18 +132,31 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   }, [
     beneficios,
     filtros,
+    textoDiferido,
     ordenEfectivo.campo,
     ordenEfectivo.direccion,
     hoy,
     nivel,
     estilosDe,
-    resolver,
+    itemsPorId,
     favoritos,
     usados,
     calculadora.activa,
     calculadora.monto,
-    calculadora.calcular,
   ]);
+
+  // Dibujo por tandas: la clave cambia con la búsqueda, los filtros, el orden o la vista.
+  const claveLista = `${textoDiferido}|${JSON.stringify({ ...filtros, texto: '' })}|${ordenEfectivo.campo}|${ordenEfectivo.direccion}|${vista}|${nivel}|${calculadora.activa}`;
+  const esTabla = vista === 'tabla';
+  const tandas = useTandas(
+    calculables.length + otros.length,
+    esTabla ? RENDIMIENTO_LISTADO.filasIniciales : RENDIMIENTO_LISTADO.tarjetasIniciales,
+    RENDIMIENTO_LISTADO.tanda,
+    RENDIMIENTO_LISTADO.margenTanda,
+    claveLista,
+  );
+  const calculablesVisibles = calculables.slice(0, tandas.cantidad);
+  const otrosVisibles = otros.slice(0, Math.max(0, tandas.cantidad - calculables.length));
 
   const comparar = seleccion.accion;
 
@@ -190,12 +221,13 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
             <input
               type="search"
               placeholder={T.buscar}
-              value={filtros.texto}
-              onChange={(e) => actualizar({ texto: e.target.value })}
+              value={texto}
+              onChange={(e) => setTexto(e.target.value)}
               aria-label={T.buscar}
+              enterKeyHint="search"
             />
-            {filtros.texto && (
-              <button type="button" onClick={() => actualizar({ texto: '' })} aria-label={L.borrarBusqueda}>
+            {texto && (
+              <button type="button" onClick={() => setTexto('')} aria-label={L.borrarBusqueda}>
                 <X size={16} aria-hidden />
               </button>
             )}
@@ -220,19 +252,6 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
             <Menu size={18} aria-hidden />
           </button>
         </div>
-
-        {/* Con un monto activo, se recuerda en una etiqueta compacta (y se puede quitar). */}
-        {calculadora.activa && calculadora.monto !== null && (
-          <div className={estilos.calculadoraActiva}>
-            <button type="button" onClick={() => setMenuAbierto(true)} title={M.editar}>
-              <Calculator size={14} aria-hidden />
-              {M.activa(formatearSoles(calculadora.monto), calculadora.personas)}
-            </button>
-            <button type="button" onClick={calculadora.limpiar} aria-label={M.quitar} title={M.quitar}>
-              <X size={14} aria-hidden />
-            </button>
-          </div>
-        )}
 
         <div className={estilos.resumen}>
           <p className={estilos.conteo} aria-live="polite">
@@ -296,8 +315,8 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
           />
         ) : (
           <>
-            {calculables.length > 0 && renderLista(calculables)}
-            {otros.length > 0 && (
+            {calculablesVisibles.length > 0 && renderLista(calculablesVisibles)}
+            {otrosVisibles.length > 0 && (
               <section className={estilos.grupo} aria-labelledby="grupo-no-porcentual">
                 <header>
                   <h2 id="grupo-no-porcentual">
@@ -305,9 +324,11 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
                   </h2>
                   <p>{TEXTOS_CALCULADORA.grupoNoPorcentualAyuda}</p>
                 </header>
-                {renderLista(otros)}
+                {renderLista(otrosVisibles)}
               </section>
             )}
+            {/* Centinela invisible: al acercarse, se dibuja la siguiente tanda. */}
+            {tandas.hayMas && <div ref={tandas.centinela} className={estilos.centinela} aria-hidden />}
           </>
         )}
       </section>

@@ -37,12 +37,8 @@ export const TEXTOS_CALCULADORA = {
   menu: {
     abrir: 'Menú',
     abrirActiva: 'Menú (calculadora activa)',
-    ayuda: 'Ingresa cuánto calculas gastar: cada beneficio mostrará cuánto ahorras y podrás ordenar por ahorro.',
+    ayuda: 'Ingresa cuánto calculas gastar para ordenar los beneficios por ahorro y verlo en Comparar.',
     listo: 'Listo',
-    activa: (monto: string, personas: number | null) =>
-      personas ? `Cuenta ${monto} · ${personas} ${personas === 1 ? 'persona' : 'personas'}` : `Cuenta ${monto}`,
-    editar: 'Cambiar el monto',
-    quitar: 'Quitar el monto',
   },
 } as const;
 

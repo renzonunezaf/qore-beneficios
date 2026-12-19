@@ -18,12 +18,7 @@ import {
   Utensils,
   type LucideIcon,
 } from 'lucide-react';
-import { TEXTOS_CALCULADORA } from '@/config/calculadora';
 import { TEXTOS_DETALLE as T } from '@/config/detalle';
-import { BarraCalculadora } from '@/features/calculadora/BarraCalculadora';
-import { ResumenAhorro } from '@/features/calculadora/ResumenAhorro';
-import { useCalculadora } from '@/hooks/useCalculadora';
-import { esCalculable } from '@/lib/ahorro';
 import { NOMBRES_DIAS } from '@/config/dias';
 import { RESTRICCIONES, SIN_DATO } from '@/config/textos';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
@@ -66,7 +61,6 @@ export function SeccionDescuento({ beneficio: b, orden }: { beneficio: Beneficio
   const d = textoDescuento(b);
   const tope = textoTope(b);
   const textoFichaDistinto = b.descuento.textoFicha && b.descuento.textoFicha !== b.descuento.texto;
-  const calc = useCalculadora();
   return (
     <Seccion titulo={T.descuento.titulo} Icono={Percent} orden={orden}>
       <div className={estilos.cifras}>
@@ -90,22 +84,6 @@ export function SeccionDescuento({ beneficio: b, orden }: { beneficio: Beneficio
           </div>
         )}
       </div>
-      {esCalculable(b) ? (
-        <div className={estilos.calculadora}>
-          <BarraCalculadora
-            monto={calc.monto}
-            personas={calc.personas}
-            setMonto={calc.setMonto}
-            setPersonas={calc.setPersonas}
-            limpiar={calc.limpiar}
-          />
-          <ResumenAhorro resultado={calc.calcular(b)} />
-        </div>
-      ) : (
-        <p className={estilos.ausentes}>
-          <NoIndica texto={TEXTOS_CALCULADORA.noCalculable.tipoNoPorcentual} />
-        </p>
-      )}
       {(b.tope.texto || textoFichaDistinto) && (
         <dl className={estilos.notas}>
           {b.tope.texto && (
