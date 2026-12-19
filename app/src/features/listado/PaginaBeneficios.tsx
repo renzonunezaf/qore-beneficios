@@ -124,11 +124,11 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
         vigencia: estadoVigencia(b, hoy),
         diasParaVencer: diasParaVencer(b, hoy),
         ahorro: calculadora.calcular(b),
-        distancia: porCercania ? cercania.distancia(b) : null,
+        distancia: porCercania ? cercania.cercania(b) : null,
       });
     }
     return mapa;
-  }, [beneficios, resolver, filtros.fecha, hoy, calculadora.calcular, porCercania, cercania.distancia]);
+  }, [beneficios, resolver, filtros.fecha, hoy, calculadora.calcular, porCercania, cercania.cercania]);
 
   const { calculables, otros, total } = useMemo(() => {
     const efectivos = { ...filtros, texto: textoDiferido };
@@ -144,7 +144,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
       filtrados,
       ordenEfectivo,
       (b) => ahorroParaOrden(b, calculadora.monto),
-      cercania.distancia,
+      cercania.claveOrden,
     );
     const items = ordenados.map((b) => itemsPorId.get(b.id)!);
     // Con monto: los no porcentuales van aparte (no tienen ahorro calculable).
@@ -170,7 +170,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
     usados,
     calculadora.activa,
     calculadora.monto,
-    cercania.distancia,
+    cercania.claveOrden,
   ]);
 
   // Dibujo por tandas: la clave cambia con la búsqueda, los filtros, el orden o la vista.

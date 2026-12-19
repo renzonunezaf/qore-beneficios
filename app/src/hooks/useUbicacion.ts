@@ -29,7 +29,9 @@ export function useUbicacion() {
     navigator.geolocation.getCurrentPosition(
       (p) => setUbicacion({ estado: 'ok', coordenadas: { lat: p.coords.latitude, lng: p.coords.longitude } }),
       (e) => setUbicacion({ estado: 'error', mensaje: MENSAJES[e.code] ?? MENSAJES[2]! }),
-      { enableHighAccuracy: false, timeout: 10_000, maximumAge: 300_000 },
+      // Con GPS y sin reutilizar una ubicación anterior: la aproximada (por red) puede errar
+      // por varias cuadras y desordenar la cercanía.
+      { enableHighAccuracy: true, timeout: 20_000, maximumAge: 0 },
     );
   }, []);
 

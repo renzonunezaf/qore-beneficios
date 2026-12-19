@@ -93,7 +93,14 @@ export const TarjetaBeneficio = memo(function TarjetaBeneficio({ item, comparar,
           <div className={estilos.lugar}>
             <UbicacionTarjeta beneficio={b} />
             {item.distancia !== null && (
-              <span className={`${estilos.distancia} num`}>{T_FILTROS.cercania.distancia(formatearDistancia(item.distancia))}</span>
+              <span className={`${estilos.distancia} num`} data-ruta={item.distancia.segundos !== null}>
+                {item.distancia.segundos !== null
+                  ? T_FILTROS.cercania[item.distancia.modo === 'WALK' ? 'aPie' : 'enAuto'](
+                      Math.max(1, Math.round(item.distancia.segundos / 60)),
+                      formatearDistancia(item.distancia.metros),
+                    )
+                  : T_FILTROS.cercania.enLineaRecta(formatearDistancia(item.distancia.metros))}
+              </span>
             )}
           </div>
         </div>

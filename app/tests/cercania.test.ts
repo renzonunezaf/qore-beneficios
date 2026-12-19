@@ -4,6 +4,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { leerGuardadas, pedirCoordenadas, serializar } from '@/lib/coordenadas';
 import { ordenarBeneficios } from '@/lib/orden';
+import { pedirRutas } from '@/lib/rutas';
 import { crearBeneficio } from './fabrica';
 
 describe('coordenadas guardadas', () => {
@@ -32,6 +33,30 @@ describe('pedirCoordenadas', () => {
     expect(r.puntos).toEqual({ ok: { lat: -12, lng: -77 } });
     expect(r.fallidos).toBe(1);
     expect((f.mock.calls[0] as unknown as [string, RequestInit])[1].headers).toMatchObject({ 'X-Goog-FieldMask': 'location' });
+  });
+});
+
+describe('pedirRutas', () => {
+  it('lee distancia y tiempo por destino y descarta los sin ruta', async () => {
+    const f = vi.fn(async () =>
+      new Response(
+        JSON.stringify([
+          { originIndex: 0, destinationIndex: 0, distanceMeters: 2100, duration: '480s', condition: 'ROUTE_EXISTS' },
+          { originIndex: 0, destinationIndex: 1, condition: 'ROUTE_NOT_FOUND' },
+        ]),
+      ),
+    );
+    const r = await pedirRutas(
+      { lat: -12.12, lng: -77.03 },
+      [
+        { id: 'a', coordenadas: { lat: -12.1, lng: -77.0 } },
+        { id: 'b', coordenadas: { lat: -12.2, lng: -77.1 } },
+      ],
+      'clave',
+      'WALK',
+      f as unknown as typeof fetch,
+    );
+    expect(r).toEqual({ a: { metros: 2100, segundos: 480, modo: 'WALK' } });
   });
 });
 

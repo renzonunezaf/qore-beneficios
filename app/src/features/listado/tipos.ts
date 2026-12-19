@@ -6,6 +6,7 @@ import type { EstiloResuelto } from '@/lib/cocina';
 import type { EvaluacionDia } from '@/lib/dias';
 import type { EstadoVigencia } from '@/lib/fechas';
 import type { Beneficio } from '@/types/beneficio';
+import type { Cercania } from '@/hooks/useCercania';
 
 export interface ItemListado {
   beneficio: Beneficio;
@@ -16,8 +17,8 @@ export interface ItemListado {
   diasParaVencer: number | null;
   /** Resultado de la calculadora (`sinMonto` si no hay monto). */
   ahorro: ResultadoAhorro;
-  /** Metros al local más cercano (solo al ordenar por cercanía; `null` si no se sabe). */
-  distancia: number | null;
+  /** Distancia al local más cercano (solo al ordenar por cercanía; `null` si no se sabe). */
+  distancia: Cercania | null;
 }
 
 export type { AccionComparar } from '@/hooks/useComparar';

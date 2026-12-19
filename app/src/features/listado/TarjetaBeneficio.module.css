@@ -206,6 +206,12 @@
   font-weight: var(--peso-fuerte);
 }
 
+/* Solo línea recta (sin ruta calculada): más discreto. */
+.distancia[data-ruta='false'] {
+  color: var(--c-texto-2);
+  font-weight: var(--peso-medio);
+}
+
 /* Nombre del restaurante: lo primero que se lee; hasta dos líneas antes de recortarse. */
 .comercio {
   font-size: var(--texto-2xl);

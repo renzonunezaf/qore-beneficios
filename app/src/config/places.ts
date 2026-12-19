@@ -24,6 +24,20 @@ export const COORDENADAS_LOCALES = {
   claveAlmacenamiento: 'qore.v1.coordenadas',
 } as const;
 
+/**
+ * Distancia y tiempo en ruta (Routes API, Compute Route Matrix) desde la ubicación del usuario
+ * a los locales más cercanos en línea recta. En auto y sin tráfico en vivo (SKU Essentials).
+ * En Google Cloud hay un tope diario de elementos (ComputeRouteMatrix per-element per day).
+ */
+export const RUTAS = {
+  url: 'https://routes.googleapis.com/distanceMatrix/v2:computeRouteMatrix',
+  campos: 'originIndex,destinationIndex,distanceMeters,duration,condition',
+  /** Hasta esta distancia en línea recta se calcula la ruta a pie; más allá, en auto. */
+  metrosAPie: 2_000,
+  /** Locales (los más cercanos en línea recta) a los que se calcula la ruta. */
+  maxDestinos: 25,
+} as const;
+
 export const PLACES = {
   url: 'https://places.googleapis.com/v1/places:searchText',
   /**
