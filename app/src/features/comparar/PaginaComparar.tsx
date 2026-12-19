@@ -58,6 +58,7 @@ export function PaginaComparar() {
       vigencia: estadoVigencia(b, hoy),
       diasParaVencer: diasParaVencer(b, hoy),
       ahorro: calc.calcular(b),
+      distancia: null,
     }));
 
   if (items.length < UMBRALES.minComparar) {

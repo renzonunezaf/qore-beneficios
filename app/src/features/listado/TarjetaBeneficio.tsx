@@ -12,6 +12,8 @@ import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorMod
 import { Insignia } from '@/components/Insignia/Insignia';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
 import { textoDescuento, textoTope } from '@/lib/presentacion';
+import { formatearDistancia } from '@/lib/distancia';
+import { TEXTOS_FILTROS as T_FILTROS } from '@/config/filtros';
 import { AccesosRapidos } from './AccesosRapidos';
 import { Avisos } from './Avisos';
 import { EstadoDia } from './EstadoDia';
@@ -88,7 +90,12 @@ export const TarjetaBeneficio = memo(function TarjetaBeneficio({ item, comparar,
             </Link>
           </h3>
           {/* Ubicación: distritos de los locales (botón que abre la lista de locales). */}
-          <UbicacionTarjeta beneficio={b} />
+          <div className={estilos.lugar}>
+            <UbicacionTarjeta beneficio={b} />
+            {item.distancia !== null && (
+              <span className={`${estilos.distancia} num`}>{T_FILTROS.cercania.distancia(formatearDistancia(item.distancia))}</span>
+            )}
+          </div>
         </div>
       </header>
 

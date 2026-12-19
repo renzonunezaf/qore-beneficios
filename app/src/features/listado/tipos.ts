@@ -16,6 +16,8 @@ export interface ItemListado {
   diasParaVencer: number | null;
   /** Resultado de la calculadora (`sinMonto` si no hay monto). */
   ahorro: ResultadoAhorro;
+  /** Metros al local más cercano (solo al ordenar por cercanía; `null` si no se sabe). */
+  distancia: number | null;
 }
 
 export type { AccionComparar } from '@/hooks/useComparar';

@@ -187,6 +187,25 @@
   min-width: 0;
 }
 
+/* Ubicación y, al ordenar por cercanía, la distancia al local más cercano. */
+.lugar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--e-2);
+}
+
+.distancia {
+  position: relative;
+  z-index: 1;
+  padding: 3px 10px;
+  border-radius: var(--r-pill);
+  background: var(--c-superficie-2);
+  color: var(--c-acento);
+  font-size: var(--texto-sm);
+  font-weight: var(--peso-fuerte);
+}
+
 /* Nombre del restaurante: lo primero que se lee; hasta dos líneas antes de recortarse. */
 .comercio {
   font-size: var(--texto-2xl);

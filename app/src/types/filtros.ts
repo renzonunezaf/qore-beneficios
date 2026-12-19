@@ -41,7 +41,7 @@ export interface Filtros {
   marca: FiltroMarca;
 }
 
-export type CampoOrden = 'descuento' | 'tope' | 'ahorro' | 'nombre' | 'vencimiento';
+export type CampoOrden = 'descuento' | 'tope' | 'ahorro' | 'nombre' | 'vencimiento' | 'cercania';
 export type DireccionOrden = 'asc' | 'desc';
 
 export interface Orden {

@@ -34,6 +34,7 @@ import { useBusquedaFluida } from '@/hooks/useBusquedaFluida';
 import { useCalculadora } from '@/hooks/useCalculadora';
 import { useCocinas } from '@/hooks/useCocinas';
 import { useComparar } from '@/hooks/useComparar';
+import { useCercania } from '@/hooks/useCercania';
 import { useFiltros } from '@/hooks/useFiltros';
 import { useMarcas } from '@/hooks/useMarcas';
 import { useNivel } from '@/hooks/useNivel';
@@ -86,6 +87,9 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
 
   // Ordenar por ahorro sin monto no tiene sentido: se usa el orden inicial.
   const ordenEfectivo: Orden = orden.campo === 'ahorro' && !calculadora.activa ? { ...ORDEN_INICIAL } : orden;
+  // Cercanía: ubicación del usuario + coordenadas de los locales (solo al elegir ese orden).
+  const porCercania = ordenEfectivo.campo === 'cercania';
+  const cercania = useCercania(beneficios, porCercania);
 
   // Base para los contadores: nivel elegido y, si corresponde, solo vigentes.
   const base = useMemo(
@@ -120,10 +124,11 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
         vigencia: estadoVigencia(b, hoy),
         diasParaVencer: diasParaVencer(b, hoy),
         ahorro: calculadora.calcular(b),
+        distancia: porCercania ? cercania.distancia(b) : null,
       });
     }
     return mapa;
-  }, [beneficios, resolver, filtros.fecha, hoy, calculadora.calcular]);
+  }, [beneficios, resolver, filtros.fecha, hoy, calculadora.calcular, porCercania, cercania.distancia]);
 
   const { calculables, otros, total } = useMemo(() => {
     const efectivos = { ...filtros, texto: textoDiferido };
@@ -135,7 +140,12 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
       favoritos,
       usados,
     });
-    const ordenados = ordenarBeneficios(filtrados, ordenEfectivo, (b) => ahorroParaOrden(b, calculadora.monto));
+    const ordenados = ordenarBeneficios(
+      filtrados,
+      ordenEfectivo,
+      (b) => ahorroParaOrden(b, calculadora.monto),
+      cercania.distancia,
+    );
     const items = ordenados.map((b) => itemsPorId.get(b.id)!);
     // Con monto: los no porcentuales van aparte (no tienen ahorro calculable).
     return calculadora.activa
@@ -160,6 +170,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
     usados,
     calculadora.activa,
     calculadora.monto,
+    cercania.distancia,
   ]);
 
   // Dibujo por tandas: la clave cambia con la búsqueda, los filtros, el orden o la vista.
@@ -326,6 +337,16 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
             </div>
           </div>
         </div>
+
+        {cercania.estado === 'buscando' && <p className={estilos.estadoCercania}>{T.cercania.buscando}</p>}
+        {cercania.estado === 'error' && (
+          <p className={estilos.estadoCercania} data-error>
+            {cercania.mensaje ?? T.cercania.error}{' '}
+            <button type="button" onClick={cercania.reintentar}>
+              {T.cercania.reintentar}
+            </button>
+          </p>
+        )}
 
         <FiltrosActivos filtros={filtros} actualizar={actualizar} limpiar={limpiar} />
 

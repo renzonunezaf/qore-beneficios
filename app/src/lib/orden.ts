@@ -27,8 +27,15 @@ function claveVencimiento(b: Beneficio): number | null {
   return f ? Number(f.replaceAll('-', '')) : null;
 }
 
-function claveNumerica(b: Beneficio, campo: Exclude<CampoOrden, 'nombre'>, ahorro?: ObtenerAhorro): number | null {
+function claveNumerica(
+  b: Beneficio,
+  campo: Exclude<CampoOrden, 'nombre'>,
+  ahorro?: ObtenerAhorro,
+  distancia?: ObtenerAhorro,
+): number | null {
   switch (campo) {
+    case 'cercania':
+      return distancia ? distancia(b) : null;
     case 'descuento':
       return claveDescuento(b);
     case 'tope':
@@ -43,11 +50,13 @@ function claveNumerica(b: Beneficio, campo: Exclude<CampoOrden, 'nombre'>, ahorr
 /**
  * Devuelve una copia ordenada. Ante empate se ordena por nombre para que el resultado sea estable.
  * @param ahorro función que da el ahorro calculado (necesaria para ordenar por ahorro)
+ * @param distancia metros al local más cercano (necesaria para ordenar por cercanía)
  */
 export function ordenarBeneficios(
   beneficios: readonly Beneficio[],
   orden: Orden,
   ahorro?: ObtenerAhorro,
+  distancia?: ObtenerAhorro,
 ): Beneficio[] {
   const signo = orden.direccion === 'asc' ? 1 : -1;
   const porNombre = (a: Beneficio, b: Beneficio) => comparadorNombres.compare(a.comercio, b.comercio);
@@ -57,7 +66,7 @@ export function ordenarBeneficios(
   }
 
   const campo = orden.campo;
-  const claves = new Map(beneficios.map((b) => [b, claveNumerica(b, campo, ahorro)]));
+  const claves = new Map(beneficios.map((b) => [b, claveNumerica(b, campo, ahorro, distancia)]));
   return [...beneficios].sort((a, b) => {
     const ka = claves.get(a) ?? null;
     const kb = claves.get(b) ?? null;

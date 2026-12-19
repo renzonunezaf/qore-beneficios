@@ -152,6 +152,24 @@
   height: 1px;
 }
 
+.estadoCercania {
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+.estadoCercania[data-error] {
+  color: var(--c-alerta);
+}
+
+.estadoCercania button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-acento);
+  font-weight: var(--peso-medio);
+  cursor: pointer;
+}
+
 .tituloMenu {
   margin-bottom: var(--e-2);
   font-size: var(--texto-sm);

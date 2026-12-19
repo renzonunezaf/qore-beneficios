@@ -58,6 +58,7 @@ export const OPCIONES_ORDEN: ReadonlyArray<{
   requiereMonto?: boolean;
 }> = [
   { campo: 'descuento', etiqueta: 'Mayor descuento', direccionInicial: 'desc' },
+  { campo: 'cercania', etiqueta: 'Más cercano', direccionInicial: 'asc' },
   { campo: 'ahorro', etiqueta: 'Mayor ahorro', direccionInicial: 'desc', requiereMonto: true },
   { campo: 'tope', etiqueta: 'Mayor tope', direccionInicial: 'desc' },
   { campo: 'vencimiento', etiqueta: 'Vence primero', direccionInicial: 'asc' },
@@ -111,6 +112,13 @@ export const TEXTOS_FILTROS = {
   sinResultados: 'Ningún beneficio cumple estos filtros',
   sinResultadosAyuda: 'Prueba quitando alguno de los filtros activos.',
   ordenar: 'Ordenar',
+  cercania: {
+    buscando: 'Buscando tu ubicación y los locales…',
+    error: 'No se pudo ordenar por cercanía.',
+    reintentar: 'Reintentar',
+    /** En la tarjeta: distancia al local más cercano. */
+    distancia: (texto: string) => `a ${texto}`,
+  },
   invertir: 'Invertir orden',
   vistaTarjetas: 'Tarjetas',
   vistaTabla: 'Tabla',
