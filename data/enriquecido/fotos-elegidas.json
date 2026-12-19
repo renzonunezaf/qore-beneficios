@@ -1,0 +1,70 @@
+{
+  "$comentario": "Fotos elegidas a mano por restaurante (las mejores tomas no profesionales). `carpeta` es la subcarpeta de fotosElegidas.origen; `archivo`, la foto original. `ruta` la escribe `npm run fotos:elegidas`.",
+  "restaurantes": {
+    "restaurant chifa lung fung": {
+      "carpeta": "Chifa Lung Fung",
+      "fotos": [
+        {
+          "archivo": "44.jpg",
+          "tipo": "exterior",
+          "descripcion": "Entrada con el letrero de Lung Fung",
+          "ruta": "fotos-elegidas/chifa-lung-fung/01.webp"
+        },
+        {
+          "archivo": "35.jpg",
+          "tipo": "interior",
+          "descripcion": "Recepción y salón",
+          "ruta": "fotos-elegidas/chifa-lung-fung/02.webp"
+        },
+        {
+          "archivo": "25.jpg",
+          "tipo": "interior",
+          "descripcion": "Mesas servidas",
+          "ruta": "fotos-elegidas/chifa-lung-fung/03.webp"
+        },
+        {
+          "archivo": "43.jpg",
+          "tipo": "plato",
+          "descripcion": "Tallarín saltado con ajonjolí",
+          "ruta": "fotos-elegidas/chifa-lung-fung/04.webp"
+        },
+        {
+          "archivo": "34.jpg",
+          "tipo": "plato",
+          "descripcion": "Tallarín de arroz con langostinos y huevo",
+          "ruta": "fotos-elegidas/chifa-lung-fung/05.webp"
+        },
+        {
+          "archivo": "38.jpg",
+          "tipo": "plato",
+          "descripcion": "Pollo con verduras en salsa",
+          "ruta": "fotos-elegidas/chifa-lung-fung/06.webp"
+        },
+        {
+          "archivo": "11.jpg",
+          "tipo": "plato",
+          "descripcion": "Costillas en salsa roja",
+          "ruta": "fotos-elegidas/chifa-lung-fung/07.webp"
+        },
+        {
+          "archivo": "7.jpg",
+          "tipo": "plato",
+          "descripcion": "Langostinos salteados con verduras en plancha",
+          "ruta": "fotos-elegidas/chifa-lung-fung/08.webp"
+        },
+        {
+          "archivo": "40.jpg",
+          "tipo": "plato",
+          "descripcion": "Sopa wantán",
+          "ruta": "fotos-elegidas/chifa-lung-fung/09.webp"
+        },
+        {
+          "archivo": "20.jpg",
+          "tipo": "plato",
+          "descripcion": "Arroz chaufa",
+          "ruta": "fotos-elegidas/chifa-lung-fung/10.webp"
+        }
+      ]
+    }
+  }
+}

@@ -18,6 +18,7 @@
     "contactos:unir": "node scripts/contactos-unir.mjs",
     "cartas:descargar": "node scripts/cartas-descargar.mjs",
     "imagen-compartir": "node scripts/imagen-compartir.mjs",
+    "fotos:elegidas": "node scripts/fotos-elegidas.mjs",
     "fotos:pendientes": "node scripts/fotos-pendientes.mjs",
     "fotos:unir": "node scripts/fotos-unir.mjs"
   },

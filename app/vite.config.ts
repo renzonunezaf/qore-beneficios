@@ -24,6 +24,7 @@ interface ConfigProyecto {
     fotos: string;
     lugares: string;
     rutaGuardarLugares: string;
+    fotosElegidas: { indice: string };
     cartas: { archivos: string; indice: string; rutaServidor: string };
   };
   publicacion: { base: string; url: string };
@@ -118,6 +119,7 @@ export default defineConfig(({ command, isPreview }) => ({
       { find: /^@datos-cartas$/, replacement: enriquecido(E.cartas.indice, 'cartas-vacio.json') },
       { find: /^@datos-fotos$/, replacement: enriquecido(E.fotos, 'fotos-vacio.json') },
       { find: /^@datos-lugares$/, replacement: enriquecido(E.lugares, 'lugares-vacio.json') },
+      { find: /^@datos-fotos-elegidas$/, replacement: enriquecido(E.fotosElegidas.indice, 'fotos-elegidas-vacio.json') },
       { find: /^@\//, replacement: `${path.join(raizApp, 'src')}/` },
     ],
   },

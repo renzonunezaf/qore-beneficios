@@ -32,6 +32,12 @@ declare module '@datos-fotos' {
   export default datos;
 }
 
+/** Fotos elegidas a mano (rutas a WebP en public/); se valida en lib/fotosLocal.ts. */
+declare module '@datos-fotos-elegidas' {
+  const datos: unknown;
+  export default datos;
+}
+
 /** Locales mapeados en Google (solo place_id); se valida en lib/lugaresMapeados.ts. */
 declare module '@datos-lugares' {
   const datos: unknown;

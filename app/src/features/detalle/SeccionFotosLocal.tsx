@@ -1,8 +1,9 @@
 /**
- * "Fotos del local": imágenes del sitio oficial del restaurante (exterior, interior, platos),
- * enlazadas, no copiadas. Se filtran por tipo y se amplían en un visor.
+ * "Fotos del local": las mejores tomas elegidas a mano (servidas por la app) y las imágenes
+ * del sitio oficial del restaurante (enlazadas), en exterior, interior y platos. Se filtran
+ * por tipo y se amplían en un visor.
  *
- * Las imágenes se piden sin Referer: algunos sitios bloquean el enlace desde otros dominios.
+ * Las oficiales se piden sin Referer: algunos sitios bloquean el enlace desde otros dominios.
  * Si una no carga, se oculta; si no carga ninguna, la sección desaparece.
  */
 import { useState } from 'react';
@@ -18,7 +19,7 @@ import estilos from './SeccionFotosLocal.module.css';
 
 const T = TEXTOS_DETALLE.fotosLocal;
 
-/** Foto del sitio oficial en el formato del visor. */
+/** Foto en el formato del visor (las oficiales enlazan a la página del sitio donde están). */
 const paraVisor = (f: FotoLocal): FotoVisor => ({
   src: f.url,
   alt: f.descripcion ?? T.tipos[f.tipo],
@@ -29,8 +30,8 @@ const paraVisor = (f: FotoLocal): FotoVisor => ({
       {f.sede && ` · ${f.sede}`}
     </>
   ),
-  enlace: { url: f.pagina, texto: T.verEnSitio },
-  sinReferrer: true,
+  enlace: f.pagina ? { url: f.pagina, texto: T.verEnSitio } : undefined,
+  sinReferrer: f.origen === 'oficial',
 });
 
 export function SeccionFotosLocal({ beneficio: b, orden }: { beneficio: Beneficio; orden: number }) {
@@ -73,7 +74,7 @@ export function SeccionFotosLocal({ beneficio: b, orden }: { beneficio: Benefici
                 alt=""
                 loading="lazy"
                 decoding="async"
-                referrerPolicy="no-referrer"
+                referrerPolicy={f.origen === 'oficial' ? 'no-referrer' : undefined}
                 onError={() => setRotas((r) => new Set(r).add(f.url))}
               />
               <span className={estilos.etiqueta}>{T.tipos[f.tipo]}</span>
@@ -81,12 +82,14 @@ export function SeccionFotosLocal({ beneficio: b, orden }: { beneficio: Benefici
           </li>
         ))}
       </ul>
-      <p className={estilos.fuente}>
-        {T.fuente}{' '}
-        <a href={datos.sitioWeb} target="_blank" rel="noreferrer">
-          {dominio(datos.sitioWeb)}
-        </a>
-      </p>
+      {datos.sitioWeb && disponibles.some((f) => f.origen === 'oficial') && (
+        <p className={estilos.fuente}>
+          {T.fuente}{' '}
+          <a href={datos.sitioWeb} target="_blank" rel="noreferrer">
+            {dominio(datos.sitioWeb)}
+          </a>
+        </p>
+      )}
       {ampliada !== null && (
         <VisorFotos fotos={visibles.map(paraVisor)} indice={ampliada} cambiar={setAmpliada} cerrar={() => setAmpliada(null)} />
       )}

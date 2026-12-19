@@ -123,6 +123,11 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
    `npm run fotos:pendientes -- 5`, investigar con agentes (`resultado-N.json`) y
    `npm run fotos:unir`, que comprueba que cada enlace siga cargando. Nunca fotos de Google
    Maps, redes sociales ni delivery.
+   - **Fotos elegidas a mano** (las mejores tomas, se muestran primero): deja las fotos en
+     `Downloads\Restaurantes\<Restaurante>\`, registra la selección (archivo, tipo y
+     descripción, unas 10 por restaurante) en `data/enriquecido/fotos-elegidas.json` y corre
+     `npm run fotos:elegidas`. Las convierte a WebP de 1600 px sin metadatos en
+     `public/fotos-elegidas/` y escribe su `ruta` en el índice.
 7. **Locales en Google de los restaurantes nuevos:** `qoreMapearLugares({ soloNuevos: true })`
    (ver "Mapeo de locales"). Google recomienda refrescar los `place_id` cada tanto: una vez al
    año, `qoreMapearLugares()` completo.
@@ -148,6 +153,7 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
 | `npm run fotos:pendientes [-- N]` | Restaurantes con sitio web sin fotos del local investigadas |
 | `npm run fotos:unir [-- --sin-red]` | Valida, comprueba y une las fotos del local |
 | `npm run imagen-compartir` | Imagen de vista previa para compartir el enlace (WhatsApp) |
+| `npm run fotos:elegidas [-- "<clave>"]` | Optimiza las fotos elegidas a mano (WebP sin metadatos) |
 
 ## Datos
 
