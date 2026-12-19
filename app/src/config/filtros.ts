@@ -116,9 +116,12 @@ export const TEXTOS_FILTROS = {
     buscando: 'Buscando tu ubicación y los locales…',
     error: 'No se pudo ordenar por cercanía.',
     reintentar: 'Reintentar',
-    /** En la tarjeta: al local más cercano, en auto (con ruta) o en línea recta. */
-    enAuto: (minutos: number, distancia: string) => `${minutos} min en auto · ${distancia}`,
-    aPie: (minutos: number, distancia: string) => `${minutos} min a pie · ${distancia}`,
+    /**
+     * En la tarjeta: al local más cercano, en auto (con ruta) o en línea recta. Los minutos
+     * llevan "~" porque Google los calcula sin tráfico en vivo (son aproximados).
+     */
+    enAuto: (minutos: number, distancia: string) => `~${minutos} min en auto · ${distancia}`,
+    aPie: (minutos: number, distancia: string) => `~${minutos} min a pie · ${distancia}`,
     enLineaRecta: (distancia: string) => `a ${distancia} en línea recta`,
   },
   invertir: 'Invertir orden',

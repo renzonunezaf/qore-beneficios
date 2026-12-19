@@ -6,6 +6,7 @@ import { leerGuardadas } from '@/lib/coordenadas';
 import { dentroDeZona, leerOrigen, serializarOrigen } from '@/lib/origen';
 import { ordenarBeneficios } from '@/lib/orden';
 import { pedirRutas } from '@/lib/rutas';
+import { destinosParaRutas } from '@/hooks/useCercania';
 import { crearBeneficio } from './fabrica';
 
 describe('coordenadas guardadas', () => {
@@ -76,5 +77,28 @@ describe('punto de partida guardado', () => {
   it('descarta puntos fuera del Perú', () => {
     expect(dentroDeZona({ lat: 40.4, lng: -3.7 })).toBe(false);
     expect(leerOrigen(JSON.stringify({ modo: 'manual', lat: 40.4, lng: -3.7 }))).toEqual({ modo: 'gps' });
+  });
+});
+
+describe('locales a los que se pide ruta', () => {
+  // Lo que se ve tras los filtros: los chifas. Las cadenas cercanas no cuentan.
+  const kfc = { nombre: 'kfc' };
+  const kouxin = { nombre: 'kouxin' };
+  const kion = { nombre: 'kion' };
+  const kion2 = { nombre: 'kion otro beneficio' };
+  const masCercano = new Map([
+    [kfc, { id: 'k1', metros: 1500 }],
+    [kouxin, { id: 'x1', metros: 2700 }],
+    [kion, { id: 'n1', metros: 3000 }],
+    [kion2, { id: 'n1', metros: 3000 }],
+  ]);
+
+  it('elige entre lo que se está viendo, del más cercano al más lejano', () => {
+    expect(destinosParaRutas([kion, kouxin], masCercano, 25).map((d) => d.id)).toEqual(['x1', 'n1']);
+  });
+
+  it('no repite un local compartido por dos beneficios y respeta el máximo', () => {
+    expect(destinosParaRutas([kion, kion2, kouxin, kfc], masCercano, 2).map((d) => d.id)).toEqual(['k1', 'x1']);
+    expect(destinosParaRutas([kion, kion2], masCercano, 25)).toHaveLength(1);
   });
 });

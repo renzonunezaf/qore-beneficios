@@ -94,7 +94,6 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const ordenEfectivo: Orden = orden.campo === 'ahorro' && !calculadora.activa ? { ...ORDEN_INICIAL } : orden;
   // Cercanía: ubicación del usuario + coordenadas de los locales (solo al elegir ese orden).
   const porCercania = ordenEfectivo.campo === 'cercania';
-  const cercania = useCercania(beneficios, porCercania);
 
   // Base para los contadores: nivel elegido y, si corresponde, solo vigentes.
   const base = useMemo(
@@ -117,6 +116,22 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const [texto, setTexto] = useBusquedaFluida(filtros.texto, escribirTexto, RENDIMIENTO_LISTADO.esperaUrlBusquedaMs);
   const textoDiferido = useDeferredValue(texto);
 
+  // Lo que se está viendo (filtros y búsqueda aplicados), antes de ordenar.
+  const filtrados = useMemo(
+    () =>
+      filtrarBeneficios(beneficios, { ...filtros, texto: textoDiferido }, {
+        hoy,
+        nivel,
+        estilosDe,
+        distritosDe: distritosDeBeneficio,
+        favoritos,
+        usados,
+      }),
+    [beneficios, filtros, textoDiferido, hoy, nivel, estilosDe, favoritos, usados],
+  );
+  // Las rutas reales se piden para los más cercanos de lo que se está viendo.
+  const cercania = useCercania(beneficios, porCercania, filtrados);
+
   // Un ítem por beneficio, estable mientras no cambie lo que muestra: así, al buscar o
   // filtrar, las tarjetas memorizadas que siguen en la lista no se vuelven a dibujar.
   const itemsPorId = useMemo(() => {
@@ -136,15 +151,6 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   }, [beneficios, resolver, filtros.fecha, hoy, calculadora.calcular, porCercania, cercania.cercania]);
 
   const { calculables, otros, total } = useMemo(() => {
-    const efectivos = { ...filtros, texto: textoDiferido };
-    const filtrados = filtrarBeneficios(beneficios, efectivos, {
-      hoy,
-      nivel,
-      estilosDe,
-      distritosDe: distritosDeBeneficio,
-      favoritos,
-      usados,
-    });
     const ordenados = ordenarBeneficios(
       filtrados,
       ordenEfectivo,
@@ -162,17 +168,10 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
       : { calculables: items, otros: [], total: items.length };
     // Se listan campos sueltos (no objetos que cambian en cada render) para que useMemo sirva.
   }, [
-    beneficios,
-    filtros,
-    textoDiferido,
+    filtrados,
     ordenEfectivo.campo,
     ordenEfectivo.direccion,
-    hoy,
-    nivel,
-    estilosDe,
     itemsPorId,
-    favoritos,
-    usados,
     calculadora.activa,
     calculadora.monto,
     cercania.claveOrden,

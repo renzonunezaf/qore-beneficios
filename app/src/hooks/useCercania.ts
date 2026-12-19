@@ -4,11 +4,13 @@
  *     el usuario eligió en el mapa (guardado en el navegador).
  *  2. Lee las coordenadas de los locales mapeados (public/coordenadas.json, generado al publicar).
  *  3. Calcula la distancia en línea recta al local más cercano de cada beneficio.
- *  4. Para los más cercanos (los primeros 25), pide a Google Routes la distancia y el tiempo
- *     reales (a pie hasta 2 km, en auto más allá) y los ordena por distancia por calles.
- *     El resto sigue por línea recta.
+ *  4. Para los más cercanos de lo que se está viendo (los primeros 25 tras los filtros), pide a
+ *     Google Routes la distancia y el tiempo reales (a pie hasta 2 km, en auto más allá; sin
+ *     tráfico en vivo) y los ordena por distancia por calles. El resto sigue por línea recta.
+ *     Las rutas ya pedidas desde el mismo punto se reutilizan mientras la página siga abierta:
+ *     al cambiar de filtro solo se piden los locales nuevos.
  */
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { CLAVE_PLACES, COORDENADAS_LOCALES, RUTAS } from '@/config/places';
 import { UBICACION } from '@/config/ubicacion';
 import { useUbicacion } from '@/hooks/useUbicacion';
@@ -46,6 +48,29 @@ function cargarCoordenadas(): Promise<MapaCoordenadas> {
   });
 }
 
+/**
+ * Locales a los que pedir ruta: el más cercano de cada beneficio de `enfoque` (lo que se está
+ * viendo), sin repetir local, ordenados por línea recta y hasta `max`.
+ */
+export function destinosParaRutas<B>(
+  enfoque: readonly B[],
+  masCercano: ReadonlyMap<B, { id: string; metros: number }>,
+  max: number,
+): Array<{ id: string; metros: number }> {
+  const porId = new Map<string, { id: string; metros: number }>();
+  for (const b of enfoque) {
+    const m = masCercano.get(b);
+    if (m && !porId.has(m.id)) porId.set(m.id, m);
+  }
+  return [...porId.values()].sort((a, z) => a.metros - z.metros).slice(0, max);
+}
+
+/** Rutas calculadas desde un punto de partida (clave "lat,lng"). */
+interface RutasDesde {
+  desde: string;
+  porId: Record<string, Ruta>;
+}
+
 function leerOrigenGuardado(): Origen {
   try {
     return leerOrigen(localStorage.getItem(UBICACION.claveAlmacenamiento));
@@ -54,13 +79,19 @@ function leerOrigenGuardado(): Origen {
   }
 }
 
-export function useCercania(beneficios: readonly Beneficio[], activo: boolean) {
+/**
+ * @param beneficios todos los beneficios (para la distancia de cada uno)
+ * @param enfoque los que se están viendo (filtrados): a sus locales más cercanos se les pide ruta
+ */
+export function useCercania(beneficios: readonly Beneficio[], activo: boolean, enfoque: readonly Beneficio[] = beneficios) {
   const { ubicacion: gps, pedir: pedirGps } = useUbicacion();
   const [origen, setOrigen] = useState<Origen>(leerOrigenGuardado);
   const [coordenadas, setCoordenadas] = useState<MapaCoordenadas>({});
   const [cargando, setCargando] = useState(false);
   const [errorCoordenadas, setErrorCoordenadas] = useState<string | null>(null);
-  const [rutas, setRutas] = useState<Record<string, Ruta>>({});
+  const [rutas, setRutas] = useState<RutasDesde>({ desde: '', porId: {} });
+  /** Locales ya pedidos desde el punto actual (con o sin respuesta), para no volver a pedirlos. */
+  const pedidas = useRef<{ desde: string; ids: Set<string> }>({ desde: '', ids: new Set() });
 
   // Al activarse: leer las coordenadas de los locales.
   useEffect(() => {
@@ -91,7 +122,6 @@ export function useCercania(beneficios: readonly Beneficio[], activo: boolean) {
     } catch {
       // Sin almacenamiento: vale solo para esta visita.
     }
-    setRutas({});
     setOrigen(o);
     if (o.modo === 'gps') pedirGps();
   }, [pedirGps]);
@@ -118,43 +148,49 @@ export function useCercania(beneficios: readonly Beneficio[], activo: boolean) {
     return mapa;
   }, [beneficios, coordenadas, desde]);
 
-  // Rutas en auto a los locales más cercanos (una consulta por ubicación).
+  const claveDesde = desde ? `${desde.lat},${desde.lng}` : '';
+
+  // Rutas a los locales más cercanos de lo que se está viendo; solo los aún no pedidos.
   useEffect(() => {
     if (!activo || !desde || cargando || !masCercano.size || !CLAVE_PLACES) return;
-    // Los más cercanos en línea recta: a pie hasta RUTAS.metrosAPie, en auto los demás.
-    const vistos = new Set<string>();
-    const cercanos = [...masCercano.values()]
-      .sort((a, z) => a.metros - z.metros)
-      .filter((m) => !vistos.has(m.id) && vistos.add(m.id) && coordenadas[m.id])
-      .slice(0, RUTAS.maxDestinos);
-    const destinos = (lista: typeof cercanos) => lista.map((m) => ({ id: m.id, coordenadas: coordenadas[m.id]! }));
-    const aPie = cercanos.filter((m) => m.metros <= RUTAS.metrosAPie);
-    const enAuto = cercanos.filter((m) => m.metros > RUTAS.metrosAPie);
-    let cancelado = false;
-    Promise.all([
-      pedirRutas(desde, destinos(aPie), CLAVE_PLACES, 'WALK'),
-      pedirRutas(desde, destinos(enAuto), CLAVE_PLACES, 'DRIVE'),
-    ])
-      .then(([pie, auto]) => !cancelado && setRutas({ ...auto, ...pie }))
-      .catch(() => {
-        // Sin rutas (tope diario o error): se queda la línea recta.
+    if (pedidas.current.desde !== claveDesde) pedidas.current = { desde: claveDesde, ids: new Set() };
+    const yaPedidas = pedidas.current.ids;
+    const nuevos = destinosParaRutas(enfoque, masCercano, RUTAS.maxDestinos).filter(
+      (m) => !yaPedidas.has(m.id) && coordenadas[m.id],
+    );
+    if (!nuevos.length) return;
+    nuevos.forEach((m) => yaPedidas.add(m.id));
+    const destinos = (lista: typeof nuevos) => lista.map((m) => ({ id: m.id, coordenadas: coordenadas[m.id]! }));
+    const pedir = (lista: typeof nuevos, modo: ModoRuta) =>
+      pedirRutas(desde, destinos(lista), CLAVE_PLACES, modo).catch(() => {
+        // Sin rutas (freno, tope diario o error): se queda la línea recta y se podrán volver a pedir.
+        lista.forEach((m) => yaPedidas.delete(m.id));
+        return {} as Record<string, Ruta>;
       });
-    return () => {
-      cancelado = true;
-    };
-  }, [activo, desde, cargando, masCercano, coordenadas]);
+    void Promise.all([
+      pedir(nuevos.filter((m) => m.metros <= RUTAS.metrosAPie), 'WALK'),
+      pedir(nuevos.filter((m) => m.metros > RUTAS.metrosAPie), 'DRIVE'),
+    ]).then(([pie, auto]) => {
+      if (!Object.keys(pie).length && !Object.keys(auto).length) return;
+      // Las respuestas se guardan con su punto de partida: si el punto cambió, no se mezclan.
+      setRutas((previas) => ({
+        desde: claveDesde,
+        porId: { ...(previas.desde === claveDesde ? previas.porId : {}), ...auto, ...pie },
+      }));
+    });
+  }, [activo, desde, claveDesde, cargando, masCercano, coordenadas, enfoque]);
 
   /** Distancia a mostrar: en ruta si se calculó, si no en línea recta. */
   const cercania = useCallback(
     (b: Beneficio): Cercania | null => {
       const m = masCercano.get(b);
       if (!m) return null;
-      const ruta = rutas[m.id];
+      const ruta = rutas.desde === claveDesde ? rutas.porId[m.id] : undefined;
       return ruta
         ? { metros: ruta.metros, segundos: ruta.segundos, modo: ruta.modo }
         : { metros: m.metros, segundos: null, modo: null };
     },
-    [masCercano, rutas],
+    [masCercano, rutas, claveDesde],
   );
 
   /** Clave de orden: distancia por calles si hay ruta; si no, va después, por línea recta. */
