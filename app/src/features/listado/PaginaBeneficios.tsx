@@ -4,7 +4,7 @@
  * Con un monto en la calculadora, los beneficios porcentuales muestran su ahorro y se pueden
  * ordenar por él; los de precio fijo, soles de descuento y cortesía se listan aparte.
  */
-import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ID_RANURA_ENCABEZADO } from '@/components/Encabezado/Encabezado';
 import { distritosDeBeneficio } from '@/lib/ubicacion';
@@ -20,6 +20,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { TEXTOS_CALCULADORA } from '@/config/calculadora';
+import { TEXTOS_UBICACION } from '@/config/ubicacion';
 import { FILTROS_INICIALES, OPCIONES_ORDEN, ORDEN_INICIAL, TEXTOS_FILTROS as T } from '@/config/filtros';
 import { RENDIMIENTO_LISTADO, TEXTOS_LISTADO as L } from '@/config/listado';
 import { Aviso } from '@/components/Aviso/Aviso';
@@ -56,6 +57,9 @@ import { TarjetaBeneficio } from './TarjetaBeneficio';
 import type { ItemListado } from './tipos';
 import estilos from './PaginaBeneficios.module.css';
 
+// El mapa (Leaflet) se descarga solo al abrir el selector de ubicación.
+const SelectorUbicacion = lazy(() => import('./SelectorUbicacion'));
+
 interface Props {
   beneficios: readonly Beneficio[];
   /** Niveles que el dataset cubre completos (meta.filtros.niveles). */
@@ -79,6 +83,7 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
   const seleccion = useComparar();
   const { favoritos, usados, accion: marcas } = useMarcas();
   const [cajonAbierto, setCajonAbierto] = useState(false);
+  const [mapaAbierto, setMapaAbierto] = useState(false);
   const [menuAbierto, setMenuAbierto] = useState(false);
   const M = TEXTOS_CALCULADORA.menu;
   // El tema se elige en el menú ☰ (Layout lo aplica; ambos comparten lo guardado).
@@ -338,14 +343,44 @@ export function PaginaBeneficios({ beneficios, nivelesCompletos }: Props) {
           </div>
         </div>
 
-        {cercania.estado === 'buscando' && <p className={estilos.estadoCercania}>{T.cercania.buscando}</p>}
-        {cercania.estado === 'error' && (
-          <p className={estilos.estadoCercania} data-error>
-            {cercania.mensaje ?? T.cercania.error}{' '}
-            <button type="button" onClick={cercania.reintentar}>
-              {T.cercania.reintentar}
-            </button>
+        {porCercania && (
+          <p className={estilos.estadoCercania} data-error={cercania.estado === 'error' || undefined}>
+            {cercania.estado === 'buscando' && T.cercania.buscando}
+            {cercania.estado === 'error' && (
+              <>
+                {cercania.mensaje ?? T.cercania.error}{' '}
+                <button type="button" onClick={cercania.reintentar}>
+                  {T.cercania.reintentar}
+                </button>
+                {' · '}
+              </>
+            )}
+            {cercania.estado === 'lista' &&
+              `${cercania.origen.modo === 'manual' ? TEXTOS_UBICACION.desdePunto : TEXTOS_UBICACION.desdeGps} · `}
+            {cercania.estado !== 'buscando' && (
+              <button type="button" onClick={() => setMapaAbierto(true)}>
+                {cercania.estado === 'error' ? TEXTOS_UBICACION.elegirEnMapa : TEXTOS_UBICACION.cambiar}
+              </button>
+            )}
+            {cercania.estado === 'buscando' && (
+              <>
+                {' · '}
+                <button type="button" onClick={() => setMapaAbierto(true)}>
+                  {TEXTOS_UBICACION.elegirEnMapa}
+                </button>
+              </>
+            )}
           </p>
+        )}
+        {mapaAbierto && (
+          <Suspense fallback={null}>
+            <SelectorUbicacion
+              abierto={mapaAbierto}
+              alCerrar={() => setMapaAbierto(false)}
+              inicial={cercania.desde}
+              alElegir={cercania.elegirOrigen}
+            />
+          </Suspense>
         )}
 
         <FiltrosActivos filtros={filtros} actualizar={actualizar} limpiar={limpiar} />

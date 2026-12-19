@@ -11,17 +11,14 @@
 import type { ReglaNombre } from '@/lib/mapeoLugares';
 
 /**
- * Coordenadas de cada local (para ordenar por cercanía): se piden a Place Details solo con el
- * campo `location` (SKU Essentials) usando los place_id guardados. Google permite guardar
- * latitud/longitud hasta 30 días: se guardan en el navegador con ese vencimiento.
+ * Coordenadas de cada local (para ordenar por cercanía). Las genera scripts/coordenadas.mjs
+ * una sola vez al publicar (public/coordenadas.json) en lugar de pedirlas desde cada
+ * navegador. Google permite guardar latitud/longitud hasta 30 días: pasado ese plazo la app
+ * no las usa.
  */
 export const COORDENADAS_LOCALES = {
-  url: 'https://places.googleapis.com/v1/places/',
-  campos: 'location',
-  /** Consultas simultáneas a Google. */
-  concurrencia: 8,
+  archivo: 'coordenadas.json',
   diasCache: 30,
-  claveAlmacenamiento: 'qore.v1.coordenadas',
 } as const;
 
 /**

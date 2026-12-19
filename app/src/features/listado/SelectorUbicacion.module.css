@@ -1,0 +1,118 @@
+.busqueda {
+  display: flex;
+  gap: var(--e-2);
+  margin-bottom: var(--e-3);
+}
+
+.busqueda input {
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+  padding: 0 var(--e-4);
+  border: 1px solid var(--c-borde);
+  border-radius: var(--r-pill);
+  background: var(--c-superficie-2);
+  color: var(--c-texto);
+  font: inherit;
+}
+
+.busqueda button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: var(--c-acento);
+  color: var(--c-sobre-acento, #fff);
+  cursor: pointer;
+}
+
+.nota {
+  margin-bottom: var(--e-3);
+  font-size: var(--texto-sm);
+  color: var(--c-texto-2);
+}
+
+.nota[data-error] {
+  color: var(--c-alerta);
+}
+
+.resultados {
+  display: grid;
+  gap: var(--e-1);
+  margin: 0 0 var(--e-3);
+  padding: 0;
+  list-style: none;
+}
+
+.resultados button {
+  width: 100%;
+  padding: var(--e-2) var(--e-3);
+  border: 1px solid var(--c-borde);
+  border-radius: var(--r-md);
+  background: var(--c-superficie-2);
+  color: var(--c-texto);
+  font: inherit;
+  font-size: var(--texto-sm);
+  text-align: left;
+  cursor: pointer;
+}
+
+.resultados button:hover {
+  border-color: var(--c-acento);
+}
+
+.marco {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--c-borde);
+  border-radius: var(--r-lg);
+}
+
+.mapa {
+  height: min(62dvh, 560px);
+  min-height: 300px;
+  background: var(--c-superficie-2);
+  /* El mapa se mueve con el dedo: que el navegador no lo tome como scroll de la página. */
+  touch-action: none;
+}
+
+/* Tema oscuro: el mapa claro de OpenStreetMap, invertido y suavizado. */
+:global(html[data-tema='oscuro']) .mapa :global(.leaflet-tile-pane) {
+  filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.9) saturate(0.6);
+}
+
+/* Pin centrado: la punta queda justo en el centro del mapa. */
+.pin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 500;
+  color: var(--c-acento);
+  transform: translate(-50%, -100%);
+  filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.45));
+  pointer-events: none;
+}
+
+.pin svg {
+  fill: color-mix(in srgb, var(--c-acento) 30%, transparent);
+}
+
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-2);
+  justify-content: flex-end;
+}
+
+.pie > * {
+  flex: 1 1 200px;
+}
+
+@media (max-width: 640px) {
+  .mapa {
+    height: 46dvh;
+  }
+}

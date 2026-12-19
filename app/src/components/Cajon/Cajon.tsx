@@ -13,9 +13,11 @@ interface Props {
   children: ReactNode;
   /** Zona fija inferior (p. ej. botón "Ver resultados"). */
   pie?: ReactNode;
+  /** "amplio": más ancho en escritorio (p. ej. un mapa). */
+  ancho?: 'normal' | 'amplio';
 }
 
-export function Cajon({ abierto, alCerrar, titulo, children, pie }: Props) {
+export function Cajon({ abierto, alCerrar, titulo, children, pie, ancho = 'normal' }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -29,6 +31,7 @@ export function Cajon({ abierto, alCerrar, titulo, children, pie }: Props) {
     <dialog
       ref={ref}
       className={estilos.cajon}
+      data-ancho={ancho}
       aria-label={titulo}
       onClose={alCerrar}
       onClick={(e) => {

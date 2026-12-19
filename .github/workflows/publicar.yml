@@ -1,12 +1,16 @@
 # Publica la app en GitHub Pages en cada push a main (o a mano desde la pestaña Actions).
-# Corre las pruebas, compila app/ con la clave de Google Places (secreto del repositorio
-# GOOGLE_PLACES_API_KEY) y publica app/dist.
+# Corre las pruebas, genera las coordenadas de los locales, compila app/ con la clave de
+# Google Places (secreto del repositorio GOOGLE_PLACES_API_KEY) y publica app/dist.
+# Además se publica cada día a las 6:00 (Lima): completa las coordenadas que falten (si un día
+# se agotó el tope de Google) y las renueva antes de sus 30 días.
 name: Publicar en GitHub Pages
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '0 11 * * *'
 
 permissions:
   contents: read
@@ -33,6 +37,21 @@ jobs:
           cache-dependency-path: app/package-lock.json
       - run: npm ci
       - run: npm test
+      # Coordenadas de los locales: se reutiliza la última tanda guardada (caché de Actions) y
+      # solo se piden a Google las que falten o, pasados 25 días, todas otra vez.
+      - uses: actions/cache/restore@v4
+        with:
+          path: app/public/coordenadas.json
+          key: coordenadas-${{ github.run_id }}
+          restore-keys: coordenadas-
+      - name: Coordenadas de los locales
+        run: npm run coordenadas
+        env:
+          VITE_GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+      - uses: actions/cache/save@v4
+        with:
+          path: app/public/coordenadas.json
+          key: coordenadas-${{ github.run_id }}
       - name: Compilar
         run: npm run build
         env:

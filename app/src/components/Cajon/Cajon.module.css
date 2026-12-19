@@ -12,6 +12,10 @@
   box-shadow: var(--sombra-3);
 }
 
+.cajon[data-ancho='amplio'] {
+  width: min(760px, 100vw);
+}
+
 .cajon::backdrop {
   background: var(--c-velo);
   backdrop-filter: blur(2px);

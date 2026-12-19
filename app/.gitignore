@@ -5,3 +5,5 @@ node_modules/
 # Restos generados por la etapa con Cloudflare (no se usan)
 .cloudflare/
 .wrangler/
+# Coordenadas de los locales (se generan al publicar; Google permite guardarlas 30 días)
+public/coordenadas.json

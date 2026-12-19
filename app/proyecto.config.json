@@ -4,6 +4,14 @@
     "directorio": "../data",
     "archivo": "beneficios-restaurantes.json"
   },
+  "coordenadas": {
+    "$comentario": "Coordenadas de los locales (scripts/coordenadas.mjs). Google permite guardarlas hasta 30 días.",
+    "archivo": "public/coordenadas.json",
+    "diasVigencia": 25,
+    "concurrencia": 8,
+    "referer": "https://renzonunezaf.github.io/",
+    "urlPublicada": "https://renzonunezaf.github.io/qore-beneficios/coordenadas.json"
+  },
   "enriquecido": {
     "$comentario": "Datos agregados por la app al dataset del BCP (no los genera el procesador).",
     "directorio": "../data/enriquecido",
