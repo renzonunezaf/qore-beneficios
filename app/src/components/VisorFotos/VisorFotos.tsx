@@ -65,7 +65,11 @@ export function VisorFotos({ fotos, indice, cambiar, cerrar }: Props) {
         if (e.key === 'ArrowLeft') mover(-1);
         if (e.key === 'ArrowRight') mover(1);
       }}
-      onTouchStart={(e) => (inicioToque.current = e.touches[0]?.clientX ?? null)}
+      onTouchStart={(e) => {
+        // Deslizar sobre la tira la recorre; no cambia de foto (si no, la tira se recentra y "regresa").
+        const enTira = tira.current?.contains(e.target as Node) ?? false;
+        inicioToque.current = enTira ? null : (e.touches[0]?.clientX ?? null);
+      }}
       onTouchEnd={(e) => {
         const inicio = inicioToque.current;
         const fin = e.changedTouches[0]?.clientX;
@@ -91,7 +95,16 @@ export function VisorFotos({ fotos, indice, cambiar, cerrar }: Props) {
           </span>
         </figcaption>
         {varias && (
-          <div ref={tira} className={estilos.tira} role="tablist" aria-label={T.miniaturas}>
+          <div
+            ref={tira}
+            className={estilos.tira}
+            role="tablist"
+            aria-label={T.miniaturas}
+            // En PC la rueda del mouse (vertical) recorre la tira de lado.
+            onWheel={(e) => {
+              if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) e.currentTarget.scrollLeft += e.deltaY;
+            }}
+          >
             {fotos.map((foto, i) => (
               <button
                 key={foto.src}
