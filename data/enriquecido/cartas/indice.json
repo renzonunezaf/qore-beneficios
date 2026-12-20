@@ -1233,12 +1233,20 @@
       "error": null
     },
     "ozu asian & peruvian cuisine": {
-      "url": "https://www.instagram.com/ozufusion/",
-      "tipo": "instagram",
-      "versiones": [],
-      "verificadaEn": "2026-12-18T17:16:54.764Z",
+      "url": "https://cdn.mesa247.io/archivos/cartaslocales/573/la-carta-1639510128.pdf",
+      "tipo": "pdf",
+      "versiones": [
+        {
+          "archivo": "ozu-asian-peruvian-cuisine/2026-12-20-e02edfbc.pdf",
+          "formato": "pdf",
+          "bytes": 563583,
+          "huella": "e02edfbc2d520efd25ae4038f5e23de8dd82090a5d677174f23a9d937787456b",
+          "descargadaEn": "2026-12-20T00:21:12.501Z"
+        }
+      ],
+      "verificadaEn": "2026-12-20T00:21:11.608Z",
       "cambioDetectadoEn": null,
-      "estado": "no-descargable",
+      "estado": "ok",
       "error": null
     },
     "panchita": {
@@ -1755,5 +1763,5 @@
       "error": null
     }
   },
-  "actualizadoEn": "2026-12-18T17:26:33.096Z"
+  "actualizadoEn": "2026-12-20T00:21:12.515Z"
 }

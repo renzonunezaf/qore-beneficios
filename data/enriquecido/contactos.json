@@ -4616,11 +4616,11 @@
         "fuente": "https://ozu-nikkei-thai-cuisine.cluvi.pe/"
       },
       "carta": {
-        "url": "https://www.instagram.com/ozufusion/",
-        "tipo": "instagram",
+        "url": "https://cdn.mesa247.io/archivos/cartaslocales/573/la-carta-1639510128.pdf",
+        "tipo": "pdf",
         "oficial": true,
-        "fuente": "https://www.instagram.com/ozufusion/",
-        "notas": "Destacado 'Carta' del Instagram oficial. La página Cluvi del restaurante solo mostró enlaces a redes y su ruta /menu-digital respondió 'Este enlace no es válido'."
+        "fuente": "https://cdn.mesa247.io/archivos/cartaslocales/573/la-carta-1639510128.pdf",
+        "notas": "Carta en PDF de Mesa 24/7 (plataforma de reservas del restaurante), indicada por el usuario el 2026-12-19. Antes se usaba el destacado 'Carta' del Instagram oficial."
       },
       "telefonos": [
         {
