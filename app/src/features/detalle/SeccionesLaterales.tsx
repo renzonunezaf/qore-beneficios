@@ -15,6 +15,7 @@ import { diasParaVencer, estadoVigencia } from '@/lib/fechas';
 import { formatearFecha } from '@/lib/formato';
 import { cuentaSueldoTriEstado } from '@/lib/triEstado';
 import type { Beneficio, FechaISO } from '@/types/beneficio';
+import { sinAlertaDeFicha } from '@/features/listado/Avisos';
 import { Seccion } from './Seccion';
 import estilos from './Detalle.module.css';
 
@@ -70,10 +71,10 @@ export function SeccionVigencia({ beneficio: b, orden, hoy, fechaInicial }: Prop
         </label>
         <p className={estilos.diaResultado} data-estado={evaluacion.estado}>
           <strong>
-            {NOMBRES_DIAS[diaDeSemana(fecha)]} {formatearFecha(fecha)}: {TEXTOS_DIA.estados[evaluacion.estado]}
+            {NOMBRES_DIAS[diaDeSemana(fecha)]} {formatearFecha(fecha)}:{' '}
+            {evaluacion.estado === 'noIndica' ? T.vigencia.diaSinFicha : TEXTOS_DIA.estados[evaluacion.estado]}
           </strong>
         </p>
-        {evaluacion.estado === 'noIndica' && <NoIndica texto={T.fichaNoPublicadaAyuda} />}
         {(evaluacion.motivos.length > 0 || evaluacion.textos.length > 0) && (
           <ul className={estilos.oraciones}>
             {evaluacion.motivos.map((m) => (
@@ -135,11 +136,13 @@ export function SeccionPago({ beneficio: b, orden }: { beneficio: Beneficio; ord
 }
 
 export function SeccionAlertas({ beneficio: b, orden }: { beneficio: Beneficio; orden: number }) {
-  if (!b.alertas.length) return null;
+  // "Ficha no publicada" ya se dice una vez bajo la cabecera.
+  const alertas = sinAlertaDeFicha(b);
+  if (!alertas.length) return null;
   return (
     <Seccion titulo={T.alertas.titulo} Icono={TriangleAlert} orden={orden} ayuda={T.alertas.ayuda}>
       <ul className={estilos.alertas}>
-        {b.alertas.map((a) => (
+        {alertas.map((a) => (
           <li key={a}>{a}</li>
         ))}
       </ul>

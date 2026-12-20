@@ -9,7 +9,6 @@ import { FileX2 } from 'lucide-react';
 import { Link, useParams } from 'react-router';
 import { TEXTOS_DETALLE as T } from '@/config/detalle';
 import { RUTAS } from '@/config/rutas';
-import { Aviso } from '@/components/Aviso/Aviso';
 import { Vacio } from '@/components/Vacio/Vacio';
 import { useCocinas } from '@/hooks/useCocinas';
 import { busquedaRecordada } from '@/hooks/useFiltros';
@@ -69,9 +68,10 @@ export function PaginaDetalle() {
       <CabeceraDetalle beneficio={b} estilo={estilo} corregirEstilo={(ids) => corregir(b, ids)} />
 
       {!conFicha && (
-        <Aviso titulo={T.fichaNoPublicada}>
-          {T.fichaNoPublicadaAyuda} {b.notaFicha}
-        </Aviso>
+        <p className={estilos.lineaSinFicha}>
+          <FileX2 size={14} aria-hidden />
+          {T.fichaNoPublicadaLinea}
+        </p>
       )}
 
       <div className={estilos.columnas}>
@@ -81,12 +81,6 @@ export function PaginaDetalle() {
           {conFicha && <SeccionLetraPequena beneficio={b} orden={ORDEN.letraPequena} />}
           {conFicha && <SeccionRestricciones beneficio={b} orden={ORDEN.restricciones} />}
           {conFicha && <SeccionCondiciones beneficio={b} orden={ORDEN.condiciones} />}
-          {!conFicha && (
-            <section className={estilos.sinFicha} style={{ order: ORDEN.letraPequena }}>
-              <FileX2 size={20} aria-hidden />
-              <p>{T.fichaNoPublicada}</p>
-            </section>
-          )}
         </div>
         <aside className={estilos.lateral}>
           <SeccionVigencia beneficio={b} orden={ORDEN.vigencia} hoy={hoy} fechaInicial={filtrosListado.fecha} />

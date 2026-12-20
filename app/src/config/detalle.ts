@@ -9,8 +9,8 @@ export const TEXTOS_DETALLE = {
   noEncontrado: 'No encontramos este beneficio',
   noEncontradoAyuda: 'Puede que el dataset se haya actualizado y ya no exista.',
   fichaNoPublicada: 'Ficha no publicada por el BCP',
-  fichaNoPublicadaAyuda:
-    'Solo hay datos del catálogo (descuento, ciudades, vigencia y uso). Las condiciones, restricciones y medios de pago no se conocen.',
+  /** Única mención en el detalle cuando el BCP no publica la ficha (una sola línea). */
+  fichaNoPublicadaLinea: 'Sin ficha del BCP: solo datos del catálogo.',
 
   descuento: {
     titulo: 'Descuento',
@@ -40,6 +40,8 @@ export const TEXTOS_DETALLE = {
     uso: 'Uso',
     usoCondiciones: 'Según las condiciones',
     dia: '¿Vale el día de tu salida?',
+    /** Sin ficha no se conocen restricciones de días (el aviso ya está arriba). */
+    diaSinFicha: 'no se conoce',
   },
   donde: {
     titulo: 'Dónde y cuándo',

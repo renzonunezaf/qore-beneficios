@@ -10,8 +10,12 @@ import type { Beneficio } from '@/types/beneficio';
 /** Alerta que ya se comunica con la insignia "Ficha no publicada". */
 const ES_ALERTA_DE_FICHA = /ficha no publicada/i;
 
+/** Alertas sin la de "ficha no publicada" (esa se muestra aparte). */
+export const sinAlertaDeFicha = (b: Beneficio): string[] =>
+  b.alertas.filter((a) => !(ES_ALERTA_DE_FICHA.test(a) && !b.fichaPublicada));
+
 export function Avisos({ beneficio: b }: { beneficio: Beneficio }) {
-  const alertas = b.alertas.filter((a) => !(ES_ALERTA_DE_FICHA.test(a) && !b.fichaPublicada));
+  const alertas = sinAlertaDeFicha(b);
   return (
     <>
       {!b.fichaPublicada && (

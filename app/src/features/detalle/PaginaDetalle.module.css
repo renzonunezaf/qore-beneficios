@@ -20,16 +20,14 @@
   min-width: 0;
 }
 
-.sinFicha {
-  display: grid;
-  justify-items: center;
+/* Única mención de "ficha no publicada": una línea discreta bajo la cabecera. */
+.lineaSinFicha {
+  display: flex;
+  align-items: center;
   gap: var(--e-2);
-  padding: var(--e-8);
-  border-radius: var(--r-lg);
-  border: 1px dashed var(--c-borde-fuerte);
+  margin: 0;
+  font-size: var(--t-sm);
   color: var(--c-texto-3);
-  font-style: italic;
-  text-align: center;
 }
 
 /* Celular y tablet: una sola columna con las secciones intercaladas por `order`. */

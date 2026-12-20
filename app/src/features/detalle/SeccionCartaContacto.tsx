@@ -248,7 +248,7 @@ function AccionesRapidas({ c }: { c: ContactoInvestigado }) {
 }
 
 function ContactoBcp({ b }: { b: Beneficio }) {
-  if (b.contacto.length === 0) return <NoIndica texto={b.fichaPublicada ? T.vacio : TEXTOS_DETALLE.fichaNoPublicada} />;
+  if (b.contacto.length === 0) return b.fichaPublicada ? <NoIndica texto={T.vacio} /> : null;
   return (
     <ul className={detalle.oraciones}>
       {b.contacto.map((oracion, i) => (
@@ -318,10 +318,13 @@ export function SeccionCartaContacto({ beneficio: b, orden }: { beneficio: Benef
         </>
       )}
 
-      <div className={estilos.bloque}>
-        <h3>{T.segunBcp}</h3>
-        <ContactoBcp b={b} />
-      </div>
+      {/* Sin ficha no hay contacto del BCP: no se repite el aviso (ya está bajo la cabecera). */}
+      {(b.fichaPublicada || b.contacto.length > 0) && (
+        <div className={estilos.bloque}>
+          <h3>{T.segunBcp}</h3>
+          <ContactoBcp b={b} />
+        </div>
+      )}
     </Seccion>
   );
 }
