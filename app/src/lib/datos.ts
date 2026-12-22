@@ -3,10 +3,13 @@
  *
  * El JSON se importa tal cual desde `data/` (alias `@datos-beneficios`). Antes de usarlo
  * se comprueba que tenga la forma esperada; si el procesador cambia el esquema, la app
- * muestra un error claro en lugar de datos incorrectos. No se modifica ni completa nada.
+ * muestra un error claro en lugar de datos incorrectos. La validación no modifica nada; después
+ * solo se separan los descuentos confirmados por nivel (lib/descuentosPorNivel.ts).
  */
 import datosCrudos from '@datos-beneficios';
+import datosPorNivel from '@datos-por-nivel';
 import type { Beneficio, DatasetBeneficios, TipoDescuento } from '@/types/beneficio';
+import { aplicarDescuentosPorNivel, leerCorrecciones } from './descuentosPorNivel';
 
 export type ResultadoCarga =
   | { ok: true; dataset: DatasetBeneficios }
@@ -92,8 +95,18 @@ export function validarDataset(crudo: unknown): ResultadoCarga {
   return { ok: true, dataset: crudo as unknown as DatasetBeneficios };
 }
 
-/** Resultado de validar el dataset importado (se calcula una vez al cargar el módulo). */
-export const CARGA: ResultadoCarga = validarDataset(datosCrudos);
+const VALIDADO = validarDataset(datosCrudos);
+
+/** Dataset validado, con los descuentos por nivel separados (se calcula una vez al cargar el módulo). */
+export const CARGA: ResultadoCarga = VALIDADO.ok
+  ? {
+      ok: true,
+      dataset: {
+        ...VALIDADO.dataset,
+        beneficios: aplicarDescuentosPorNivel(VALIDADO.dataset.beneficios, leerCorrecciones(datosPorNivel)),
+      },
+    }
+  : VALIDADO;
 
 /** Índice por id para búsquedas rápidas (vacío si la carga falló). */
 export const BENEFICIOS_POR_ID: ReadonlyMap<string, Beneficio> = new Map(

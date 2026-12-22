@@ -6,16 +6,16 @@ import { memo, useRef } from 'react';
 import { BadgeCheck } from 'lucide-react';
 import { Link } from 'react-router';
 import { NOMBRE_TRANSICION_PORTADA, rutaDetalle } from '@/config/rutas';
-import { SIN_DATO } from '@/config/textos';
 import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
 import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorModalidad';
 import { Insignia } from '@/components/Insignia/Insignia';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
-import { textoDescuento, textoTope } from '@/lib/presentacion';
+import { textoDescuento, textoSinTope, textoTope } from '@/lib/presentacion';
 import { formatearDistancia } from '@/lib/distancia';
 import { TEXTOS_FILTROS as T_FILTROS } from '@/config/filtros';
 import { AccesosRapidos } from './AccesosRapidos';
 import { Avisos } from './Avisos';
+import { InsigniaNivel } from './InsigniaNivel';
 import { EstadoDia } from './EstadoDia';
 import { EstiloCocina } from './EstiloCocina';
 import { TEXTOS_MARCAS } from '@/config/marcas';
@@ -121,7 +121,7 @@ export const TarjetaBeneficio = memo(function TarjetaBeneficio({ item, comparar,
                 {b.tope.alcance && <span className={estilos.alcance}>{b.tope.alcance}</span>}
               </>
             ) : (
-              <NoIndica texto={b.fichaPublicada ? SIN_DATO.sinTope : SIN_DATO.noIndica} />
+              <NoIndica texto={textoSinTope(b)} />
             )}
           </div>
         )}
@@ -137,6 +137,7 @@ export const TarjetaBeneficio = memo(function TarjetaBeneficio({ item, comparar,
       <footer className={estilos.pie}>
         <Vencimiento item={item} />
         <div className={estilos.insignias}>
+          <InsigniaNivel beneficio={b} />
           {b.exclusividad.cuentaSueldo && (
             <Insignia tono="info" icono={<BadgeCheck size={12} aria-hidden />}>
               Cuenta Sueldo

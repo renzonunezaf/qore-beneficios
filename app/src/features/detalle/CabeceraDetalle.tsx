@@ -14,6 +14,7 @@ import { Insignia } from '@/components/Insignia/Insignia';
 import { useComparar } from '@/hooks/useComparar';
 import { busquedaRecordada } from '@/hooks/useFiltros';
 import { BotonComparar } from '@/features/listado/BotonComparar';
+import { InsigniaNivel } from '@/features/listado/InsigniaNivel';
 import { BotonesMarca } from '@/features/marcas/BotonesMarca';
 import { InsigniaUso } from '@/features/marcas/InsigniaUso';
 import { useMarcas } from '@/hooks/useMarcas';
@@ -72,6 +73,7 @@ export function CabeceraDetalle({ beneficio: b, estilo, corregirEstilo }: Props)
             <MapPin size={14} aria-hidden />
             {b.ciudades.join(' · ')}
           </span>
+          <InsigniaNivel beneficio={b} />
           {b.exclusividad.cuentaSueldo && (
             <Insignia tono="info" icono={<BadgeCheck size={12} aria-hidden />}>
               Exclusivo Cuenta Sueldo

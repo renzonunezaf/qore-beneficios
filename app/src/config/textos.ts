@@ -9,6 +9,7 @@ export const SIN_DATO = {
   noIndica: 'No indica',
   fichaNoPublicada: 'Ficha no publicada por el BCP',
   sinTope: 'Sin tope publicado',
+  topePorConfirmar: 'Por confirmar',
   sinFecha: 'Sin fecha',
 } as const;
 
@@ -60,6 +61,17 @@ export const REQUISITOS = {
   dniFisico: 'DNI físico',
   titularPresente: 'Titular presente',
   noAcumulable: 'No acumulable',
+} as const;
+
+/** Descuentos confirmados en la app del BCP para un nivel (lib/descuentosPorNivel.ts). */
+export const TEXTOS_POR_NIVEL = {
+  insignia: (niveles: string) => `Nivel ${niveles} confirmado`,
+  insigniaAyuda: (fecha: string) => `Visto en la app del BCP el ${fecha}.`,
+  alertaConfirmado: (publicado: string) =>
+    `Este descuento se vio en la app del BCP; su web pública solo muestra "${publicado}" para este restaurante.`,
+  alertaTope: 'El tope para este nivel no está confirmado: revísalo en la app del BCP antes de ir.',
+  alertaDudosos: (segunFicha: string, dudosos: string) =>
+    `La ficha del BCP da este descuento a los niveles ${segunFicha}, pero su catálogo también lo lista para ${dudosos}. Con esos niveles, confírmalo en la app del BCP.`,
 } as const;
 
 /** Aviso de renovación trimestral del catálogo. */

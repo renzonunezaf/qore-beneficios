@@ -23,6 +23,8 @@
     "directorio": "../data/enriquecido",
     "cocinas": "cocinas.json",
     "trabajoCocinas": "cocinas",
+    "$descuentosPorNivel": "Descuentos por nivel vistos en la app del BCP que su web pública no distingue (README).",
+    "descuentosPorNivel": "descuentos-por-nivel.json",
     "contactos": "contactos.json",
     "trabajoContactos": "contactos",
     "$fotos": "Fotos del local: enlaces a imágenes del sitio oficial de cada restaurante (no se copian).",

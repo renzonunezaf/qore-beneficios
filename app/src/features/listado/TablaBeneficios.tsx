@@ -6,15 +6,15 @@ import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
 import { Link } from 'react-router';
 import { rutaDetalle } from '@/config/rutas';
 import { OPCIONES_ORDEN } from '@/config/filtros';
-import { SIN_DATO } from '@/config/textos';
 import { ImagenComercio } from '@/components/ImagenComercio/ImagenComercio';
 import { IndicadorModalidad } from '@/components/IndicadorModalidad/IndicadorModalidad';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
 import { MAX_DISTRITOS_TARJETA } from '@/config/distritos';
-import { textoDescuento, textoTope } from '@/lib/presentacion';
+import { textoDescuento, textoSinTope, textoTope } from '@/lib/presentacion';
 import { textoUbicacion, ubicacionDe } from '@/lib/ubicacion';
 import type { CampoOrden, Orden } from '@/types/filtros';
 import { Avisos } from './Avisos';
+import { InsigniaNivel } from './InsigniaNivel';
 import { EstadoDia } from './EstadoDia';
 import { EstiloCocina } from './EstiloCocina';
 import { TEXTOS_LISTADO } from '@/config/listado';
@@ -114,7 +114,7 @@ export function TablaBeneficios({ items, orden, ordenar, conDia, conAhorro, comp
                       {b.tope.alcance && <span className={estilos.sub}>{b.tope.alcance}</span>}
                     </>
                   ) : b.descuento.tipo === 'porcentaje' ? (
-                    <NoIndica texto={b.fichaPublicada ? SIN_DATO.sinTope : SIN_DATO.noIndica} />
+                    <NoIndica texto={textoSinTope(b)} />
                   ) : (
                     <span className={estilos.sub} aria-hidden>
                       —
@@ -136,6 +136,7 @@ export function TablaBeneficios({ items, orden, ordenar, conDia, conAhorro, comp
                 <td>
                   <div className={estilos.avisos}>
                     <InsigniaUso beneficio={b} marcas={marcas} />
+                    <InsigniaNivel beneficio={b} />
                     <Avisos beneficio={b} />
                   </div>
                 </td>

@@ -21,6 +21,7 @@ interface ConfigProyecto {
     directorio: string;
     cocinas: string;
     contactos: string;
+    descuentosPorNivel: string;
     fotos: string;
     lugares: string;
     rutaGuardarLugares: string;
@@ -116,6 +117,7 @@ export default defineConfig(({ command, isPreview }) => ({
       { find: /^@datos-beneficios$/, replacement: archivoDatos },
       // Estilos de cocina, carta y contactos investigados (datos agregados por la app).
       { find: /^@datos-cocinas$/, replacement: enriquecido(E.cocinas, 'cocinas-vacio.json') },
+      { find: /^@datos-por-nivel$/, replacement: enriquecido(E.descuentosPorNivel, 'descuentos-por-nivel-vacio.json') },
       { find: /^@datos-contactos$/, replacement: enriquecido(E.contactos, 'contactos-vacio.json') },
       { find: /^@datos-cartas$/, replacement: enriquecido(E.cartas.indice, 'cartas-vacio.json') },
       { find: /^@datos-fotos$/, replacement: enriquecido(E.fotos, 'fotos-vacio.json') },

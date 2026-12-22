@@ -137,6 +137,8 @@ export interface Beneficio {
   fichaPublicada: boolean;
   notaFicha: string | null;
   alertas: string[];
+  /** Solo si el descuento se confirmó en la app del BCP (lib/descuentosPorNivel.ts). */
+  confirmado?: { niveles: number[]; fecha: FechaISO };
 }
 
 export interface FichaNoPublicada {

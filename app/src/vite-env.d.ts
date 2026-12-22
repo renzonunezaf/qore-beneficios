@@ -22,6 +22,12 @@ declare module '@datos-cocinas' {
   export default datos;
 }
 
+/** Descuentos confirmados por nivel; se valida en lib/descuentosPorNivel.ts. */
+declare module '@datos-por-nivel' {
+  const datos: unknown;
+  export default datos;
+}
+
 /** Carta y contactos investigados; se valida en lib/contactosInvestigados.ts. */
 declare module '@datos-contactos' {
   const datos: unknown;

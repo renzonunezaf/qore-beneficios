@@ -26,7 +26,7 @@ import { useCocinas } from '@/hooks/useCocinas';
 import { useComparar } from '@/hooks/useComparar';
 import { BENEFICIOS_POR_ID } from '@/lib/datos';
 import { diasParaVencer, estadoVigencia, hoyISO } from '@/lib/fechas';
-import { textoDescuento, textoTope } from '@/lib/presentacion';
+import { textoDescuento, textoSinTope, textoTope } from '@/lib/presentacion';
 import { cuentaSueldoTriEstado } from '@/lib/triEstado';
 import estilos from './PaginaComparar.module.css';
 
@@ -105,7 +105,7 @@ export function PaginaComparar() {
             </>
           );
         return b.descuento.tipo === 'porcentaje' ? (
-          <NoIndica texto={b.fichaPublicada ? SIN_DATO.sinTope : SIN_DATO.noIndica} />
+          <NoIndica texto={textoSinTope(b)} />
         ) : (
           <span className={estilos.sub}>—</span>
         );

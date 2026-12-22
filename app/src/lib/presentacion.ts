@@ -2,7 +2,7 @@
  * Textos de presentación derivados de un beneficio (sin inventar datos: si falta algo,
  * se devuelve `null` y el componente muestra "No indica").
  */
-import { TIPOS_DESCUENTO } from '@/config/textos';
+import { SIN_DATO, TIPOS_DESCUENTO } from '@/config/textos';
 import type { Beneficio } from '@/types/beneficio';
 import { formatearPorcentaje, formatearSoles } from './formato';
 
@@ -46,6 +46,12 @@ export function textoDescuento(b: Beneficio): TextoDescuento {
 /** "S/ 120" o `null` si no hay tope publicado. */
 export function textoTope(b: Beneficio): string | null {
   return b.tope.monto === null ? null : formatearSoles(b.tope.monto);
+}
+
+/** Qué decir cuando no hay tope: no es lo mismo "no publicado" que "no se sabe". */
+export function textoSinTope(b: Beneficio): string {
+  if (b.confirmado) return SIN_DATO.topePorConfirmar;
+  return b.fichaPublicada ? SIN_DATO.sinTope : SIN_DATO.noIndica;
 }
 
 /** Ciudades abreviadas: "Lima, Cusco +3". */

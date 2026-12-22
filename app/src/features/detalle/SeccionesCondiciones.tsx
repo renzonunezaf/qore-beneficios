@@ -20,11 +20,11 @@ import {
 } from 'lucide-react';
 import { TEXTOS_DETALLE as T } from '@/config/detalle';
 import { NOMBRES_DIAS } from '@/config/dias';
-import { RESTRICCIONES, SIN_DATO } from '@/config/textos';
+import { RESTRICCIONES } from '@/config/textos';
 import { NoIndica } from '@/components/NoIndica/NoIndica';
 import { diaDeSemana } from '@/lib/dias';
 import { formatearFecha } from '@/lib/formato';
-import { textoDescuento, textoTope } from '@/lib/presentacion';
+import { textoDescuento, textoSinTope, textoTope } from '@/lib/presentacion';
 import type { Beneficio, Restricciones } from '@/types/beneficio';
 import { Seccion } from './Seccion';
 import estilos from './Detalle.module.css';
@@ -79,7 +79,7 @@ export function SeccionDescuento({ beneficio: b, orden }: { beneficio: Beneficio
                 {b.tope.alcance && <p className={estilos.cifraEtiqueta}>{b.tope.alcance}</p>}
               </>
             ) : (
-              <NoIndica texto={b.fichaPublicada ? SIN_DATO.sinTope : SIN_DATO.noIndica} />
+              <NoIndica texto={textoSinTope(b)} />
             )}
           </div>
         )}

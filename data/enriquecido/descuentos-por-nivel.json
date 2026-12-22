@@ -1,0 +1,22 @@
+{
+  "$comentario": "Descuentos que la web pública del BCP no diferencia por nivel, confirmados en la app del BCP. Una corrección solo se aplica si el catálogo sigue diciendo `descuentoPublicado` y vence en `vigenteHasta`; si cambia, se ignora. Ver app/README.md.",
+  "correcciones": [
+    {
+      "id": "8512a762-c182-40ab-85ae-7813cf178efa-comercio",
+      "comercio": "La Cuadra de Salvador",
+      "descuentoPublicado": "30% de dscto.",
+      "vigenteHasta": "2026-12-31",
+      "confirmados": [
+        { "niveles": [4], "porcentaje": 50, "tope": null, "fecha": "2026-12-22" }
+      ],
+      "publicado": {
+        "nivelesSegunFicha": [1, 2],
+        "tope": {
+          "monto": 100,
+          "alcance": "por mesa",
+          "texto": "Se otorga un 30% de descuento a los clientes bcp de nivel 1 y 2 con tope 100 soles por mesa."
+        }
+      }
+    }
+  ]
+}

@@ -189,11 +189,20 @@ empezaría alrededor del 3 ene. 2027). La app avisa 21 días antes del fin de la
   `null` se muestra como "No indica", nunca como "No".
 - **Datos agregados por la app** (`data/enriquecido/`), investigados en internet con su fuente:
   - `cocinas.json`: estilo de cocina de cada restaurante.
+  - `descuentos-por-nivel.json`: descuentos vistos en la app del BCP que su web pública no
+    distingue por nivel (ver abajo).
   - `contactos.json`: carta, sitio, teléfonos, WhatsApp, redes y locales de Lima. Solo de fuentes
     del propio restaurante y del BCP; nunca de Google Maps.
   - `lugares.json`: `place_id` de los locales de Lima en Google Maps (nada más de Google).
   - `cartas/indice.json`: copias de las cartas y sus versiones. Los archivos (`cartas/archivos/`)
     no van a git por su tamaño.
+- **Descuentos por nivel:** la web pública del BCP a veces publica un solo descuento para los
+  niveles 1 a 5 aunque su app muestre otro (La Cuadra de Salvador: 30 % en la web, 50 % en la app
+  con nivel 4). No hay fuente pública para saberlo: se confirma en la app del BCP y se anota en
+  `descuentos-por-nivel.json` (`id` y `descuentoPublicado` del catálogo, `vigenteHasta`, y en
+  `confirmados` los niveles, el porcentaje, el tope o `null`, y la fecha). La app muestra el
+  descuento confirmado solo a esos niveles y el publicado a los demás. La corrección se ignora
+  sola si el catálogo cambia ese descuento o su fecha de fin: hay que revisarla cada trimestre.
 - **Correcciones tuyas** (estilo de cocina, favoritos, usados) viven en el navegador.
 - Rutas, textos, colores y umbrales están en `proyecto.config.json`, `src/config/` y
   `src/styles/tokens.css`.
